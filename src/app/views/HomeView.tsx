@@ -56,7 +56,7 @@ export function HomeView({
   ];
 
   return (
-    <div className="mx-auto max-w-7xl px-6">
+    <div className="exp-view exp-home mx-auto max-w-7xl px-6">
       <div className="mb-20 grid grid-cols-1 items-center gap-12 lg:grid-cols-[1.1fr_0.9fr]">
         <div>
           <div className="mb-6 inline-flex items-center gap-2 bg-brand px-3 py-1 brutal-border">
@@ -71,14 +71,17 @@ export function HomeView({
             Um catálogo vivo com {libraryStats.topicCount} tópicos, {libraryStats.lessonCount} aulas e {libraryStats.exerciseCount}{' '}
             exercícios para estudar teoria, praticar, revisar lacunas e acompanhar seu progresso em um só lugar.
           </p>
-          <div className="flex flex-wrap gap-4">
+          <div className="exp-start flex flex-wrap gap-4">
             <button onClick={onStartRecommendedFlow} className="brutal-btn bg-brand px-8 py-4 text-xl">
               Começar Agora
             </button>
             <button onClick={onOpenPaths} className="brutal-btn bg-white px-8 py-4 text-xl">
               Ver Trilhas
             </button>
-            <button onClick={onOpenRoadmap} className="brutal-btn bg-white px-8 py-4 text-xl">
+            <button onClick={onOpenCatalog} className="exp-explore brutal-btn bg-white px-8 py-4 text-xl">
+              Explorar aulas
+            </button>
+            <button onClick={onOpenRoadmap} className="exp-map brutal-btn bg-white px-8 py-4 text-xl">
               Ver Roadmap
             </button>
           </div>

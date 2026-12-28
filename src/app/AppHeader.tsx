@@ -1,3 +1,5 @@
+import { useEffect, useRef } from 'react';
+import './mobile-navigation.css';
 import { AnimatePresence, motion } from 'motion/react';
 import { GraduationCap, Menu, X } from 'lucide-react';
 import { cn } from '../lib/utils';
@@ -32,8 +34,30 @@ export function AppHeader({
   onOpenRoadmap,
   onToggleMobileMenu,
 }: AppHeaderProps) {
+  const trigger = useRef<HTMLButtonElement>(null);
+  const header = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    if (!isMobileMenuOpen) return;
+    const closeOutside = (event: PointerEvent) => {
+      if (!header.current?.contains(event.target as Node)) onToggleMobileMenu();
+    };
+    const dismiss = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        onToggleMobileMenu();
+        trigger.current?.focus();
+      }
+    };
+    document.addEventListener('pointerdown', closeOutside);
+    document.addEventListener('keydown', dismiss);
+    return () => {
+      document.removeEventListener('pointerdown', closeOutside);
+      document.removeEventListener('keydown', dismiss);
+    };
+  }, [isMobileMenuOpen, onToggleMobileMenu]);
+
   return (
-    <nav className="sticky top-0 z-50 border-b-4 border-dark bg-white">
+    <nav ref={header} aria-label="Principal" className="exp-nav sticky top-0 z-50 border-b-4 border-dark bg-white">
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-4 px-6">
         <button className="flex cursor-pointer items-center gap-3" onClick={onGoHome}>
           <div className="bg-brand p-2 brutal-border">
@@ -79,7 +103,14 @@ export function AppHeader({
           </button>
         </div>
 
-        <button onClick={onToggleMobileMenu} className="bg-white p-2 brutal-border lg:hidden">
+        <button
+          ref={trigger}
+          aria-expanded={isMobileMenuOpen}
+          aria-controls="mobile-menu"
+          aria-label={isMobileMenuOpen ? 'Fechar menu' : 'Abrir menu'}
+          onClick={onToggleMobileMenu}
+          className="bg-white p-2 brutal-border lg:hidden"
+        >
           {isMobileMenuOpen ? <X size={22} /> : <Menu size={22} />}
         </button>
       </div>
@@ -90,7 +121,8 @@ export function AppHeader({
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
-            className="overflow-hidden border-t-2 border-dark bg-white lg:hidden"
+            id="mobile-menu"
+            className="absolute inset-x-0 top-full overflow-hidden border-b-4 border-t-2 border-dark bg-white lg:hidden"
           >
             <div className="grid gap-3 px-6 py-4">
               <button onClick={onOpenCatalog} className="brutal-btn justify-center bg-white">
@@ -114,7 +146,7 @@ export function AppHeader({
       </AnimatePresence>
 
       {isLessonUnlockBypassEnabled && (
-        <div className="fixed bottom-4 left-4 z-[60] bg-brand px-3 py-2 text-[10px] font-bold uppercase tracking-[0.18em] brutal-border">
+        <div className="exp-unlock-flag fixed bottom-4 left-4 z-[60] bg-brand px-3 py-2 text-[10px] font-bold uppercase tracking-[0.18em] brutal-border">
           Modo teste: aulas liberadas
         </div>
       )}

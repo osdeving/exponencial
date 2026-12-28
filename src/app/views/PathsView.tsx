@@ -12,7 +12,7 @@ interface PathsViewProps {
 
 export function PathsView({ progress, suggestedPath, onPathSelect, onStartPath }: PathsViewProps) {
   return (
-    <div className="mx-auto max-w-7xl px-6">
+    <div className="exp-view exp-paths mx-auto max-w-7xl px-6">
       <div className="mb-10 flex flex-col justify-between gap-4 md:flex-row md:items-end">
         <div>
           <p className="mb-3 w-fit bg-brand px-3 py-1 text-[10px] font-bold uppercase tracking-widest brutal-border">

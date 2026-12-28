@@ -1,0 +1,168 @@
+.ink-pad {
+  container-type: inline-size;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  background: #fff;
+  color: #111;
+  font-family: var(--font-sans, system-ui, sans-serif);
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.ink-pad__tools {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2px;
+  padding-block: 3px;
+}
+
+.ink-pad__tools button {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border: 1.5px solid transparent;
+  width: min(13.6cqi, 42px);
+  height: 40px;
+  color: #111;
+  background: transparent;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.ink-pad__tools button[aria-pressed="true"] {
+  border-color: #111;
+  background: var(--color-brand, #00ff00);
+}
+
+.ink-pad__tools button:disabled {
+  color: #939393;
+  cursor: default;
+}
+
+.ink-pad__tools button:not(:disabled):active {
+  background: #c3ffc3;
+}
+
+.ink-pad :is(button, input):focus-visible {
+  outline: 2px solid #174ec6;
+  outline-offset: 1px;
+}
+
+.ink-pad__color {
+  display: inline-grid;
+  place-items: center;
+  width: 23px;
+  height: 23px;
+  color: #fff;
+  border-radius: 50%;
+}
+
+.ink-pad__tools button > span:not(.ink-pad__color) {
+  display: none;
+}
+
+.ink-pad__paper {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  height: clamp(192px, 26dvh, 228px);
+  outline: 2px solid #111;
+  outline-offset: -2px;
+  background: radial-gradient(circle, #c4cbd3 1px, transparent 1.25px) 0 0 / 16px 16px;
+  cursor: crosshair;
+  overflow: hidden;
+  touch-action: none;
+  -webkit-touch-callout: none;
+}
+
+.ink-pad__paper path {
+  pointer-events: none;
+}
+
+.ink-pad__paper[data-eraser="true"] {
+  cursor: cell;
+}
+
+.ink-pad__status {
+  display: flex;
+  min-height: 40px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  font-size: 0.75rem;
+}
+
+.ink-pad__status label {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  gap: 7px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.ink-pad__status input {
+  width: 17px;
+  height: 17px;
+  accent-color: #111;
+  cursor: pointer;
+}
+
+.ink-pad__status [role="status"] {
+  text-align: right;
+  color: #525252;
+}
+
+.ink-pad__status .ink-pad__warning[role="status"] {
+  color: #a11532;
+  font-weight: 700;
+}
+
+@container (min-width: 455px) {
+  .ink-pad__tools {
+    justify-content: flex-start;
+    gap: 5px;
+  }
+
+  .ink-pad__tools button:nth-last-child(1),
+  .ink-pad__tools button:nth-last-child(4) {
+    padding-inline: 7px;
+    width: auto;
+  }
+
+  .ink-pad__tools button:nth-last-child(1) {
+    margin-left: auto;
+  }
+
+  .ink-pad__tools button:nth-last-child(1) > span,
+  .ink-pad__tools button:nth-last-child(4) > span {
+    display: inline;
+  }
+}
+
+@container (min-width: 568px) {
+  .ink-pad__tools button:nth-last-child(2),
+  .ink-pad__tools button:nth-last-child(3) {
+    padding-inline: 7px;
+    width: auto;
+  }
+
+  .ink-pad__tools button:nth-last-child(2) > span,
+  .ink-pad__tools button:nth-last-child(3) > span {
+    display: inline;
+  }
+}
+
+@media (hover: hover) {
+  .ink-pad__tools button:not(:disabled):hover {
+    border-color: #111;
+  }
+}

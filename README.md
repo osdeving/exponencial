@@ -2,6 +2,18 @@
 
 Plataforma de estudos de matemática orientada a conteúdo. A meta do projeto é simples: o site deve se comportar como um **renderer** com trilhas, teoria, exercícios, gabaritos e progresso, enquanto o conteúdo curricular vem de arquivos declarativos e não de código espalhado pela UI.
 
+## Estudo de aritmética no celular
+
+[Abrir Fundamentos de aritmética](https://osdeving.github.io/exponencial/?topico=fundamentos-aritmetica). A trilha tem dez lições e trinta problemas de argumentação, do sucessor dos naturais à definição de expoente racional. A fonte editorial vem de `conteudo/fundamentos/` no projeto [Matemática do zero à criptografia](https://github.com/osdeving/matematica-zero). A conversão gera o tópico em `src/content/fundamental/9-ano/fundamentos-aritmetica` pelo script `testes/exponencial.cjs` daquele repositório. Edite a fonte e regenere os Markdown para manter as duas leituras coerentes. Não há dependência de PDF em tempo de execução.
+
+Nas páginas de teoria e de exercícios, a barra inferior reúne as ferramentas de estudo.
+
+- **Teclado** insere números, frações, potências, símbolos de álgebra e de conjuntos. Use as setas para percorrer a expressão. No fim do numerador, a seta para a direita leva ao denominador. ABC abre o teclado do aparelho para escrever em prosa.
+- **Calculadora** usa frações exatas, admite decimais com ponto ou vírgula e rejeita divisões por zero. As raízes precisam ter resultado racional. Após o sinal de igualdade, Inserir envia o valor à posição do cursor. Ans reutiliza o último resultado.
+- **Rascunho** permite escrever com toque, mouse ou caneta. A opção Só caneta rejeita toques da mão. A borracha apaga um traço por vez. É possível desfazer inclusive a limpeza da folha.
+
+Os rascunhos de texto, desenho e calculadora são locais, com chaves `exponencial:estudo:v1:` separadas por questão ou lição. Não fazem parte do arquivo de progresso e não são sincronizados com outras sessões, aparelhos ou plataformas. A correção das demonstrações é feita pelo próprio estudante, confrontando o texto com a solução e os critérios. Aulas compartilhadas com `?aula=ID` respeitam as regras de acesso do catálogo.
+
 ## Prévia
 
 <p align="center">

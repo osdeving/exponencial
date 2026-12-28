@@ -118,6 +118,15 @@ function createPath(spec: PathSpec): LearningPath {
 
 const PATH_SPECS: PathSpec[] = [
   {
+    id: 'aritmetica-demonstrada',
+    title: 'Fundamentos de aritmética',
+    description: 'Dos axiomas de Peano às potências de expoente racional. Dez lições com problemas para resolver por escrito.',
+    color: '#79EBD0',
+    focus: 'Definições, demonstrações e aplicações em programação.',
+    minWeeks: 3,
+    predicate: (topic) => topic.id === 'fundamentos-aritmetica',
+  },
+  {
     id: 'core-rebuild',
     title: 'Reconstrução da Base',
     description: 'Números, frações, equações e leitura funcional para corrigir lacunas antes de acelerar.',

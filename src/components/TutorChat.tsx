@@ -28,7 +28,7 @@ export const TutorChat: React.FC<TutorChatProps> = ({
     if (scrollRef.current) {
       scrollRef.current.scrollTop = scrollRef.current.scrollHeight;
     }
-  }, [messages]);
+  }, [messages, isOpen]);
 
   const clearChat = () => {
     setMessages(RESET_TUTOR_MESSAGES);
@@ -52,14 +52,16 @@ export const TutorChat: React.FC<TutorChatProps> = ({
       : 'Sem contexto aberto';
 
   return (
-    <div className="fixed bottom-6 right-6 z-[100]">
+    <div className="exp-tutor fixed bottom-6 right-6 z-[100]" data-open={isOpen}>
       <AnimatePresence>
         {isOpen && (
           <motion.div
             initial={{ opacity: 0, y: 20, scale: 0.9 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 20, scale: 0.9 }}
-            className="brutal-border bg-white w-[min(92vw,420px)] h-[540px] flex flex-col mb-4 shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] overflow-hidden"
+            role="region"
+            aria-label="Conversa com o tutor"
+            className="exp-chat brutal-border bg-white w-[min(92vw,420px)] h-[540px] flex flex-col mb-4 shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] overflow-hidden"
           >
             <div className="bg-dark text-white p-4 flex justify-between items-start gap-4">
               <div className="space-y-2">
@@ -75,13 +77,13 @@ export const TutorChat: React.FC<TutorChatProps> = ({
                 <button onClick={clearChat} className="hover:text-brand p-1" title="Limpar conversa">
                   <Trash2 size={16} />
                 </button>
-                <button onClick={() => setIsOpen(false)} className="hover:text-brand p-1">
+                <button aria-label="Fechar conversa" onClick={() => setIsOpen(false)} className="hover:text-brand p-1">
                   <X size={20} />
                 </button>
               </div>
             </div>
 
-            <div className="p-3 border-b-2 border-dark bg-brand/20">
+            <div className="exp-prompts p-3 border-b-2 border-dark bg-brand/20">
               <div className="flex flex-wrap gap-2">
                 {TUTOR_SUGGESTIONS.map((suggestion) => (
                   <button
@@ -128,10 +130,12 @@ export const TutorChat: React.FC<TutorChatProps> = ({
                 value={input}
                 onChange={(event) => setInput(event.target.value)}
                 onKeyDown={(event) => event.key === 'Enter' && sendMessage(input)}
+                aria-label="Mensagem para o tutor"
                 placeholder="Pergunte algo sobre a lição..."
                 className="flex-1 brutal-border px-3 py-2 text-sm focus:outline-none focus:bg-brand/10"
               />
               <button
+                aria-label="Enviar mensagem"
                 onClick={() => sendMessage(input)}
                 className="brutal-border bg-brand p-2 hover:bg-dark hover:text-white transition-colors"
               >
@@ -145,6 +149,8 @@ export const TutorChat: React.FC<TutorChatProps> = ({
       <motion.button
         whileHover={{ scale: 1.1, rotate: 5 }}
         whileTap={{ scale: 0.9 }}
+        aria-label={isOpen ? 'Fechar tutor' : 'Abrir tutor'}
+        aria-expanded={isOpen}
         onClick={() => setIsOpen((previous) => !previous)}
         className="relative brutal-border bg-brand p-4 shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] hover:shadow-none hover:translate-x-[2px] hover:translate-y-[2px] transition-all"
       >

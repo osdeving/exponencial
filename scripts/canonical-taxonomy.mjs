@@ -90,7 +90,7 @@ async function parseGroupedView(filePath, sanitizeHeading) {
   const headingOrder = new Map();
   let currentHeading = null;
 
-  for (const line of source.split('\n')) {
+  for (const line of source.split(/\r?\n/)) {
     const headingMatch = line.match(headingPattern);
     if (headingMatch) {
       currentHeading = sanitizeHeading ? sanitizeHeading(headingMatch[1].trim()) : headingMatch[1].trim();

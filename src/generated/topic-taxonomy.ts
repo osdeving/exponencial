@@ -606,6 +606,78 @@ export const TOPIC_TAXONOMY_BY_TOPIC_ID = {
       "elementar"
     ]
   },
+  "fundamentos-aritmetica": {
+    "canonicalIds": [
+      "NUM.01",
+      "NUM.02",
+      "NUM.03",
+      "NUM.04",
+      "NUM.05",
+      "NUM.06",
+      "NUM.10",
+      "NUM.11",
+      "SET.01",
+      "SET.03"
+    ],
+    "canonicalPrimaryId": "NUM.01",
+    "canonicalTitles": [
+      "Sistema de numeração e valor posicional",
+      "Números naturais e operações",
+      "Divisibilidade, fatores e primos",
+      "Números inteiros",
+      "Números racionais",
+      "Frações",
+      "Potências, expoentes e notação científica",
+      "Radicais e irracionais",
+      "Linguagem matemática e estruturas lógicas",
+      "Relações e correspondências"
+    ],
+    "branchIds": [
+      "NUM",
+      "SET"
+    ],
+    "branchTitle": "Números, operações, frações, razão e estruturas aritméticas",
+    "branchTitles": [
+      "Números, operações, frações, razão e estruturas aritméticas",
+      "Lógica, linguagem matemática e conjuntos"
+    ],
+    "schoolYearBands": [
+      "Pré / Educação infantil / Kindergarten",
+      "1º ano do EF",
+      "2º ano do EF",
+      "3º ano do EF",
+      "4º ano do EF",
+      "6º ano do EF",
+      "7º ano do EF",
+      "5º ano do EF",
+      "8º ano do EF",
+      "1ª série do EM"
+    ],
+    "levelBands": [
+      "Fundamental",
+      "Médio"
+    ],
+    "taxonomyLevelBands": [
+      "Nível A — alfabetização matemática e núcleo elementar",
+      "Nível B — aritmética estruturada e frações/decimais",
+      "Nível C — pré-álgebra e raciocínio proporcional",
+      "Nível D — álgebra e geometria do fundamental final",
+      "Nível F — aprofundamento militar / vestibulares fortes"
+    ],
+    "examProfiles": [
+      "Escolar básico / BNCC núcleo",
+      "ENEM",
+      "Militar base (CPCAR/EPCAR-style)",
+      "Militar médio/avançado (EsPCEx-style)"
+    ],
+    "flags": [
+      "elementar",
+      "opcional",
+      "intermediário",
+      "avançado",
+      "ponte"
+    ]
+  },
   "function-affine": {
     "canonicalIds": [
       "FUN.02"

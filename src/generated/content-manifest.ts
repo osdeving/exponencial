@@ -300,6 +300,33 @@ export const TOPICS: Topic[] = [
     ]
   },
   {
+    "id": "fundamentos-aritmetica",
+    "title": "Fundamentos de aritmética",
+    "description": "Construa as operações desde os naturais, teste as regras em programas e justifique quando elas continuam válidas nos inteiros, racionais e reais.",
+    "level": "Fundamental",
+    "stage": "9º ano",
+    "category": "Números e Operações",
+    "icon": "Divide",
+    "order": 165,
+    "tags": [
+      "aritmética",
+      "demonstrações",
+      "programação"
+    ],
+    "canonicalIds": [
+      "NUM.01",
+      "NUM.02",
+      "NUM.03",
+      "NUM.04",
+      "NUM.05",
+      "NUM.06",
+      "NUM.10",
+      "NUM.11",
+      "SET.01",
+      "SET.03"
+    ]
+  },
+  {
     "id": "function-affine",
     "title": "Função Afim",
     "description": "Coeficientes, gráfico de reta, taxa de variação e aplicações.",
@@ -2237,6 +2264,295 @@ export const LESSONS: Lesson[] = [
     "status": "outline",
     "canonicalIds": [
       "GEO.10.11"
+    ]
+  },
+  {
+    "id": "fundamentos-aritmetica-01",
+    "topicId": "fundamentos-aritmetica",
+    "title": "Naturais, sucessor e indução",
+    "content": "",
+    "difficulty": "Médio",
+    "estimatedMinutes": 25,
+    "order": 1,
+    "summary": "Os números naturais e a definição de adição",
+    "goals": [
+      "Noções primitivas e axiomas de Peano",
+      "O princípio de indução",
+      "Definição da adição e lei do cancelamento"
+    ],
+    "prerequisites": [],
+    "tags": [
+      "aritmética",
+      "investigação"
+    ],
+    "status": "ready",
+    "canonicalIds": [
+      "NUM.01.01",
+      "NUM.02.01",
+      "SET.01.09"
+    ]
+  },
+  {
+    "id": "fundamentos-aritmetica-02",
+    "topicId": "fundamentos-aritmetica",
+    "title": "As leis da soma e da multiplicação",
+    "content": "",
+    "difficulty": "Médio",
+    "estimatedMinutes": 30,
+    "order": 2,
+    "summary": "Propriedades das operações em ℕ",
+    "goals": [
+      "Propriedades da adição",
+      "Relação de ordem em ℕ",
+      "Multiplicação e distributividade"
+    ],
+    "prerequisites": [
+      "fundamentos-aritmetica-01"
+    ],
+    "tags": [
+      "aritmética",
+      "investigação"
+    ],
+    "status": "ready",
+    "canonicalIds": [
+      "NUM.02.01",
+      "NUM.02.03",
+      "NUM.02.07",
+      "NUM.01.03"
+    ]
+  },
+  {
+    "id": "fundamentos-aritmetica-03",
+    "topicId": "fundamentos-aritmetica",
+    "title": "Inteiros como pares de naturais",
+    "content": "",
+    "difficulty": "Difícil",
+    "estimatedMinutes": 35,
+    "order": 3,
+    "summary": "Construção do conjunto dos números inteiros",
+    "goals": [
+      "Diferenças de naturais e classes de equivalência",
+      "Adição, subtração e ordem em ℤ",
+      "Multiplicação de inteiros e regra dos sinais"
+    ],
+    "prerequisites": [
+      "fundamentos-aritmetica-02"
+    ],
+    "tags": [
+      "aritmética",
+      "investigação"
+    ],
+    "status": "ready",
+    "canonicalIds": [
+      "NUM.04.02",
+      "NUM.04.04",
+      "NUM.04.05",
+      "SET.03.01"
+    ]
+  },
+  {
+    "id": "fundamentos-aritmetica-04",
+    "topicId": "fundamentos-aritmetica",
+    "title": "Divisão, resto e divisibilidade",
+    "content": "",
+    "difficulty": "Médio",
+    "estimatedMinutes": 25,
+    "order": 4,
+    "summary": "Divisão e divisibilidade",
+    "goals": [
+      "A divisão euclidiana",
+      "A divisão com dividendo negativo",
+      "Divisibilidade em ℤ"
+    ],
+    "prerequisites": [
+      "fundamentos-aritmetica-03"
+    ],
+    "tags": [
+      "aritmética",
+      "investigação"
+    ],
+    "status": "ready",
+    "canonicalIds": [
+      "NUM.02.04",
+      "NUM.03.01",
+      "NUM.04.05"
+    ]
+  },
+  {
+    "id": "fundamentos-aritmetica-05",
+    "topicId": "fundamentos-aritmetica",
+    "title": "MDC, MMC e cancelamento",
+    "content": "",
+    "difficulty": "Médio",
+    "estimatedMinutes": 30,
+    "order": 5,
+    "summary": "Divisores e múltiplos comuns",
+    "goals": [
+      "O máximo divisor comum",
+      "Números primos entre si",
+      "O mínimo múltiplo comum"
+    ],
+    "prerequisites": [
+      "fundamentos-aritmetica-04"
+    ],
+    "tags": [
+      "aritmética",
+      "investigação"
+    ],
+    "status": "ready",
+    "canonicalIds": [
+      "NUM.03.01",
+      "NUM.03.05",
+      "NUM.03.06"
+    ]
+  },
+  {
+    "id": "fundamentos-aritmetica-06",
+    "topicId": "fundamentos-aritmetica",
+    "title": "A construção dos números racionais",
+    "content": "",
+    "difficulty": "Médio",
+    "estimatedMinutes": 30,
+    "order": 6,
+    "summary": "Quando duas frações são o mesmo número?",
+    "goals": [
+      "A divisão em ℤ",
+      "A construção dos números racionais",
+      "Representação irredutível e relação de ordem"
+    ],
+    "prerequisites": [
+      "fundamentos-aritmetica-05"
+    ],
+    "tags": [
+      "aritmética",
+      "investigação"
+    ],
+    "status": "ready",
+    "canonicalIds": [
+      "NUM.05.01",
+      "NUM.05.06",
+      "NUM.06.09",
+      "NUM.06.10",
+      "NUM.06.11"
+    ]
+  },
+  {
+    "id": "fundamentos-aritmetica-07",
+    "topicId": "fundamentos-aritmetica",
+    "title": "Operações com frações e inversos",
+    "content": "",
+    "difficulty": "Médio",
+    "estimatedMinutes": 30,
+    "order": 7,
+    "summary": "Por que a segunda fração vira de cabeça para baixo?",
+    "goals": [
+      "Adição e subtração em ℚ",
+      "A multiplicação em ℚ",
+      "O inverso multiplicativo e a divisão"
+    ],
+    "prerequisites": [
+      "fundamentos-aritmetica-06"
+    ],
+    "tags": [
+      "aritmética",
+      "investigação"
+    ],
+    "status": "ready",
+    "canonicalIds": [
+      "NUM.05.07",
+      "NUM.06.12",
+      "NUM.06.13",
+      "NUM.06.14",
+      "NUM.06.15",
+      "NUM.06.16"
+    ]
+  },
+  {
+    "id": "fundamentos-aritmetica-08",
+    "topicId": "fundamentos-aritmetica",
+    "title": "Potências e produtos repetidos",
+    "content": "",
+    "difficulty": "Médio",
+    "estimatedMinutes": 25,
+    "order": 8,
+    "summary": "A potência como uma regra de repetição",
+    "goals": [
+      "Definição de potência",
+      "Propriedades das potências",
+      "O expoente zero"
+    ],
+    "prerequisites": [
+      "fundamentos-aritmetica-07"
+    ],
+    "tags": [
+      "aritmética",
+      "investigação"
+    ],
+    "status": "ready",
+    "canonicalIds": [
+      "NUM.10.01",
+      "NUM.10.02",
+      "NUM.10.03",
+      "NUM.10.04"
+    ]
+  },
+  {
+    "id": "fundamentos-aritmetica-09",
+    "topicId": "fundamentos-aritmetica",
+    "title": "Raízes, irracionais e completude",
+    "content": "",
+    "difficulty": "Difícil",
+    "estimatedMinutes": 35,
+    "order": 9,
+    "summary": "Uma medida que nenhuma fração alcança",
+    "goals": [
+      "A insuficiência dos números racionais",
+      "Aproximações por falta e por excesso",
+      "O supremo e a raiz quadrada de 2"
+    ],
+    "prerequisites": [
+      "fundamentos-aritmetica-08"
+    ],
+    "tags": [
+      "aritmética",
+      "investigação"
+    ],
+    "status": "ready",
+    "canonicalIds": [
+      "NUM.11.01",
+      "NUM.11.07",
+      "NUM.11.08",
+      "NUM.11.09"
+    ]
+  },
+  {
+    "id": "fundamentos-aritmetica-10",
+    "topicId": "fundamentos-aritmetica",
+    "title": "Expoentes negativos e fracionários",
+    "content": "",
+    "difficulty": "Difícil",
+    "estimatedMinutes": 35,
+    "order": 10,
+    "summary": "Até onde podemos estender os expoentes?",
+    "goals": [
+      "Potências de expoente inteiro negativo",
+      "A raiz de índice n e o expoente fracionário",
+      "Potências de expoente racional"
+    ],
+    "prerequisites": [
+      "fundamentos-aritmetica-09"
+    ],
+    "tags": [
+      "aritmética",
+      "investigação"
+    ],
+    "status": "ready",
+    "canonicalIds": [
+      "NUM.10.03",
+      "NUM.10.05",
+      "NUM.10.06",
+      "NUM.11.02",
+      "NUM.11.03"
     ]
   },
   {
