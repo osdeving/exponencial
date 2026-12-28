@@ -18,7 +18,7 @@ export const QUESTIONS: Question[] = [
   {
     "id": "set-03-relacoes-e-correspondencias-set-03-04-question-2",
     "lessonId": "set-03-relacoes-e-correspondencias-set-03-04",
-    "text": "Ao inverter as duas setas anteriores, que teste falha?",
+    "text": "Ao inverter as setas $1\\mapsto4$ e $2\\mapsto4$, que exigência da definição de função deixa de valer?",
     "type": "self-check",
     "explanation": "A reta vertical pela abscissa 4 passaria pelos dois pontos $(4,1)$ e $(4,2)$.",
     "number": 2,

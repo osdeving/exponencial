@@ -4,6 +4,10 @@ Curso de matemática do ensino fundamental e médio com introdução ao cálculo
 
 Consulte o [guia de estudo e manutenção](docs/estudo.md) para instalar o aplicativo, usar os laboratórios e acompanhar as revisões. A [prática por etapas](https://osdeving.github.io/exponencial/?treino=divisao) separa a escolha da regra das contas que precisam de correção.
 
+## Aulas e referências
+
+A [comparação com livros abertos](docs/cobertura.md) descreve o conteúdo dos 51 tópicos, as seções usadas como referência e os limites de cada comparação. Veja [Fração geratriz](https://osdeving.github.io/exponencial/?leitura=num-05-numeros-racionais-num-05-04) para um exemplo com exercício de leitura e laboratório.
+
 ## Estudo de aritmética no celular
 
 [Abrir Fundamentos de aritmética](https://osdeving.github.io/exponencial/?topico=fundamentos-aritmetica). A trilha tem dez lições e trinta problemas de argumentação, do sucessor dos naturais à definição de expoente racional. A fonte editorial fica em `src/content/fundamental/9-ano/fundamentos-aritmetica`. Edite a teoria e as questões diretamente no Exponencial.

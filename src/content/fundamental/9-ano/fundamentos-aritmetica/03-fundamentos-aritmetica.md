@@ -50,6 +50,14 @@ Logo $a+f=e+b$, isto é, $(a,b)\sim(e,f)$.
 
 **Definição 2.** Cada uma dessas classes é um *número inteiro*. O conjunto de todas elas será indicado por $\mathbb Z$. Ao natural $n$ associamos o inteiro $[n,0]$. Naturais distintos dão origem a inteiros distintos, pois $[n,0]=[m,0]$ equivale a $n=m$.
 
+### O representante com uma coordenada nula
+
+No par $(2,5)$ podemos retirar duas unidades de cada coordenada, pois $2+3=0+5$. Resta $(0,3)$. A redução do par $(6,9)$ leva ao mesmo resultado.
+
+Em geral, a comparação dos naturais $a,b$ dá duas possibilidades. Se $a=b+t$, então $[a,b]=[t,0]$. Se $b=a+t$, então $[a,b]=[0,t]$. Em ambos os casos, a igualdade das classes se verifica somando em cruz. Chamaremos o par com uma coordenada nula de **par reduzido**.
+
+Dois pares reduzidos da forma $(t,0)$ e $(u,0)$ só são equivalentes se $t=u$. O mesmo vale para $(0,t)$ e $(0,u)$. Entre as duas formas, $[t,0]=[0,u]$ exige $t+u=0$, donde $t=u=0$. Cada classe tem, pois, um único par reduzido. As igualdades $a=b+t$ e $b=a+t$ mostram ainda como obter o par original, somando o mesmo natural às duas coordenadas do reduzido.
+
 ## Adição, subtração e ordem em ℤ
 
 Suponhamos que, além das duas entradas e cinco saídas consideradas anteriormente, tenham ocorrido quatro entradas e uma saída. Reunindo os registros, obtemos seis entradas e seis saídas. O saldo é nulo. De maneira geral, poremos
@@ -130,6 +138,14 @@ Para a associatividade, escreva cada fator não nulo como um natural positivo ou
 **Proposição 2.** Se $x<y$, então $kx<ky$ para $k>0$ e $kx>ky$ para $k<0$.
 
 *Demonstração.* Escrevamos $y=x+t$, com $t$ natural positivo. Se $k>0$, também $kt>0$, pois, sendo $t=S(u)$, temos $kt=ku+k$. Logo $ky=kx+kt>kx$. Se $k<0$, o inteiro $-k$ é positivo e $kx=ky+(-k)t>ky$.
+
+**Corolário.** Se $kx=ky$ e $k\ne0$, então $x=y$. Com efeito, se um dos inteiros fosse menor que o outro, a proposição anterior daria produtos estritamente diferentes, qualquer que fosse o sinal de $k$. Em particular, de $kx=0=k\cdot0$ com $k\ne0$ segue $x=0$. Assim, o produto de dois inteiros não nulos também é não nulo.
+
+:::tente
+Calcule $[2,5][4,1]$ usando diretamente os pares. Depois substitua ambos pelos pares reduzidos e mostre por que os resultados representam o mesmo inteiro.
+:::resposta
+O primeiro cálculo dá $[2\cdot4+5\cdot1,2\cdot1+5\cdot4]=[13,22]$. Reduzindo antes, temos $[0,3][3,0]=[0,9]$. Os resultados coincidem porque $13+9=0+22$. O produto representa $-9$, como se esperava de $(-3)\cdot3$.
+:::
 
 **Leitura de apoio**
 

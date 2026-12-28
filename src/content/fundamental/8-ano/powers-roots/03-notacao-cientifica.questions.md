@@ -381,7 +381,7 @@ Cada parte tem $0{,}5\cdot10^{-3}$ g. Normalize o coeficiente multiplicando-o po
 
 ## Questão 530
 ### Enunciado
-Qual a ordem de grandeza de $\sqrt{10}\cdot10^4$ pelo critério da aula?
+Qual a ordem de grandeza de $\sqrt{10}\cdot10^4$ usando a potência de dez mais próxima em escala multiplicativa e escolhendo a maior em caso de empate?
 
 ### Seção
 Leitura e operações

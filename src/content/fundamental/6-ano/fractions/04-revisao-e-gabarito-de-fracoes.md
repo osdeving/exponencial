@@ -39,3 +39,31 @@ A conta também pode ser feita sem saber o número de páginas. Depois da manhã
 ## Qual é a unidade?
 
 Tomar metade de 8 metros dá $(1/2)8=4$ metros. Perguntar quantos meios metros cabem na mesma fita dá $8/(1/2)=16$ pedaços. Para decidir qual operação usar, escreva a unidade da resposta antes de iniciar a conta.
+
+## Recuperar o total desconhecido
+
+Depois de gastar $2/5$ de certa quantia, uma pessoa gastou mais 18 reais e ficou com 30. Para recuperar o saldo logo após o primeiro gasto, devolvemos os 18. Os 48 reais assim obtidos representam os três quintos que sobraram. Um quinto vale $48\div3=16$ reais, e a quantia inicial era de $5\cdot16=80$ reais.
+
+Também podemos dar um nome ao saldo inicial. Chamando-o de $x$, o enunciado se escreve
+
+$$
+x-\frac25x-18=30.
+$$
+
+Como $x=5x/5$, os dois primeiros termos juntos dão $3x/5$. Somar 18 aos dois lados recupera a etapa $3x/5=48$. Dividir por três e multiplicar por cinco reproduz o raciocínio com as partes. A equação registra as escolhas que fizemos ao resolver o problema de trás para a frente.
+
+:::tente
+Um depósito está com $2/3$ da capacidade. Retiramos $1/4$ do líquido que havia nele. Restam 45 litros. Qual é a capacidade e quantos litros foram retirados?
+:::resposta
+Depois da retirada restam $3/4$ de $2/3$, ou seja, $6/12=1/2$ da capacidade. O total é 90 litros. Havia 60 e restaram 45, portanto saíram 15. Subtrair $1/4$ de $2/3$ faria a retirada incidir sobre a capacidade total.
+:::
+
+## Dois erros que por acaso se compensam
+
+Considere $(1/2+1/3)\div(1/2+1/3)$. Um aluno soma numeradores e denominadores em cada andar e obtém $(2/5)\div(2/5)=1$. O resultado final está certo porque qualquer quantidade positiva dividida por ela mesma dá um. A primeira transformação é falsa. Para examiná-la isoladamente, basta notar que $1/2+1/3$ deve ser maior que $1/2$, enquanto $2/5$ é menor.
+
+:::tente
+Mude só o segundo andar para $1/2+1/6$. Calcule o quociente correto e compare com o que sairia pelo procedimento errado.
+:::resposta
+Temos $(5/6)/(4/6)=5/4$. Com a regra errada sairia $(2/5)/(2/8)=8/5$. A mudança de um único dado deixou o erro visível.
+:::

@@ -3,7 +3,7 @@ id: metric-relations
 topicId: geometry-similarity
 title: Relações Métricas no Triângulo Retângulo
 difficulty: Difícil
-estimatedMinutes: 12
+estimatedMinutes: 18
 order: 3
 summary: Deduzir relações de projeção e altura usando triângulos semelhantes.
 status: ready
@@ -48,3 +48,19 @@ $$
 Multiplique a primeira igualdade por $n$ e a segunda por $m$. Ao somar, $2mnx$ se cancela com $-2mnx$. Resta a relação anunciada.
 
 Por exemplo, tome $AB=5$, $AC=7$, $BD=2$ e $DC=4$. Temos $4\cdot25+2\cdot49=6(d^2+8)$. Logo $d^2=198/6-8=25$ e $AD=5$. A ceviana não precisa ser perpendicular à base.
+
+### A mediana que chega à hipotenusa
+
+Escolha $D$ justamente no meio de $BC$. O segmento $AD$ recebe o nome de mediana. Escreva $BC=a$ e substitua $m=n=a/2$ na relação de Stewart. O lado esquerdo fica $(a/2)(AB^2+AC^2)$ e o direito, $a(d^2+a^2/4)$. Dividindo por $a>0$ e isolando o quadrado da mediana, temos
+
+$d^2=(AB^2+AC^2)/2-a^2/4$.
+
+Se o triângulo é retângulo em $A$, a soma entre parênteses vale $a^2$. Segue que $d^2=a^2/4$ e $AD=a/2$. O ponto médio da hipotenusa está à mesma distância dos três vértices. Tomando-o como centro e usando metade da hipotenusa como raio, desenhamos uma circunferência que passa pelos três.
+
+Num triângulo de catetos $6$ e $8$, a hipotenusa vale $10$. A mediana mede $5$. A altura relativa à mesma hipotenusa, pela igualdade das áreas, mede $6\cdot8/10=4{,}8$. Embora partam do mesmo vértice e cheguem ao mesmo lado, os dois segmentos terminam em pontos diferentes.
+
+:::tente
+Nesse triângulo, a que distância do ponto médio da hipotenusa termina a altura?
+:::resposta
+O cateto de comprimento $6$ tem projeção $6^2/10=3{,}6$. O meio da hipotenusa fica a $5$ da mesma extremidade. A distância pedida é $5-3{,}6=1{,}4$.
+:::

@@ -1,0 +1,15 @@
+.rd{max-width:100%;min-width:0;color:#152335;border:2px solid #111;box-shadow:3px 3px 0 #111;padding:clamp(10px,2.5vw,22px);background:#fff;font-size:16px}
+.rd button{cursor:pointer;min-height:43px}.rd p{line-height:1.6;margin:14px 0}
+.rd-presets,.rd-inputs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:13px}
+.rd-presets button{flex:1;min-width:max-content;padding:5px 10px;border:1px solid #8e969a}
+.rd-presets button[aria-pressed=true]{background:#ecf2ff;border:2px solid #11389a;padding:4px 9px}
+.rd-number,.rd-current,.rd-equations,.rd-line{font:600 .97em/1.6 var(--font-mono);font-variant-numeric:tabular-nums}
+.rd-period{color:#0b4bc9;text-decoration:overline;text-decoration-thickness:1.5px}
+.rd-inputs label{flex:1;min-width:0;font-size:clamp(11px,2.8vw,14px);font-weight:bold}
+.rd input{display:block;box-sizing:border-box;border:1.5px solid #17212b;width:100%;font:500 16px/1.3 var(--font-mono);padding:10px 4px;margin-top:4px}
+.rd-current{background:#f1f6f6;text-align:center;padding:9px;font-size:1.08em;overflow-wrap:anywhere}
+.rd-equations{display:grid;grid-template-columns:max-content auto 1fr;align-items:center;gap:6px;padding-bottom:6px;border-bottom:2px solid;overflow-x:auto}
+.rd-equations>span{text-align:right;white-space:nowrap}.rd-line{margin-block:8px;overflow-wrap:anywhere}
+.rd-table{max-width:100%;overflow:auto}.rd table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.6}
+.rd td,.rd th{padding:4px 7px;text-align:right;border-bottom:1px solid #ccd2db;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rd-loop{background:#edf4ff;color:#07398d}.rd .rd-action{font-size:15px;background:#00ff00;color:#000;display:block;width:100%;font-weight:700;margin-top:14px;border:2px solid}

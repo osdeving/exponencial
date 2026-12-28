@@ -1,7 +1,7 @@
 import { lazy, Suspense, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { isLessonUnlockBypassEnabled } from './config/featureFlags';
-import { LESSON_PASS_THRESHOLD, getLatestLessonPercentage, getTopicById } from './lib/learning';
+import { LESSON_PASS_THRESHOLD, getLatestLessonPercentage, getLessonGate, getTopicById } from './lib/learning';
 import { AppFooter } from './app/AppFooter';
 import { AppHeader } from './app/AppHeader';
 import { useAppController } from './app/useAppController';
@@ -198,6 +198,7 @@ export default function App() {
             <motion.div key="lesson" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
               <Suspense fallback={<AppViewFallback />}>
                 <LessonView
+                  readingOnly={getLessonGate(state.selectedLesson, state.progress).isLocked}
                   onStudy={()=>study(state.selectedLesson.topicId,state.selectedLesson.id)}
                   lesson={state.selectedLesson}
                   topic={getTopicById(state.selectedLesson.topicId)}

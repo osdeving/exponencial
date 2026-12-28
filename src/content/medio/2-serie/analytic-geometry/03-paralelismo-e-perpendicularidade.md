@@ -3,7 +3,7 @@ id: analytic-parallelism
 topicId: analytic-geometry
 title: Paralelismo e Perpendicularidade
 difficulty: Difícil
-estimatedMinutes: 15
+estimatedMinutes: 21
 order: 3
 summary: Comparar direções de retas e calcular a distância perpendicular.
 status: ready
@@ -51,3 +51,21 @@ Ao retirar os módulos, as expressões normalizadas podem ser iguais ou opostas.
 Por exemplo, para $2x-4=0$ e $3y+3=0$, as distâncias são $|x-2|$ e $|y+1|$. Igualando, obtemos $x-2=y+1$ ou $x-2=-y-1$. As bissetrizes são $y=x-3$ e $y=1-x$. Ambas passam por $(2,-1)$.
 
 Igualar diretamente $|2x-4|$ e $|3y+3|$ produziria outra figura. Multiplicar a equação de uma reta por uma constante não nula não deve alterar a distância. O denominador é o que garante essa invariância.
+
+### Onde cai a perpendicular?
+
+Uma estação em $P=(5,5)$ deve ser ligada à estrada $3x+4y=10$ pelo cabo mais curto possível. Calcular a distância fornece o comprimento necessário. Para orientar a obra precisamos também das coordenadas do ponto de conexão.
+
+A direção $(3,4)$ é perpendicular à estrada. Partindo da estação e caminhando ao longo dessa direção, em um sentido ou no outro, passamos pelos pontos $(5+3t,5+4t)$, com $t$ real. O encontro com a estrada exige
+
+$3(5+3t)+4(5+4t)=10$.
+
+Os termos constantes somam $35$ e os termos em $t$ dão $25t$. Portanto $25t=-25$ e $t=-1$. O pé da perpendicular é $H=(2,1)$. O sinal de $t$ mostra que tivemos de caminhar no sentido contrário ao escolhido como positivo. O comprimento do caminho é $\sqrt{3^2+4^2}=5$.
+
+Se o cabo terminasse em qualquer outro ponto $Q$ da estrada, o triângulo $PHQ$ teria ângulo reto em $H$. Daí $PQ^2=25+HQ^2>25$. Essa desigualdade garante que encontramos o ponto mais próximo e que ele é único.
+
+:::tente
+Se a estrada passasse a ser $3x+4y=60$, o que mudaria no cálculo?
+:::resposta
+Teríamos $35+25t=60$, logo $t=1$. O ponto de conexão seria $(8,9)$. A distância seria a mesma, mas o caminho sairia da estação em sentido oposto.
+:::

@@ -18,7 +18,7 @@ export const QUESTIONS: Question[] = [
   {
     "id": "descriptive-decision-question-2",
     "lessonId": "descriptive-decision",
-    "text": "No exemplo, o último tempo passou de 48 para 98. O que muda?",
+    "text": "Os tempos de espera em minutos eram 2, 3, 3, 4 e 48. Se o último tempo passar a 98, o que acontece com a média, a mediana e a moda?",
     "type": "self-check",
     "explanation": "O acréscimo de 50 é repartido por cinco na média. A posição central e as frequências relevantes não mudam.",
     "number": 2,

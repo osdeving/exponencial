@@ -18,132 +18,51 @@ canonicalIds:
   - NUM.04.02
   - NUM.04.03
 ---
-# Reta Numérica e Significado dos Sinais
+Dois termômetros marcam $3\,^\circ\text C$ de diferença em relação ao zero. Um está três graus acima de zero e o outro, três graus abaixo. O número $3$ indica quanto cada leitura se afasta da referência. Para indicar de que lado ela se encontra, usamos os sinais. As leituras são $+3\,^\circ\text C$ e $-3\,^\circ\text C$.
 
-Os números naturais ajudam a contar: 0, 1, 2, 3, 4...
-
-Mas muitas situações precisam de uma ideia de **direção**: acima ou abaixo de zero, ganho ou perda, subida ou descida. É aí que entram os números inteiros.
-
-Exemplos:
-
-- temperatura de $-3^\circ C$;
-- saldo bancário de $-20$ reais;
-- altitude de $-50$ m em relação ao nível do mar;
-- pontuação que aumenta em $+10$ ou diminui em $-4$.
-
-O conjunto dos inteiros é:
+Entre essas leituras cabem outras, como $1{,}5\,^\circ\text C$. Por enquanto vamos marcar só as posições alcançadas a partir do zero por um número inteiro de passos de uma unidade, para a direita ou para a esquerda.
 
 $$
-\mathbb{Z} = \{\ldots, -3, -2, -1, 0, 1, 2, 3, \ldots\}
+\mathbb Z=\{\ldots,-3,-2,-1,0,1,2,3,\ldots\}.
 $$
 
-## O zero é o ponto de referência
+Esse é o conjunto dos **números inteiros**. Os positivos ficam à direita de zero, os negativos à esquerda. O próprio zero não tem nenhum desses sinais. O sinal positivo costuma ficar subentendido, de modo que $+8=8$.
 
-O zero separa os números positivos dos negativos.
+## Ler a ordem na reta
 
-```text
-...  -5  -4  -3  -2  -1   0   1   2   3   4   5  ...
-```
-
-Na reta numérica:
-
-- números à direita do zero são positivos;
-- números à esquerda do zero são negativos;
-- quanto mais à direita, maior o número.
-
-Por isso:
+Colocamos os números na reta de maneira que um passo para a direita aumente o número em uma unidade.
 
 $$
--1 > -4
+\cdots\quad -5\quad -4\quad -3\quad -2\quad -1\quad 0\quad 1\quad 2\quad 3\quad\cdots
 $$
 
-Mesmo que 4 pareça "maior" que 1, na reta o $-1$ está mais perto do zero e mais à direita.
+Partindo de $-4$, três passos para a direita nos levam a $-1$. Portanto $-4<-1$. Entre dois números negativos é maior o que fica mais perto de zero. Compare $-8$ e $-3$. Quem está no andar $-8$ de um edifício precisa subir cinco níveis para chegar ao $-3$. Entre um negativo e um positivo, o positivo é sempre maior, pois zero está entre eles.
 
-## Sinal positivo e sinal negativo
+Não há um primeiro inteiro na reta inteira. Dado qualquer inteiro, existe outro uma unidade à esquerda. O mesmo argumento, à direita, mostra que também não há um último inteiro.
 
-O sinal indica sentido.
+## Oposto e valor absoluto
 
-| Escrita | Leitura possível | Ideia |
+O **oposto** de um número é sua imagem por reflexão em torno de zero. Se $5$ está cinco unidades à direita, seu oposto é $-5$. O oposto de $-12$ é $12$. Refletir o ponto zero o deixa onde está, de modo que o oposto de zero é o próprio zero.
+
+Para um inteiro $a$, escrevemos seu oposto como $-a$. Se $a=-7$, então $-a=-(-7)=7$. O sinal diante da letra pede que se tome o oposto do valor representado. Esse resultado pode ser positivo, negativo ou nulo.
+
+Já o **módulo**, escrito $|a|$, mede a distância entre o ponto e zero. Temos $|-6|=6$, $|6|=6$ e $|0|=0$. Como a distância é sempre não negativa, o módulo de um inteiro negativo coincide com seu oposto. Para um inteiro positivo, o módulo conserva o próprio número.
+
+| $a$ | Oposto $-a$ | Módulo $\lvert a\rvert$ |
 | --- | --- | --- |
-| $+8$ | oito positivo | ganho, aumento, acima do zero |
-| $-8$ | oito negativo | perda, diminuição, abaixo do zero |
-| $0$ | zero | referência, ausência de variação |
+| $-6$ | $6$ | $6$ |
+| $0$ | $0$ | $0$ |
+| $6$ | $-6$ | $6$ |
 
-Geralmente omitimos o sinal positivo:
+## Contar intervalos
 
-$$
-+8 = 8
-$$
+Ao passar de $-2\,^\circ\text C$ para $3\,^\circ\text C$, a temperatura sobe dois graus até zero e depois mais três. O aumento é de cinco graus. Os seis números marcados de $-2$ a $3$, inclusive, delimitam cinco intervalos. O mesmo cuidado vale ao contar os andares percorridos por um elevador.
 
-Mas não podemos omitir o sinal negativo.
-
-## Oposto de um número
-
-Dois números são opostos quando têm a mesma distância até o zero, mas ficam em lados diferentes da reta.
-
-Exemplos:
-
-- o oposto de $5$ é $-5$;
-- o oposto de $-12$ é $12$;
-- o oposto de $0$ é $0$.
-
-Em símbolos, o oposto de $a$ é $-a$.
-
-Se $a = -7$, então:
-
-$$
--a = -(-7) = 7
-$$
-
-## Módulo ou valor absoluto
-
-O módulo de um número é sua distância até o zero. Distância nunca é negativa.
-
-Usamos barras:
-
-$$
-|-6| = 6
-$$
-
-$$
-|6| = 6
-$$
-
-$$
-|0| = 0
-$$
-
-Interpretação: $-6$ e $6$ estão a 6 unidades do zero.
-
-## Comparação de inteiros
-
-Para comparar inteiros, pense na reta:
-
-| Comparação | Resultado | Motivo |
-| --- | --- | --- |
-| $3$ e $7$ | $3 < 7$ | 7 está mais à direita |
-| $-2$ e $5$ | $-2 < 5$ | positivo fica à direita do negativo |
-| $-8$ e $-3$ | $-8 < -3$ | $-3$ está mais perto do zero |
-| $0$ e $-1$ | $0 > -1$ | 0 está à direita de $-1$ |
-
-## Exemplo contextualizado
-
-Em uma cidade, a temperatura era $-2^\circ C$ pela manhã e subiu para $3^\circ C$ à tarde.
-
-Na reta:
-
-```text
--2  -1   0   1   2   3
-```
-
-A temperatura saiu de $-2$ e chegou a $3$. Ela aumentou 5 graus.
-
-## Erros comuns
-
-- pensar que $-10$ é maior que $-2$ porque 10 é maior que 2;
-- confundir oposto com módulo;
-- esquecer que o zero não é positivo nem negativo;
-- ler $-a$ sempre como negativo, quando na verdade depende do valor de $a$.
+:::tente
+Dois inteiros estão a quatro unidades de $-2$. Quais são eles? Seus módulos são iguais?
+:::resposta
+Quatro passos à esquerda levam a $-6$. Quatro à direita levam a $2$. Os módulos são $6$ e $2$. As distâncias iguais foram medidas a partir de $-2$, e o módulo mede a distância a partir de zero.
+:::
 
 ## Prática guiada
 
@@ -152,13 +71,3 @@ A temperatura saiu de $-2$ e chegou a $3$. Ela aumentou 5 graus.
 3. Coloque em ordem crescente: $4$, $-1$, $0$, $-7$, $2$.
 4. Qual temperatura é maior: $-3^\circ C$ ou $-8^\circ C$?
 5. Um mergulhador está a $-12$ m e sobe para $-5$ m. Ele subiu quantos metros?
-
-## Ideia para guardar
-
-Inteiros são números com direção. A reta numérica é o mapa: direita significa maior, esquerda significa menor.
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.

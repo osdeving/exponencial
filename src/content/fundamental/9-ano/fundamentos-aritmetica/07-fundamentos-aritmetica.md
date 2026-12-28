@@ -54,6 +54,8 @@ $$
 
 A última igualdade decorre da equivalência entre os pares, uma vez que se retirou o fator comum $m$. Segue-se que o oposto de $u/m$ é $(-u)/m$. De fato, a soma de ambos é $0/m=0$. Subtrair um racional de outro consiste em adicionar ao primeiro o oposto do segundo.
 
+A mesma redução à escala comum justifica a associatividade. Escreva os três números como $u/m$, $v/m$ e $w/m$, tomando, por exemplo, o produto dos denominadores como $m$. Os dois agrupamentos da soma dão $[(u+v)+w]/m$ e $[u+(v+w)]/m$. São iguais pela associatividade em $\mathbb Z$. Adicionar $0/m$ conserva o numerador. Em particular, para denominadores iguais a 1 recuperamos a soma usual de inteiros.
+
 ## A multiplicação em ℚ
 
 Divida um retângulo de área 1 em cinco colunas iguais e marque duas. Divida-o também em três linhas e marque uma. A interseção ocupa duas das quinze células. Assim, tomar um terço de dois quintos sugere multiplicar as contagens e os números de partes.
@@ -92,6 +94,24 @@ Para racionais $A$ e $B\ne0$, queremos chamar de quociente o único $x$ que sati
 
 O racional cujo produto por $B$ é 1 chama-se *inverso multiplicativo* de $B$ e será indicado por $B^{-1}$. Se $B=c/d\ne0$, seu inverso é $d/c$, pois $cd/(dc)=1$. Aqui o sinal $-1$ é apenas uma notação para o inverso.
 
+**Proposição 2.** Para todo racional $A$ e todo racional $B\ne0$, a equação $Bx=A$ tem uma única solução, dada por $x=B^{-1}A$.
+
+*Demonstração.* Se $Bx=A$, então
+
+$$
+B^{-1}A=B^{-1}(Bx)=(B^{-1}B)x=1x=x.
+$$
+
+Assim, uma solução, caso exista, só pode ser $B^{-1}A$. Para verificar a existência, faça a conta no outro sentido. Temos $B(B^{-1}A)=(BB^{-1})A=A$. Pela comutatividade, podemos também escrever $x=AB^{-1}$. Portanto, para $b,c,d\ne0$,
+
+$$
+\frac ab\div\frac cd=\frac ab\cdot\frac dc.
+$$
+
+O denominador $b$ e o denominador $d$ já precisavam ser não nulos para escrever as frações. Exigir $c\ne0$ impede que o divisor seja zero. O numerador $a$, por sua vez, pode ser zero.
+
+Para comparar produtos de racionais, escreva $u/m<v/m$ com $m>0$. Multiplicando ambos por $p/q$ com $q>0$, obtemos $pu/(qm)$ e $pv/(qm)$. A ordem se conserva se $p>0$ e se inverte se $p<0$, pela regra já provada nos inteiros. Isso permite conferir, por exemplo, por que dividir um número positivo por meio o faz aumentar.
+
 **Exemplo.** Consideremos $A=7/20$ e $B=17/6$. O multiplicador que transforma $17/6$ em 1 é $6/17$. Multiplicar os dois membros da equação por esse número força
 
 $$
@@ -99,6 +119,12 @@ x=\frac6{17}\cdot\frac7{20}=\frac{42}{340}=\frac{21}{170}.
 $$
 
 Agora confira na direção oposta. Ao multiplicar $21/170$ por $17/6$, obtemos $357/1020$, equivalente a $7/20$, pois $357\cdot20=1020\cdot7$. Encontramos um candidato necessário e verificamos que funciona.
+
+:::tente
+Um programa recebe a operação $(3/5-1/4)\div(7/3+1/2)$. Antes de fazer a divisão, como verificar se as duas somas de frações foram reduzidas à escala correta? Calcule o resultado exato.
+:::resposta
+Na primeira expressão, um quinto contém quatro vigésimos e um quarto contém cinco. Portanto $3/5-1/4=12/20-5/20=7/20$. Na segunda, cada terço contém dois sextos e cada meio contém três. Logo $7/3+1/2=14/6+3/6=17/6$. Essas são as duas frações do exemplo anterior. Multiplicando $7/20$ pelo inverso $6/17$, chegamos a $21/170$.
+:::
 
 **Leitura de apoio**
 

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 480 414" aria-labelledby="title" font-family="system-ui, sans-serif" font-weight="600" text-anchor="middle" font-size="24" fill="#122037">
+  <title id="title">Inscrições em três oficinas, distribuídas em oito regiões</title>
+  <rect x="1" y="1" width="478" height="412" fill="#fcfcfa" stroke="#536575" stroke-width="2"/>
+<g stroke-width="2.5" fill-opacity=".23">
+<circle cx="173" cy="150" r="115" fill="#4aa6ff" stroke="#07568f"/>
+<circle cx="307" cy="150" r="115" fill="#32c389" stroke="#00634e"/>
+<circle cx="240" cy="264" r="115" fill="#ffc851" stroke="#955721"/></g>
+<text x="92" y="40" fill="#07568f">A</text><text x="388" y="40" fill="#00634e">B</text><text x="352" y="370" fill="#8f531c">C</text>
+<text x="120" y="135">9</text><text x="240" y="118">4</text><text x="360" y="135">6</text>
+<text x="240" y="195">3</text><text x="175" y="233">2</text><text x="305" y="233">3</text>
+<text x="240" y="320">4</text><text x="443" y="381">9</text><text x="22" y="38">U</text>
+</svg>

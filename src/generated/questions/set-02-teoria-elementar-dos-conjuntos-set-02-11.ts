@@ -8,7 +8,7 @@ export const QUESTIONS: Question[] = [
   {
     "id": "set-02-teoria-elementar-dos-conjuntos-set-02-11-question-1",
     "lessonId": "set-02-teoria-elementar-dos-conjuntos-set-02-11",
-    "text": "Quantos leem exatamente um dos gêneros no exemplo?",
+    "text": "Numa turma, 18 leem ficção, 12 leem poesia e 5 leem os dois gêneros. Quantos leem exatamente um deles?",
     "type": "self-check",
     "explanation": "Somamos apenas as partes exclusivas, $13+7$.",
     "number": 1,

@@ -42,6 +42,13 @@ export function useAppController() {
     if (handledLink.current) return;
     handledLink.current = true;
     const params = new URLSearchParams(window.location.search);
+    // A consulta compartilhada abre o texto sem registrar avanço nem refazer
+    // uma etapa de recuperação. A avaliação ainda depende dos pré-requisitos.
+    const reading = getLessonById(params.get('leitura') || '');
+    if (reading) {
+      navigation.actions.selectLesson(reading);
+      return;
+    }
     const lesson = getLessonById(params.get('aula') || '');
     const topic = getTopicById(lesson?.topicId || params.get('topico') || '');
     if (lesson && !getLessonGate(lesson, progress).isLocked) openLesson(lesson);

@@ -24,5 +24,35 @@ export const QUESTIONS: Question[] = [
     "number": 2,
     "source": "Exponencial · Estudo dirigido",
     "answer": "A segunda é maior."
+  },
+  {
+    "id": "num-05-numeros-racionais-num-05-06-question-901",
+    "lessonId": "num-05-numeros-racionais-num-05-06",
+    "text": "Ordene $3/8$, $2/5$ e $7/20$ em ordem crescente.",
+    "type": "self-check",
+    "explanation": "Em quadragésimos os numeradores são 15, 16 e 14 na ordem do enunciado.",
+    "number": 901,
+    "source": "Exponencial · Estudo dirigido",
+    "answer": "$7/20<3/8<2/5$."
+  },
+  {
+    "id": "num-05-numeros-racionais-num-05-06-question-902",
+    "lessonId": "num-05-numeros-racionais-num-05-06",
+    "text": "Qual é maior, $-11/12$ ou $-10/11$?",
+    "type": "self-check",
+    "explanation": "Multiplicando em cruz, $-121<-120$.",
+    "number": 902,
+    "source": "Exponencial · Estudo dirigido",
+    "answer": "$-10/11$."
+  },
+  {
+    "id": "num-05-numeros-racionais-num-05-06-question-903",
+    "lessonId": "num-05-numeros-racionais-num-05-06",
+    "text": "Entre $5/6$ e $6/7$, qual está mais perto de $1$?",
+    "type": "self-check",
+    "explanation": "As faltas são um sexto e um sétimo.",
+    "number": 903,
+    "source": "Exponencial · Estudo dirigido",
+    "answer": "$6/7$."
   }
 ];

@@ -18,7 +18,7 @@ export const QUESTIONS: Question[] = [
   {
     "id": "set-01-linguagem-matematica-e-estruturas-logicas-set-01-07-question-2",
     "lessonId": "set-01-linguagem-matematica-e-estruturas-logicas-set-01-07",
-    "text": "Pode um único $y$ satisfazer a mesma igualdade para todo $x$?",
+    "text": "Um único número real $y$ pode satisfazer $x+y=0$ para todo real $x$?",
     "type": "self-check",
     "explanation": "Com $x=0$ precisaríamos de $y=0$, mas com $x=1$ precisaríamos de $y=-1$.",
     "number": 2,

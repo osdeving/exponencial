@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 560 146" aria-labelledby="title" font-family="system-ui, sans-serif" font-weight="600" text-anchor="middle" font-size="24" fill="#122037">
+  <title id="title">De menos dois a zero em passos de um quarto</title>
+  <rect x="1" y="1" width="558" height="144" fill="#fcfcfa" stroke="#536575" stroke-width="2"/>
+<path stroke="#14243a" stroke-width="2" d="M20 79 H540 l-10 -6 m10 6 l-10 6 M40 68v22 M100 68v22 M160 68v22 M220 68v22 M280 68v22 M340 68v22 M400 68v22 M460 68v22 M520 68v22"/>
+<path stroke="#086747" stroke-width="4" fill="none" d="M40 54 Q66 18 99 52 l-4 -10 m4 10 l-12 -2"/>
+<circle cx="100" cy="79" r="7" fill="#006346"/><text x="100" y="121" fill="#006346">−7/4</text>
+<text x="40" y="121">−2</text><text x="280" y="121">−1</text><text x="520" y="121">0</text>
+<text x="280" y="40" font-size="21">1 passo = 1/4</text>
+</svg>

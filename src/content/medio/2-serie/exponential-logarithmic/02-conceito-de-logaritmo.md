@@ -28,21 +28,15 @@ Se $2^3=8$, escrevemos $\log_2 8=3$. Para $a>0$, $a\ne1$ e $u>0$, $\log_a u$ é 
 Se $u=a^p$ e $v=a^q$, então $uv=a^{p+q}$, $u/v=a^{p-q}$ e $u^t=a^{pt}$. Tomando os expoentes na base $a$, obtemos
 
 $$
-
 \log_a(uv)=\log_a u+\log_a v,
-
 $$
 
 $$
-
 \log_a(u/v)=\log_a u-\log_a v,
-
 $$
 
 $$
-
 \log_a(u^t)=t\log_a u.
-
 $$
 
 A mudança para outra base válida $b$ também vem daí. De $u=a^p$ segue $\log_b u=p\log_b a$. Portanto $\log_a u=\log_b u/\log_b a$. O denominador não se anula, pois $a\ne1$.
@@ -66,3 +60,19 @@ $$
 Como a função é crescente, $0\le\log_{10}m<1$. O inteiro $k$ é a **característica** e a parcela $\log_{10}m$ é a **mantissa**. Mudar apenas a posição da vírgula preserva a mantissa.
 
 Por exemplo, $0{,}025=2{,}5\cdot10^{-2}$, logo a característica é $-2$. Não basta truncar o logaritmo na direção de zero. O inteiro escolhido deve ser o maior que não ultrapassa o logaritmo, deixando uma parcela fracionária não negativa.
+
+## Quando não reconhecemos a potência
+
+Para resolver $3\cdot5^x=42$, divida por $3$. A igualdade $5^x=14$ já dá uma resposta exata, $x=\log_5 14$. Como $5<14<25$, sabemos que $1<x<2$. Essa comparação é útil na hora de conferir a ordem dos termos na mudança de base.
+
+Se a calculadora oferece a tecla $\ln$, ela calcula o logaritmo natural, de base $e\approx2{,}71828$. Podemos usá-la sem converter os números do problema para potências de $e$. De $\ln(5^x)=\ln14$ vem $x\ln5=\ln14$, portanto $x=\ln14/\ln5$. Trocar numerador e denominador produziria um número inferior a $1$, incompatível com a estimativa.
+
+## Uma condição que o quadrado esconde
+
+Para $x\ne0$, o número $x^2$ é positivo, mesmo que $x$ seja negativo. Como $x^2=|x|^2$, temos $\log_a(x^2)=2\log_a|x|$. Omitir o módulo precisa de uma hipótese adicional, $x>0$.
+
+:::tente
+Quais são as soluções reais de $\log_3(x^2)=4$?
+:::resposta
+Da definição vem $x^2=3^4=81$. Servem $9$ e $-9$. A troca indevida por $2\log_3 x=4$ excluiria a solução negativa.
+:::

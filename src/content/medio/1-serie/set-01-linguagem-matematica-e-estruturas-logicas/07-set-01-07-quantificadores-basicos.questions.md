@@ -18,7 +18,7 @@ Somar o oposto produz zero para qualquer entrada.
 ## Questão 2
 
 ### Enunciado
-Pode um único $y$ satisfazer a mesma igualdade para todo $x$?
+Um único número real $y$ pode satisfazer $x+y=0$ para todo real $x$?
 
 ### Resposta
 Não.

@@ -8,7 +8,7 @@ export const QUESTIONS: Question[] = [
   {
     "id": "cal-03-integrais-cal-03-01-question-1",
     "lessonId": "cal-03-integrais-cal-03-01",
-    "text": "Com quatro faixas iguais, qual é a diferença entre as duas somas do exemplo?",
+    "text": "Para $f(x)=x$ no intervalo $[0,2]$, dividido em quatro faixas iguais, qual é a diferença entre as somas superior e inferior?",
     "type": "self-check",
     "explanation": "Cada uma das quatro faixas contribui com $(1/2)^2$ de diferença.",
     "number": 1,

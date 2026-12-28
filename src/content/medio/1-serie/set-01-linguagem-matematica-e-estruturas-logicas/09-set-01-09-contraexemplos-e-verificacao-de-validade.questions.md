@@ -18,7 +18,7 @@ Os quadrados são 4, mas os sinais diferem.
 ## Questão 2
 
 ### Enunciado
-O mesmo par refuta a afirmação para $a,b\ge0$?
+O par $(2,-2)$ refuta a afirmação “se $a^2=b^2$, então $a=b$” para $a,b\ge0$?
 
 ### Resposta
 Não.

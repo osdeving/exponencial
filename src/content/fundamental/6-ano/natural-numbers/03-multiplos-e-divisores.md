@@ -24,9 +24,7 @@ canonicalIds:
   - NUM.03.05
   - NUM.03.06
 ---
-# Múltiplos, Divisores e Critérios
-
-## Múltiplos: quando a contagem pula de um mesmo tamanho
+## Contar de quatro em quatro
 
 Os múltiplos de um número aparecem quando contamos de tanto em tanto.
 
@@ -52,9 +50,9 @@ $$
 20 = 4\cdot5
 $$
 
-## Divisores: quando a divisão é exata
+## Quando a divisão é exata
 
-Um número é divisor de outro quando divide sem deixar resto.
+Para números naturais $n$ e $d$, com $d>0$, dizemos que $d$ é divisor de $n$ se existe um natural $q$ tal que $n=dq$. Isso equivale a dizer que a divisão de $n$ por $d$ tem resto zero. Todo natural positivo divide zero, pois $d\cdot0=0$. Aqui, ao listar divisores, consideramos somente os positivos.
 
 Exemplo:
 
@@ -95,6 +93,8 @@ $$
 D(36)=\{1,2,3,4,6,9,12,18,36\}
 $$
 
+Para saber onde parar a busca, observe que em cada par de produto $36$ existe pelo menos um fator menor ou igual a $6$. Se ambos fossem maiores, o produto superaria $6\cdot6=36$. O único número de $1$ a $6$ ausente na primeira coluna é $5$, que deixa resto $1$ na divisão de $36$ por $5$. O par $6\cdot6$ fornece um divisor apenas.
+
 ## Números primos
 
 Um número natural maior que $1$ é **primo** quando tem exatamente dois divisores positivos: $1$ e ele mesmo.
@@ -111,6 +111,8 @@ Exemplos:
 
 O número $1$ não é primo, porque tem apenas um divisor positivo.
 
+Um natural maior que um que não seja primo é **composto**. Nesse caso ele tem um divisor diferente de um e de si próprio. Podemos decompô-lo no produto de dois fatores menores. Repetindo o processo com os fatores compostos, chegamos a fatores primos, pois em cada divisão os fatores diminuem. Por exemplo, $36=4\cdot9=(2\cdot2)(3\cdot3)=2^2\cdot3^2$.
+
 ## Critérios de divisibilidade
 
 Alguns critérios funcionam por causa do sistema decimal. Como as casas têm valores $1$, $10$, $100$, $1000$ e assim por diante, certos padrões aparecem.
@@ -122,15 +124,9 @@ Alguns critérios funcionam por causa do sistema decimal. Como as casas têm val
 | por $5$ | termina em $0$ ou $5$ | $1\,235$ é divisível por $5$ |
 | por $10$ | termina em $0$ | $8\,910$ é divisível por $10$ |
 
-O critério do $10$ é o mais diretamente ligado ao sistema posicional: no decimal, uma dezena é $10$ unidades. Por isso, todo número terminado em zero tem unidades sobrando iguais a zero.
+Retire as unidades de $4837$. Restam $4830=483\cdot10$, quantidade divisível por dois, por cinco e por dez. Para cada um desses divisores basta examinar o sete que sobrou. Como sete não é divisível por nenhum dos três, $4837$ também não é.
 
-Exemplo:
-
-$$
-4\,830 = 483\cdot10
-$$
-
-Então $4\,830$ é múltiplo de $10$.
+O mesmo princípio fornece o teste do quatro. Cada centena vale $4\cdot25$. Portanto basta examinar os dois últimos algarismos. Em $7316$, as $73$ centenas são divisíveis por quatro e as $16$ unidades restantes também.
 
 ## Por que a soma dos algarismos ajuda no 3?
 
@@ -158,7 +154,17 @@ $$
 
 Como $12$ é múltiplo de $3$, $372$ também é múltiplo de $3$.
 
-Você não precisa demonstrar isso sempre. Mas entender a origem evita decorar como se fosse truque.
+Em cada ordem acima das unidades, retirar um do valor da posição deixa um número formado por noves, como $99$ ou $999$. Todos eles são múltiplos de nove, pois $999=9\cdot111$, e assim por diante. Substituir cada potência de dez por um na decomposição altera o número por um múltiplo de nove. Assim o teste da soma dos algarismos também vale para nove. No exemplo, $372$ é divisível por três, mas não por nove, já que $12$ não é múltiplo de nove.
+
+## Quando dois ciclos coincidem
+
+Uma luz pisca a cada doze segundos e outra a cada dezoito. Se piscarem juntas agora, as próximas coincidências ocorrerão em múltiplos comuns positivos. A primeira ocorre aos $36$ segundos. Nas decomposições $12=2^2\cdot3$ e $18=2\cdot3^2$, um múltiplo comum precisa comportar pelo menos dois fatores $2$ e dois fatores $3$. O produto $2^2\cdot3^2=36$ já serve e divide qualquer outro múltiplo comum. É o **mínimo múltiplo comum**, ou MMC.
+
+:::tente
+Uma terceira luz pisca a cada seis segundos e também piscou agora. O primeiro instante de coincidência das três muda?
+:::resposta
+Não. Todo múltiplo de doze já é múltiplo de seis, pois $12=6\cdot2$. Em particular, aos $36$ segundos a terceira luz completa seis ciclos. A condição adicional não excluiu nenhum encontro das outras duas.
+:::
 
 ## Exercícios sugeridos
 

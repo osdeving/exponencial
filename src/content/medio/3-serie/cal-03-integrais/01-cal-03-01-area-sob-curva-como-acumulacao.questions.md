@@ -7,7 +7,7 @@ defaultType: self-check
 ## Questão 1
 
 ### Enunciado
-Com quatro faixas iguais, qual é a diferença entre as duas somas do exemplo?
+Para $f(x)=x$ no intervalo $[0,2]$, dividido em quatro faixas iguais, qual é a diferença entre as somas superior e inferior?
 
 ### Resposta
 1.

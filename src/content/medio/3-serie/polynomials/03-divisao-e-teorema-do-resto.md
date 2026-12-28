@@ -43,3 +43,17 @@ Se $P=DQ+R$, todo divisor comum de $P$ e $D$ divide $R=P-DQ$. Pela mesma igualda
 Considere $P=x^3-1$ e $D=x^2-1$. Subtraindo $xD$, obtemos $R=x-1$. Agora $D=(x+1)(x-1)$ deixa resto zero na divisão por $R$. O último resto não nulo foi $x-1$, que já é mônico. É o MDC.
 
 Em geral repetimos as divisões enquanto houver resto não nulo. Os graus dos restos caem estritamente. Ao atingir o par $(G,0)$, todos os divisores comuns são divisores de $G$, e o maior grau possível é o de $G$. Dois divisores desse grau diferem apenas por um fator constante. Colocar o coeficiente líder igual a um elimina essa ambiguidade.
+
+## Um resto de primeiro grau
+
+Ao dividir $P(x)=x^5+2x^2+1$ por $x^2-1$, o resto tem a forma $ux+v$, incluindo a possibilidade de um ou dos dois coeficientes serem nulos. Podemos descobri-lo mesmo sem conhecer o quociente.
+
+Em $x=1$ e $x=-1$ o divisor se anula. Então a identidade da divisão fornece $u+v=P(1)=4$ e $-u+v=P(-1)=2$. Somando, obtemos $2v=6$ e $v=3$. Substituindo na primeira igualdade, $u=1$. Assim o resto é $x+3$.
+
+A conferência exige apenas verificar que $P(x)-(x+3)$ é múltiplo do divisor. De fato, $x^5-x+2x^2-2=x(x^4-1)+2(x^2-1)$ e $x^4-1=(x^2-1)(x^2+1)$.
+
+:::tente
+Por que esse procedimento não fornece imediatamente o resto da divisão por $(x-1)^2$?
+:::resposta
+O divisor tem uma só raiz distinta. Substituir $x=1$ dá apenas $u+v=P(1)$. Repetir a substituição não cria uma segunda equação. A divisão usual continua válida e determina o resto.
+:::

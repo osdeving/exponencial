@@ -298,7 +298,7 @@ export const QUESTIONS: Question[] = [
   {
     "id": "scientific-notation-question-530",
     "lessonId": "scientific-notation",
-    "text": "Qual a ordem de grandeza de $\\sqrt{10}\\cdot10^4$ pelo critério da aula?",
+    "text": "Qual a ordem de grandeza de $\\sqrt{10}\\cdot10^4$ usando a potência de dez mais próxima em escala multiplicativa e escolhendo a maior em caso de empate?",
     "type": "self-check",
     "explanation": "O quadrado do coeficiente vale exatamente $10$. No empate, adotamos a potência maior.",
     "number": 530,

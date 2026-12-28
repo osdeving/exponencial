@@ -25,184 +25,49 @@ canonicalIds:
   - DAT.04.06
   - DAT.04.09
 ---
-# Experimentos Aleatórios e Probabilidade Básica
+## Dois resultados podem ter chances diferentes
 
-## O que é um experimento aleatório?
+Uma sacola contém três bolas vermelhas e duas azuis, iguais em tamanho e peso. Misturamos as bolas e retiramos uma ao acaso, supondo que todas tenham a mesma chance. Embora haja duas cores, o vermelho dispõe de três maneiras de aparecer e o azul de apenas duas.
 
-Um experimento aleatório é uma situação em que sabemos quais resultados podem acontecer, mas não sabemos qual deles vai acontecer em uma tentativa específica.
+Para distinguir essas maneiras, numere as bolas. O conjunto $S=\{V_1,V_2,V_3,A_1,A_2\}$ lista os resultados possíveis do **experimento aleatório**. Antes da retirada conhecemos a lista, mas ainda não sabemos qual bola sairá. Chamamos essa lista de **espaço amostral**. Um **evento** é um subconjunto desse espaço. O evento “sair azul” reúne $A_1$ e $A_2$.
 
-Exemplos:
+Como as cinco chances são iguais e somam 1, cada uma vale $1/5$. Só pode sair uma bola. Por isso podemos somar as chances dos dois casos favoráveis, obtendo $1/5+1/5=2/5=40\%$.
 
-- lançar uma moeda;
-- lançar um dado;
-- sortear uma carta;
-- retirar uma bola de uma urna sem olhar.
+## Quando basta contar
 
-Antes de lançar uma moeda, sabemos que pode sair cara ou coroa. Mas não sabemos o resultado exato daquele lançamento.
-
-## Espaço amostral
-
-O **espaço amostral** é o conjunto de todos os resultados possíveis.
-
-Para uma moeda:
+O argumento se repete sempre que há um número finito de resultados igualmente prováveis. Se forem $n$, cada um terá chance $1/n$. Um evento $E$ com $k$ desses resultados terá
 
 $$
-S=\{\text{cara},\text{coroa}\}
+P(E)=\frac{\text{número de resultados favoráveis}}{\text{número de resultados possíveis}}=\frac{k}{n}.
 $$
 
-Para um dado comum:
+Em um dado comum e honesto, $S=\{1,2,3,4,5,6\}$. O evento “sair par” contém $2,4,6$, logo sua probabilidade é $3/6=1/2$. Sair 7 é impossível. O conjunto favorável é vazio e a probabilidade é $0/6=0$.
 
-$$
-S=\{1,2,3,4,5,6\}
-$$
+Para sair mais de 4, servem 5 e 6. Para o contrário, servem 1, 2, 3 e 4. Os dois eventos cobrem a lista toda, sem sobreposição. Se $E^c$ denota o **complementar** de $E$, temos $P(E)+P(E^c)=1$. Portanto a chance de sair no máximo 4 é $1-2/6=2/3$.
 
-O espaço amostral é parecido com escolher uma base ou um sistema de escrita: primeiro definimos quais símbolos ou resultados são permitidos. Depois interpretamos os acontecimentos dentro desse conjunto.
+## Dois lançamentos da mesma moeda
+
+Suponha uma moeda justa e lançamentos independentes. Mesmo sabendo o resultado do primeiro, a chance de cara no segundo continua sendo $1/2$. Escreva $C$ para cara e $K$ para coroa.
 
 ![Espaço amostral de dois lançamentos de moeda](/content-assets/fundamental/probability-sample-space.svg)
 
-## Evento
+A primeira letra marca o primeiro lançamento. Assim $CK$ e $KC$ são resultados diferentes. Cada uma das duas possibilidades iniciais se divide em duas igualmente prováveis, dando quatro sequências de chance $1/4$. Duas caras só aparecem em $CC$. Já o evento “pelo menos uma cara” inclui $CC,CK,KC$. Também podemos excluir a única sequência sem cara, $KK$, obtendo $1-1/4=3/4$.
 
-Um **evento** é uma parte do espaço amostral.
+:::tente
+Depois de duas caras seguidas, aumenta a chance de coroa no próximo lançamento?
+:::resposta
+Não. A hipótese de independência mantém a chance de coroa em $1/2$ após qualquer sequência já observada. As duas continuações de $CC$, ou seja, $CCC$ e $CCK$, têm a mesma probabilidade.
+:::
 
-No lançamento de um dado:
-
-$$
-S=\{1,2,3,4,5,6\}
-$$
-
-Evento "sair número par":
-
-$$
-E=\{2,4,6\}
-$$
-
-Evento "sair número maior que $4$":
-
-$$
-E=\{5,6\}
-$$
-
-Evento "sair $7$":
-
-$$
-E=\{\}
-$$
-
-Esse último é impossível em um dado comum, porque $7$ não pertence ao espaço amostral.
-
-## Probabilidade em casos igualmente prováveis
-
-Quando todos os resultados têm a mesma chance, usamos:
-
-$$
-P(E)=\frac{\text{número de resultados favoráveis}}{\text{número de resultados possíveis}}
-$$
-
-Exemplo: chance de sair número par em um dado.
-
-Resultados favoráveis:
-
-$$
-\{2,4,6\}
-$$
-
-São $3$ resultados favoráveis.
-
-Resultados possíveis:
-
-$$
-\{1,2,3,4,5,6\}
-$$
-
-São $6$ resultados possíveis.
-
-Logo:
-
-$$
-P(\text{par})=\frac{3}{6}=\frac{1}{2}=50\%
-$$
-
-## Probabilidade de dois lançamentos de moeda
-
-Ao lançar duas moedas ou lançar a mesma moeda duas vezes, o espaço amostral é:
-
-$$
-S=\{CC, CK, KC, KK\}
-$$
-
-Aqui, $C$ representa cara e $K$ representa coroa.
-
-Evento "sair duas caras":
-
-$$
-E=\{CC\}
-$$
-
-Então:
-
-$$
-P(\text{duas caras})=\frac{1}{4}=25\%
-$$
-
-Evento "sair pelo menos uma cara":
-
-$$
-E=\{CC,CK,KC\}
-$$
-
-Então:
-
-$$
-P(\text{pelo menos uma cara})=\frac{3}{4}=75\%
-$$
-
-## Evento complementar
-
-O complementar de um evento é tudo que faz o evento não acontecer.
-
-No dado, evento "sair número maior que $4$":
-
-$$
-E=\{5,6\}
-$$
-
-Complementar:
-
-$$
-E^c=\{1,2,3,4\}
-$$
-
-Como as probabilidades somam $100\%$:
-
-$$
-P(E^c)=1-P(E)
-$$
-
-Nesse caso:
-
-$$
-P(E)=\frac{2}{6}=\frac{1}{3}
-$$
-
-$$
-P(E^c)=1-\frac{1}{3}=\frac{2}{3}
-$$
-
-## Frequência não é garantia
-
-Se a chance de sair cara é $50\%$, isso não significa que em dois lançamentos sempre sairá uma cara e uma coroa.
-
-Probabilidade fala de tendência, não de garantia.
-
-Em poucos lançamentos, os resultados podem oscilar bastante. Em muitos lançamentos, a frequência tende a ficar mais próxima da probabilidade teórica.
+## Comparar previsão e observação
 
 | Lançamentos | Caras observadas | Frequência de caras |
-|---:|---:|---:|
-| $10$ | $7$ | $70\%$ |
-| $100$ | $53$ | $53\%$ |
-| $1\,000$ | $508$ | $50,8\%$ |
+| --- | --- | --- |
+| 10 | 7 | 70% |
+| 100 | 53 | 53% |
+| 1.000 | 508 | $50{,}8\%$ |
 
-Quanto maior o número de repetições, mais sentido faz comparar frequência observada com probabilidade esperada.
+A tabela ilustra uma sequência possível. Nos mil lançamentos houve oito caras a mais que a metade, mas o excesso representa apenas $8/1\,000=0{,}8\%$ do total. Com muitas repetições independentes nas mesmas condições, torna-se provável observar uma frequência relativa próxima da probabilidade teórica. A aproximação pode piorar de uma etapa para outra.
 
 ## Exercícios sugeridos
 

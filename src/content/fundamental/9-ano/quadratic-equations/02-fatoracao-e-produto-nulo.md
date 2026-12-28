@@ -43,3 +43,15 @@ Nas raízes o produto é zero. Como a condição aceita igualdade, a solução �
 No quociente $\frac{x-2}{x-3}\le0$, as regras de sinais continuam as mesmas, exceto que $x=3$ está fora do domínio. A solução agora é $[2,3)$. Multiplicar a desigualdade por $x-3$ sem distinguir seu sinal poderia inverter o sentido em parte do domínio.
 
 Há ainda as quadráticas sem raízes reais. Por exemplo, $x^2+2x+5=(x+1)^2+4$ é estritamente positiva em toda a reta. Completar o quadrado decide o sinal sem procurar fatores lineares reais.
+
+## Uma raiz que se repete
+
+Para resolver $4x^2-12x+9>0$, observe que $4x^2=(2x)^2$, $9=3^2$ e $12x=2\cdot2x\cdot3$. Temos $(2x-3)^2>0$. Um quadrado real só deixa de ser positivo quando sua base é zero. Serve todo real exceto $3/2$.
+
+Se tentássemos alternar mecanicamente os sinais cada vez que encontrássemos uma raiz, excluiríamos indevidamente um dos lados. Aqui, ao atravessar $3/2$, os dois fatores iguais mudam de sinal juntos.
+
+:::tente
+Em que intervalo vale $(x+1)^2(x-4)<0$?
+:::resposta
+O quadrado é positivo salvo em $-1$, onde zera. O outro fator é negativo para $x<4$. A solução reúne $(-\infty,-1)$ e $(-1,4)$, excluindo as duas raízes.
+:::

@@ -26,142 +26,37 @@ canonicalIds:
   - DAT.02.07
   - DAT.02.10
 ---
-# Média, Mediana e Moda
+## Repartir, ordenar ou contar
 
-## Medidas-resumo
+Cinco estudantes resolveram 6, 7, 7, 8 e 10 questões. Se as 38 questões tivessem sido divididas igualmente entre eles, quantas caberiam a cada um? A divisão $38/5=7{,}6$ dá a **média aritmética**. Nenhum estudante resolveu uma fração de questão. O decimal descreve quanto corresponderia a cada pessoa numa repartição igual.
 
-Quando temos uma lista de dados, às vezes queremos um número que resuma o conjunto.
+Podemos entender o cálculo tomando 7 como ponto de partida. Cinco estudantes com sete acertos cada somariam 35. Na lista real, o primeiro tem um a menos, o quarto tem um a mais e o último tem três a mais. O saldo é de três acertos. Reparti-lo por cinco acrescenta $3/5$ a 7 e voltamos a $7{,}6$.
 
-Exemplo: notas de cinco atividades:
+Em geral, se os $n$ valores fossem substituídos pela média $m$, o total permaneceria o mesmo. Da igualdade $nm=x_1+\cdots+x_n$ vem a regra de somar e dividir por $n$, para $n>0$.
 
-$$
-6,\ 7,\ 7,\ 8,\ 10
-$$
+Se a lista original vier em uma tabela de frequências, cada valor entra na soma tantas vezes quantas apareceu. Para as cinco notas, $(6+2\cdot7+8+10)/5=7{,}6$. Dividir por quatro, o número de valores diferentes, esqueceria que o 7 pertence a duas observações.
 
-Podemos perguntar:
+## A posição do meio
 
-- qual é o valor médio?
-- qual fica no meio?
-- qual aparece mais?
+Na lista ordenada $6,7,7,8,10$, retire mentalmente os dois extremos, 6 e 10. Retire em seguida 7 e 8. O valor que sobrou, 7, é a **mediana**. Pelo menos metade dos dados é menor ou igual a 7 e pelo menos metade é maior ou igual a 7. Os empates explicam por que as duas afirmações podem valer juntas.
 
-Essas perguntas levam a três medidas importantes: **média**, **mediana** e **moda**.
+Com uma quantidade par de dados sobram dois valores. Para $4,6,8,10$ os dois centrais são 6 e 8. Qualquer ponto entre eles divide os dados em duas metades. Por convenção usamos o ponto médio, $(6+8)/2=7$. Se os valores chegassem na ordem $6,4,8,10$, tomar os dois do meio antes de ordenar daria $(4+8)/2=6$, outro resultado.
 
-Elas são como diferentes representações de uma mesma coleção de dados. No sistema posicional, $325$ pode ser lido como $300+20+5$. Em estatística, um conjunto de dados pode ser resumido por média, mediana e moda. Cada resumo mostra uma parte da história.
+## A resposta mais frequente
 
-## Média
+Na primeira lista, 7 aparece duas vezes e cada outro número aparece uma única vez. Dizemos que 7 é a **moda**. Na lista $1,2,2,3,3,4$, há duas modas, 2 e 3. Quando todos têm a mesma frequência, adotamos a convenção escolar de dizer que a série é amodal.
 
-A média é a soma dos valores dividida pela quantidade de valores.
+Essa medida também funciona para categorias. Se uma loja vendeu três camisetas P, sete M e quatro G, a moda é M. Não precisamos atribuir números aos tamanhos.
 
-Para as notas:
+## O efeito de um valor extremo
 
-$$
-6,\ 7,\ 7,\ 8,\ 10
-$$
+Considere os tempos de espera $2,3,3,4,18$ em minutos. A média é $30/5=6$ minutos. A mediana e a moda valem 3. Quatro das cinco pessoas esperaram menos que a média. A espera longa elevou o total e, com ele, a média. A mediana descreve o centro da fila ordenada pelos tempos.
 
-Somamos:
-
-$$
-6+7+7+8+10=38
-$$
-
-Há $5$ notas. Então:
-
-$$
-\text{média}=\frac{38}{5}=7,6
-$$
-
-A média funciona como um ponto de equilíbrio.
-
-## Mediana
-
-A mediana é o valor central quando os dados estão em ordem.
-
-No conjunto:
-
-$$
-6,\ 7,\ 7,\ 8,\ 10
-$$
-
-O valor do meio é:
-
-$$
-7
-$$
-
-Então a mediana é $7$.
-
-Se houver quantidade par de dados, a mediana é a média dos dois valores centrais.
-
-Exemplo:
-
-$$
-4,\ 6,\ 8,\ 10
-$$
-
-Os dois valores centrais são $6$ e $8$.
-
-$$
-\text{mediana}=\frac{6+8}{2}=7
-$$
-
-## Moda
-
-A moda é o valor que mais aparece.
-
-No conjunto:
-
-$$
-6,\ 7,\ 7,\ 8,\ 10
-$$
-
-O número $7$ aparece duas vezes. Os outros aparecem uma vez.
-
-Logo, a moda é $7$.
-
-Um conjunto pode:
-
-- ter uma moda;
-- ter mais de uma moda;
-- não ter moda, se todos aparecem o mesmo número de vezes.
-
-## Comparando as três medidas
-
-Use o conjunto:
-
-$$
-2,\ 3,\ 3,\ 4,\ 18
-$$
-
-| Medida | Cálculo | Resultado |
-|---|---|---:|
-| média | $\frac{2+3+3+4+18}{5}$ | $6$ |
-| mediana | valor central de $2,3,3,4,18$ | $3$ |
-| moda | valor mais frequente | $3$ |
-
-A média ficou $6$ por causa do valor $18$, que é muito maior que os outros.
-
-A mediana e a moda ficaram $3$, mostrando melhor o centro do grupo mais comum.
-
-Por isso, não existe uma única medida "sempre melhor". Depende da pergunta.
-
-## Quando usar cada uma?
-
-| Situação | Medida útil | Por quê |
-|---|---|---|
-| notas sem valores extremos | média | resume bem o desempenho geral |
-| renda de pessoas com valores muito altos | mediana | evita distorção por extremos |
-| tamanho de camiseta mais vendido | moda | mostra o valor mais frequente |
-| tempo típico de espera com alguns atrasos enormes | mediana | representa melhor o caso comum |
-
-## Passo a passo seguro
-
-Para não se perder:
-
-1. coloque os dados em ordem crescente;
-2. conte quantos dados existem;
-3. calcule a média pela soma dividida pela quantidade;
-4. encontre a mediana no centro;
-5. conte repetições para achar a moda.
+:::tente
+Se corrigirmos a última espera de 18 para 8 minutos, quais das três medidas mudam? Faça a conta sem repetir a soma inteira.
+:::resposta
+O total cai 10 minutos, logo a média perde $10/5=2$ minutos e passa de 6 a 4. O termo central continua 3 e a única repetição continua sendo a do 3. Mediana e moda permanecem iguais.
+:::
 
 ## Exercícios sugeridos
 

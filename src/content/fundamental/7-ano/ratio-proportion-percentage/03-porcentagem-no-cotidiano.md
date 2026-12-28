@@ -23,161 +23,57 @@ canonicalIds:
   - NUM.09.04
   - NUM.09.05
 ---
-# Porcentagem no Cotidiano
-
-## Porcentagem significa "por cento"
-
-Porcentagem é uma razão com denominador $100$.
+Em uma turma de quarenta estudantes, dez usam óculos. Em outra, de sessenta, são quinze. As quantidades são diferentes, mas em cada turma um estudante em cada quatro usa óculos. Para comparar os grupos numa base comum, podemos expressar essa fração em centésimos.
 
 $$
-25\% = \frac{25}{100}
+\frac{10}{40}=\frac{15}{60}=\frac14=\frac{25}{100}=25\%.
 $$
 
-Isso significa:
+O símbolo de porcentagem indica uma divisão por cem. A turma não precisa ter cem estudantes. O número cem foi escolhido como denominador de referência para escrever a razão.
 
-> $25$ em cada $100$.
+## Calcular a parte, o todo ou a taxa
 
-Por isso, porcentagem é uma linguagem de comparação. Ela não diz apenas uma quantidade; ela diz uma parte em relação a um total de referência.
-
-De novo, vale a intuição do sistema posicional: o símbolo muda de sentido conforme a regra. O número $25$ sozinho é vinte e cinco. Mas $25\%$ significa vinte e cinco centésimos de alguma coisa.
-
-## Três escritas para a mesma ideia
-
-| Porcentagem | Fração | Decimal |
-|---|---|---:|
-| $10\%$ | $\frac{10}{100}$ | $0,10$ |
-| $25\%$ | $\frac{25}{100}$ | $0,25$ |
-| $50\%$ | $\frac{50}{100}$ | $0,50$ |
-| $75\%$ | $\frac{75}{100}$ | $0,75$ |
-| $100\%$ | $\frac{100}{100}$ | $1$ |
-
-Quando transformamos porcentagem em decimal, dividimos por $100$.
+Se $15\%$ de $200$ estudantes utilizam transporte escolar, podemos separar os duzentos em dois grupos de cem para fazer a conta. A proporção de quinze em cada cem corresponde a trinta no total. Isso não exige que cada grupo real de cem tenha exatamente quinze usuários.
 
 $$
-18\% = \frac{18}{100}=0,18
+\frac{15}{100}\cdot200=30.
 $$
 
-## Calculando porcentagem de uma quantidade
+Em outro caminho, $10\%$ de $200$ são vinte e $5\%$ correspondem à metade disso, dez. Somar essas parcelas dá trinta. A propriedade distributiva garante que $(10/100+5/100)\cdot200$ tenha esse mesmo valor.
 
-Para calcular $15\%$ de $200$, escreva:
+Podemos fazer perguntas diferentes com os mesmos dados.
 
-$$
-15\%\text{ de }200 = \frac{15}{100}\cdot200
-$$
+| Conhecemos | Procuramos | Cálculo |
+| --- | --- | --- |
+| O total de $200$ e a taxa de $15\%$ | a parte | $200\cdot0{,}15=30$ |
+| A parte de $30$ e o total de $200$ | a taxa | $30/200=0{,}15=15\%$ |
+| A parte de $30$ e a taxa de $15\%$ | o total | $30/0{,}15=200$ |
 
-$$
-0,15\cdot200 = 30
-$$
+O cálculo da taxa exige uma referência diferente de zero. Para recuperar o todo por divisão, a taxa também precisa ser não nula. Saber que zero por cento de uma quantidade é zero não permite determinar a quantidade.
 
-Logo:
+## Preço antes e depois do desconto
 
-$$
-15\%\text{ de }200 = 30
-$$
-
-Atalho mental:
-
-- $10\%$ de $200$ é $20$;
-- $5\%$ de $200$ é metade de $10\%$, então é $10$;
-- $15\% = 10\% + 5\%$;
-- $20 + 10 = 30$.
-
-## Descontos
-
-Um produto custa $80$ reais e recebe desconto de $25\%$.
-
-Primeiro calcule o desconto:
+Um produto de $80$ reais recebe desconto de $25\%$. O abatimento é um quarto de $80$, ou vinte reais. O preço final é $60$ reais. Podemos chegar ao mesmo resultado num só produto.
 
 $$
-25\%\text{ de }80 = 0,25\cdot80 = 20
+80-0{,}25\cdot80=(1-0{,}25)\cdot80=0{,}75\cdot80.
 $$
 
-Então subtraia:
+Se a etiqueta mostrar apenas o preço final de $60$ reais e o desconto de $25\%$, recuperamos o preço antigo dividindo $60$ por $0{,}75$. Acrescentar $25\%$ de $60$ daria apenas $75$ reais. A taxa teria sido aplicada a outro preço.
 
-$$
-80 - 20 = 60
-$$
+Um acréscimo também pode ser descrito por um fator. Um plano que custava $120$ reais e aumenta $10\%$ passa a custar $1{,}10\cdot120=132$ reais. A nova mensalidade corresponde a $110\%$ da antiga. Uma porcentagem pode ultrapassar cem quando a quantidade comparada supera a referência.
 
-Preço final: $60$ reais.
+## A base da variação percentual
 
-Também dá para calcular direto. Se o desconto é $25\%$, a pessoa paga $75\%$ do preço:
+Ao passar de $50$ para $60$, o aumento é de dez unidades. A taxa é $10/50=20\%$. Ao passar de $200$ para $210$, as mesmas dez unidades representam apenas $10/200=5\%$. Em ambos os casos usamos o valor inicial como referência.
 
-$$
-0,75\cdot80 = 60
-$$
+Quando os próprios dados vêm em porcentagens, há duas comparações possíveis. Uma taxa que passa de $20\%$ a $25\%$ sobe cinco **pontos percentuais**. Em relação ao valor anterior, o crescimento é de $5/20=25\%$. A diferença mede quantos pontos foram acrescentados e o quociente mede o crescimento relativo.
 
-## Acréscimos
-
-Um plano de internet custava $120$ reais e aumentou $10\%$.
-
-Primeiro calcule o acréscimo:
-
-$$
-10\%\text{ de }120 = 12
-$$
-
-Depois some:
-
-$$
-120 + 12 = 132
-$$
-
-Preço final: $132$ reais.
-
-Também dá para calcular direto. Aumentar $10\%$ significa pagar $110\%$ do valor inicial:
-
-$$
-1,10\cdot120 = 132
-$$
-
-## Porcentagem depende do todo
-
-Essa é uma das partes mais importantes.
-
-$50\%$ de $40$ é:
-
-$$
-0,50\cdot40 = 20
-$$
-
-$50\%$ de $200$ é:
-
-$$
-0,50\cdot200 = 100
-$$
-
-A porcentagem é a mesma, mas o resultado muda porque o todo mudou.
-
-| Percentual | Todo | Resultado |
-|---|---:|---:|
-| $50\%$ | $40$ | $20$ |
-| $50\%$ | $200$ | $100$ |
-| $10\%$ | $80$ | $8$ |
-| $10\%$ | $1\,000$ | $100$ |
-
-Nunca pergunte só "quanto é $20\%$?". Pergunte:
-
-> $20\%$ de quê?
-
-## Variação percentual
-
-Se um valor passa de $50$ para $60$, o aumento foi de $10$.
-
-Mas o aumento percentual compara esse aumento com o valor inicial:
-
-$$
-\frac{10}{50} = 0,20 = 20\%
-$$
-
-Então, subir de $50$ para $60$ é um aumento de $20\%$.
-
-Se outro valor passa de $200$ para $210$, também aumentou $10$ unidades. Mas:
-
-$$
-\frac{10}{200}=0,05=5\%
-$$
-
-O aumento absoluto é igual, mas o aumento percentual é diferente.
+:::tente
+Um preço sobe $20\%$ e depois cai $20\%$. O resultado depende do preço escolhido para o teste? Justifique para qualquer preço inicial positivo.
+:::resposta
+Se o preço inicial é $P$, o aumento dá $1{,}2P$. O desconto deixa $0{,}8\cdot1{,}2P=0{,}96P$. Restam $96\%$ do valor inicial, uma queda de $4\%$ para qualquer $P>0$. A segunda taxa incidiu sobre o preço já aumentado.
+:::
 
 ## Exercícios sugeridos
 

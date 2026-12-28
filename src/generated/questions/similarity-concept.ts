@@ -8,7 +8,7 @@ export const QUESTIONS: Question[] = [
   {
     "id": "similarity-concept-question-1",
     "lessonId": "similarity-concept",
-    "text": "Nas condições da aula, se $AD=4$, $AB=10$ e $BC=15$, ache $DE$.",
+    "text": "No triângulo $ABC$, sejam $D$ em $AB$ e $E$ em $AC$, com $DE$ paralelo a $BC$. Se $AD=4$, $AB=10$ e $BC=15$, ache $DE$.",
     "type": "self-check",
     "explanation": "O fator de redução é $4/10$. A base menor mede $(4/10)\\cdot15$.",
     "number": 1,

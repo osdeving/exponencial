@@ -22,101 +22,49 @@ canonicalIds:
 ---
 # Equivalência e Comparação de Frações
 
-Frações diferentes podem representar a **mesma quantidade**. É isso que chamamos de equivalência.
+As medidas $1/2$ metro, $2/4$ de metro e $50/100$ de metro coincidem na régua. Mudar a graduação altera quantas unidades pequenas contamos para chegar à marca. O comprimento medido permanece o mesmo.
 
-## Frações equivalentes
+## O efeito de subdividir cada parte
 
-Exemplo:
+Uma barra de chocolate tem seis fileiras com três quadradinhos iguais em cada uma. Comer quatro fileiras significa comer doze dos dezoito quadradinhos. A mesma parte da barra ficou registrada como $4/6$ ou $12/18$.
 
-$$
-\frac{1}{2} = \frac{2}{4} = \frac{3}{6}
-$$
-
-Todas representam metade de um inteiro.
-
-Isso acontece porque multiplicamos ou dividimos numerador e denominador pelo **mesmo número diferente de zero**.
-
-## Fração irredutível
-
-Quando simplificamos uma fração até não ser mais possível reduzir, chegamos à forma irredutível.
-
-Exemplo:
+Subdividir cada parte em $k$ porções iguais multiplica por $k$ tanto o número de partes tomadas quanto o total de partes. Para $b>0$ e $k$ inteiro positivo, obtemos
 
 $$
-\frac{12}{18} = \frac{2}{3}
+\frac{ak}{bk}=\frac ab\cdot\frac kk=\frac ab.
 $$
 
-Nesse caso, $2/3$ é a forma mais simples.
+A igualdade também vale para $k$ inteiro negativo, pois $k/k=1$ sempre que $k\ne0$. Com $k=0$ a nova fração seria indefinida.
 
-## Redução ao mesmo denominador
+## Como saber que a simplificação terminou
 
-Para comparar ou somar frações com denominadores diferentes, muitas vezes precisamos reduzi-las ao mesmo denominador.
+Na direção inversa, agrupamos quadradinhos. Em $12/18$, agrupar de dois em dois dá $6/9$. Agrupar de três em três dá então $2/3$. Nenhum inteiro maior que um divide simultaneamente 2 e 3. Chegamos à forma **irredutível**.
 
-Exemplo:
+Poderíamos ter usado diretamente o máximo divisor comum de 12 e 18, que é 6. Se depois de dividir os dois por 6 ainda sobrasse algum divisor comum $m>1$, então $6m$ dividiria os dois números iniciais. Isso contrariaria a escolha de 6 como maior divisor comum.
 
-Reduza $2/4$, $8/3$, $7/5$ e $1/10$ ao mesmo denominador.
+:::tente
+A fração $(12+5)/(18+5)$ é igual a $2/3$? Explique em que passagem seria incorreto cancelar o 6.
+:::resposta
+Só as parcelas 12 e 18 são múltiplas de 6. Os dois termos da fração inteira são 17 e 23. Em sessenta e nove avos, $17/23=51/69$ e $2/3=46/69$. Se a fração fosse $(12+6)/(18+6)$, poderíamos dividir todas as parcelas por 6 e obter $(2+1)/(3+1)=3/4$.
+:::
 
-O MMC de $4$, $3$, $5$ e $10$ é $60$. Então:
+## Comparar pelo tamanho ou pela contagem
 
-$$
-\frac{2}{4} = \frac{30}{60}
-\qquad
-\frac{8}{3} = \frac{160}{60}
-\qquad
-\frac{7}{5} = \frac{84}{60}
-\qquad
-\frac{1}{10} = \frac{6}{60}
-$$
+Se os denominadores são iguais e positivos, ganha quem tem mais partes. Assim $7/10>4/10$. Se os numeradores são iguais e positivos, ganha quem conta as partes maiores. Assim $3/5>3/8$. O sinal do numerador importa. Com zero, $0/5=0/8$. Tomando os opostos, $-3/5<-3/8$.
 
-## Como comparar frações
+Quando os dois termos variam, procure uma graduação comum. Para $2/4$, $8/3$, $7/5$ e $1/10$, podemos usar 60. De fato, ele acomoda os fatores $4$, $3$ e $5$ e também é divisível por 10. Dividir 60 por cada denominador dá o fator de conversão.
 
-### Mesmo denominador
+| Fração | Fator | Em sexagésimos |
+| --- | --- | --- |
+| $2/4$ | $15$ | $30/60$ |
+| $8/3$ | $20$ | $160/60$ |
+| $7/5$ | $12$ | $84/60$ |
+| $1/10$ | $6$ | $6/60$ |
 
-A maior fração é a que tem o maior numerador.
+Agora basta ordenar os numeradores. Em ordem crescente ficam $1/10$, $2/4$, $7/5$ e $8/3$. Uma conferência rápida é observar que as duas primeiras são menores que um, que a terceira fica entre um e dois e que a última ultrapassa dois.
 
-Exemplo:
-
-$$
-\frac{7}{10} > \frac{4}{10}
-$$
-
-### Mesmo numerador
-
-A maior fração é a que tem o **menor denominador**, porque o inteiro foi dividido em menos partes.
-
-Exemplo:
-
-$$
-\frac{3}{5} > \frac{3}{8}
-$$
-
-### Numeradores e denominadores diferentes
-
-Reduza ao mesmo denominador e compare.
-
-Exemplo:
-
-$$
-\frac{1}{2} = \frac{3}{6}
-\qquad
-\frac{2}{3} = \frac{4}{6}
-\qquad
-\frac{5}{6} = \frac{5}{6}
-$$
-
-Logo:
-
-$$
-\frac{1}{2} < \frac{2}{3} < \frac{5}{6}
-$$
-
-## Estratégia prática
-
-Quando bater dúvida:
-
-1. tente simplificar;
-2. veja se os numeradores são iguais;
-3. veja se os denominadores são iguais;
-4. se nada disso acontecer, reduza ao mesmo denominador.
-
-Essa sequência evita erro em comparação e prepara o terreno para as operações.
+:::tente
+Ordene $4/9$, $7/12$ e $5/10$ usando a metade como referência, sem procurar o MMC.
+:::resposta
+Duas cópias de $4/9$ somam $8/9$, menos que um. Duas cópias de $7/12$ somam $14/12$, mais que um. Assim $4/9<5/10<7/12$.
+:::

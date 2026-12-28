@@ -41,3 +41,21 @@ Divida agora $\sin t$ por $\cos t$. A hipotenusa desaparece do quociente $(o/h)/
 No outro ângulo agudo, os dois catetos trocam de papel. O novo seno vale $4/5$ e a tangente passa a $4/3$. Uma tangente maior que 1 indica que a subida supera o avanço. Já um seno maior que 1 seria impossível, pois a hipotenusa é o maior lado.
 
 As razões recíprocas também têm nomes. A **cossecante** é $h/o$, a **secante** é $h/a$ e a **cotangente** é $a/o$. Para os ângulos agudos de um triângulo retângulo, os três lados são positivos e essas divisões são válidas.
+
+### Da razão ao comprimento
+
+Um cabo parte do topo de um poste vertical e vai até o chão plano. Visto do ponto de fixação no chão, o ângulo entre o cabo e a horizontal é $t$. Já medimos o cabo, 13 m, e sabemos que $\tan t=5/12$. A que altura ele está preso?
+
+Seria apressado responder 5 m só por ter visto o 5 no numerador. Essa tangente descreve tanto um triângulo com catetos 5 e 12 quanto outro com 10 e 24. Escreva as medidas como $5k$ e $12k$, com $k>0$. Por Pitágoras a hipotenusa mede
+
+$$
+\sqrt{(5k)^2+(12k)^2}=\sqrt{169k^2}=13k.
+$$
+
+Agora a medida do cabo fixa a escala. De $13k=13$ vem $k=1$, portanto a altura é de fato 5 m. Com um cabo de 26 m e a mesma inclinação, teríamos $k=2$ e a altura passaria a 10 m. Em ambos os desenhos o seno vale $5/13$. Foi preciso usar a medida de um lado para passar da forma do triângulo ao seu tamanho.
+
+:::tente
+Uma rampa sobe 12 cm a cada 100 cm de avanço horizontal. Qual razão trigonométrica vale $0{,}12$? O seno é maior ou menor que esse número?
+:::resposta
+A tangente é $12/100=0{,}12$. O seno tem o mesmo numerador, mas seu denominador é o comprimento inclinado, maior que 100 cm. Portanto o seno é menor que $0{,}12$.
+:::

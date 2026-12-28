@@ -61,3 +61,15 @@ Uma função real é **periódica** se existe $T>0$ que, somado ou subtraído de
 Se $(u,v)$ pertence ao gráfico de $g$, então $(u+3,v)$ pertence ao de $g(x-3)$, pois $(u+3)-3=u$. O deslocamento é para a direita. Já em $g(x)+3$ o mesmo ponto passa a $(u,v+3)$, três unidades acima.
 
 Em $-g(x)$ trocamos o sinal da altura e refletimos o gráfico no eixo horizontal. Em $g(-x)$ trocamos o sinal da entrada e refletimos no eixo vertical. O gráfico de $2g(x)$ dobra todas as alturas. Em $g(2x)$, por sua vez, a entrada $u/2$ produz a antiga saída $g(u)$, comprimindo as posições horizontais à metade.
+
+## Em que intervalo a função cresce?
+
+Uma mesma função pode descer num trecho e subir em outro. Para $g(x)=x^2$, compare duas entradas $u<v$. A diferença entre as alturas vale $v^2-u^2=(v-u)(v+u)$. O primeiro fator é positivo. Se $u<v\le0$, a soma é negativa, logo $g(v)<g(u)$. Se $0\le u<v$, a soma é positiva e $g(v)>g(u)$.
+
+Ao escolher uma entrada de cada lado de zero, a soma pode ter qualquer sinal. Os pares $(-3,1)$, $(-2,2)$ e $(-1,3)$ dão, nessa ordem, queda, empate e aumento na altura. Por isso é preciso dizer em qual intervalo vale a afirmação de crescimento.
+
+:::tente
+Uma função estritamente crescente em toda a reta pode ter dois zeros distintos?
+:::resposta
+Se $u<v$ fossem dois zeros, teríamos simultaneamente $f(u)<f(v)$ e $f(u)=f(v)=0$. A contradição elimina essa possibilidade. A existência de um zero é outra questão.
+:::

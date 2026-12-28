@@ -5,7 +5,7 @@ defaultSection: Semelhança de Triângulos
 ---
 ## Questão 1
 ### Enunciado
-Nas condições da aula, se $AD=4$, $AB=10$ e $BC=15$, ache $DE$.
+No triângulo $ABC$, sejam $D$ em $AB$ e $E$ em $AC$, com $DE$ paralelo a $BC$. Se $AD=4$, $AB=10$ e $BC=15$, ache $DE$.
 
 ### Resposta
 $6$.

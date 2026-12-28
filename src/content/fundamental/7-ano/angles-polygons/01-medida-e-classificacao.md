@@ -3,7 +3,7 @@ id: angles-measure
 topicId: angles-polygons
 title: Medida e Classificação de Ângulos
 difficulty: Fácil
-estimatedMinutes: 14
+estimatedMinutes: 29
 order: 1
 summary: Define ângulo, grau, medida angular e classifica ângulos pela abertura.
 status: ready
@@ -62,6 +62,7 @@ $$
 | reto | $90^\circ$ | canto de quadrado |
 | obtuso | entre $90^\circ$ e $180^\circ$ | maior que reto e menor que raso |
 | raso | $180^\circ$ | meia volta |
+| côncavo | entre $180^\circ$ e $360^\circ$ | maior que meia volta |
 | completo | $360^\circ$ | volta inteira |
 
 Exemplos:
@@ -101,6 +102,18 @@ $$
 180^\circ - 40^\circ = 140^\circ
 $$
 
+Os dois ângulos opostos são suplementares de um mesmo vizinho. Se esse vizinho mede $x$, cada um dos dois mede $180^\circ-x$. Por isso a igualdade vale para qualquer abertura.
+
+## Duas paralelas e uma transversal
+
+Trace duas paralelas e corte ambas com uma terceira reta, chamada transversal. Marque os encontros $A$ e $B$. Imagine deslizar o papel ao longo da transversal até que $A$ vá parar em $B$. A transversal se sobrepõe a si mesma. A paralela que passava por $A$ ocupa agora a posição da outra, pois por $B$ passa uma única paralela à primeira.
+
+Os ângulos que ocupam posições correspondentes nos dois encontros têm, portanto, a mesma medida. Para comparar dois ângulos que ficam entre as paralelas e de lados opostos da transversal, tome um deles e procure o correspondente no outro encontro. Esse correspondente é oposto pelo vértice ao segundo ângulo escolhido. Daí a igualdade dos chamados **alternos internos**.
+
+Se um desses ângulos internos mede $65^\circ$, o alterno interno também mede $65^\circ$. Já o interno do mesmo lado da transversal mede $180^\circ-65^\circ=115^\circ$. O paralelismo foi decisivo. Sem ele, deslizar o papel levaria a primeira reta a uma direção diferente da segunda.
+
+A recíproca também vale no plano. Dadas duas retas e uma transversal, suponha que os alternos internos sejam iguais. Por um dos pontos de encontro, trace a paralela à outra reta. Ela também produz o mesmo ângulo no lado indicado da transversal. Como uma direção fica determinada pela abertura e pelo lado escolhido, essa paralela coincide com a reta que passava pelo ponto. Isso permite reconhecer paralelismo medindo ângulos.
+
 ## Como estimar uma medida
 
 Antes de usar transferidor, tente estimar:
@@ -127,6 +140,14 @@ Essa estimativa evita respostas absurdas, como chamar $150^\circ$ de agudo.
 4. Qual é o suplemento de $80^\circ$?
 5. Duas retas se cruzam. Um ângulo mede $55^\circ$. Quanto mede o ângulo oposto pelo vértice?
 
-## Ideia para guardar
+### O ponteiro das horas também se move
 
-Ângulo mede abertura. A referência mental mais importante é $90^\circ$: menor que isso é agudo; maior que isso e menor que $180^\circ$ é obtuso.
+Às 3 horas em ponto, o menor ângulo entre os ponteiros é reto. Às 3h30, o ponteiro dos minutos aponta para o 6. Se o das horas ainda estivesse sobre o 3, o ângulo seria novamente reto. Mas ele já andou metade do caminho até o 4.
+
+Cada intervalo entre números consecutivos corresponde a $360^\circ/12=30^\circ$. Em meia hora, o ponteiro menor percorreu $15^\circ$. A abertura entre ele e o 6 é $90^\circ-15^\circ=75^\circ$. A conta usa o fato de ambos girarem continuamente.
+
+:::tente
+Qual é a menor abertura às 6h30?
+:::resposta
+O ponteiro dos minutos está sobre o 6. O das horas está a meio caminho do 7. Entre eles há metade de $30^\circ$, ou seja, $15^\circ$.
+:::

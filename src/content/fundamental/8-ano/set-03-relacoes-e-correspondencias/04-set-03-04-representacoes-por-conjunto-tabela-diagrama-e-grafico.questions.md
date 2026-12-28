@@ -18,7 +18,7 @@ Cada entrada tem uma única saída. A repetição de saída não invalida a fun�
 ## Questão 2
 
 ### Enunciado
-Ao inverter as duas setas anteriores, que teste falha?
+Ao inverter as setas $1\mapsto4$ e $2\mapsto4$, que exigência da definição de função deixa de valer?
 
 ### Resposta
 A unicidade da saída.

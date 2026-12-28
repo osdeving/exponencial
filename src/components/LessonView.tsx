@@ -5,9 +5,10 @@ import { useLessonContent } from '../content/useLessonContent';
 import { getContentStatusLabel } from '../lib/learning';
 import { Lesson, Topic } from '../types';
 import { ArrowLeft, BookOpen, Play, Clock3, Target, CheckCircle2 } from 'lucide-react';
-import { MarkdownContent } from './MarkdownContent';
+import { LessonReading } from './LessonReading';
 
 interface LessonViewProps {
+  readingOnly?: boolean;
   onStudy:()=>void;
   lesson: Lesson;
   topic?: Topic;
@@ -25,6 +26,7 @@ interface LessonViewProps {
 
 // Tela de teoria: recebe metadados da licao por props e carrega o corpo Markdown sob demanda.
 export const LessonView: React.FC<LessonViewProps> = ({
+  readingOnly = false,
   onStudy,
   lesson,
   topic,
@@ -41,6 +43,7 @@ export const LessonView: React.FC<LessonViewProps> = ({
 }) => {
   const { content, isLoading } = useLessonContent(lesson.id);
   // Diferencia "revisar base" de "refazer a propria licao para destravar".
+  const distinctSummary = lesson.summary.replace(/\.$/,'').trim() !== lesson.goals.join(' ').replace(/\.$/,'').trim();
   const isRecoveryRetryStep = Boolean(recoverySummary && recoveryTargetTitle === lesson.title);
 
   return (
@@ -55,7 +58,7 @@ export const LessonView: React.FC<LessonViewProps> = ({
           Voltar aos Tópicos
         </button>
 
-        {onNextLesson && (
+        {!readingOnly && onNextLesson && (
           <button 
             onClick={onNextLesson}
             className="flex items-center gap-2 font-bold uppercase hover:underline"
@@ -92,9 +95,9 @@ export const LessonView: React.FC<LessonViewProps> = ({
             
             <div className="flex flex-wrap gap-3 mb-7 text-sm">
               <button onClick={onStudy} className="brutal-btn bg-brand">Treinar por etapas</button>
-              <button onClick={onStartExercises} className="brutal-btn bg-white">Questões da aula</button>
+              {!readingOnly && <button onClick={onStartExercises} className="brutal-btn bg-white">Questões da aula</button>}
             </div>
-            {questionCount>blockSize&&<p className="mb-6 text-sm">A prática reúne {blockSize} das {questionCount} questões por vez. Salve o resultado para começar outro bloco na próxima visita.</p>}
+            {!readingOnly&&questionCount>blockSize&&<p className="mb-6 text-sm">A prática reúne {blockSize} das {questionCount} questões por vez. Salve o resultado para começar outro bloco na próxima visita.</p>}
             {isLoading ? (
               <div className="space-y-4">
                 <div className="h-6 w-2/3 bg-dark/10 brutal-border" />
@@ -105,14 +108,20 @@ export const LessonView: React.FC<LessonViewProps> = ({
               </div>
             ) : (
               // Fallback para summary garante tela util mesmo se a licao ainda nao tiver corpo gerado.
-              <MarkdownContent content={content || lesson.summary} />
+              <LessonReading key={lesson.id} topic={lesson.topicId} title={lesson.title} content={content || lesson.summary} />
             )}
           </div>
         </div>
 
         <div className="lg:col-span-1">
           <div className="lg:sticky lg:top-24 flex flex-col gap-6">
-            <div className="brutal-border p-6 bg-brand">
+            {readingOnly ? (
+              <div className="brutal-border p-6 bg-white">
+                <h3 className="font-display text-2xl uppercase mb-2">Leitura livre</h3>
+                <p>Você pode ler e treinar aqui. Para fazer a avaliação, conclua a lição anterior do tópico.</p>
+                <button className="brutal-btn bg-brand mt-4" onClick={onBack}>Ver sequência</button>
+              </div>
+            ) : <div className="brutal-border p-6 bg-brand">
               <h3 className="font-display text-2xl uppercase mb-2">Pronto para praticar?</h3>
               <p className="font-medium mb-6">
                 {recoverySummary
@@ -126,7 +135,7 @@ export const LessonView: React.FC<LessonViewProps> = ({
                 {isRecoveryRetryStep ? 'Refazer para destravar' : recoverySummary ? 'Iniciar recuperação' : 'Começar Exercícios'}
                 <Play size={18} />
               </button>
-            </div>
+            </div>}
 
             <div className="brutal-border p-6 bg-white">
               <h4 className="font-bold uppercase text-xs mb-4 opacity-50">Resumo da Lição</h4>
@@ -149,7 +158,7 @@ export const LessonView: React.FC<LessonViewProps> = ({
                     <p className="font-medium">{lesson.goals.join(' · ')}</p>
                   </div>
                 </div>
-                <div className="flex items-center gap-3">
+                {distinctSummary && <div className="flex items-center gap-3">
                   <div className="p-2 bg-white brutal-border">
                     <BookOpen size={16} />
                   </div>
@@ -157,7 +166,7 @@ export const LessonView: React.FC<LessonViewProps> = ({
                     <p className="font-bold uppercase text-[10px] opacity-50">Resumo</p>
                     <p className="font-medium">{lesson.summary}</p>
                   </div>
-                </div>
+                </div>}
                 <div className="flex items-center gap-3">
                   <div className={`p-2 brutal-border ${isCompleted ? 'bg-brand' : 'bg-white'}`}>
                     <CheckCircle2 size={16} />
@@ -169,7 +178,7 @@ export const LessonView: React.FC<LessonViewProps> = ({
                         ? `Aprovada para avanço · corte ${passThreshold}%`
                         : typeof latestScore === 'number'
                           ? `Em revisão · última tentativa ${latestScore}%`
-                          : 'Teoria pronta para prática'}
+                          : readingOnly ? 'Leitura livre' : 'Teoria pronta para prática'}
                       {typeof bestScore === 'number' ? ` · Melhor nota ${bestScore}%` : ''}
                     </p>
                   </div>

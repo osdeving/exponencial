@@ -61,6 +61,14 @@ $$
 
 Esta última igualdade, por si só, mostra que todo divisor comum de 84 e 54 divide 6.
 
+Mais geralmente, se $a,b$ não são ambos nulos, cada divisão do algoritmo conserva a possibilidade de escrever seus termos como combinações inteiras de $a,b$. Por exemplo, se os dois termos forem $sa+tb$ e $ua+vb$, subtrair $q$ vezes o segundo do primeiro produz $(s-qu)a+(t-qv)b$. Como os números iniciais já têm essa forma, o último termo não nulo também a tem. Obtemos a **identidade de Bézout**,
+
+$$
+\operatorname{mdc}(a,b)=sa+tb
+$$
+
+para certos inteiros $s,t$. Para provar que um candidato positivo $g$ é o MDC, basta então verificar duas coisas. Ele deve dividir os dois números e deve poder ser escrito como combinação inteira deles. A primeira condição faz dele um divisor comum. A segunda obriga qualquer divisor comum a dividir $g$.
+
 ## Números primos entre si
 
 **Definição 2.** Um natural $p>1$ é *primo* quando seus únicos divisores positivos são 1 e $p$. Um natural maior que 1 que admite outro divisor positivo chama-se *composto*. Assim, 2 e 3 são primos, ao passo que $14=2\cdot7$ e $9=3\cdot3$ são compostos. Zero e 1 não pertencem a nenhuma dessas duas categorias.
@@ -77,9 +85,7 @@ Todo divisor positivo comum a 14 e 9 divide, portanto, 1.
 
 **Proposição 2.** Se $u,v$ são naturais positivos primos entre si e $v\mid uk$, com $k$ inteiro, então $v\mid k$.
 
-*Demonstração.* Observemos primeiro que, nas divisões sucessivas, cada resto é uma combinação inteira de $u,v$. Com efeito, os números de partida são $1u+0v$ e $0u+1v$. Se o dividendo e o divisor são combinações inteiras de $u,v$, também o é o resto, que se obtém subtraindo do dividendo um múltiplo inteiro do divisor.
-
-Em particular, ao chegarmos ao par $(1,0)$, teremos $1=su+tv$, para certos inteiros $s,t$. Multiplicando por $k$, vem
+*Demonstração.* Pela identidade de Bézout, há inteiros $s,t$ tais que $1=su+tv$. Multiplicando por $k$, vem
 
 $$
 k=s(uk)+t(vk).
@@ -110,6 +116,23 @@ M=avk=guvk.
 $$
 
 Assim, todo múltiplo comum positivo de $a,b$ é múltiplo de $guv$. Mas o próprio $guv$ é múltiplo comum, pois $guv=av=bu$. Logo o menor deles é $guv$. Multiplicando por $g$, obtemos $g(guv)=(gu)(gv)=ab$, como queríamos demonstrar.
+
+### Quando um fator comum pode ser retirado
+
+Da igualdade $kx=ky$, podemos retirar qualquer fator $k\ne0$. Numa divisibilidade $b\mid ax$, a retirada de $a$ depende do que ele tem em comum com $b$. Para $a,b$ positivos, escreva $g=\operatorname{mdc}(a,b)$, $a=gu$ e $b=gv$. Então
+
+$$
+b\mid ax\quad\Longleftrightarrow\quad v\mid ux
+\quad\Longleftrightarrow\quad v\mid x.
+$$
+
+A primeira passagem cancela $g$ na igualdade $gux=gvk$. Na segunda, usamos o lema dos coprimos num sentido e, no outro, multiplicamos por $u$. O divisor que podemos exigir de $x$ é, portanto, $b/g$.
+
+:::tente
+Determine todos os inteiros $x$ para os quais $18\mid12x$. Seria correto concluir que $18\mid x$?
+:::resposta
+Como $\operatorname{mdc}(18,12)=6$, a condição equivale a $3\mid2x$. Os números 3 e 2 são primos entre si, logo $3\mid x$. Reciprocamente, $x=3k$ dá $12x=36k=18(2k)$. Portanto as soluções são exatamente os múltiplos de 3. O próprio $x=3$ mostra que exigir $18\mid x$ excluiria soluções.
+:::
 
 **Leitura de apoio**
 

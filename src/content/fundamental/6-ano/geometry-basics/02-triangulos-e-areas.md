@@ -3,7 +3,7 @@ id: geometry-triangles
 topicId: geometry-basics
 title: Triângulos e Áreas
 difficulty: Médio
-estimatedMinutes: 15
+estimatedMinutes: 26
 order: 2
 summary: Apresenta a fórmula da área do triângulo e a ideia de base e altura.
 status: ready
@@ -59,3 +59,15 @@ Com bases $10$ e $6$ e altura $4$, a soma das áreas é $20+12=32$ unidades quad
 As diagonais de um losango se cruzam em ângulo reto. De fato, os dois vértices de uma diagonal ficam à mesma distância das extremidades da outra, porque os quatro lados são iguais. A reta que os liga é a mediatriz da outra diagonal, isto é, a perpendicular pelo ponto médio.
 
 Tome a diagonal de comprimento $D$ como base dos dois triângulos. Suas alturas, somadas, formam a outra diagonal $d$. A área é $Dd/2$. Com diagonais $12$ e $5$, por exemplo, obtemos $30$. Um paralelogramo qualquer pode ter diagonais oblíquas. Nesse caso, a soma das alturas já não é a outra diagonal.
+
+### Onde fica a altura se o pé estiver fora?
+
+Marque $A=(0,0)$, $B=(4,0)$ e $C=(6,3)$. A perpendicular de $C$ à reta da base encontra $(6,0)$, que chamaremos de $H$. Embora $H$ fique à direita de $B$, a altura em relação a $AB$ continua sendo 3.
+
+Podemos justificar a fórmula pelo recorte. O triângulo $AHC$ tem área $6\cdot3/2=9$. O triângulo $BHC$ tem área $2\cdot3/2=3$. O que sobra ao retirar o segundo do primeiro é o triângulo $ABC$, de área 6. Foi o que obteríamos com $4\cdot3/2$.
+
+:::tente
+Desloque $C$ para $(-2,3)$ sem mover a base. Qual é a nova área?
+:::resposta
+A perpendicular passa agora pela esquerda de $A$. A distância à reta da base ainda é 3 e a base ainda mede 4. A área permanece em 6 unidades quadradas.
+:::

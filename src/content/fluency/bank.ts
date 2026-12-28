@@ -112,7 +112,8 @@ add('prova-grupo','Seleção de representantes',({a,b})=>p(`Um conselho tem ${a}
 
 import { geometry, geometryTopics } from './geometry';
 import { algebra } from './algebra';
-export const skills=[...bank,...algebra,...geometry];
+import { decimalSkills } from './decimals';
+export const skills=[...bank,...decimalSkills,...algebra,...geometry];
 const links:Record<string,string>={
   'natural-numbers':'posicao',fractions:'soma','decimal-numbers':'decimais',integers:'sinais','ratio-proportion-percentage':'razao',
   'algebra-foundations':'termos','linear-equations':'linear','linear-systems':'sistema','powers-roots':'potencias','statistics-probability':'media',
@@ -129,6 +130,7 @@ const byLesson:Record<string,string>={
   'polynomials-division':'divisao-polinomial','polynomials-operations':'distributiva','matrices-intro':'matriz-produto',
   'finance-review':'porcentagem','finance-simple':'juros','finance-compound':'juros','counting-principle':'contagem','probability-combinatorics':'probabilidade',
   'descriptive-dispersion':'dispersao','arithmetic-progression':'pa','exponential-function':'exponencial','powers-chapter-review':'potencias',
+  'num-05-numeros-racionais-num-05-03':'ciclo-decimal','num-05-numeros-racionais-num-05-04':'geratriz',
   'num-05-numeros-racionais-num-05-07':'soma','num-05-numeros-racionais-num-05-02':'decimais',
   'fundamentos-aritmetica-01':'posicao','fundamentos-aritmetica-02':'sinais','fundamentos-aritmetica-03':'sinais',
   'fundamentos-aritmetica-04':'restos','fundamentos-aritmetica-05':'divisores','fundamentos-aritmetica-06':'equivalencia',

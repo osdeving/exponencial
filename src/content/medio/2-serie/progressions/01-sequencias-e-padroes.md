@@ -51,3 +51,21 @@ $$
 A soma indica que se devem reunir todos os termos, inclusive os das extremidades. Na identidade polinomial formal, um fator de expoente zero significa o produto vazio, igual a $1$.
 
 Para achar o coeficiente de $x^3$ em $(2x-1)^5$, imponha $5-k=3$. Assim $k=2$ e o termo procurado é $\binom52(2x)^3(-1)^2=80x^3$. Se o expoente de $-1$ fosse ímpar, o sinal seria negativo.
+
+## Ler uma soma pelo índice
+
+Na expressão $\sum_{j=2}^{5}(2j+1)$, a letra $j$ assume, um a um, os valores inteiros de $2$ até $5$, incluindo as pontas. Assim a soma é $5+7+9+11=32$. O último índice é $5$, mas há só quatro parcelas. Em geral, entre $p$ e $q$ inteiros, com $p\le q$, há $q-p+1$ índices.
+
+Podemos contar as mesmas parcelas a partir de zero. Escreva $j=k+2$. Para $j=2$ temos $k=0$, e para $j=5$ temos $k=3$. A parcela passa a $2(k+2)+1=2k+5$. Por isso
+
+$$
+\sum_{j=2}^{5}(2j+1)=\sum_{k=0}^{3}(2k+5).
+$$
+
+Em um programa que percorre uma lista a partir do índice zero, o item de posição humana $n$ costuma ocupar o índice $n-1$. A mudança de índice na soma exige o mesmo cuidado com as extremidades.
+
+:::tente
+Qual é o coeficiente de $x^2$ em $(1-2x)^4$? Interprete as escolhas de fatores.
+:::resposta
+Para obter $x^2$, escolhemos $-2x$ em dois dos quatro fatores e $1$ nos demais. Há $\binom42=6$ escolhas. Cada uma produz $4x^2$, totalizando $24x^2$. O coeficiente é $24$.
+:::

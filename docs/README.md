@@ -7,6 +7,7 @@ Este diretório concentra a documentação oficial de produto, arquitetura, oper
 - [Produto](product/README.md)
 - [DAS - Desenho de Arquitetura de Software](architecture.md)
 - [Documentação Técnica](technical/README.md)
+- [Cobertura comparada com livros abertos](cobertura.md)
 - [Autoria de Conteúdo](content-authoring.md)
 - [Estrutura Curricular Canônica](estrutura/00_README.md)
 - [Entrega e trunk-based delivery](delivery/trunk-based-delivery.md)

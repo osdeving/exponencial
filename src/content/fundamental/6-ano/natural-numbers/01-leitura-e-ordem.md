@@ -24,23 +24,9 @@ canonicalIds:
   - NUM.01.06
   - NUM.01.07
 ---
-# Leitura, Ordem e Valor Posicional
+No número $47\,582$, o algarismo $7$ indica sete mil unidades. Em $70$, indica sete dezenas. Em $7$, sete unidades soltas. A quantidade indicada pelo algarismo depende da posição ocupada, por isso chamamos nosso sistema de numeração de **posicional**.
 
-## A ideia central
-
-Números naturais são os números que usamos para contar: $0, 1, 2, 3, 4, \ldots$
-
-Mas escrever números naturais grandes só fica prático porque usamos um **sistema posicional**. O mesmo símbolo muda de valor conforme a casa em que aparece.
-
-Pense no algarismo $7$:
-
-- em $7$, ele vale $7$ unidades;
-- em $70$, ele vale $7$ dezenas, isto é, $70$;
-- em $700$, ele vale $7$ centenas, isto é, $700$.
-
-O símbolo é o mesmo. A posição é que muda o valor.
-
-Essa é a mesma ideia da aula do sistema numérico posicional: os algarismos não carregam todo o significado sozinhos. Eles precisam de uma regra de leitura.
+Aqui usamos os **números naturais** com o zero incluído, $0,1,2,3,\ldots$. A contagem de objetos de uma caixa vazia é zero. Quando colocamos um objeto por vez, passamos de um natural ao seguinte. Ao chegar a dez unidades, podemos formar uma dezena. Com dez dezenas, formamos uma centena. A escrita decimal registra quantos grupos completos existem em cada ordem.
 
 ![Quadro de valor posicional do número 47.582](/content-assets/fundamental/place-value-columns.svg)
 
@@ -95,13 +81,7 @@ $$
 47\,582 = 4\cdot10^4 + 7\cdot10^3 + 5\cdot10^2 + 8\cdot10^1 + 2\cdot10^0
 $$
 
-Isso parece mais técnico, mas a intuição é simples:
-
-- o $4$ está na casa de $10\,000$;
-- o $7$ está na casa de $1\,000$;
-- o $5$ está na casa de $100$;
-- o $8$ está na casa de $10$;
-- o $2$ está na casa de $1$.
+O expoente conta quantos fatores dez entram no valor de cada posição. Por exemplo, $10^3=10\cdot10\cdot10=1000$. Na posição das unidades, não há multiplicação por dez. Escrevemos $10^0=1$, de modo que a parcela final vale $2\cdot1=2$.
 
 ## Comparação de números
 
@@ -133,7 +113,9 @@ $$
 
 Repare que o $5$ de $12\,350$ vale $50$, enquanto o $5$ de $12\,305$ vale só $5$. De novo, a posição decide.
 
-## O zero também fala
+O motivo para começar pela esquerda é que todas as casas posteriores juntas valem menos que uma unidade da primeira casa em que os números diferem. Uma centena vale cem, enquanto o máximo possível nas dezenas e unidades é noventa e nove. Do mesmo modo, uma unidade de milhar supera as $999$ unidades que se podem escrever nas três últimas casas. A comparação pressupõe que alinhamos as ordens dos números, começando pelas unidades.
+
+## O zero como marcador de posição
 
 O zero não significa apenas "nada". Em um número posicional, ele também pode funcionar como **marcador de posição**.
 
@@ -173,7 +155,17 @@ $$
 @\$ = 2\cdot3 + 1 = 7
 $$
 
-O importante não é decorar `#`, `$` e `@`. O importante é perceber que $0, 1, 2, 3, \ldots$ também são símbolos escolhidos. O sistema funciona porque existe uma regra de posição.
+Na ordem inversa, os mesmos dois símbolos indicariam um grupo de três e duas unidades soltas, isto é, cinco unidades.
+
+## Aproximar pelo milhar mais próximo
+
+O número $47\,582$ fica entre $47\,000$ e $48\,000$. Dista $582$ do primeiro e $418$ do segundo. O milhar mais próximo é portanto $48\,000$. O ponto médio é $47\,500$. Qualquer número abaixo desse ponto, no intervalo considerado, está mais perto de $47\,000$. Acima dele, está mais perto de $48\,000$. No empate adotaremos a convenção de arredondar para o milhar maior.
+
+:::tente
+Um relatório informa que o público, arredondado à centena mais próxima, foi de $2400$ pessoas. Quais são as contagens inteiras mínima e máxima compatíveis com o relatório?
+:::resposta
+A menor é $2350$, que no empate arredondamos para $2400$. A maior é $2449$. Já $2450$ está no ponto médio entre $2400$ e $2500$ e arredondaria para $2500$.
+:::
 
 ## Exercícios sugeridos
 
