@@ -43,3 +43,15 @@ $$
 A identidade se verifica distribuindo, pois os termos intermediários se cancelam. Para $k=1$ o segundo fator é $1$.
 
 Após retirar $x-r$, o grau cai uma unidade. Enquanto houver grau positivo, repetimos o argumento. Assim um polinômio de grau $n$ se escreve em $\mathbb C$ como um produto de $n$ fatores lineares e seu coeficiente líder. Há exatamente $n$ raízes **contadas com multiplicidade**. Isso explica também por que um polinômio não nulo de grau $n$ não pode se anular em $n+1$ pontos distintos.
+
+## Quando basta comparar alguns valores
+
+Suponha que $P$ e $Q$ sejam polinômios de grau no máximo três e coincidam em quatro entradas distintas. A diferença $P-Q$ se anula nas quatro. Se fosse um polinômio não nulo, teria grau no máximo três e, portanto, não poderia ter quatro raízes distintas. Assim $P-Q$ é o polinômio nulo.
+
+Essa é uma situação em que uma bateria finita de testes pode provar uma identidade. A garantia depende de conhecermos um limite para o grau. Sem ele, qualquer lista finita de entradas $r_1,\ldots,r_m$ pode ser o conjunto de raízes de um polinômio não nulo, como $(x-r_1)\cdots(x-r_m)$.
+
+:::tente
+O gráfico de $(x-1)^3(x+2)^2$ atravessa o eixo horizontal em quais raízes?
+:::resposta
+Em $1$, porque a multiplicidade é ímpar e o fator $(x+2)^2$ é positivo perto dali. Em $-2$ o gráfico toca o eixo sem atravessar. O quadrado se anula nesse ponto e o fator cúbico permanece negativo nas proximidades.
+:::

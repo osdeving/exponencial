@@ -3,7 +3,7 @@ id: spatial-volume
 topicId: spatial-geometry
 title: Volume de Prismas e Cilindros
 difficulty: Médio
-estimatedMinutes: 12
+estimatedMinutes: 28
 order: 2
 summary: Relacionar o volume às áreas dos cortes feitos paralelamente à base.
 status: ready
@@ -58,3 +58,19 @@ $$
 já que $h=H(1-k)$ e $1-k^3=(1-k)(1+k+k^2)$.
 
 Para uma pirâmide de bases quadradas de lados $6$ e $2$ e altura restante $3$, obtemos $V=(3/3)(36+12+4)=52$. Para um tronco de cone de raios $R$ e $r$, basta usar $B=\pi R^2$ e $b=\pi r^2$. O resultado é $\pi h(R^2+Rr+r^2)/3$.
+
+### Uma comparação de volumes para a esfera
+
+Coloque uma semiesfera maciça de raio $R$ com a face plana sobre a mesa. Ao lado, ponha um cilindro de raio e altura iguais a $R$. Retire de dentro dele um cone cujo vértice está no centro da base inferior e cuja base coincide com a tampa.
+
+Passe um plano horizontal pela altura $z$, medida desde a mesa. Na semiesfera vemos um disco. Seu raio $\rho$, a altura $z$ e o raio $R$ formam um triângulo retângulo numa seção pelo eixo. Logo $\rho^2=R^2-z^2$ e o disco tem área $\pi(R^2-z^2)$.
+
+No cilindro, a abertura deixada pelo cone tem raio $z$. Isso decorre da semelhança, pois o raio do cone inteiro é igual à sua altura. O material restante ocupa uma coroa de área $\pi R^2-\pi z^2$. Em toda altura entre $0$ e $R$ os dois cortes têm áreas iguais, ainda que seus formatos sejam diferentes.
+
+Por Cavalieri, a semiesfera tem o volume do cilindro menos o do cone, ou seja, $\pi R^3-\pi R^3/3=2\pi R^3/3$. Juntando duas metades, obtemos $4\pi R^3/3$.
+
+:::tente
+Que fração de um cilindro de raio $R$ e altura $2R$ é ocupada por uma esfera de raio $R$ que cabe exatamente nele?
+:::resposta
+Dividimos $4\pi R^3/3$ por $2\pi R^3$. Restam $2/3$, qualquer que seja $R>0$.
+:::

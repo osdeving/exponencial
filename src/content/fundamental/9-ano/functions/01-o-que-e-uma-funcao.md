@@ -53,3 +53,19 @@ Dadas $u:A\to B$ e $v:B\to C$, a função composta $v\circ u$ aplica primeiro $u
 Nos reais, tome $u(x)=2x+3$ e $v(x)=x^2$. Em $x=1$, aplicar $u$ e depois $v$ dá $5^2=25$. Trocar a ordem dá $u(1^2)=5$. A ordem das aplicações faz parte da regra.
 
 Para inverter $u$, resolva $y=2x+3$ para $x$. O resultado é $u^{-1}(y)=(y-3)/2$. A composição $u^{-1}(u(x))=(2x+3-3)/2$ devolve $x$, e $u(u^{-1}(y))=2(y-3)/2+3$ devolve $y$. O símbolo de inversa aqui não indica o recíproco $1/u(y)$.
+
+## Quando a fórmula só faz sentido em parte do domínio
+
+Para aplicar $r(t)=\sqrt t$ depois de $s(x)=x-5$, a saída intermediária precisa ser não negativa. A composta fica $\sqrt{x-5}$ e exige $x\ge5$. Na ordem inversa obtemos $\sqrt x-5$, que exige somente $x\ge0$. Agora $x=4$ é uma entrada permitida e produz $-3$. A restrição da raiz se aplica à quantidade que fica sob o sinal de radical. A subtração feita depois dela pode produzir um valor negativo.
+
+## Combinar duas funções ou compô-las
+
+Para $u(x)=2x+3$ e $v(x)=x^2$, o produto $(uv)(x)=(2x+3)x^2$ usa a mesma entrada nas duas regras. Na composição $v(u(x))=(2x+3)^2$, a saída de uma torna-se a entrada da outra. A soma, a diferença e o produto exigem que as duas regras estejam definidas na entrada proposta. O quociente $u/v$ exige ainda $v(x)\ne0$. Aqui ele perde a entrada zero.
+
+Também podemos decompor uma expressão. Para obter $\sqrt{1+x^2}$, uma escolha é elevar $x$ ao quadrado e aplicar em seguida $t\mapsto\sqrt{1+t}$. Outra é produzir primeiro $1+x^2$ e só depois extrair a raiz. As duas decomposições funcionam para todo real.
+
+:::tente
+Na tabela inicial, conserve o domínio e reduza o contradomínio à imagem. Agora existe inversa?
+:::resposta
+Ainda não. Ao inverter as setas, a entrada $1$ teria duas saídas, $-1$ e $1$. Reduzir o contradomínio resolve o problema das saídas ausentes, mas mantém as repetições.
+:::

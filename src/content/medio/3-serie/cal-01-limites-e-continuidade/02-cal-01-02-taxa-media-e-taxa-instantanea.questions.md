@@ -18,7 +18,7 @@ A variação de 21 metros leva 3 segundos.
 ## Questão 2
 
 ### Enunciado
-E a velocidade instantânea em 2?
+Se $s(t)=t^2$ dá a posição em metros no instante $t$ em segundos, qual é a velocidade instantânea em $t=2$?
 
 ### Resposta
 4.

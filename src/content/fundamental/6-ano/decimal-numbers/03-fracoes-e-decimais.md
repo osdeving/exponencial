@@ -18,146 +18,64 @@ canonicalIds:
   - NUM.07.07
   - NUM.07.09
 ---
-# Relação entre Frações e Decimais
+Meio litro pode ser medido enchendo cinco copos de um décimo de litro. Os cinco copos juntos contêm $5/10$ de litro. Agrupando os dez copos necessários para um litro em dois grupos iguais, vemos por que $0{,}5=5/10=1/2$.
 
-Frações e decimais são duas formas de escrever a mesma ideia: **partes de uma unidade**.
+Uma **fração decimal** tem denominador $10$, $100$, $1000$ ou outra potência positiva de dez. Para escrever um decimal finito como fração, basta contar em unidades da menor ordem registrada.
 
-Quando escrevemos $0{,}5$, estamos dizendo "cinco décimos". Isso também pode ser escrito como:
-
-$$
-0{,}5 = \frac{5}{10} = \frac{1}{2}
-$$
-
-Ou seja, decimal e fração não são mundos separados. São representações diferentes da mesma quantidade.
-
-## De decimal para fração
-
-Para transformar um decimal em fração, leia a última casa decimal.
-
-| Decimal | Leitura | Fração |
+| Decimal | Unidade de contagem | Fração correspondente |
 | --- | --- | --- |
-| $0{,}7$ | sete décimos | $\frac{7}{10}$ |
-| $0{,}25$ | vinte e cinco centésimos | $\frac{25}{100}$ |
-| $1{,}08$ | um inteiro e oito centésimos | $\frac{108}{100}$ |
-| $3{,}125$ | três inteiros e cento e vinte e cinco milésimos | $\frac{3125}{1000}$ |
+| $0{,}7$ | décimo | $7/10$ |
+| $0{,}25$ | centésimo | $25/100$ |
+| $1{,}08$ | centésimo | $108/100$ |
+| $3{,}125$ | milésimo | $3125/1000$ |
 
-Depois, simplifique se possível.
+Em $1{,}08$ há cem centésimos na unidade inteira e mais oito. Isso explica o numerador $108$. Podemos simplificar $108/100$ para $27/25$ dividindo os dois termos por quatro. As duas frações são exatas, ainda que só a primeira exiba diretamente a quantidade de centésimos.
 
-Exemplo:
+## Da fração para a escrita decimal
 
-$$
-0{,}75 = \frac{75}{100}
-$$
-
-Dividindo numerador e denominador por 25:
+Para escrever $3/4$ em centésimos, observe que $4\cdot25=100$. Se cada quarto for dividido em vinte e cinco partes, a unidade inteira ficará dividida em cem. Os três quartos passarão a ocupar setenta e cinco delas.
 
 $$
-\frac{75}{100} = \frac{3}{4}
+\frac34=\frac{3\cdot25}{4\cdot25}=\frac{75}{100}=0{,}75.
 $$
 
-Então:
+Também podemos dividir $3$ por $4$. As três unidades equivalem a trinta décimos. Cada uma das quatro partes recebe sete décimos e sobram dois décimos. Trocando essa sobra por vinte centésimos, podemos dar mais cinco centésimos a cada parte. O resultado é outra vez $0{,}75$.
+
+Com $1/3$, os dez décimos dão três décimos por parte, com sobra de um décimo. Esse décimo vira dez centésimos. Repetimos a mesma divisão, agora com sobra de um centésimo. A cada etapa o resto numérico volta a ser $1$ e o algarismo seguinte volta a ser $3$. Por isso
 
 $$
-0{,}75 = \frac{3}{4}
+\frac13=0{,}\overline3=0{,}333\ldots
 $$
 
-## De fração para decimal
+A barra assinala o bloco que se repete. A escrita curta $0{,}3$ vale $3/10$. Três vezes essa aproximação dão $0{,}9$, enquanto três terços dão exatamente um.
 
-Para transformar uma fração em decimal, divida o numerador pelo denominador.
+## Prever se a divisão termina
 
-Exemplos:
+Na forma irredutível, $3/8$ tem denominador $8=2\cdot2\cdot2$. Podemos completar três fatores dez multiplicando numerador e denominador por $5\cdot5\cdot5=125$. Assim $3/8=375/1000=0{,}375$.
 
-$$
-\frac{1}{2} = 1 \div 2 = 0{,}5
-$$
+Uma potência de dez só tem fatores primos $2$ e $5$. Ao simplificar uma fração decimal, retiramos fatores do denominador. Nenhum outro primo pode aparecer. No sentido inverso, se o denominador reduzido contiver apenas fatores $2$ e $5$, basta acrescentar os que faltam para formar pares $2\cdot5$. Isso justifica o critério nos dois sentidos. O denominador $1$ corresponde a um inteiro.
 
-$$
-\frac{3}{4} = 3 \div 4 = 0{,}75
-$$
+Se a divisão não terminar, algum resto se repetirá. Ao dividir por $7$, por exemplo, há apenas seis restos não nulos possíveis. Cada resto determina o próximo algarismo e o próximo resto quando o multiplicamos por dez e dividimos novamente por sete. A repetição de um resto força a repetição do bloco seguinte. É assim que surgem as dízimas periódicas.
 
-$$
-\frac{7}{10} = 7 \div 10 = 0{,}7
-$$
+## A unidade de referência da porcentagem
 
-Quando o denominador é 10, 100, 1000 e assim por diante, a conversão é direta.
+Na escrita $25\%$, contamos vinte e cinco partes em cada cem. Podemos escolher a representação que simplifica o cálculo.
 
-## Frações decimais
-
-Uma fração decimal tem denominador 10, 100, 1000 etc.
-
-| Fração | Decimal |
-| --- | --- |
-| $\frac{3}{10}$ | $0{,}3$ |
-| $\frac{42}{100}$ | $0{,}42$ |
-| $\frac{9}{1000}$ | $0{,}009$ |
-
-Essas frações combinam muito bem com medidas, dinheiro e porcentagem.
-
-## Quando o decimal não termina
-
-Algumas frações viram decimais infinitos e periódicos.
-
-Exemplo:
-
-$$
-\frac{1}{3} = 0{,}3333\ldots
-$$
-
-O algarismo 3 se repete para sempre. Podemos escrever:
-
-$$
-\frac{1}{3} = 0{,}\overline{3}
-$$
-
-Outro exemplo:
-
-$$
-\frac{2}{9} = 0{,}\overline{2}
-$$
-
-Esses números são chamados de **dízimas periódicas**.
-
-## Relação com porcentagem
-
-Porcentagem significa "por cento", isto é, uma fração com denominador 100.
-
-$$
-25\% = \frac{25}{100} = 0{,}25
-$$
-
-Alguns valores aparecem o tempo todo:
-
-| Porcentagem | Fração | Decimal |
+| Porcentagem | Fração reduzida | Decimal |
 | --- | --- | --- |
-| $50\%$ | $\frac{1}{2}$ | $0{,}5$ |
-| $25\%$ | $\frac{1}{4}$ | $0{,}25$ |
-| $10\%$ | $\frac{1}{10}$ | $0{,}1$ |
-| $1\%$ | $\frac{1}{100}$ | $0{,}01$ |
+| $50\%$ | $1/2$ | $0{,}5$ |
+| $25\%$ | $1/4$ | $0{,}25$ |
+| $20\%$ | $1/5$ | $0{,}2$ |
+| $10\%$ | $1/10$ | $0{,}1$ |
+| $1\%$ | $1/100$ | $0{,}01$ |
 
-## Exemplo contextualizado
+Para calcular $20\%$ de $45$, por exemplo, tomar um quinto dá $45\div5=9$. Multiplicar por $0{,}2$ produz a mesma resposta.
 
-Uma garrafa tem $0{,}75$ L de suco. Isso é:
-
-$$
-0{,}75 = \frac{75}{100} = \frac{3}{4}
-$$
-
-Então a garrafa tem três quartos de litro.
-
-Se um desconto é de $20\%$, ele representa:
-
-$$
-20\% = \frac{20}{100} = 0{,}2
-$$
-
-Ou seja, vinte centésimos do preço.
-
-## Erros comuns
-
-- achar que $0{,}25$ é o mesmo que $\frac{25}{10}$;
-- esquecer de simplificar frações como $\frac{50}{100}$;
-- tratar $0{,}\overline{3}$ como se fosse exatamente $0{,}3$;
-- confundir $0{,}5$ com $5\%$; na verdade $0{,}5 = 50\%$.
+:::tente
+Um colega afirmou que $6/15$ produz uma dízima porque $15$ contém o fator primo $3$. Em que etapa da justificativa ele se enganou?
+:::resposta
+O critério exige a fração reduzida. Dividindo os dois termos por três, obtemos $2/5$. O fator $3$ desaparece do denominador e $2/5=4/10=0{,}4$.
+:::
 
 ## Prática guiada
 
@@ -166,13 +84,3 @@ Ou seja, vinte centésimos do preço.
 3. Transforme $\frac{2}{5}$ em decimal.
 4. Escreva $40\%$ em decimal e em fração simplificada.
 5. Qual é maior: $\frac{3}{4}$ ou $0{,}7$?
-
-## Ideia para guardar
-
-Decimal, fração e porcentagem são três linguagens para falar de partes. Quanto mais você troca de uma linguagem para outra, mais fácil fica interpretar problemas.
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.

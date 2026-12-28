@@ -69,3 +69,20 @@ O argumento usa uma base maior que $1$. Para uma base positiva menor que $1$, ca
 ### Potências de dez como unidades
 
 Divida $6\cdot10^{-3}$ por $2\cdot10^{-5}$. A divisão dos coeficientes dá $3$. A subtração dos expoentes dá $-3-(-5)=2$. Logo a primeira quantidade é $3\cdot10^2=300$ vezes a segunda. Para conferir, multiplique $300$ pelo divisor. O resultado é $600\cdot10^{-5}=6\cdot10^{-3}$.
+
+### Quando duas bases crescem juntas
+
+Para comparar $2^{30}$ e $3^{20}$, não precisamos escrevê-las como potências inteiras de uma mesma base. Podemos procurar um expoente comum. Como 30 e 20 são múltiplos de 10,
+
+$$
+2^{30}=(2^3)^{10}=8^{10},\qquad
+3^{20}=(3^2)^{10}=9^{10}.
+$$
+
+A segunda potência é maior. Se dividirmos a segunda pela primeira, o quociente será $(9/8)^{10}$, um produto de dez fatores maiores que 1. Esse raciocínio evita calcular dois números de muitos algarismos.
+
+:::tente
+Quem é maior, $2^{-30}$ ou $3^{-20}$?
+:::resposta
+A primeira potência. Para $0<u<v$, a diferença $1/u-1/v=(v-u)/(uv)$ é positiva. Ao tomar os recíprocos dos dois números positivos que acabamos de comparar, a ordem se inverte.
+:::

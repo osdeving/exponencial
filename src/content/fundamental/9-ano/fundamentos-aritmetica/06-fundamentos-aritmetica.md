@@ -63,11 +63,27 @@ O inteiro $n$ entra nessa construção como $\frac n1$. Essa representação pre
 
 Imagine uma tabela indexada por frações. Você grava um valor na chave $(20,30)$ e tenta recuperá-lo com $(2,3)$. Se o programa compara os dois campos literalmente, a consulta falha.
 
-Uma solução é transformar toda representação na mesma forma antes da consulta. Primeiro passe o sinal do denominador para o numerador usando $k=-1$. Com $b>0$, divida ambos pelo MDC de $|a|$ e $b$. Isso preserva o valor porque multiplicar o par reduzido pelo MDC recupera o par original. Se o numerador é positivo, a unicidade dessa representação foi provada no módulo 5. Para os negativos, basta aplicar o mesmo resultado aos valores absolutos e restituir o sinal. Para $a=0$, o MDC é $b$ e a saída é $(0,1)$.
+### Uma chave para cada racional
+
+Se $k\ne0$, os pares $(a,b)$ e $(ka,kb)$ são equivalentes, pois $a(kb)=b(ka)$. Para obter um denominador positivo, tome $k=-1$ quando $b<0$. Com $b>0$, divida os dois campos por $g=\operatorname{mdc}(|a|,b)$. A fração reduzida representa o mesmo número, pois multiplicá-la por $g/g$ recupera a primeira representação. Se os novos campos tivessem um divisor comum maior que 1, seu produto por $g$ ultrapassaria o MDC original. Quando $a=0$, o MDC é $b$ e o resultado é $(0,1)$.
+
+**Proposição 2.** Todo racional tem uma única representação irredutível com denominador positivo.
+
+*Demonstração.* A redução acima garante a existência. Para provar a unicidade, suponha que $a/b=c/d$ sejam duas dessas representações. Se um numerador é nulo, o outro também o é e ambas se reduzem a $0/1$. Caso contrário, a igualdade $ad=bc$ mostra que $b\mid ad$. Como $b$ e $|a|$ são coprimos, o lema dos coprimos dá $b\mid d$. O sinal de $a$ não altera a divisibilidade, pois podemos trocar o sinal do quociente. Analogamente $d\mid b$. Sendo positivos, os denominadores satisfazem $b\le d$ e $d\le b$, portanto $b=d$. O cancelamento na igualdade $ab=bc$ dá $a=c$.
+
+### Comparação em uma escala comum
 
 Dois pares também podem ser comparados sem redução. Com $b,d>0$, transforme-os em $(ad,bd)$ e $(bc,bd)$. Na escala comum de $bd$ partes por unidade, basta comparar as contagens $ad$ e $bc$. Podemos definir assim a ordem dos racionais.
 
 Por exemplo, $\frac{5}{8}<\frac{2}{3}$, pois na escala de 24 partes os numeradores são 15 e 16. Se escolher outras representações com denominadores positivos, leve as quatro frações a um denominador comum pelo produto dos denominadores. Os numeradores de representações equivalentes ficam iguais e a comparação anterior só foi multiplicada por fatores positivos. A ordem, portanto, depende apenas dos valores.
+
+O denominador positivo é indispensável nessa comparação direta. Considere $1/(-2)$ e $1/3$. Ordenar os produtos cruzados $3$ e $-2$ como se os dois denominadores fossem positivos colocaria a fração negativa acima da positiva. Escrevendo $(-1)/2$ e $1/3$, comparamos $-3$ e 2 na escala de sextos e obtemos a ordem correta.
+
+:::tente
+Uma rotina guarda as chaves $(-18,-27)$, $(14,21)$ e $(-10,15)$. Quantos números racionais diferentes ela deve reconhecer? Explique por que a rotina não pode aceitar também $(0,0)$.
+:::resposta
+As duas primeiras chaves se reduzem a $(2,3)$ e a terceira a $(-2,3)$. São dois números. Se admitíssemos $(0,0)$, o teste de produtos cruzados diria que esse par equivale a qualquer outro, pois $0\cdot b=0\cdot a$. A transitividade exigiria então que $(1,1)$ e $(2,1)$ fossem equivalentes, embora $1\ne2$.
+:::
 
 **Leitura de apoio**
 

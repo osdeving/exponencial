@@ -18,7 +18,7 @@ Para $x\ne3$ a expressão vale $x+3$. A distância da saída a 6 é a distância
 ## Questão 2
 
 ### Enunciado
-Definir $f(1)=9$ no exemplo muda o limite?
+Para $x$ diferente de 1, seja $f(x)=(x^2-1)/(x-1)$. Definir $f(1)=9$ altera o limite de $f$ quando $x$ tende a 1?
 
 ### Resposta
 Não.

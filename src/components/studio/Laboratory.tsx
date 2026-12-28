@@ -1,6 +1,7 @@
 import { useLayoutEffect, useState } from 'react';
 import { RotateCcw } from 'lucide-react';
 import { labs, labForSkill, labIds, type LabId } from '../../content/fluency/labs';
+import { Recurring } from './Recurring';
 import { Fractions } from './labs/Fractions';
 import { Derivative, Determinant, Integral, Line, Parabola, Exponential, Statistics } from './labs/Curves';
 import { Circle, Probability, Venn } from './labs/Models';
@@ -8,6 +9,7 @@ import './Laboratory.css';
 
 function Interactive({id}:{id:LabId}){
   switch(id){
+    case 'geratriz':return <Recurring/>;
     case 'afim': return <Line/>;
     case 'vertice': return <Parabola/>;
     case 'exponencial': return <Exponential/>;

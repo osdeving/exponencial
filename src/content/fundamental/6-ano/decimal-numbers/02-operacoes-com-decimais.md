@@ -18,158 +18,62 @@ canonicalIds:
   - NUM.07.06
   - NUM.07.08
 ---
-# Operações com Números Decimais
-
-Operar com decimais fica mais simples quando lembramos que a vírgula marca as casas de valor. A regra central é: **não trate a vírgula como detalhe**. Ela organiza unidades, décimos, centésimos e milésimos.
-
-## Soma e subtração: alinhe as vírgulas
-
-Na soma e na subtração, as casas precisam ficar uma embaixo da outra. Unidades com unidades, décimos com décimos, centésimos com centésimos.
-
-Exemplo:
+Uma compra custa $12{,}35$ reais e outra custa $4{,}8$ reais. Podemos somar em centavos. A primeira custa $1235$ centavos, a segunda, $480$. O total de $1715$ centavos equivale a $17{,}15$ reais. Em vez de trocar a unidade no papel, podemos escrever $4{,}80$ e alinhar as vírgulas.
 
 $$
-12{,}35 + 4{,}8
+\begin{array}{r}
+12{,}35\\
++\,4{,}80\\
+\hline
+17{,}15
+\end{array}
 $$
 
-Escreva $4{,}8$ como $4{,}80$ para facilitar:
+A conta reúne centésimos com centésimos, décimos com décimos e unidades com unidades. Na coluna dos décimos, $3+8=11$ décimos. Dez deles formam uma unidade. O que sobra nessa coluna é um décimo.
 
-```text
-  12,35
-+  4,80
--------
-  17,15
-```
+## A troca de unidades na subtração
 
-Logo:
+Para calcular $9{,}2-3{,}47$, escreva $9{,}20$. Precisamos retirar sete centésimos, mas a casa dos centésimos começa com zero. Trocando um dos dois décimos por dez centésimos, ficamos com uma unidade de décimo e dez centésimos. Depois de retirar sete, restam três.
 
-$$
-12{,}35 + 4{,}8 = 17{,}15
-$$
+Na casa dos décimos, um décimo não basta para retirar quatro. Trocamos uma das nove unidades por dez décimos. Ficamos com onze décimos, dos quais retiramos quatro. Sobram sete décimos. Das oito unidades restantes, retiramos três. O resultado é $5{,}73$. A soma $5{,}73+3{,}47=9{,}20$ confere as duas trocas.
 
-Na subtração é a mesma ideia.
+## De onde vem a contagem de casas na multiplicação
+
+Em $2{,}4\cdot1{,}3$, os fatores representam $24$ décimos e $13$ décimos. O produto de dois décimos unitários é um centésimo. Podemos ver isso num quadrado de lado um, dividindo cada lado em dez partes. Uma faixa vertical de largura $1/10$ encontra uma faixa horizontal de igual largura em um dos cem quadradinhos.
 
 $$
-9{,}2 - 3{,}47
+2{,}4\cdot1{,}3=\frac{24}{10}\cdot\frac{13}{10}=\frac{312}{100}=3{,}12.
 $$
 
-Complete $9{,}2$ como $9{,}20$:
+Com duas casas no primeiro fator e três no segundo, os denominadores são $100$ e $1000$. O produto $100\,000$ possui cinco zeros. Em geral os zeros dos denominadores se somam em quantidade, o que explica a contagem das casas decimais. Se sobrarem zeros ao final da parte decimal, podemos retirá-los. Assim $0{,}25\cdot8=2{,}00=2$.
 
-```text
-   9,20
--  3,47
--------
-   5,73
-```
+## Dividir conservando o quociente
 
-Então:
+Quantas garrafas de $0{,}6$ litro se enchem com $4{,}8$ litros? Em décimos de litro, temos $48$ para distribuir de seis em seis. Mudamos a unidade nas duas medidas e a quantidade de garrafas continua a mesma.
 
 $$
-9{,}2 - 3{,}47 = 5{,}73
+4{,}8\div0{,}6=\frac{4{,}8}{0{,}6}\cdot\frac{10}{10}=\frac{48}{6}=8.
 $$
 
-## Multiplicação: conte as casas decimais
+Multiplicamos a fração por um. Deslocar a vírgula apenas no divisor mudaria o resultado. Compare com $4{,}8\div6=0{,}8$. Nesse caso, cada recipiente seria dez vezes maior.
 
-Na multiplicação, podemos multiplicar como se os números fossem inteiros e depois recolocar a vírgula.
+Já ao multiplicar ou dividir uma quantidade por uma potência de dez, cada algarismo muda de ordem. As quatro dezenas de $45$ passam a quatro unidades em $45\div10$. As cinco unidades passam a cinco décimos. A tabela reúne outros deslocamentos.
 
-Exemplo:
+| Operação | Resultado | Operação | Resultado |
+| --- | --- | --- | --- |
+| $45\div10$ | $4{,}5$ | $3{,}8\cdot10$ | $38$ |
+| $45\div100$ | $0{,}45$ | $3{,}8\cdot100$ | $380$ |
+| $45\div1000$ | $0{,}045$ | $0{,}47\cdot1000$ | $470$ |
 
-$$
-2{,}4 \cdot 1{,}3
-$$
+## Estimar para localizar um erro
 
-Multiplique $24 \cdot 13$:
+Antes de calcular $19{,}8\cdot3{,}1$, observe que os fatores estão entre $19$ e $20$ e entre $3$ e $4$. Como todos são positivos, o produto está entre $57$ e $80$. A resposta exata, $61{,}38$, passa nesse teste. Já $6{,}138$ e $613{,}8$ ficam fora do intervalo, mesmo tendo os mesmos algarismos.
 
-```text
-  24
-x 13
-----
-  72
- 24
-----
- 312
-```
-
-Agora conte as casas decimais:
-
-- $2{,}4$ tem 1 casa decimal;
-- $1{,}3$ tem 1 casa decimal;
-- no total, são 2 casas decimais.
-
-Então:
-
-$$
-2{,}4 \cdot 1{,}3 = 3{,}12
-$$
-
-Outro exemplo:
-
-$$
-0{,}25 \cdot 8 = 2
-$$
-
-Faz sentido: $0{,}25$ é um quarto, e oito quartos formam dois inteiros.
-
-## Divisão por 10, 100 e 1000
-
-Dividir por potências de 10 desloca a vírgula para a esquerda.
-
-| Conta | Resultado |
-| --- | --- |
-| $45 \div 10$ | $4{,}5$ |
-| $45 \div 100$ | $0{,}45$ |
-| $45 \div 1000$ | $0{,}045$ |
-
-Multiplicar por potências de 10 faz o contrário: desloca a vírgula para a direita.
-
-| Conta | Resultado |
-| --- | --- |
-| $3{,}8 \cdot 10$ | $38$ |
-| $3{,}8 \cdot 100$ | $380$ |
-| $0{,}47 \cdot 1000$ | $470$ |
-
-## Divisão com decimais
-
-Quando o divisor tem vírgula, uma estratégia prática é multiplicar dividendo e divisor pela mesma potência de 10 até o divisor virar inteiro.
-
-Exemplo:
-
-$$
-4{,}8 \div 0{,}6
-$$
-
-Multiplique os dois por 10:
-
-$$
-4{,}8 \div 0{,}6 = 48 \div 6 = 8
-$$
-
-Como multiplicamos os dois números pela mesma quantidade, a divisão não muda.
-
-## Estimativa antes de calcular
-
-Antes de fazer a conta exata, estime o resultado. Isso ajuda a perceber erros de vírgula.
-
-Exemplo:
-
-$$
-19{,}8 \cdot 3{,}1
-$$
-
-Como $19{,}8$ está perto de $20$ e $3{,}1$ está perto de $3$, esperamos algo perto de:
-
-$$
-20 \cdot 3 = 60
-$$
-
-Se alguém encontrar $6{,}138$ ou $613{,}8$, a estimativa mostra que a vírgula provavelmente foi colocada no lugar errado.
-
-## Erros comuns
-
-- somar decimais sem alinhar as vírgulas;
-- esquecer zeros de apoio, como transformar $7{,}4$ em $7{,}40$;
-- colocar a vírgula da multiplicação antes de contar todas as casas decimais;
-- não estimar e aceitar resultados impossíveis.
+:::tente
+É possível concluir que $7{,}5\div0{,}5$ supera $7{,}5$ sem fazer a divisão armada? Explique e calcule.
+:::resposta
+Cada unidade contém duas metades. Medir a quantidade em metades duplica a contagem. Portanto $7{,}5\div0{,}5=15$. A conferência é $15\cdot0{,}5=7{,}5$.
+:::
 
 ## Prática guiada
 
@@ -178,13 +82,3 @@ Se alguém encontrar $6{,}138$ ou $613{,}8$, a estimativa mostra que a vírgula 
 3. Calcule $1{,}2 \cdot 0{,}5$.
 4. Calcule $7{,}5 \div 0{,}5$.
 5. Estime antes de calcular: $48{,}9 \cdot 2{,}1$.
-
-## Ideia para guardar
-
-Soma e subtração pedem alinhamento de vírgula. Multiplicação pede contagem de casas decimais. Divisão pede transformar o divisor em inteiro quando isso simplifica a conta.
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.

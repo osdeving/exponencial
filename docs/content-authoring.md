@@ -1,18 +1,22 @@
 # Autoria de Conteúdo
 
-## Regra editorial para a fase atual
+## Revisão de uma aula
 
-O produto ainda está validando loops de aprendizagem e mecânicas de domínio. Por isso:
+A [tabela de cobertura](cobertura.md) identifica os objetivos de estudo e os limites por tópico. Ao alterar uma aula, confira a seção correspondente da referência aberta e atualize a tabela quando mudar o alcance do texto. As leituras do tópico ficam em `src/content/readingSources.ts`.
 
-- conteúdo final não é pré-requisito para desenvolver feature
-- placeholders em Markdown são aceitáveis para validar fluxo
-- o status da lição deve refletir a maturidade real: `outline`, `in-progress` ou `ready`
+Um exemplo numérico deve permitir acompanhar a explicação de uma propriedade. Explicite a hipótese usada em cada passagem, dê uma justificativa e proponha uma situação que obrigue a decidir se a regra se aplica. Se um resultado for admitido, diga qual. Uma questão do banco pode aparecer sozinha na revisão, por isso inclua nela todos os dados necessários.
 
-A ordem recomendada é:
+Cada aula publicada inclui uma tentativa durante a leitura. Os marcadores ficam em linhas próprias. A solução só aparece quando o estudante a solicita.
 
-1. validar a funcionalidade com conteúdo simples
-2. estabilizar contrato, renderer e telemetria
-3. substituir o placeholder por material editorial definitivo
+```markdown
+:::tente
+Uma fita de 2 m foi cortada em pedaços de meio metro. Quantos pedaços foram obtidos?
+:::resposta
+Cada metro tem duas metades. Os dois metros rendem quatro pedaços. A conta é $2/(1/2)=4$.
+:::
+```
+
+Use `##` ou `###` nos subtítulos. O sumário é montado a partir deles. O marcador `:::geratriz` insere o laboratório de dízimas na aula de fração geratriz. Uma aula em elaboração mantém o estado `outline` ou `in-progress` até que o texto, os exercícios e as soluções possam ser estudados.
 
 Hoje o projeto usa **Markdown como fonte principal** para tópico, teoria, exercícios e gabaritos.
 

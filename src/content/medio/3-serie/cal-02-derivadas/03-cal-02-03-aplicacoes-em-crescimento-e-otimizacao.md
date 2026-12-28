@@ -15,7 +15,9 @@ tags:
 canonicalIds:
   - CAL.02.03
 ---
-# Aplicações em crescimento e otimização
+## Como escolher entre os candidatos a máximo e mínimo
+
+Com 20 metros de cerca, um canteiro de 2 m por 8 m ocupa 16 m². Um de 4 m por 6 m ocupa 24 m². Parece vantajoso aproximar os comprimentos dos dois lados. Para justificar a melhor escolha precisamos levar em conta todas as medidas possíveis, inclusive as fracionárias.
 
 Num máximo interior de uma função derivável, os incrementos na saída são não positivos para deslocamentos pequenos. Dividindo pelos deslocamentos à direita, os quocientes são não positivos. À esquerda são não negativos. O limite comum só pode ser zero. O argumento para mínimo inverte as desigualdades.
 
@@ -26,3 +28,27 @@ Uma derivada positiva em todo um intervalo implica crescimento ali pelo teorema 
 Um retângulo de perímetro 20 tem lados $x$ e $10-x$, com $0<x<10$. A área é $10x-x^2$ e sua derivada é $10-2x$. O candidato é $x=5$. Para confirmar sem depender de outro teorema, reescreva $A=25-(x-5)^2$. O quadrado é não negativo e só zera em 5. A área máxima é 25.
 
 A condição $f'(a)=0$ sozinha não garante extremo. Para $x^3$ na origem, o quociente $h^3/h=h^2$ tende a zero, mas a função assume sinais opostos de cada lado.
+
+## Por que o sinal da derivada decide o crescimento?
+
+Sejam $u<v$ e $m=[f(v)-f(u)]/(v-u)$. Subtraia da função a reta secante, formando
+
+$$
+g(x)=f(x)-[f(u)+m(x-u)].
+$$
+
+Agora $g(u)=g(v)=0$. Se $g$ for constante, sua derivada é zero em todo o interior. Caso contrário, entre as pontas há um valor positivo ou negativo. Usamos aqui o teorema dos valores extremos, segundo o qual uma função contínua em um intervalo fechado e limitado atinge máximo e mínimo. Assim, ou o máximo positivo ou o mínimo negativo de $g$ ocorre no interior.
+
+Em qualquer caso há um ponto interior $c$ com $g'(c)=0$. Logo $f'(c)=m$. Esse é o teorema do valor médio. Quando todas as derivadas internas são positivas, $m>0$ e $f(v)>f(u)$. Com derivadas negativas a desigualdade se inverte.
+
+## Um limite imposto pelo terreno
+
+Suponha agora que o primeiro lado do canteiro tenha de medir entre 2 e 4 m, inclusive. Em todo esse intervalo $10-2x$ é positivo. A área cresce até atingir 24 m² no extremo $x=4$, onde a derivada ainda vale 2.
+
+Na procura de extremos absolutos em um intervalo fechado, examine também as extremidades e os pontos interiores em que a derivada não existe. Por exemplo, $|x-3|$ em $[2,4]$ tem mínimo zero no vértice $x=3$, embora as inclinações laterais sejam diferentes.
+
+:::tente
+Determine o máximo e o mínimo de $f(x)=x^2-4x+3$ em $[1,4]$.
+:::resposta
+O único zero da derivada $2x-4$ é 2. A função decresce até 2 e cresce depois. Nos candidatos obtemos $f(1)=0$, $f(2)=-1$ e $f(4)=3$. O mínimo é $-1$ e o máximo é 3, na extremidade direita.
+:::

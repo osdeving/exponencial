@@ -39,3 +39,15 @@ Caso a cobrança fosse de $33$ reais, a mesma conta produziria $25/3$. Embora es
 A soma de dois inteiros consecutivos é $41$. Se o menor é $x$, o seguinte fica determinado por $x+1$. A soma pede $2x+1=41$, logo $2x=40$ e $x=20$. A resposta completa é o par $20,21$.
 
 Esse raciocínio também mostra por que nenhum par de inteiros consecutivos tem soma $42$. A expressão $2x+1$ é ímpar para todo inteiro $x$.
+
+## A qual quantidade se refere a fração?
+
+Uma pessoa gastou um quarto do que possuía e, depois, mais 12 reais. Ficou com 33 reais. Seja $x$ a quantia inicial. Depois do primeiro gasto sobraram $x-x/4=3x/4$ reais. Tirando mais 12, obtemos $3x/4-12=33$.
+
+Reponha os 12 reais do segundo gasto. Os três quartos valiam 45 reais. Um quarto valia 15, logo a quantia inteira era 60. Voltando ao enunciado, a pessoa gastou 15 e depois 12, restando $60-15-12=33$.
+
+:::tente
+E se primeiro tivesse gasto 12 reais e depois um quarto do que sobrou, terminando também com 33?
+:::resposta
+Nesse caso, $3(x-12)/4=33$. Antes de gastar o quarto havia $33\cdot4/3=44$ reais. Antes do primeiro gasto havia 56. A diferença entre os resultados nasce da quantidade que serviu de base à fração.
+:::

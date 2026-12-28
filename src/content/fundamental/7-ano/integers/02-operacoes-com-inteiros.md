@@ -18,165 +18,53 @@ canonicalIds:
   - NUM.04.05
   - NUM.04.06
 ---
-# Operações com Números Inteiros
+Um saldo de nove reais diminui quatro reais e passa a cinco. Na ordem inversa dos sinais, um saldo de nove reais negativos recebe quatro reais e passa a cinco reais negativos. As contas são $9+(-4)=5$ e $(-9)+4=-5$. Nos dois casos conseguimos emparelhar quatro unidades positivas com quatro negativas. Cada par vale zero. A diferença está nas cinco unidades que restam.
 
-Operar com inteiros exige atenção aos sinais. O número diz a quantidade; o sinal diz o sentido.
+Essa interpretação explica a soma de inteiros de sinais opostos. Cancelamos tantos pares quanto possível. Sobram unidades com o sinal da parcela de maior módulo, em quantidade igual à diferença dos módulos. Se os módulos forem iguais, nada sobra. Já em $(-5)+(-3)$, nenhuma unidade pode ser cancelada. Reunimos oito unidades negativas.
 
-Uma boa leitura inicial é:
+## Subtrair é desfazer uma soma
 
-- número positivo: avanço, ganho, subida;
-- número negativo: recuo, perda, descida.
-
-## Adição de inteiros
-
-Quando os sinais são iguais, somamos os módulos e mantemos o sinal.
+Para calcular $7-12$, procuramos o número que, somado a $12$, dá $7$. É $-5$, pois $-5+12=7$. De modo geral, para calcular $a-b$, precisamos de um valor que, somado a $b$, devolva $a$. O número $a+(-b)$ satisfaz exatamente essa exigência.
 
 $$
-(+5) + (+3) = +8
+\big(a+(-b)\big)+b=a+\big((-b)+b\big)=a+0=a.
 $$
 
-$$
-(-5) + (-3) = -8
-$$
+Por isso $a-b=a+(-b)$. Em $4-(-6)$, devemos somar a $4$ o oposto de $-6$. O resultado é $4+6=10$. Verifique voltando à pergunta inicial, pois $10+(-6)=4$.
 
-Quando os sinais são diferentes, subtraímos os módulos e mantemos o sinal do número de maior módulo.
+## Por que o produto de dois negativos é positivo
 
-$$
-(+9) + (-4) = +5
-$$
+Somar três parcelas iguais a $-4$ dá $(-4)\cdot3=-12$. Para interpretar $(-4)\cdot(-3)$, a ideia de repetir uma parcela já não basta. Queremos conservar a distributividade ao estender a multiplicação dos naturais aos inteiros.
+
+Primeiro, qualquer produto por zero é zero. De fato, $a\cdot0=a(0+0)=a\cdot0+a\cdot0$. Subtraindo uma cópia de $a\cdot0$ dos dois membros, obtemos $0=a\cdot0$. Agora use o fato de que $3+(-3)=0$.
 
 $$
-(-9) + (+4) = -5
+\begin{aligned}
+0&=(-4)\big(3+(-3)\big)\\
+ &=(-4)\cdot3+(-4)\cdot(-3)\\
+ &=-12+(-4)\cdot(-3).
+\end{aligned}
 $$
 
-Pense como saldo: ganhar 9 e perder 4 deixa ganho de 5. Perder 9 e ganhar 4 ainda deixa perda de 5.
+O produto procurado tem de anular $-12$. Portanto vale $12$. O argumento vale para quaisquer fatores. De $ab+a(-b)=a(b-b)=0$ vem $a(-b)=-(ab)$. Pela comutatividade, trocar o sinal do primeiro fator também troca o sinal do produto. Duas trocas devolvem o valor inicial.
 
-## Subtração de inteiros
+## Quando a divisão é possível nos inteiros
 
-Subtrair é somar o oposto.
+O quociente $(-20)\div(-5)$ é $4$ porque $(-5)\cdot4=-20$. Já $(-20)\div5=-4$. É a multiplicação que decide o sinal da divisão. Dividir por zero é impossível. Nenhum número multiplicado por zero dá $-20$, e em $0\div0$ qualquer número satisfaria a condição, sem que houvesse um resultado único.
 
-$$
-a - b = a + (-b)
-$$
+Mesmo com divisor não nulo, o quociente exato pode ficar fora dos inteiros. Para $7\div2$ teríamos de encontrar um inteiro cujo dobro fosse ímpar. O quociente existe nos racionais e vale $7/2$.
 
-Exemplo:
+## Sinais em expressões e potências
 
-$$
-7 - 12 = 7 + (-12) = -5
-$$
+Em $8-3\cdot(-2)+(-5)$, a multiplicação precede as somas e subtrações. Obtemos $8-(-6)-5=8+6-5=9$. Na expressão $(-2)^4$, os quatro fatores negativos formam dois pares positivos. Em $(-2)^3$ sobra um fator negativo, dando $-8$.
 
-Outro exemplo:
+O alcance dos parênteses decide qual é a base. Em $-2^2$, o quadrado é calculado antes de se tomar o oposto, dando $-4$. Em $(-2)^2$, o produto $(-2)(-2)$ dá $4$.
 
-$$
-4 - (-6) = 4 + 6 = 10
-$$
-
-Esse segundo caso é importante: subtrair um número negativo aumenta o valor.
-
-## Multiplicação e divisão: regra de sinais
-
-Na multiplicação e na divisão, a regra depende dos sinais dos fatores.
-
-| Sinais | Resultado |
-| --- | --- |
-| positivo com positivo | positivo |
-| negativo com negativo | positivo |
-| positivo com negativo | negativo |
-| negativo com positivo | negativo |
-
-Exemplos:
-
-$$
-(+4)\cdot(+3)=+12
-$$
-
-$$
-(-4)\cdot(-3)=+12
-$$
-
-$$
-(-4)\cdot(+3)=-12
-$$
-
-Na divisão:
-
-$$
-(-20)\div(+5)=-4
-$$
-
-$$
-(-20)\div(-5)=+4
-$$
-
-## Expressões com inteiros
-
-Use a ordem das operações:
-
-1. parênteses;
-2. potências;
-3. multiplicações e divisões;
-4. adições e subtrações.
-
-Exemplo:
-
-$$
-8 - 3\cdot(-2) + (-5)
-$$
-
-Primeiro a multiplicação:
-
-$$
-3\cdot(-2)=-6
-$$
-
-Então:
-
-$$
-8 - (-6) + (-5)
-$$
-
-Subtrair $-6$ é somar 6:
-
-$$
-8 + 6 - 5 = 9
-$$
-
-## Potência com base negativa
-
-Quando a base negativa está entre parênteses, o sinal faz parte da base.
-
-$$
-(-2)^4 = 16
-$$
-
-O expoente é par, então o resultado é positivo.
-
-Com expoente ímpar:
-
-$$
-(-2)^3 = -8
-$$
-
-Cuidado com a diferença:
-
-$$
--2^2 = -4
-$$
-
-mas
-
-$$
-(-2)^2 = 4
-$$
-
-No primeiro caso, só o 2 está elevado ao quadrado. No segundo, o $-2$ inteiro é a base.
-
-## Erros comuns
-
-- transformar toda subtração em "resultado negativo";
-- esquecer que $-(-6)=+6$;
-- aplicar regra de sinais de multiplicação na adição;
-- ignorar parênteses em potências com base negativa.
+:::tente
+Para $x=-3$, calcule $-x^2+2x$ e $(-x)^2+2x$. Onde os resultados se separam?
+:::resposta
+Nos dois casos $2x=-6$. Na primeira expressão tomamos o oposto do quadrado, $-9$, e obtemos $-15$. Na segunda elevamos o oposto ao quadrado, $3^2=9$, e obtemos $3$.
+:::
 
 ## Prática guiada
 
@@ -185,13 +73,3 @@ No primeiro caso, só o 2 está elevado ao quadrado. No segundo, o $-2$ inteiro 
 3. Calcule $(-6)\cdot(-4)$.
 4. Calcule $(-36)\div 9$.
 5. Resolva $12 - 4\cdot(-3) + (-10)$.
-
-## Ideia para guardar
-
-Na adição, pense em movimento na reta ou saldo. Na multiplicação e divisão, conte os sinais: sinais iguais dão positivo; sinais diferentes dão negativo.
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.

@@ -3,9 +3,9 @@ id: fractions-operations
 topicId: fractions
 title: Operações com Frações
 difficulty: Médio
-estimatedMinutes: 16
+estimatedMinutes: 20
 order: 2
-summary: Consolida soma, subtração e multiplicação com frações.
+summary: Justificar as quatro operações com frações, converter números mistos e interpretar o resto de uma divisão.
 status: ready
 goals:
   - Somar frações com mesmo denominador
@@ -25,94 +25,86 @@ canonicalIds:
 ---
 # Operações com Frações
 
-Operar frações exige atenção ao papel do denominador. Em algumas contas ele é preservado; em outras, precisamos encontrar um denominador comum ou inverter a segunda fração.
+Há $2/3$ de uma folha sobre a mesa. Acrescentar $1/2$ folha e usar $1/2$ do que está na mesa são instruções bem diferentes. No primeiro caso terminamos com mais de uma folha. No segundo, com menos de meia. Essa estimativa ajuda a decidir que conta faz sentido.
 
-## Adição e subtração
+## Somar e subtrair
 
-### Mesmo denominador
+Quando juntamos dois sétimos e três sétimos, contamos cinco partes de tamanho $1/7$. A unidade de contagem permanece, como ao juntar dois centímetros e três centímetros. Da mesma maneira, $9/10-4/10=5/10=1/2$.
 
-Quando as frações já têm o mesmo denominador, conservamos o denominador e somamos ou subtraímos os numeradores:
-
-$\frac{2}{7} + \frac{3}{7} = \frac{5}{7}$
-
-Outro exemplo:
+Para somar os $2/3$ e $1/2$ do exemplo, imagine uma folha retangular cortada em três colunas iguais. Uma dobra horizontal ao meio divide cada coluna em dois sextos e cada metade em três sextos. Por isso
 
 $$
-\frac{9}{10} - \frac{4}{10} = \frac{5}{10}
+\frac23+\frac12=\frac46+\frac36=\frac76=1+\frac16.
 $$
 
-Depois da conta, simplifique se for possível.
-
-### Denominadores diferentes
-
-Quando os denominadores são diferentes, primeiro reduzimos as frações ao mesmo denominador. O caminho mais seguro é usar o **MMC**.
-
-Exemplo:
+Um múltiplo comum dos denominadores permite fazer a mesma troca por escrito. O menor múltiplo comum positivo, ou MMC, costuma manter os números pequenos. Em $3/4+2/3-4/5$, por exemplo, $60$ é múltiplo de 4, 3 e 5. Um quarto vale quinze sexagésimos, um terço vale vinte, um quinto vale doze. Portanto
 
 $$
-\frac{1}{2} + \frac{1}{3} = \frac{3}{6} + \frac{2}{6} = \frac{5}{6}
+\frac34+\frac23-\frac45=\frac{45+40-48}{60}=\frac{37}{60}.
 $$
 
-Outro exemplo:
+## Quando falta uma parte na subtração
+
+Para subtrair $1\frac34$ de $3\frac12$, escreva a metade em quartos. Só há dois quartos na parte fracionária inicial. Podemos trocar um dos três inteiros por quatro quartos.
 
 $$
-\frac{3}{4} + \frac{2}{3} - \frac{4}{5}
-= \frac{45}{60} + \frac{40}{60} - \frac{48}{60}
-= \frac{37}{60}
+3+\frac24=2+\frac64.
 $$
 
-## Multiplicação de frações
+Agora sobram $2-1=1$ inteiro e $6/4-3/4=3/4$. Conferindo só em quartos, $14/4-7/4=7/4$. O resultado é o mesmo.
 
-Multiplicamos numerador com numerador e denominador com denominador:
+:::tente
+Calcule $4\frac13-2\frac56$. Encontre a troca que permite trabalhar com a parte inteira separada.
+:::resposta
+Um terço vale dois sextos. Troque um dos quatro inteiros por seis sextos. O primeiro número fica $3+8/6$. Tirando dois inteiros e cinco sextos, resta $1+3/6=1\frac12$.
+:::
+
+## Tomar uma parte de outra
+
+Volte à folha com três colunas e duas linhas. Duas colunas ocupam quatro das seis regiões. A metade dessas duas colunas ocupa duas regiões. Logo $(1/2)(2/3)=2/6=1/3$.
+
+![Uma folha dividida em seis retângulos. Quatro representam dois terços, e tomar dois desses quatro deixa um terço da folha.](/content-assets/fundamental/fracao-dobra.svg)
+
+Para calcular $2/3$ de $4/5$, desenhe cinco colunas iguais e marque quatro. Divida a folha em três linhas iguais e use duas das linhas marcadas em cada coluna escolhida. Das quinze regiões, tomamos oito.
 
 $$
-\frac{2}{3} \times \frac{4}{5} = \frac{8}{15}
+\frac23\cdot\frac45=\frac{2\cdot4}{3\cdot5}.
 $$
 
-Se for uma fração vezes um número natural, multiplicamos o número pelo numerador:
-
-$$
-\frac{4}{5} \times 3 = \frac{12}{5}
-$$
+É a contagem de linhas e colunas que explica o produto dos denominadores. Um fator inteiro pode ser escrito com denominador um. Assim, três porções de $4/5$ totalizam $(3/1)(4/5)=12/5$.
 
 ## Divisão de frações
 
-Para dividir frações, multiplicamos a primeira pelo **inverso da segunda**:
+Em $(3/4)\div(2/5)$ procuramos quantas porções de $2/5$ correspondem a $3/4$. Para medir as duas quantidades em vigésimos, convertemos $3/4$ em $15/20$ e $2/5$ em $8/20$. Agora contamos grupos de oito em quinze. Cabe um grupo e sobram sete das oito partes de outro. O resultado é $15/8$.
+
+Essa comparação explica a regra geral. Com denominadores positivos e divisor diferente de zero, trocamos a unidade para $1/(bd)$ e comparamos as duas contagens.
 
 $$
-\frac{3}{4} \div \frac{2}{5} = \frac{3}{4} \times \frac{5}{2} = \frac{15}{8}
+\frac ab\div\frac cd
+=\frac{ad}{bc}
+=\frac ab\cdot\frac dc.
 $$
 
-Também vale para:
+Apenas o divisor é invertido. Multiplicar o resultado por $c/d$ deve recuperar $a/b$.
 
-- número dividido por fração
-- fração dividida por número
+:::tente
+Quantos copos de $3/8$ de litro se enchem completamente com dois litros? E quanto sobra?
+:::resposta
+O quociente é $2\cdot8/3=16/3=5+1/3$. Enchem-se cinco copos. Sobra um terço **de copo**, equivalente a $(1/3)(3/8)=1/8$ de litro. Também podemos subtrair $15/8$ de $16/8$.
+:::
 
-Exemplo:
+## Multiplicar e dividir números mistos
 
-$$
-2 \div \frac{4}{7} = 2 \times \frac{7}{4} = \frac{7}{2}
-$$
-
-## Potenciação e radiciação de frações
-
-Quando elevamos uma fração a uma potência, elevamos numerador e denominador:
+Uma porção usa $1\frac12$ copo de farinha. Para $2\frac12$ porções, teremos duas porções completas e meia porção. Isso dá $3+3/4$ copos. Para ver a conta num único produto, converta as duas medidas em meios.
 
 $$
-\left(\frac{2}{3}\right)^4 = \frac{2^4}{3^4} = \frac{16}{81}
+\frac52\cdot\frac32=\frac{15}{4}=3+\frac34.
 $$
 
-Para extrair a raiz de uma fração, extraímos a raiz do numerador e do denominador:
+Voltando do total à quantidade de porções, obtemos $(15/4)\div(3/2)=(15/4)(2/3)=5/2$. Usar só o produto dos inteiros e o das partes fracionárias perderia as parcelas em que o inteiro de um fator multiplica a fração do outro.
 
-$$
-\sqrt{\frac{16}{49}} = \frac{\sqrt{16}}{\sqrt{49}} = \frac{4}{7}
-$$
+## Potências e raízes
 
-## Checklist para problemas
+A quarta potência de $2/3$ é o produto de quatro cópias. Há quatro fatores 2 em cima e quatro fatores 3 embaixo. Daí $(2/3)^4=2^4/3^4=16/81$. A mesma contagem vale para qualquer expoente inteiro positivo.
 
-Antes de fazer a conta, siga esta ordem:
-
-1. Descubra qual parte do todo o problema descreve.
-2. Veja se você deve somar, subtrair, multiplicar ou dividir.
-3. Se os denominadores forem diferentes, reduza ao mesmo denominador.
-4. Simplifique o resultado final quando for possível.
+A raiz quadrada de $16/49$ é o número não negativo cujo quadrado vale $16/49$. É $4/7$, pois $4^2=16$ e $7^2=49$. Em geral, com $a\ge0$ e $b>0$, a razão $\sqrt a/\sqrt b$ é não negativa e seu quadrado vale $a/b$. Isso justifica a extração separada mesmo quando a resposta não é uma fração de inteiros.

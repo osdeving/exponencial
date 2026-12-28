@@ -18,7 +18,7 @@ export const QUESTIONS: Question[] = [
   {
     "id": "set-01-linguagem-matematica-e-estruturas-logicas-set-01-09-question-2",
     "lessonId": "set-01-linguagem-matematica-e-estruturas-logicas-set-01-09",
-    "text": "O mesmo par refuta a afirmação para $a,b\\ge0$?",
+    "text": "O par $(2,-2)$ refuta a afirmação “se $a^2=b^2$, então $a=b$” para $a,b\\ge0$?",
     "type": "self-check",
     "explanation": "O segundo número viola a hipótese. Entre reais não negativos, a raiz quadrada de um mesmo número é única.",
     "number": 2,

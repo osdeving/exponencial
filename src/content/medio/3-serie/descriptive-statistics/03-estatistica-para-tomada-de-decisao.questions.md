@@ -18,7 +18,7 @@ $(10\cdot8+30\cdot6)/40=260/40$.
 ## Questão 2
 
 ### Enunciado
-No exemplo, o último tempo passou de 48 para 98. O que muda?
+Os tempos de espera em minutos eram 2, 3, 3, 4 e 48. Se o último tempo passar a 98, o que acontece com a média, a mediana e a moda?
 
 ### Resposta
 A média sobe para 22. Mediana e moda permanecem em 3.

@@ -60,3 +60,20 @@ Para $c\cdot10^n$ positivo e normalizado, a distância em fatores até a potênc
 - Se $\lvert c\rvert^2\ge10$, a ordem é $10^{n+1}$.
 
 Esse teste evita arredondar $\sqrt{10}$. Para $3{,}41\cdot10^{-4}$, o quadrado de $3{,}41$ vale $11{,}6281$, acima de $10$. A ordem de grandeza é portanto $10^{-3}$, embora o expoente da escrita normalizada seja $-4$.
+
+### Estimar o tamanho de um arquivo
+
+Uma câmera gera $2{,}4\cdot10^6$ pixels por imagem. Se cada pixel ocupa 3 bytes e guardamos $5\cdot10^3$ imagens sem compressão, os dados dos pixels ocupam
+
+$$
+(2{,}4\cdot10^6)\cdot3\cdot(5\cdot10^3)
+=36\cdot10^9=3{,}6\cdot10^{10}\text{ bytes}.
+$$
+
+Usando $1\text{ GB}=10^9$ bytes, são 36 GB. Em uma conta de capacidade, é preciso informar a unidade. Um gibibyte, escrito GiB, equivale a $2^{30}$ bytes. Como $2^{30}>10^9$, o número que expressa o mesmo arquivo em GiB será menor que 36.
+
+:::tente
+Uma conexão transfere $4\cdot10^7$ bytes por segundo. Em quanto tempo transfere todos esses dados, mantendo o ritmo?
+:::resposta
+Divida o tamanho pela taxa. As unidades de bytes se cancelam e restam segundos. Obtemos $(3{,}6/4)\cdot10^{10-7}=0{,}9\cdot10^3=900$ segundos, ou 15 minutos.
+:::

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 520 220" aria-labelledby="title" font-family="system-ui, sans-serif" font-weight="600" text-anchor="middle" font-size="24" fill="#122037">
+  <title id="title">Duas colunas de três, depois uma das duas metades</title>
+  <rect x="1" y="1" width="518" height="218" fill="#fcfcfa" stroke="#536575" stroke-width="2"/>
+<defs><g id="folha" stroke="#19242c" stroke-width="2" fill="none"><rect width="180" height="114"/><path d="M60 0v114M120 0v114 M0 57h180"/></g></defs>
+<g transform="translate(30 35)"><rect width="120" height="114" fill="#a6d4fc"/><use href="#folha"/></g>
+<g transform="translate(310 35)"><rect width="120" height="114" fill="#d6e8fa"/><rect width="120" height="57" fill="#55ce99"/><use href="#folha"/></g>
+<path d="M227 92h60l-10 -9m10 9l-10 9" stroke="#152235" stroke-width="3" fill="none"/>
+<text x="120" y="190">2/3 = 4/6</text><text x="400" y="190">2/6 = 1/3</text>
+</svg>

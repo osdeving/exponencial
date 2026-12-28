@@ -46,9 +46,36 @@ Uma **cota superior** é um número maior ou igual a todos os valores de um conj
 
 ## O supremo e a raiz quadrada de 2
 
-Entre os racionais, ter cotas superiores não garante ter uma *menor* cota superior. Nosso conjunto ilustra isso. Uma cota racional $c$ seria positiva. Se $c^2<2$, ela seria o máximo que acabamos de excluir. Se $c^2=2$, contrariaria a primeira prova. Se $c^2>2$ e $c$ fosse a menor cota, teríamos $u\le c\le v$, pois cada $v$ é uma cota. Então $0<c^2-2<4/2^k$ em todas as rodadas, outra impossibilidade.
+Seja $A$ o conjunto dos racionais positivos cujo quadrado é menor que 2. Na etapa $k$, escrevamos $u_k$ e $v_k$ para os limites inferior e superior obtidos. Temos $u_k\in A$, e $v_k$ é cota superior de $A$. Qualquer menor cota superior $s$, se existir, terá necessariamente de satisfazer $u_k\le s\le v_k$ para todo $k$.
 
-Os **reais** estendem os racionais preservando as regras de cálculo e de ordem. Admitimos aqui sua **completude**. Todo conjunto não vazio de reais com cota superior possui uma menor cota superior real, chamada **supremo**. O supremo pode ficar fora do conjunto. Também usamos a propriedade de que os naturais superam qualquer número real fixado. Ela decorre da completude. Se os naturais tivessem supremo $s$, algum natural superaria $s-1$, pois $s-1$ não é cota. Seu sucessor superaria $s$.
+Como $s^2$ e 2 pertencem ao intervalo de $u_k^2$ a $v_k^2$, a distância entre ambos não excede o comprimento desse intervalo. Assim,
+
+$$
+|s^2-2|\le v_k^2-u_k^2
+=(v_k-u_k)(v_k+u_k)\le\frac4{2^k}.
+$$
+
+A última desigualdade usa $v_k-u_k=1/2^k$ e o fato de ambos os extremos serem no máximo 2. Uma largura de $1/2^k$, por si só, controla o erro na medida do lado. A fatoração acima é o passo que controla o erro na área.
+
+### Por que a diferença só pode ser zero
+
+Por indução, $2^k\ge k+1$ para todo natural $k$. No caso inicial vale a igualdade. Se $2^k\ge k+1$, então $2^{k+1}\ge2k+2\ge k+2$. Se $e=|s^2-2|$ fosse um racional positivo, poderíamos escolher um natural $k>4/e$. Com efeito, qualquer racional positivo escrito como $p/q$, com $p,q$ naturais positivos, é menor que $p+1$. Teríamos $4/2^k\le4/(k+1)<e$, contrariando a estimativa.
+
+Portanto, se houvesse em $\mathbb Q$ uma menor cota superior para $A$, ela teria quadrado 2. A prova de irracionalidade exclui tal número. O conjunto $A$ tem cotas superiores racionais, mas nenhuma é a menor.
+
+### O que a completude acrescenta
+
+Os **reais** estendem os racionais preservando as regras de cálculo e de ordem. Admitimos aqui sua **completude**. Todo conjunto não vazio de reais com cota superior possui uma menor cota superior real, chamada **supremo**.
+
+Dessa propriedade decorre que os naturais superam qualquer número real fixado. Se fossem limitados, teriam supremo real $L$. Como $L-1$ não seria cota superior, algum natural $n$ o superaria. Mas então $n+1>L$, em contradição com a escolha de $L$.
+
+Visto como subconjunto dos reais, $A$ contém 1 e tem cota superior 2. Logo existe $s=\sup A$. A estimativa para $|s^2-2|$ continua válida e, pelo argumento anterior, podemos escolher $k>4/e$ mesmo que $e$ seja um real positivo qualquer. Concluímos que $s^2=2$. Como $s\ge1$ e o quadrado é estritamente crescente entre positivos, esse $s$ é a única solução positiva. Indicamo-lo por $\sqrt2$. Ele é o supremo de $A$, mas não pertence a $A$.
+
+:::tente
+Depois de sete divisões ao meio, que erro máximo se pode garantir para a aproximação de $\sqrt2$ pelo ponto médio do intervalo que restou? Esse ponto pode ser a própria raiz?
+:::resposta
+O intervalo tem largura $1/2^7=1/128$. Do ponto médio até qualquer uma das pontas a distância é $1/256$. Como a raiz fica estritamente entre as pontas, o erro é menor que $1/256$. O ponto médio é racional por ser a soma de dois racionais dividida por 2. A prova inicial exclui que ele seja a raiz.
+:::
 
 **Leitura de apoio**
 

@@ -96,6 +96,10 @@ Por fim, se $a\le b$ e $b\le a$, temos $a+u=b$ e $b+v=a$. Logo $a+(u+v)=a+0$. Ca
 
 Se $a+t=b$, temos $a+S(t)=S(b)$, logo $a\le S(b)$. Se $b+t=a$, distinguimos dois casos. Sendo $t=0$, resulta $a=b\le S(b)$. Sendo $t=S(u)$, resulta $a=b+S(u)=S(b)+u$, isto é, $S(b)\le a$. Em qualquer caso, $a$ e $S(b)$ são comparáveis.
 
+### O que acontece quando somamos a mesma parcela?
+
+Se $a+t=b$, então $(a+c)+t=b+c$, pois podemos permutar $c$ e $t$ na soma. Logo $a\le b$ implica $a+c\le b+c$. A recíproca também vale. Se $(a+c)+t=b+c$, reagrupamos como $(a+t)+c=b+c$ e cancelamos $c$. Sobra $a+t=b$. O mesmo $t$ serve nos dois sentidos. Em particular, se a desigualdade era estrita, permanece estrita.
+
 ## Multiplicação e distributividade
 
 Se cada registro de um arquivo ocupa 4 bytes, três registros ocupam $4+4+4$ bytes. A inclusão de mais um registro faz aumentar de 4 o total precedente. É essa maneira de formar uma soma de parcelas iguais que conduz à definição do produto.
@@ -152,6 +156,12 @@ $$
 $$
 
 Segue a igualdade para todo natural $c$.
+
+:::tente
+Sem recorrer à subtração, prove que $a<b$ equivale a $S(a)\le b$. Pode haver algum natural estritamente entre $a$ e $S(a)$?
+:::resposta
+Se $a<b$, escreva $b=a+t$ com $t\ne0$. Como $t=S(u)$, vem $b=a+S(u)=S(a)+u$. Logo $S(a)\le b$. No sentido contrário, de $b=S(a)+u$ obtemos $b=a+S(u)$, e $S(u)\ne0$. Um natural $c$ entre $a$ e $S(a)$ satisfaria ao mesmo tempo $S(a)\le c$ e $c<S(a)$, o que é impossível pela antissimetria.
+:::
 
 **Leitura de apoio**
 

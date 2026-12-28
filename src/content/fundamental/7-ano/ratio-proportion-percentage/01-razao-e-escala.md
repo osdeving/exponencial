@@ -22,31 +22,15 @@ canonicalIds:
   - NUM.08.10
   - NUM.08.11
 ---
-# Razão e Escala
+Numa turma com $12$ meninas e $18$ meninos há seis meninos a mais. Se juntarmos duas turmas com essa mesma composição, passarão a ser $24$ meninas e $36$ meninos. A diferença aumenta para doze. Entretanto, em ambas as turmas podemos separar os estudantes em grupos com duas meninas e três meninos, sem deixar ninguém de fora.
 
-## A ideia central
-
-Uma **razão** é uma comparação entre duas grandezas por meio de uma divisão.
-
-Se uma turma tem $12$ meninas e $18$ meninos, podemos comparar meninas e meninos assim:
+A **razão** compara as duas quantidades por meio de uma divisão. A razão entre o número de meninas e o de meninos vale
 
 $$
-\frac{12}{18}
+\frac{12}{18}=\frac{2}{3}=\frac{24}{36}.
 $$
 
-Essa razão pode ser simplificada:
-
-$$
-\frac{12}{18}=\frac{2}{3}
-$$
-
-Isso significa:
-
-> para cada $2$ meninas, há $3$ meninos, mantendo a mesma proporção.
-
-A razão não olha para um número isolado. Ela olha para uma relação.
-
-Essa mudança é parecida com o sistema posicional. O algarismo $2$ sozinho tem um sentido; em $20$, tem outro. Na razão $2:3$, o $2$ também não está sozinho: ele faz parte de uma comparação.
+Na primeira igualdade dividimos os dois termos por seis. Na segunda multiplicamos os termos da fração reduzida por doze. Cada transformação equivale a multiplicar a fração por um. Assim a razão permanece igual mesmo quando a diferença muda.
 
 ## Formas de escrever uma razão
 
@@ -79,9 +63,13 @@ Imagine uma caixa com $4$ bolas azuis e $6$ bolas verdes.
 | azuis para o total | $4:10 = 2:5$ |
 | verdes para o total | $6:10 = 3:5$ |
 
-A mesma situação gera razões diferentes. Por isso, sempre pergunte:
+Se a informação disponível for apenas a razão $2:3$ entre azuis e verdes, cada grupo tem duas bolas azuis num total de cinco. Portanto a fração azul do total é $2/5$. Conhecendo também o total de $35$ bolas, saberíamos que são sete grupos de cinco. Desses grupos vêm $14$ bolas azuis e $21$ verdes.
 
-> o que está sendo comparado com o quê?
+## Quanto custa uma unidade?
+
+Um pacote de $750$ gramas custa $12$ reais e outro de um quilo custa $15$ reais. Usando o quilo como unidade comum, o primeiro pacote custa $12/0{,}75=16$ reais por quilo. O pacote maior tem menor preço por quilo, embora exija pagar mais no caixa.
+
+Em uma razão entre grandezas de espécies diferentes, a unidade acompanha o quociente. Reais por quilo respondem quanto custa um quilo. Quilos por real respondem quanto se compra com um real. Inverter a razão também inverte a unidade.
 
 ## Escala
 
@@ -91,76 +79,23 @@ Em um mapa, uma maquete ou uma planta de casa, não desenhamos tudo no tamanho r
 
 ![Escala 1:100 em mapa e realidade](/content-assets/fundamental/ratio-scale-map.svg)
 
-Uma escala $1:100$ significa:
+Na escala $1:100$, cada centímetro do desenho representa cem centímetros reais, ou um metro. Para escrever a escala como razão sem unidade, é preciso comparar os dois comprimentos na mesma unidade. Uma sala de quatro metros desenhada com quatro centímetros tem escala $4/400=1/100$. Escrever $4/4$ sem converter metros em centímetros perderia o fator cem.
 
-$$
-1\text{ unidade no desenho} = 100\text{ unidades na realidade}
-$$
+## Distâncias e áreas no mapa
 
-Se a unidade for centímetro:
+Um mapa usa escala $1:50\,000$. A distância entre dois pontos mede $4$ centímetros no papel. Multiplicando os dois termos da escala por quatro, vemos que esses quatro centímetros representam $200\,000$ centímetros, isto é, $2000$ metros ou dois quilômetros.
 
-$$
-1\text{ cm no mapa} = 100\text{ cm na realidade}
-$$
+Para comparar áreas, precisamos considerar as duas dimensões. Num desenho de escala $1:100$, um quadrado de lado $2$ centímetros representa um quadrado real de lado $200$ centímetros. A área no desenho é $4$ centímetros quadrados e a área real é $40\,000$ centímetros quadrados. Ao multiplicar os dois lados por cem, multiplicamos a área por $100\cdot100=10\,000$.
 
-Como $100$ cm = $1$ m, então:
+## Ajustar uma receita
 
-$$
-1\text{ cm no mapa} = 1\text{ m na realidade}
-$$
+Uma receita usa duas xícaras de farinha para três de leite. Ao dobrar a receita, usamos quatro de farinha e seis de leite. Para preparar apenas uma vez e meia a quantidade original, multiplicamos ambas as medidas por $3/2$. São três xícaras de farinha e quatro e meia de leite. A razão entre as duas medidas continua sendo $2/3$.
 
-## Exemplo resolvido: mapa
-
-Um mapa usa escala $1:50\,000$. A distância entre duas cidades no mapa é $4$ cm. Qual é a distância real?
-
-Escala:
-
-$$
-1\text{ cm} \rightarrow 50\,000\text{ cm}
-$$
-
-Então:
-
-$$
-4\text{ cm} \rightarrow 4\cdot50\,000 = 200\,000\text{ cm}
-$$
-
-Agora convertemos para metros:
-
-$$
-200\,000\text{ cm} = 2\,000\text{ m}
-$$
-
-E para quilômetros:
-
-$$
-2\,000\text{ m} = 2\text{ km}
-$$
-
-Logo, a distância real é $2$ km.
-
-## Exemplo resolvido: receita
-
-Uma receita usa $2$ xícaras de farinha para $3$ xícaras de leite. A razão farinha:leite é:
-
-$$
-2:3
-$$
-
-Se quisermos dobrar a receita:
-
-| Farinha | Leite |
-|---:|---:|
-| $2$ | $3$ |
-| $4$ | $6$ |
-
-A razão continua a mesma:
-
-$$
-4:6 = 2:3
-$$
-
-Dobrar as quantidades não muda a comparação.
+:::tente
+Um desenho originalmente na escala $1:100$ foi ampliado numa copiadora que dobrou todos os comprimentos. Qual é a nova escala?
+:::resposta
+O comprimento que media um centímetro agora mede dois, mas representa os mesmos cem centímetros reais. A nova escala é $2:100=1:50$. Comparando comprimentos do papel, a ampliação dobrou tanto as larguras como as alturas.
+:::
 
 ## Exercícios sugeridos
 

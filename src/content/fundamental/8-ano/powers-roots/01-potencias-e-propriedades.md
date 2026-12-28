@@ -72,3 +72,19 @@ O mesmo argumento em cima e embaixo de uma fração dá $(a/b)^n=a^n/b^n$ para $
 Por exemplo, $(2/3)^{-2}=(3/2)^2=9/4$. Uma base decimal também é uma fração. Temos $(0{,}2)^3=(2/10)^3=8/10^3=0{,}008$.
 
 O cuidado está na operação entre as parcelas. Em $(2+5)^2$, a distributiva dá $2^2+2\cdot2\cdot5+5^2=49$. Somar apenas os quadrados daria $29$, pois faltariam os dois produtos cruzados.
+
+### Uma potência calculada por quadrados
+
+Para calcular $3^{13}$ multiplicando um fator por vez, gastaríamos doze multiplicações. Podemos aproveitar resultados já calculados. Elevando sucessivamente ao quadrado obtemos $3^2=9$, $3^4=81$ e $3^8=6\,561$. Decompomos $13=8+4+1$ e reunimos os fatores,
+
+$$
+3^{13}=3^8\cdot3^4\cdot3=6\,561\cdot81\cdot3=1\,594\,323.
+$$
+
+Foram três multiplicações para obter os quadrados e duas para juntar os resultados. A escrita do expoente em base dois indica exatamente de quais potências precisamos. Em $13=(1101)_2$, os algarismos 1 ocupam as casas de 8, 4 e 1.
+
+:::tente
+Depois de obter $a^2$, $a^4$, $a^8$ e $a^{16}$, como calcular $a^{22}$ com mais duas multiplicações?
+:::resposta
+Como $22=16+4+2$, calcule $a^{16}a^4=a^{20}$ e depois $a^{20}a^2=a^{22}$. A potência $a^8$ foi necessária para calcular $a^{16}$, mas não entra como fator separado no produto final.
+:::

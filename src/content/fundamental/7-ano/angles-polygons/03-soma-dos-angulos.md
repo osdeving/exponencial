@@ -3,7 +3,7 @@ id: triangles-angles
 topicId: angles-polygons
 title: Soma dos Ângulos e Triângulos
 difficulty: Médio
-estimatedMinutes: 17
+estimatedMinutes: 49
 order: 3
 summary: Relaciona soma dos ângulos internos, ângulos externos e classificação de triângulos.
 status: ready
@@ -26,15 +26,11 @@ canonicalIds:
 ---
 # Soma dos Ângulos e Triângulos
 
-Triângulos são os polígonos mais simples: têm 3 lados, 3 vértices e 3 ângulos internos.
+Recorte um triângulo de papel, destaque as três pontas e coloque os vértices num mesmo ponto, com os ângulos lado a lado. As bordas livres parecem formar uma reta. A construção com paralelas permite conferir se os três ângulos internos somam exatamente $180^\circ$, mesmo que o recorte tenha ficado imperfeito.
 
-A propriedade mais importante nesta etapa é:
+Desenhe o triângulo $ABC$ com $BC$ na horizontal e $A$ acima dessa base. Por $A$, passe uma reta paralela a $BC$. Abaixo da nova reta, os dois lados que saem de $A$ recortam um ângulo raso em três partes consecutivas.
 
-$$
-\text{soma dos ângulos internos de um triângulo} = 180^\circ
-$$
-
-Isso vale para qualquer triângulo: grande, pequeno, equilátero, escaleno, retângulo ou obtusângulo.
+A parte do meio é o ângulo interno em $A$. A parte junto a $AB$ tem a mesma medida que o ângulo em $B$, pois são alternos internos determinados pela transversal $AB$. Pela mesma razão, a parte junto a $AC$ mede o ângulo em $C$. As três juntas completam a meia-volta. Podemos mover os vértices como quisermos no plano, desde que não fiquem alinhados, e repetir a construção.
 
 ## Usando a soma dos ângulos
 
@@ -63,10 +59,10 @@ Todo triângulo equilátero tem três ângulos de $60^\circ$.
 | Tipo | Característica |
 | --- | --- |
 | equilátero | 3 lados iguais |
-| isósceles | 2 lados iguais |
+| isósceles | pelo menos 2 lados iguais |
 | escaleno | 3 lados diferentes |
 
-No triângulo isósceles, os ângulos da base são iguais.
+Usaremos “isósceles” no sentido de ter pelo menos dois lados iguais. No triângulo com $AB=AC$, a reta que passa por $A$ e pelo meio de $BC$ divide a figura em dois triângulos com os três lados correspondentes iguais. Eles se sobrepõem por uma dobra nessa reta. Assim os ângulos junto a $B$ e $C$ são iguais. Aplicando o argumento a dois pares de lados de um equilátero, justificamos a igualdade dos seus três ângulos.
 
 Exemplo:
 
@@ -96,7 +92,9 @@ Um triângulo não pode ter dois ângulos retos, porque dois ângulos de $90^\ci
 
 ## Soma dos ângulos internos de polígonos
 
-Todo polígono pode ser dividido em triângulos a partir de um vértice.
+Em um polígono convexo, escolha um vértice e trace suas $n-3$ diagonais. Elas ficam dentro da figura e separam a região em $n-2$ triângulos. Cada diagonal acrescenta uma região à contagem, que começou em uma. Os ângulos dos triângulos recompõem exatamente os ângulos do polígono, sem sobras.
+
+Num polígono simples côncavo, algumas diagonais podem passar pelo exterior. A fórmula continua válida, mas a triangulação pode precisar de diagonais partindo de vértices diferentes. Uma vez dividido o polígono por diagonais internas sem cruzamentos, se houver $d$ diagonais serão $d+1$ triângulos. Contando seus lados, temos $3(d+1)=n+2d$, pois cada diagonal conta duas vezes. Portanto $d=n-3$.
 
 Por isso, a soma dos ângulos internos de um polígono de $n$ lados é:
 
@@ -124,7 +122,7 @@ $$
 360^\circ
 $$
 
-Isso ajuda em problemas com polígonos regulares. Em um hexágono regular, por exemplo, cada ângulo externo mede:
+De fato, cada ângulo externo forma com o interno correspondente uma soma de $180^\circ$. Somando os $n$ pares e subtraindo a soma interna, obtemos $n\cdot180^\circ-(n-2)\cdot180^\circ=360^\circ$. Em um hexágono regular, por exemplo, cada ângulo externo mede:
 
 $$
 \frac{360^\circ}{6}=60^\circ
@@ -167,10 +165,6 @@ $$
 4. Qual é a soma interna de um hexágono?
 5. Qual é cada ângulo externo de um octógono regular?
 
-## Ideia para guardar
-
-Triângulos somam $180^\circ$. Polígonos maiores podem ser divididos em triângulos, por isso a fórmula $(n-2)\cdot180^\circ$ aparece naturalmente.
-
 ## Quando dois triângulos coincidem
 
 Dois triângulos são congruentes se podem ser sobrepostos por deslocamentos, rotações ou reflexões. As medidas correspondentes de lados e ângulos ficam iguais. Eis três maneiras de decidir a congruência sem medir os seis elementos.
@@ -202,3 +196,15 @@ A **mediatriz** de um segmento é a perpendicular pelo seu ponto médio. Cada po
 Uma **altura** parte de um vértice e é perpendicular à reta do lado oposto. As retas das três alturas encontram-se no **ortocentro**. Para ver por que, trace por cada vértice a paralela ao lado oposto. Surge um triângulo maior. Cada vértice do original é ponto médio de um lado do maior, pois os dois trechos adjacentes são lados opostos ao mesmo segmento em dois paralelogramos. Assim as alturas do triângulo original são mediatrizes do maior.
 
 Num triângulo retângulo, os próprios catetos são duas alturas. O ortocentro fica no vértice do ângulo reto. Já o circuncentro fica no ponto médio da hipotenusa. Os centros, portanto, não precisam coincidir.
+
+### Uma forma de descobrir o ângulo sem medir
+
+Prolongue $BC$ além de $C$ num triângulo $ABC$. O ângulo externo em $C$ e o interno em $C$ somam $180^\circ$. Como a soma interna do triângulo também é $180^\circ$, retirar o ângulo em $C$ das duas somas mostra que o externo é a soma dos internos em $A$ e $B$.
+
+Se $AC=BC$, os ângulos em $A$ e $B$ têm a mesma medida. Portanto um ângulo externo de $124^\circ$ no vértice $C$ força cada um deles a valer $62^\circ$. O ângulo interno em $C$ mede $56^\circ$. A soma $62+62+56=180$ confere.
+
+:::tente
+E se o ângulo externo em $C$ medisse $80^\circ$ e ainda tivéssemos $AC=BC$? Classifique o triângulo pelas medidas dos ângulos.
+:::resposta
+Os ângulos da base mediriam $40^\circ$ cada um e o ângulo em $C$ mediria $100^\circ$. O triângulo seria obtusângulo.
+:::

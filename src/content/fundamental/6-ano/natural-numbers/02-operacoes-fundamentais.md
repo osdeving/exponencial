@@ -27,11 +27,7 @@ canonicalIds:
   - NUM.02.09
   - NUM.02.10
 ---
-# Operações Fundamentais e Expressões
-
-## Por que as contas funcionam?
-
-As quatro operações fundamentais são:
+Em uma caixa há $28$ peças e em outra, $14$. Quem deseja juntar as peças precisa calcular uma soma. Quem quer saber quantas faltam na segunda caixa para igualar a primeira precisa descobrir uma diferença. Os dados são os mesmos. A pergunta determina a operação.
 
 | Operação | Ideia principal | Exemplo |
 |---|---|---|
@@ -40,9 +36,7 @@ As quatro operações fundamentais são:
 | multiplicação | repetir parcelas iguais | $7\cdot 6$ |
 | divisão | repartir ou medir grupos | $42\div 6$ |
 
-Quando fazemos contas "armadas", não estamos apenas seguindo um ritual. Estamos usando o sistema decimal: unidades com unidades, dezenas com dezenas, centenas com centenas.
-
-É por isso que alinhar as casas é tão importante.
+Na escrita decimal, uma dezena pode ser trocada por dez unidades sem alterar a quantidade. Os algoritmos da adição e da subtração usam essa troca em sentidos opostos.
 
 ## Adição e o vai um
 
@@ -72,15 +66,7 @@ Somando por posições:
 
 As $14$ unidades viram $1$ dezena e $4$ unidades. Esse é o famoso **vai um**.
 
-Na verdade, "vai um" significa:
-
-> juntei dez unidades e troquei por uma dezena.
-
-Então:
-
-$$
-278 + 146 = 424
-$$
+Nas dezenas, além das sete da primeira parcela e das quatro da segunda, recebemos uma das unidades. As $7+4+1=12$ dezenas formam uma centena e duas dezenas. Somando a centena recém-formada às três já existentes, obtemos quatro centenas. Assim $278+146=424$. A anotação “vai um” correspondeu primeiro a uma dezena e depois a uma centena.
 
 ## Subtração e o empresta
 
@@ -118,7 +104,7 @@ $$
 304 - 178 = 126
 $$
 
-O "empresta" também não é mágica. É troca entre casas do sistema decimal.
+Não há nada para devolver a uma coluna anterior. Continuamos trabalhando com $304$, só que escrito como $200+90+14$. Podemos conferir recolocando o que foi retirado, pois $126+178=304$.
 
 ## Multiplicação como repetição e como área
 
@@ -148,7 +134,7 @@ $$
 34\cdot12 = 340 + 68 = 408
 $$
 
-Quando a conta armada "desloca uma casa" na segunda linha, ela está multiplicando por dez.
+Uma disposição retangular com $34$ colunas e $12$ linhas permite enxergar essa conta. Divida o retângulo numa parte de dez linhas e outra de duas. A primeira contém $340$ elementos e a segunda contém $68$. Reuni-las explica a propriedade distributiva. Também explica o deslocamento de uma casa na multiplicação escrita. O algarismo $1$ de $12$ representa uma dezena.
 
 ## Divisão como repartir e como medir
 
@@ -175,35 +161,25 @@ Essas duas ideias são próximas, mas a pergunta muda:
 | repartir | quanto cada grupo recebe? |
 | medir grupos | quantos grupos cabem? |
 
+## Quando sobram unidades
+
+Distribua $157$ peças em caixas de doze. Dez caixas consomem $120$ peças e deixam $37$. Enchem-se mais três caixas com $36$ peças. Sobra uma. Assim $157=12\cdot13+1$. O quociente $13$ conta as caixas completas e o resto $1$ conta as peças avulsas.
+
+O resto de uma divisão de naturais por um divisor positivo precisa ser menor que o divisor. Se ainda sobrassem doze peças, caberia mais uma caixa. Essa exigência também explica a unicidade da resposta. Uma caixa a mais exigiria peças que faltam e uma a menos deixaria o resto grande demais.
+
+Ao repartir zero peças entre seis pessoas, cada uma recebe zero. Já na tentativa de dividir $48$ por zero, nenhum número de grupos de tamanho zero pode reunir $48$ peças. E na conta $0\div0$, a multiplicação por zero devolveria zero qualquer que fosse o número proposto. Por isso não definimos a divisão por zero.
+
 ## Prioridade das operações
 
-Em expressões numéricas, a ordem de resolução evita ambiguidade.
+Se a compra inclui um item de $18$ reais e seis itens de quatro reais, o total é $18+6\cdot4=18+24=42$. A multiplicação tem prioridade sobre a adição por convenção de escrita. Para pedir quatro cópias de uma compra de $18+6$ reais, escrevemos $(18+6)\cdot4=96$.
 
-A prioridade usual é:
+Calculamos primeiro o que estiver entre parênteses, começando pelos mais internos. Em seguida vêm as potências, as multiplicações e divisões, depois as adições e subtrações. Dentro do mesmo nível de multiplicações e divisões ou de adições e subtrações, seguimos da esquerda para a direita.
 
-1. parênteses;
-2. multiplicação e divisão, da esquerda para a direita;
-3. adição e subtração, da esquerda para a direita.
-
-Exemplo:
-
-$$
-18 + 6\cdot 4
-$$
-
-Primeiro a multiplicação:
-
-$$
-18 + 24 = 42
-$$
-
-Se fosse para somar antes, os parênteses deveriam aparecer:
-
-$$
-(18 + 6)\cdot4 = 24\cdot4 = 96
-$$
-
-A mesma escrita, com ou sem parênteses, pode mudar tudo. Isso lembra o sistema posicional: o valor depende da regra de leitura.
+:::tente
+Uma turma precisa transportar as $157$ peças do exemplo usando apenas caixas de até doze peças. Bastam treze caixas? Explique usando quociente e resto.
+:::resposta
+Treze caixas completas acomodam $156$ peças. O resto $1$ exige uma décima quarta caixa, mesmo que quase vazia. O quociente responde quantas caixas ficam cheias. A pergunta sobre o transporte exige contar também a caixa incompleta.
+:::
 
 ## Exercícios sugeridos
 

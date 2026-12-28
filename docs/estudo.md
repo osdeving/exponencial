@@ -8,6 +8,14 @@ A prática de uma aula apresenta até dez questões. A lista avança quando se s
 
 Quando o gabarito é um número ou uma fração isolada, **Conferir valor sem revelar** compara os valores exatos. Para questões abertas, o estudante compara seu argumento com a solução comentada. Uma prova em prosa continua a exigir leitura crítica. Dê por resolvida uma questão depois de justificar o método e corrigir as contas.
 
+## Ler uma demonstração e conferir a tentativa
+
+O sumário **Seções da aula** permite saltar para uma parte do texto. Nos blocos **Tente resolver**, escreva sua tentativa no rascunho e abra **Conferir o raciocínio** para comparar as justificativas. Essa consulta não muda a nota. **Leituras de apoio** reúne as seções abertas do tópico e o link para a [comparação curricular](cobertura.md).
+
+Uma URL com `?leitura=ID` abre a teoria para consulta sem mudar a preferência de acesso nem marcar recuperação. Se houver pré-requisito pendente, a avaliação continua indisponível. O endereço com `?aula=ID` conserva o percurso normal.
+
+Na aula **Fração geratriz**, escreva a parte inteira, o anteperíodo e um bloco de repetição, mantendo zeros à esquerda. Avance pelas etapas e só depois use **Conferir pela divisão**. O programa calcula a fração exata e destaca as casas que se repetem. Abra o [treino de dízimas](https://osdeving.github.io/exponencial/?treino=geratriz) para resolver outros casos.
+
 ## Treino por etapas
 
 Na página inicial ou na abertura de uma aula, escolha **Treinar por etapas**. O seletor reúne técnicas por área. É possível alternar o tamanho dos números e pedir novas questões. Mudar de faixa inicia outra questão.

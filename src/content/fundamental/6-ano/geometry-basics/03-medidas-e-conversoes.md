@@ -3,7 +3,7 @@ id: geometry-units
 topicId: geometry-basics
 title: Medidas, Unidades e Conversões
 difficulty: Médio
-estimatedMinutes: 18
+estimatedMinutes: 32
 order: 3
 summary: Organiza medidas de comprimento, área e capacidade em situações práticas.
 status: ready
@@ -198,3 +198,15 @@ $$
 Por exemplo, $20\,^\circ\mathrm C$ correspondem a $32+36=68\,^\circ\mathrm F$. Uma **variação** de $20\,^\circ\mathrm C$ corresponde a apenas $36\,^\circ\mathrm F$, pois o deslocamento de $32$ aparece nas duas leituras e se cancela na diferença.
 
 A escala Kelvin usa intervalos do mesmo tamanho da escala Celsius. O que muda é a origem. A temperatura em kelvin é dada por $T=C+273{,}15$. Assim, $0\,^\circ\mathrm C$ corresponde a $273{,}15\,\mathrm K$. Escreve-se o símbolo K sem o sinal de grau.
+
+### Uma conferência por contagem
+
+Um piso de $3$ m por $2{,}4$ m será coberto com placas quadradas de lado 30 cm. Despreze a espessura das juntas. Convertendo tudo a centímetros, cabem $300/30=10$ placas em uma direção e $240/30=8$ na outra. O piso tem oito fileiras de dez placas, 80 ao todo.
+
+Calcule agora pelas áreas em metros quadrados. Cada placa ocupa $0{,}30\cdot0{,}30=0{,}09$ e o piso ocupa $3\cdot2{,}4=7{,}2$. A divisão $7{,}2/0{,}09$ volta a dar 80. A contagem pelas fileiras justifica, neste caso, que nenhuma placa precisa de corte.
+
+:::tente
+Em um piso de $1$ m por $1$ m, onze placas iguais às anteriores dariam conta da área?
+:::resposta
+Nem mesmo com cortes. Onze placas somam apenas $11\cdot0{,}09=0{,}99$ metro quadrado. Para decidir se doze bastam seria preciso considerar como aproveitar os recortes.
+:::

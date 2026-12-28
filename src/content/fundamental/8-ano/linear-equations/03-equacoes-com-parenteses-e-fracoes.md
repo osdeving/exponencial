@@ -38,3 +38,15 @@ A desigualdade $2<5$ continua verdadeira quando somamos três aos dois lados. Ma
 Resolva $5-2x\le11$. Subtraindo cinco obtemos $-2x\le6$. Dividir por $-2$ inverte a ordem, deixando $x\ge-3$. Na reta representamos $-3$ por um ponto fechado e marcamos tudo à direita. Em notação de intervalo, a resposta é $[-3,+\infty)$. O colchete inclui o extremo. O infinito não é um número da reta e fica sempre do lado aberto.
 
 Um sistema de inequações exige simultaneamente as condições dadas. Acrescente $3x+1<7$ ao problema anterior. A nova condição é $x<2$, com ponto aberto em dois. A interseção das duas regiões é $[-3,2)$. O sinal fechado à esquerda e o aberto à direita registram exatamente quais extremos servem.
+
+## Quando o denominador contém uma letra
+
+Considere $(x+2)/(x-1)=3$. Antes da multiplicação, anote que $x=1$ está excluído. Em qualquer outro ponto, multiplicar ambos os membros por $x-1$ é reversível. Obtemos $x+2=3(x-1)$. A expansão dá $x+2=3x-3$, portanto $5=2x$ e $x=5/2$.
+
+Para verificar, use a fração inicial. O numerador fica $9/2$ e o denominador $3/2$. O quociente é 3. Se estivéssemos resolvendo uma desigualdade, saber que o fator é diferente de zero não bastaria. Também precisaríamos determinar o sinal de $x-1$ antes de multiplicar.
+
+:::tente
+Resolva $(x-2)/(x-2)=0$. Que conclusão viria de multiplicar mecanicamente pelo denominador?
+:::resposta
+A multiplicação dá $x-2=0$, cujo único candidato é justamente o valor excluído. Para qualquer outra entrada o quociente é 1. A equação não admite solução.
+:::

@@ -26,123 +26,57 @@ canonicalIds:
   - DAT.01.08
   - DAT.01.09
 ---
-# Tabelas e Gráficos
+## Da lista de respostas à tabela
 
-## Dados precisam de representação
+A professora perguntou a vinte estudantes qual era sua matéria favorita. Cada um indicou uma única matéria. Para ler as respostas em voz alta, basta a lista da turma. Para descobrir se Português recebeu mais votos que Ciências, interessa contar quantas vezes cada resposta apareceu.
 
-Um dado é uma informação registrada: uma idade, uma nota, uma quantidade, uma resposta de pesquisa.
+Comece uma linha para cada matéria. Ao ler uma ficha, faça um risco na linha correspondente e separe a ficha já lida. O número de riscos é a **frequência absoluta** da resposta. Dividindo essa contagem pelo total de fichas, obtemos a **frequência relativa**.
 
-Quando temos poucos dados, dá para ler um por um. Quando temos muitos, precisamos organizar.
+| Matéria | Estudantes | Fração do total | Porcentagem |
+| --- | --- | --- | --- |
+| Matemática | 6 | $6/20$ | 30% |
+| Português | 4 | $4/20$ | 20% |
+| Ciências | 5 | $5/20$ | 25% |
+| História | 3 | $3/20$ | 15% |
+| Geografia | 2 | $2/20$ | 10% |
+| Total | 20 | $20/20$ | 100% |
 
-Uma tabela ou um gráfico faz com dados o que o sistema posicional faz com números: cria uma forma de representação que facilita a leitura.
+Cada pessoa vale $1/20$ da turma, ou 5%. Assim, os seis votos da primeira linha correspondem a $6\cdot5\%=30\%$. A coluna de contagens deve somar 20 porque cada estudante contribuiu exatamente uma vez. Se a pergunta admitisse duas matérias por pessoa, a soma dos votos poderia ultrapassar 20.
 
-O número $47\,582$ seria difícil de entender se fosse apenas uma pilha de unidades. O sistema decimal separa em casas. Do mesmo modo, uma pesquisa com muitas respostas fica mais clara quando é organizada em linhas, colunas e gráficos.
+Em outra turma, oito dos quarenta estudantes escolheram Matemática. Há mais votos do que na primeira, mas a preferência proporcional caiu para $8/40=20\%$. Para comparar turmas de tamanhos diferentes, a escolha da coluna faz diferença.
 
-## Tabela de frequência
+## Contar até certo valor
 
-Imagine uma pesquisa com $20$ estudantes sobre a matéria favorita.
+Em outra pergunta, 3 estudantes disseram ter lido zero livros no mês, 8 leram um, 5 leram dois e 4 leram três. Para saber quantos leram **até dois** livros, somamos as contagens de zero, um e dois. A frequência acumulada é $3+8+5=16$, ou $16/20=80\%$. Isso faz sentido porque o número de livros tem uma ordem natural. Para matérias favoritas, “até Ciências” dependeria da ordem arbitrária das linhas.
 
-| Matéria | Quantidade de estudantes |
-|---|---:|
-| Matemática | $6$ |
-| Português | $4$ |
-| Ciências | $5$ |
-| História | $3$ |
-| Geografia | $2$ |
-| **Total** | **$20$** |
-
-Essa é uma tabela de frequência: ela mostra quantas vezes cada resposta apareceu.
-
-A primeira conferência é olhar o total:
-
-$$
-6 + 4 + 5 + 3 + 2 = 20
-$$
-
-Se a soma das frequências não bate com o total pesquisado, existe erro de contagem ou de registro.
-
-## Frequência relativa
-
-Além da quantidade, podemos olhar a parte em relação ao total.
-
-Para Matemática:
-
-$$
-\frac{6}{20}=0,30=30\%
-$$
-
-Então $30\%$ dos estudantes escolheram Matemática.
-
-| Matéria | Frequência absoluta | Frequência relativa |
-|---|---:|---:|
-| Matemática | $6$ | $30\%$ |
-| Português | $4$ | $20\%$ |
-| Ciências | $5$ | $25\%$ |
-| História | $3$ | $15\%$ |
-| Geografia | $2$ | $10\%$ |
-
-Frequência absoluta é contagem. Frequência relativa é comparação com o total.
-
-## Gráfico de barras
-
-Um gráfico de barras é bom para comparar categorias.
+## O que se lê no comprimento de uma barra
 
 ![Gráfico de barras com horas de estudo na semana](/content-assets/fundamental/bar-chart-study-hours.svg)
 
-Para ler um gráfico, pergunte:
+No eixo horizontal localizamos os dias. A escala vertical informa quantas horas correspondem a cada altura. Na quinta-feira, a barra mais alta alcança 4 horas. Se a escala estivesse em minutos, o mesmo tempo apareceria como 240.
 
-1. O que está no eixo horizontal?
-2. O que está no eixo vertical?
-3. Qual é a unidade da medida?
-4. Qual barra é maior? Qual é menor?
-5. Existe título explicando o contexto?
+Num gráfico de barras que começa em zero, duas horas ocupam metade do comprimento de quatro horas. Começar o eixo em uma hora faria as barras medirem uma e três divisões. O desenho sugeriria uma razão de três para um.
 
-No gráfico acima, a quinta-feira tem a maior quantidade de horas de estudo: $4$ horas.
-
-## Gráfico de linhas
-
-Um gráfico de linhas é útil quando queremos acompanhar mudança ao longo do tempo.
-
-Exemplo:
+## Variação no tempo
 
 | Mês | Temperatura média |
-|---|---:|
+| --- | --- |
 | Janeiro | $28^\circ$C |
 | Fevereiro | $29^\circ$C |
 | Março | $27^\circ$C |
 | Abril | $25^\circ$C |
 
-Se ligarmos os pontos mês a mês, a linha ajuda a perceber tendência: aumento, queda ou estabilidade.
+Marque os meses em ordem, um ponto por média, e ligue os vizinhos por segmentos. A linha sobe um grau até fevereiro e cai quatro até abril. Entre janeiro e abril, a queda foi de três graus. Cada ponto resume um mês inteiro. Não podemos concluir que a temperatura caiu em todos os dias de março.
 
-## Gráfico de setores
+## Do percentual à fatia do círculo
 
-O gráfico de setores, também chamado de gráfico de pizza, mostra partes de um todo.
+Um estudante distribuiu seu tempo livre entre esportes, jogos, leitura e vídeos, sem contar a mesma hora em duas atividades. Os percentuais foram 25%, 35%, 15% e 25%. Num gráfico de setores, a volta inteira de $360^\circ$ representa 100% do tempo. A cada 1% cabem $360^\circ/100=3{,}6^\circ$. O setor dos jogos medirá $35\cdot3{,}6^\circ=126^\circ$.
 
-Ele combina bem com porcentagens.
-
-Exemplo:
-
-| Uso do tempo livre | Percentual |
-|---|---:|
-| esportes | $25\%$ |
-| jogos | $35\%$ |
-| leitura | $15\%$ |
-| vídeos | $25\%$ |
-
-Como é um todo, os percentuais devem somar $100\%$:
-
-$$
-25\% + 35\% + 15\% + 25\% = 100\%
-$$
-
-## Erros comuns
-
-| Erro | Como evitar |
-|---|---|
-| comparar barras sem olhar escala | leia os valores do eixo vertical |
-| esquecer a unidade | procure se é alunos, reais, horas, metros |
-| achar que maior área visual sempre significa maior valor | confira a legenda e a escala |
-| somar porcentagens de totais diferentes | verifique qual é o todo de cada percentual |
+:::tente
+Quanto mede o setor da leitura? Confira se os quatro setores completam a volta.
+:::resposta
+A leitura ocupa $15\cdot3{,}6^\circ=54^\circ$. Esportes e vídeos ocupam um quarto de volta cada. Somando, $90^\circ+126^\circ+54^\circ+90^\circ=360^\circ$.
+:::
 
 ## Exercícios sugeridos
 

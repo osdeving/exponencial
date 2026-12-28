@@ -19,135 +19,59 @@ canonicalIds:
   - NUM.07.03
   - NUM.07.04
 ---
-# Leitura e Valor Posicional em Decimais
+Uma fita de um metro foi dividida em dez partes iguais. Cada pedaço mede um décimo de metro, ou $0{,}1$ m. Divida cada pedaço, por sua vez, em dez partes iguais. Teremos dez grupos de dez, ao todo cem partes no metro. Cada parte menor mede um centésimo de metro, ou $0{,}01$ m. É o comprimento de um centímetro.
 
-Os números decimais aparecem quando queremos falar de quantidades que ficam **entre dois inteiros**.
+Daí vem a leitura de $1{,}75$ m. Temos um metro inteiro e mais setenta e cinco centésimos de metro. Podemos também contar cento e setenta e cinco centímetros. Só mudou a unidade escolhida para contar.
 
-R$ 2,50 não é 2 reais nem 3 reais: é 2 reais e mais uma parte de real. A medida 1,75 m não é 1 m nem 2 m: é 1 metro e mais 75 centésimos de metro. A escrita decimal serve exatamente para isso: registrar partes menores que uma unidade.
+## As casas à direita da vírgula
 
-## A vírgula separa a parte inteira da parte decimal
+Ao passar das centenas às dezenas e das dezenas às unidades, o valor da posição fica dividido por dez. A vírgula indica onde começam as posições menores que a unidade. A mesma divisão por dez continua valendo de uma casa para a seguinte.
 
-Em português, usamos a vírgula decimal:
-
-$$
-12{,}345
-$$
-
-Nesse número:
-
-- $12$ é a parte inteira;
-- $345$ é a parte decimal.
-
-Isso não significa "doze mil trezentos e quarenta e cinco". A vírgula muda o valor das casas. Depois da vírgula, cada casa vale uma parte cada vez menor da unidade.
-
-## Casas decimais
-
-| Casa | Nome | Valor |
+| Posição após a vírgula | Nome | Valor de uma unidade dessa ordem |
 | --- | --- | --- |
-| 1ª casa depois da vírgula | décimos | $\frac{1}{10}$ |
-| 2ª casa depois da vírgula | centésimos | $\frac{1}{100}$ |
-| 3ª casa depois da vírgula | milésimos | $\frac{1}{1000}$ |
+| Primeira | décimos | $1/10$ |
+| Segunda | centésimos | $1/100$ |
+| Terceira | milésimos | $1/1000$ |
 
-No número $4{,}382$:
-
-- $4$ está nas unidades;
-- $3$ está nos décimos;
-- $8$ está nos centésimos;
-- $2$ está nos milésimos.
-
-Então:
+Em $12{,}345$, a parte inteira é $12$. A parte fracionária vale $345/1000$, pois o último algarismo ocupa a casa dos milésimos. Para verificar, decomponha a escrita.
 
 $$
-4{,}382 = 4 + \frac{3}{10} + \frac{8}{100} + \frac{2}{1000}
+12{,}345=12+\frac3{10}+\frac4{100}+\frac5{1000}.
 $$
 
-## Como ler decimais
+Cada décimo vale cem milésimos e cada centésimo vale dez milésimos. Somando apenas o que está à direita da vírgula, obtemos $300+40+5=345$ milésimos.
 
-Uma forma segura de ler é olhar para a **última casa decimal**.
+| Número | Leitura |
+| --- | --- |
+| $2{,}7$ | dois inteiros e sete décimos |
+| $2{,}07$ | dois inteiros e sete centésimos |
+| $2{,}007$ | dois inteiros e sete milésimos |
+| $0{,}45$ | quarenta e cinco centésimos |
+| $13{,}125$ | treze inteiros e cento e vinte e cinco milésimos |
 
-| Número | Última casa | Leitura |
-| --- | --- | --- |
-| $2{,}7$ | décimos | dois inteiros e sete décimos |
-| $2{,}07$ | centésimos | dois inteiros e sete centésimos |
-| $2{,}007$ | milésimos | dois inteiros e sete milésimos |
-| $0{,}45$ | centésimos | quarenta e cinco centésimos |
-| $13{,}125$ | milésimos | treze inteiros e cento e vinte e cinco milésimos |
-
-Observe como $2{,}7$, $2{,}07$ e $2{,}007$ são diferentes. O algarismo $7$ está em casas diferentes, então tem valores diferentes.
-
-## Zeros à direita não mudam o valor
-
-Depois da vírgula, zeros colocados **no final** não mudam o número:
+A posição do zero merece atenção. Em $1{,}05$, o zero informa que não há décimos inteiros na parte fracionária. Em $1{,}50$, os cinco décimos já representam cinquenta centésimos. Acrescentar um zero final à parte decimal preserva o valor porque cada uma das cinco partes foi simplesmente subdividida em dez.
 
 $$
-1{,}5 = 1{,}50 = 1{,}500
+1+\frac5{10}=1+\frac{50}{100}=1+\frac{500}{1000}.
 $$
 
-Isso acontece porque:
+## Comparar e localizar na reta
 
-$$
-1{,}5 = 1 + \frac{5}{10}
-$$
+Entre $3{,}48$ e $3{,}5$, a parte inteira empata. O primeiro número tem oito centésimos além de $3{,}4$. Ainda faltam dois centésimos para alcançar $3{,}5$. Comparando na mesma unidade, chegamos à mesma conclusão, pois $348$ centésimos são menos do que $350$ centésimos.
 
-e
+Na reta, marque $3{,}4$ e $3{,}5$ e divida o espaço entre eles em dez intervalos iguais. Cada passo vale $0{,}01$. O oitavo passo a partir de $3{,}4$ leva a $3{,}48$. Para localizar $3{,}485$, tome o meio do intervalo entre $3{,}48$ e $3{,}49$. Sempre é possível subdividir novamente.
 
-$$
-1{,}50 = 1 + \frac{50}{100}
-$$
+## Arredondar é escolher um vizinho
 
-As duas formas representam a mesma quantidade.
+Aos décimos, o número $3{,}48$ está a oito centésimos de $3{,}4$ e a dois de $3{,}5$. A aproximação mais próxima é $3{,}5$. Em $3{,}45$ há empate. Para valores positivos, adotaremos aqui a convenção de escolher o vizinho maior em caso de empate. Outros contextos podem especificar outra convenção.
 
-Mas cuidado: zero no meio muda o valor.
+Truncar aos décimos significa apenas descartar as casas que vêm depois. O truncamento de $3{,}48$ dá $3{,}4$, diferente do arredondamento. Em ambos os casos convém escrever $\approx$ para registrar a aproximação.
 
-- $1{,}5$ é um inteiro e cinco décimos;
-- $1{,}05$ é um inteiro e cinco centésimos.
-
-## Comparando números decimais
-
-Para comparar decimais, use este roteiro:
-
-1. compare a parte inteira;
-2. se a parte inteira for igual, compare os décimos;
-3. se os décimos forem iguais, compare os centésimos;
-4. continue casa por casa.
-
-Exemplo:
-
-$$
-3{,}48 \quad \text{e} \quad 3{,}5
-$$
-
-As partes inteiras são iguais: $3$ e $3$.
-
-Agora compare os décimos:
-
-- em $3{,}48$, há $4$ décimos;
-- em $3{,}5$, há $5$ décimos.
-
-Como $5$ décimos é maior que $4$ décimos:
-
-$$
-3{,}5 > 3{,}48
-$$
-
-Se ajudar, complete com zero:
-
-$$
-3{,}5 = 3{,}50
-$$
-
-Agora fica claro:
-
-$$
-3{,}50 > 3{,}48
-$$
-
-## Erros comuns
-
-- achar que $0{,}9$ é menor que $0{,}12$ porque $9 < 12$;
-- ignorar a vírgula e ler $2{,}05$ como se fosse $205$;
-- comparar só a quantidade de algarismos depois da vírgula;
-- esquecer que $4{,}0$ é o mesmo que $4$.
+:::tente
+Entre $0{,}9$ e $0{,}12$, qual é maior? Encontre também um número à mesma distância de ambos.
+:::resposta
+São $90$ e $12$ centésimos. Logo $0{,}9$ é maior. A diferença é de $78$ centésimos. Avançando metade disso a partir do menor, chegamos a $12+39=51$ centésimos. O ponto procurado é $0{,}51$.
+:::
 
 ## Prática guiada
 
@@ -155,13 +79,3 @@ $$
 2. Qual é maior: $5{,}4$ ou $5{,}39$?
 3. Escreva $7{,}02$ como soma de parte inteira e fração decimal.
 4. Complete com zeros para comparar: $2{,}6$ e $2{,}57$.
-
-## Ideia para guardar
-
-Número decimal é uma escrita posicional. A vírgula não é enfeite: ela diz onde termina a parte inteira e onde começam as partes menores que uma unidade.
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.

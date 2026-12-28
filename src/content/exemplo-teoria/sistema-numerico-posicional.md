@@ -28,15 +28,7 @@ canonicalIds:
   - NUM.01.05
   - NUM.01.07
 ---
-# Sistema Numérico Posicional
-
-## Introdução
-
-Imagine que, para cada quantidade diferente, fosse necessário inventar um símbolo novo.
-
-Um símbolo para um objeto. Outro símbolo para dois objetos. Outro para três. Outro para cinquenta. Outro para mil. Em pouco tempo, a escrita dos números ficaria impossível de memorizar.
-
-A grande ideia de um sistema numérico posicional é evitar esse problema. Em vez de criar um símbolo diferente para cada quantidade, escolhemos poucos símbolos e combinamos esses símbolos em posições diferentes.
+Com um único sinal repetido, poderíamos escrever cinco risquinhos para registrar cinco objetos. Para registrar vinte e três, precisaríamos de vinte e três risquinhos. Separá-los em dois grupos de dez e três unidades soltas facilita a leitura. A escrita posicional registra diretamente quantos grupos e quantas unidades sobraram.
 
 No sistema decimal, usamos dez símbolos:
 
@@ -50,40 +42,27 @@ O segredo não está só nos símbolos. Está principalmente no lugar que cada s
 
 Pense no número $32$. Ele usa os mesmos símbolos que o número $23$: o $2$ e o $3$. Mesmo assim, $32$ e $23$ não representam a mesma quantidade. A diferença está na posição. Em $32$, o $3$ vale três dezenas. Em $23$, o $3$ vale três unidades.
 
-Por isso, em um sistema posicional, o valor de cada algarismo depende de duas coisas:
+Considere uma base inteira $b\ge2$. Ao completar $b$ unidades, formamos um grupo da ordem seguinte. Ao juntar $b$ desses grupos, temos $b\cdot b=b^2$ unidades. Cada nova ordem pede mais uma multiplicação por $b$. Na casa das unidades, nenhuma multiplicação foi necessária. Para conservar a mesma escrita, tomamos $b^0=1$.
 
-1. o símbolo usado;
-2. a posição que esse símbolo ocupa.
-
-Essa é a intuição principal. A fórmula abaixo só escreve essa ideia com linguagem matemática:
+Se os algarismos, lidos da direita para a esquerda, são $a_0,a_1,\ldots,a_n$, o valor da escrita é
 
 $$
-(a_n a_{n-1}\ldots a_2a_1a_0)_b
-=
-a_n\cdot b^n + a_{n-1}\cdot b^{n-1}+\ldots+a_2\cdot b^2+a_1\cdot b^1+a_0\cdot b^0
+(a_n\ldots a_1a_0)_b
+=a_nb^n+\cdots+a_1b+a_0.
 $$
 
-Nessa fórmula:
-
-- $b$ é a **base** do sistema;
-- cada $a_i$ é um **algarismo** permitido nessa base;
-- o expoente mostra a **posição** do algarismo;
-- o valor total é a soma dos valores de cada posição.
+O índice começa em zero na casa das unidades. Cada algarismo tem valor inteiro de zero até $b-1$. Se deixássemos $b$ unidades soltas em uma casa, já teríamos com que formar um grupo da casa seguinte. Por isso o maior valor permitido numa posição é $b-1$.
 
 No sistema decimal, a base é $10$. Por isso, cada posição vale uma potência de $10$:
 
 $$
 10^0 = 1,\quad 10^1 = 10,\quad 10^2 = 100,\quad 10^3 = 1000
 $$
-
 Por exemplo:
-
 $$
 325 = 3\cdot 10^2 + 2\cdot 10^1 + 5\cdot 10^0
 $$
-
 Logo:
-
 $$
 325 = 300 + 20 + 5
 $$
@@ -263,9 +242,7 @@ Observe:
 $$
 384\,726\,105
 $$
-
 Separando em classes:
-
 $$
 \boxed{384}\ \boxed{726}\ \boxed{105}
 $$
@@ -381,9 +358,7 @@ $$
 $$
 (1101)_2 = 8 + 4 + 0 + 1 = 13
 $$
-
 Então:
-
 $$
 (1101)_2 = (13)_{10}
 $$
@@ -399,16 +374,24 @@ $$
 $$
 (212)_3 = 18 + 3 + 2 = 23
 $$
-
 Logo:
-
 $$
 (212)_3 = (23)_{10}
 $$
 
 ### Do decimal para outra base
 
-Para converter um número decimal para outra base, fazemos divisões sucessivas pela base desejada e guardamos os restos.
+Para converter um número natural para uma base inteira $b\ge2$, dividimos sucessivamente por $b$ e guardamos os restos até que o quociente seja zero. No caso particular do número zero, basta escrever o algarismo zero.
+
+A primeira divisão separa os grupos completos de $b$ unidades das unidades soltas. Como o resto é menor que $b$, ele cabe num único algarismo e fornece a posição da direita. Repetindo a divisão com o quociente, contamos quantos grupos de $b$ sobraram depois de formar os grupos de $b^2$. Esse novo resto fornece a casa seguinte.
+
+Escrevendo as duas divisões como $N=bq+r$ e $q=bt+s$, a substituição dá
+
+$$
+N=b(bt+s)+r=b^2t+bs+r.
+$$
+
+Assim a posição das unidades aparece primeiro na conta e por último na escrita. É por isso que lemos os restos na ordem inversa à de obtenção. Para $N>0$, o quociente da divisão por $b$ é sempre menor que $N$. A cada passo diminuímos um número natural e o procedimento termina.
 
 Exemplo: converter $(13)_{10}$ para base $2$.
 
@@ -424,9 +407,7 @@ Agora lemos os restos de baixo para cima:
 $$
 1,\ 1,\ 0,\ 1
 $$
-
 Portanto:
-
 $$
 (13)_{10} = (1101)_2
 $$
@@ -444,9 +425,7 @@ Lendo os restos de baixo para cima:
 $$
 2,\ 2,\ 1
 $$
-
 Logo:
-
 $$
 (25)_{10} = (221)_3
 $$
@@ -483,9 +462,7 @@ Restos de baixo para cima:
 $$
 1,\ 0,\ 2
 $$
-
 Então:
-
 $$
 (1011)_2 = (102)_3
 $$
@@ -501,25 +478,7 @@ $$
 
 ## Construindo o Sistema `#$@`
 
-Agora vamos abandonar, de propósito, os algarismos usuais da base ternária.
-
-Neste sistema, os únicos algarismos permitidos são:
-
-```text
-#   $   @
-```
-
-Vou chamar esse sistema de `#$@`.
-
-Aqui, note: não existe um algarismo chamado `3`, e também não estamos usando os símbolos `0`, `1` e `2` para escrever os números do próprio sistema. O alfabeto inteiro do sistema é só `#`, `$` e `@`.
-
-O que torna o sistema `#$@` uma base de três símbolos é isto:
-
-- em cada posição, só cabem `#`, `$` ou `@`;
-- depois de `@`, não aparece um quarto símbolo;
-- quando passa de `@`, a contagem cria uma nova posição à esquerda.
-
-Para comparar com o decimal, podemos dizer que os símbolos têm estes papéis:
+Numa base ternária podemos trocar os algarismos habituais por três símbolos quaisquer. Escolha `#`, `$` e `@`. Cada um indica quantos grupos da ordem correspondente foram contados.
 
 | Símbolo do sistema `#$@` | Papel dentro da posição |
 |---|---|
@@ -527,9 +486,7 @@ Para comparar com o decimal, podemos dizer que os símbolos têm estes papéis:
 | `$` | um grupo daquela posição |
 | `@` | dois grupos daquela posição |
 
-Mas, dentro do sistema `#$@`, pense assim: `#` não é "o zero bonitinho", `$` não é "o um fantasiado", e `@` não é "o dois com outro desenho". Eles são os algarismos reais do sistema.
-
-As posições continuam sendo posicionais. Da direita para a esquerda:
+O valor de cada grupo depende da ordem ocupada por seu símbolo. A primeira posição é sempre a da direita.
 
 | Posição no sistema `#$@` | O que a posição conta |
 |---|---|
@@ -560,13 +517,7 @@ Perceba o momento importante:
 #, $, @, $#, $$, $@, @#, @$, @@, $##, ...
 ```
 
-Depois de `@`, não vem um novo algarismo. Vem `$#`.
-
-Por quê?
-
-Porque `@` já é o maior algarismo disponível em uma posição. Se aparece mais uma unidade depois de `@`, a posição da direita volta para `#`, e a posição da esquerda sobe para `$`.
-
-É a mesma lógica que faz, no decimal, depois de $9$ vir $10$. Só que aqui os símbolos são outros:
+Quando acrescentamos uma unidade a `@`, formamos um grupo completo de três. Registramos esse grupo na posição seguinte e deixamos `#` na posição das unidades. O procedimento equivale à passagem de nove para dez no sistema decimal.
 
 ```text
 @  ->  $#
@@ -602,14 +553,12 @@ Em decimal, só para comparar com nosso sistema usual:
 $$
 \texttt{@\$@}=2\cdot 9 + 1\cdot 3 + 2\cdot 1 = 23
 $$
-
 Logo:
-
 $$
 \texttt{@\$@} = (23)_{10}
 $$
 
-O ponto principal é: a conta decimal aparece apenas como tradução. A escrita própria do sistema inventado é `@$@`.
+Um mesmo número admite as escritas `@$@`, $(212)_3$ e $(23)_{10}$. Nas duas primeiras, o tamanho dos grupos é o mesmo. Na última, os grupos passaram a ser dezenas e unidades.
 
 ### Convertendo entre decimal e `#$@`
 
@@ -641,7 +590,7 @@ $$
 (23)_{10} = \texttt{@\$@}
 $$
 
-Agora a ideia fica bem nítida: converter para `#$@` não é escrever $(212)_3$ e depois "decorar". A escrita final do sistema inventado é `@$@`.
+Comparando as colunas do resto e do símbolo, vemos que a sequência de restos determina os símbolos da escrita, a partir da direita.
 
 ### Binário com símbolos inventados
 
@@ -682,11 +631,23 @@ Isso mostra que "binário" não significa obrigatoriamente usar os desenhos $0$ 
 5. Converta $(14)_{10}$ para o sistema `#$@`.
 6. Se uma base $2$ usasse `A` para "nenhum grupo" e `B` para "um grupo", como ficariam as cinco primeiras escritas?
 
-## Fechamento
+## Como passar do binário ao hexadecimal
 
-O sistema numérico posicional permite escrever infinitos números usando poucos algarismos. A ideia central é simples, mas poderosa: cada algarismo tem um valor próprio e um valor que depende da posição.
+Na base dezesseis precisamos de dezesseis algarismos. Por convenção, as letras $\mathrm A,\mathrm B,\mathrm C,\mathrm D,\mathrm E,\mathrm F$ representam os valores de dez a quinze. Como $16=2^4$, uma posição hexadecimal equivale a quatro posições binárias.
 
-No sistema decimal, as posições são potências de $10$. Em outras bases, as posições são potências da base escolhida. Por isso, compreender valor absoluto, valor relativo, ordem, classe e base é essencial para ler números com segurança e para entender conteúdos futuros, como operações, potências, notação científica e sistemas de computação.
+Considere $(1011101)_2$. Da direita para a esquerda, separe os algarismos de quatro em quatro. Podemos completar o grupo da esquerda com um zero à esquerda, sem alterar o valor.
+
+$$
+(0101\ 1101)_2=5\cdot16+13=(5\mathrm D)_{16}.
+$$
+
+O bloco da direita vale $8+4+1=13$. O da esquerda vale $4+1=5$ e está deslocado quatro posições binárias, o que o multiplica por $2^4$. Em decimal encontramos $80+13=93$. É o mesmo princípio que agrupa três algarismos decimais em uma classe de milhares.
+
+:::tente
+Alguém converteu $25$ para a base três e anotou $(122)_3$. Como detectar o engano usando uma única divisão? Qual seria a escrita correta?
+:::resposta
+A divisão de $25$ por três deixa resto $1$. Logo o último algarismo precisa ser $1$. Lendo os restos na ordem correta, obtemos $(221)_3$. A conferência dá $2\cdot9+2\cdot3+1=25$. A escrita $(122)_3$ representaria $17$.
+:::
 
 ## Troco em centavos
 

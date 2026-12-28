@@ -61,6 +61,18 @@ Para incluir $n=0$ na definição recursiva, precisamos de um valor inicial $u$ 
 
 A escolha funciona. Um bloco de zero fatores deixa intacto qualquer outro bloco, pois $1a^m=a^m$. Para $a\ne0$ e $m\ge n\ge0$, agora podemos escrever $a^m=a^{m-n}a^n$. Dividindo pelo fator não nulo $a^n$, deduzimos a regra do quociente, inclusive para $m=n$.
 
+Se $a=0$, a equação $ua=a$ torna-se $u\cdot0=0$, satisfeita por qualquer racional. Ela deixa de determinar um valor único. Por isso, nesta definição aritmética, reservamos a regra $a^0=1$ às bases não nulas. Na contagem de mensagens, em contrapartida, existe uma única sequência de comprimento zero, a sequência vazia, mesmo com um alfabeto vazio. Essa interpretação explica a convenção $0^0=1$ usada em certos problemas combinatórios.
+
+### O que permanece verdadeiro em cada passagem pelo laço
+
+Fixemos $a\ne0$. Inicie o contador $k$ em zero e o acumulador $v$ em 1. A cada passagem, multiplique $v$ por $a$ e aumente $k$ de uma unidade. A igualdade $v=a^k$ é um **invariante**. Vale no início e, se vale antes de uma passagem, o novo valor é $a^ka=a^{k+1}$. Ao parar com $k=n$, o acumulador contém $a^n$. A prova por indução explica a correção do programa para qualquer quantidade de repetições.
+
+:::tente
+Um programador inicia $v=a$ e $k=0$. Enquanto $k<n$, multiplica $v$ por $a$ e soma 1 a $k$. Qual é o valor ao final? Dê duas maneiras de corrigir a rotina para $n\ge1$.
+:::resposta
+A igualdade inicial é $v=a^{k+1}$. Cada passagem preserva essa igualdade, pois o expoente e o contador avançam uma unidade. Ao final teremos $a^{n+1}$. Podemos iniciar $v=1$ e manter $k=0$, ou conservar $v=a$ e começar em $k=1$. No segundo caso, se $n=1$, nenhuma multiplicação adicional será feita.
+:::
+
 **Leitura de apoio**
 
 Hygino H. Domingues. Fundamentos de aritmética. São Paulo, Atual, 1991. Cap. IV, pp. 181–202, e cap. V, pp. 224–238.

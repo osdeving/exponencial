@@ -45,6 +45,16 @@ Se fizemos $q$ subtrações e obtivemos por último o número $r$, então $r=n-d
 
 Para completar a demonstração, resta provar a unicidade do par $q,r$.
 
+*Demonstração da unicidade.* Suponhamos que $n=dq+r=dq'+r'$, com $0\le r,r'<d$. Se $q<q'$, a diferença entre dois inteiros distintos em ordem crescente é pelo menos 1. Logo $q+1\le q'$. Como $d>0$,
+
+$$
+n=dq+r<dq+d=d(q+1)\le dq'\le dq'+r'=n.
+$$
+
+Teríamos $n<n$. Pela troca dos papéis de $q$ e $q'$, também é impossível $q'<q$. Portanto $q=q'$. Cancelando a parcela comum $dq$, obtemos $r=r'$.
+
+A condição $r<d$ aparece justamente na primeira desigualdade estrita. Se admitíssemos $r=d$, as decomposições $24=8\cdot2+8$ e $24=8\cdot3+0$ passariam pelo teste.
+
 ## A divisão com dividendo negativo
 
 Ao dividirmos 17 por 8, obtemos quociente 2 e resto 1. Mudando os sinais dos dois membros de $17=8\cdot2+1$, vem
@@ -84,6 +94,12 @@ Para $d>0$, a condição $d\mid n$ equivale a ser nulo o resto da divisão de $n
 *Demonstração.* Escrevendo $a=du$ e $b=dv$, vem $sa+tb=d(su+tv)$. Ora, $su+tv$ é inteiro.
 
 Chamamos $sa+tb$ de *combinação inteira* de $a$ e $b$. Em particular, $d$ divide a soma e a diferença de dois de seus múltiplos. Pode, entretanto, dividir uma soma sem dividir parcela alguma, como sucede com 8 e a soma $3+5$.
+
+:::tente
+Um vetor circular tem oito posições. A partir da posição 2, um programa retrocede 21 casas. Que posição alcança? Como corrigir um resto negativo sem alterar a posição final?
+:::resposta
+O deslocamento leva ao índice bruto $2-21=-19$. A divisão truncada dá $-19=8(-2)-3$. Para tornar o resto não negativo, acrescente 8 a ele e diminua o quociente em uma unidade. Segue $-19=8(-3)+5$. O índice é 5. Para divisor positivo $d$, o resto truncado negativo está entre $-d$ e zero, de modo que somar $d$ uma vez já produz um resto em $[0,d)$.
+:::
 
 **Leitura de apoio**
 

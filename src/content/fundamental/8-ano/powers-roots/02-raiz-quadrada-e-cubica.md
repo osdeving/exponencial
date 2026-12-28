@@ -22,7 +22,7 @@ canonicalIds:
   - NUM.11.04
   - NUM.11.05
 ---
-# Radiciação, Propriedades e Extração
+## O lado de um quadrado
 
 Um quadrado tem área 36. Procuramos o comprimento não negativo cujo quadrado é 36. O número $-6$ também resolve $x^2=36$, mas não é a medida de um lado. Assim, $\sqrt{36}=6$ e, para qualquer real $x$, $\sqrt{x^2}=\lvert x\rvert$.
 
@@ -55,8 +55,22 @@ $$
 
 No segundo exemplo usamos o conjugado. O produto $(u-v)(u+v)=u^2-v^2$ cancela os termos cruzados. Confira se o conjugado também é diferente de zero.
 
+Para raízes cúbicas, o fator útil precisa completar um cubo. Em $1/\sqrt[3]2$, o denominador tem apenas um fator 2 sob o radical. Faltam dois. Multiplicamos a fração por $\sqrt[3]4/\sqrt[3]4$, obtendo $\sqrt[3]4/\sqrt[3]8=\sqrt[3]4/2$. A escolha depende do índice da raiz.
+
 ## Distância e módulo
 
 O módulo de um real é sua distância a zero. Se $x\ge0$, essa distância é $x$. Se $x<0$, é $-x$. A distância de $a$ a $b$ é $\lvert a-b\rvert$, pois subtrair $b$ de todas as coordenadas põe o segundo ponto na origem sem alterar as distâncias.
 
 Assim $\lvert x-3\rvert<2$ pede os pontos a menos de 2 unidades de 3. As extremidades são 1 e 5, excluídas. Algebricamente, $-2<x-3<2$ equivale a $1<x<5$ ao somar 3 nos três membros.
+
+## Por que um expoente pode ser uma fração?
+
+Se a regra $a^u a^v=a^{u+v}$ continuar a valer para expoentes fracionários, multiplicar $9^{1/2}$ por si mesmo terá de produzir $9^1=9$. A escolha positiva é $9^{1/2}=3$. Da mesma forma, três fatores iguais a $8^{2/3}$ devem produzir $8^2=64$. Cada fator vale 4.
+
+Para $a>0$, essa definição independe da escrita da fração. Se $m/n=p/q$, com $n,q$ inteiros positivos, então $mq=pn$. Elevando $\sqrt[n]{a^m}$ e $\sqrt[q]{a^p}$ à potência $nq$, obtemos $a^{mq}$ e $a^{pn}$, que são iguais. Como os dois números de partida são positivos, a unicidade da raiz garante que também são iguais.
+
+:::tente
+Que problema surgiria ao calcular $(-8)^{1/3}$ e $(-8)^{2/6}$ pela regra de elevar ao numerador e extrair a raiz indicada pelo denominador?
+:::resposta
+A primeira escrita daria $\sqrt[3]{-8}=-2$ e a segunda, $\sqrt[6]{64}=2$. O expoente é o mesmo. Essa ambiguidade explica a restrição a bases positivas na definição geral usada aqui. A raiz cúbica real de $-8$ continua perfeitamente definida.
+:::

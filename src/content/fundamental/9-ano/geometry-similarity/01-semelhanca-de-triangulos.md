@@ -3,7 +3,7 @@ id: similarity-concept
 topicId: geometry-similarity
 title: Semelhança de Triângulos
 difficulty: Médio
-estimatedMinutes: 12
+estimatedMinutes: 26
 order: 1
 summary: Reconhecer triângulos semelhantes e deduzir as proporções de Tales.
 status: ready
@@ -54,3 +54,17 @@ Para $AB=6$, $AC=4$ e $BC=5$, a razão pedida é $3:2$. Os dois trechos somam $5
 Prolongue agora um dos lados que saem de $A$ e divida o ângulo externo em duas partes iguais. Se essa bissetriz externa encontra a reta $BC$ em $E$, o mesmo argumento das alturas, agora com distâncias positivas, dá $BE/CE=AB/AC$. Como $E$ fica fora do segmento, é a diferença entre as duas distâncias que vale $BC$.
 
 No exemplo anterior, $BE/CE=3/2>1$, logo $E$ fica além de $C$. De $BE=3t$, $CE=2t$ e $BE-CE=5$, vem $t=5$, ou seja, $BE=15$ e $CE=10$. Se $AB=AC$, a bissetriz externa é paralela a $BC$ e não se obtém um ponto de divisão externo finito.
+
+### Reconhecer a semelhança pelas medidas dos lados
+
+Um triângulo tem lados $4$, $6$ e $8$. Outro tem lados $9$, $12$ e $6$, anotados à medida que alguém contornou a figura. Antes de dividir comprimentos, ponha os lados de cada um em ordem crescente. Uma ampliação conserva a ordem das medidas. As comparações corretas são $6/4=9/6=12/8=3/2$.
+
+Isso basta para garantir que os ângulos correspondentes são iguais. Amplie o primeiro triângulo na razão $3/2$. A cópia tem agora os três lados do segundo. Fixada a base de comprimento $12$, o terceiro vértice deve ficar a distâncias $6$ e $9$ de suas extremidades. Os dois lugares possíveis para ele são imagens um do outro por reflexão na base. Assim, as duas construções têm os mesmos ângulos. Esse é o critério lado, lado, lado de semelhança.
+
+Conhecer apenas dois pares de lados proporcionais ainda deixa livre o ângulo entre eles. Imagine abrir e fechar um compasso. As hastes conservam os comprimentos e as pontas se afastam ou se aproximam. Fixado também o ângulo compreendido, a abertura fica determinada e volta a valer a conclusão, agora pelo critério lado, ângulo, lado.
+
+:::tente
+Um triângulo tem lados $4,6,8$ e outro, $6,8,10$. Somamos $2$ a cada medida. Isso preservou a forma?
+:::resposta
+A razão entre os menores lados é $6/4=3/2$, mas entre os maiores é $10/8=5/4$. Uma única ampliação teria de produzir os dois pares.
+:::

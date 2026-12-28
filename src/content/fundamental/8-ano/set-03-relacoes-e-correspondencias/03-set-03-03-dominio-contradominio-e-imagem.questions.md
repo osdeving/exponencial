@@ -18,7 +18,7 @@ A fórmula sempre fornece ímpares e todo ímpar admite essa escrita.
 ## Questão 2
 
 ### Enunciado
-A função do exemplo é injetora ao restringir o domínio a $\{0,1,2\}$?
+A função $f(x)=x^2$ é injetora ao restringir o domínio a $\{0,1,2\}$?
 
 ### Resposta
 Sim.

@@ -1,0 +1,29 @@
+.lesson-reading{font-size:clamp(16px,1.65vw,18px);line-height:1.75;color:#16202b}
+.lesson-reading>.prose{font-size:inherit}
+.lesson-reading .prose h2,.lesson-reading .prose h3{scroll-margin-top:100px;color:black}
+.lesson-reading .prose :is(h2,h3,h4) .katex{text-transform:none}
+.lesson-reading .prose .katex-display{margin-block:1.1em;padding:4px 2px 9px}
+.lesson-reading .prose .katex-display>.katex{font-size:1.1em}
+.lesson-reading .prose :is(p,li,td)>.math-inline{display:inline}
+.lesson-reading .prose .katex .base{white-space:nowrap}
+.lesson-guide{border-block:1px solid #bbc3c8;padding:10px 0;margin-bottom:22px}
+.lesson-guide summary,.read-try summary{cursor:pointer;color:#132737;font-size:15px;font-weight:700;padding:4px 0}
+.lesson-guide ol {list-style:decimal;padding-inline-start:24px}
+.lesson-guide button,.lesson-guide a{cursor:pointer;text-align:left;text-decoration:underline;text-underline-offset:3px;font-size:15px}
+.lesson-guide .prose p{margin:0;font-size:15px;line-height:1.5}
+.lesson-guide li{margin-top:8px}
+.lesson-guide.sources{margin-top:40px;margin-bottom:0;border-bottom:none}
+.read-try{margin:26px 0;padding:16px 18px;background:#f3f7f4;border-left:4px solid #178644}
+.read-flag{font-weight:750;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:#0c5928}
+.read-try .prose p{margin:10px 0}.read-try details[open] summary{border-bottom:1px solid #bdcdbe;padding-bottom:12px}
+@media(max-width:600px){.lesson-reading .prose p{line-height:1.78;margin:16px 0}.lesson-reading .prose h2{margin-top:36px}.lesson-reading .prose table :is(td,th){padding:6px 9px;font-size:14px}.read-try{padding:14px}}
+
+.lesson-reading .prose pre{overflow-x:auto;margin:1.4em 0;background:#16202b;color:#fff;line-height:1.65;padding:12px;font-size:.92em}
+.lesson-reading .prose pre code{padding:0;background:transparent}
+.lesson-reading .prose table{display:block;width:fit-content;max-width:100%;overflow-x:auto}
+.lesson-reading .prose img{margin-inline:auto}
+.lesson-reading :is(h2,h3,h4),.lesson-guide button,.expo-lesson h1{overflow-wrap:anywhere}
+.lesson-guide button .prose{max-width:100%}
+.lesson-guide.sources ul{padding-inline-start:1rem;list-style:disc}
+.lesson-guide.sources a{overflow-wrap:anywhere}
+.lesson-reading .read-try details summary,.lesson-guide summary{min-height:40px;line-height:1.55}

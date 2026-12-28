@@ -25,155 +25,56 @@ canonicalIds:
   - NUM.08.08
   - NUM.08.09
 ---
-# Proporção e Regra de Três
+Três cadernos iguais custam $24$ reais. Para calcular quanto custam cinco, uma primeira solução é descobrir o preço de um caderno. Dividir $24$ por três dá oito reais por unidade. Multiplicando por cinco obtemos $40$ reais.
 
-## Proporção é igualdade entre razões
+Usamos uma hipótese sobre a venda. O preço por unidade deveria permanecer o mesmo para as duas quantidades. Com um desconto a partir do quarto caderno, a primeira informação já não seria suficiente.
 
-Uma **proporção** acontece quando duas razões são equivalentes.
+## A igualdade que permite calcular a quarta quantidade
 
-Exemplo:
-
-$$
-\frac{2}{3} = \frac{4}{6}
-$$
-
-As frações são diferentes na escrita, mas representam a mesma comparação.
-
-No sistema posicional, $30$ e $3$ usam o mesmo algarismo, mas em posições diferentes. Em proporção, $2:3$ e $4:6$ usam números diferentes, mas mantêm a mesma relação.
-
-## Como conferir uma proporção
-
-Uma forma prática é multiplicar em cruz:
+Chamando de $x$ o preço dos cinco cadernos, a igualdade dos preços por unidade se escreve
 
 $$
-\frac{a}{b}=\frac{c}{d}
+\frac{24}{3}=\frac{x}{5}.
 $$
 
-se
+Uma igualdade entre razões recebe o nome de **proporção**. Multiplique os dois membros por $3\cdot5$. À esquerda, o fator três desfaz a divisão por três. À direita, o fator cinco desfaz a divisão por cinco. Sobram $24\cdot5=3x$, logo $120=3x$ e $x=40$.
+
+Em geral, para $b\ne0$ e $d\ne0$,
 
 $$
-a\cdot d = b\cdot c
+\frac ab=\frac cd\quad\Longleftrightarrow\quad ad=bc.
 $$
 
-Exemplo:
+Para ir da esquerda à direita multiplicamos por $bd$. Para voltar, dividimos pelo mesmo produto, que sabemos ser diferente de zero. Essa é a justificativa da multiplicação em cruz. Podemos assim conferir $5/8=15/24$ pelos produtos $5\cdot24=8\cdot15=120$.
 
-$$
-\frac{5}{8} = \frac{15}{24}
-$$
+## Quando conservar o quociente
 
-Conferindo:
+Se cada quilo de maçãs custa seis reais, sem taxa fixa nem descontos, todo peso $x$ em quilos determina o preço $y=6x$ em reais.
 
-$$
-5\cdot24 = 120
-$$
+| Massa em quilos | Preço em reais | Preço por quilo |
+| --- | --- | --- |
+| $1$ | $6$ | $6$ |
+| $2$ | $12$ | $6$ |
+| $3$ | $18$ | $6$ |
+| $4$ | $24$ | $6$ |
 
-$$
-8\cdot15 = 120
-$$
+Duas grandezas positivas são **diretamente proporcionais** quando o quociente $y/x$ permanece constante. Se a constante é $k$, temos $y=kx$. Duplicar a entrada fornece $k(2x)=2(kx)$, o dobro da saída original. O mesmo raciocínio vale para qualquer fator positivo.
 
-Como os produtos são iguais, as razões formam uma proporção.
+Se a loja cobrar quatro reais pela entrega, o preço passa a $6x+4$. Um quilo entregue custa dez reais e dois quilos custam dezesseis. O preço ainda aumenta com o peso, mas a razão deixa de ser constante. Por isso observar apenas se ambas as grandezas aumentam pode levar a uma regra de três indevida.
 
-## Grandezas diretamente proporcionais
+## Quando conservar o produto
 
-Duas grandezas são diretamente proporcionais quando uma aumenta e a outra aumenta na mesma razão.
+Duas pessoas fazem um serviço em doze horas. Se a tarefa puder ser dividida igualmente e todos trabalharem no mesmo ritmo, o serviço exige $2\cdot12=24$ horas de trabalho individual. Com quatro pessoas, essas mesmas $24$ horas de trabalho cabem em $24/4=6$ horas de relógio.
 
-Exemplo: preço de maçãs.
+A relação entre o número de pessoas $x$ e o tempo $y$ é de **proporcionalidade inversa**. O produto $xy$ se mantém constante. Se multiplicarmos $x$ por três, precisamos dividir $y$ por três para conservar o produto.
 
-| Quantidade de kg | Preço |
-|---:|---:|
-| $1$ | $6$ |
-| $2$ | $12$ |
-| $3$ | $18$ |
-| $4$ | $24$ |
+Considere um lote de peças que três máquinas idênticas produzem em vinte horas, sem interrupções. Mantendo o ritmo e repartindo o lote igualmente entre cinco máquinas, o tempo $t$ deve satisfazer $5t=3\cdot20$. São necessárias $60/5=12$ horas. Se uma etapa do serviço só pudesse ser executada por uma máquina de cada vez, precisaríamos estudar essa etapa em separado.
 
-Se dobra a quantidade, dobra o preço. Se triplica a quantidade, triplica o preço.
-
-## Regra de três direta
-
-Uma loja vende $3$ cadernos por $24$ reais. Quanto custam $5$ cadernos?
-
-Organize grandezas com grandezas:
-
-| Cadernos | Preço |
-|---:|---:|
-| $3$ | $24$ |
-| $5$ | $x$ |
-
-Como é proporcionalidade direta:
-
-$$
-\frac{3}{5} = \frac{24}{x}
-$$
-
-Multiplicando em cruz:
-
-$$
-3x = 5\cdot24
-$$
-
-$$
-3x = 120
-$$
-
-$$
-x = 40
-$$
-
-Logo, $5$ cadernos custam $40$ reais.
-
-Outra leitura: cada caderno custa $8$ reais, porque $24\div3=8$. Então $5$ cadernos custam $5\cdot8=40$ reais.
-
-## Grandezas inversamente proporcionais
-
-Duas grandezas são inversamente proporcionais quando uma aumenta e a outra diminui na mesma proporção.
-
-Exemplo: tempo para terminar um serviço.
-
-Se $2$ pessoas fazem um trabalho em $12$ horas, então $4$ pessoas, trabalhando no mesmo ritmo, fazem em menos tempo.
-
-| Pessoas | Tempo |
-|---:|---:|
-| $2$ | $12$ h |
-| $4$ | $6$ h |
-
-Ao dobrar o número de pessoas, o tempo cai pela metade.
-
-## Regra de três inversa
-
-Se $3$ máquinas produzem uma peça em $20$ horas, quanto tempo $5$ máquinas levariam, no mesmo ritmo?
-
-| Máquinas | Tempo |
-|---:|---:|
-| $3$ | $20$ |
-| $5$ | $x$ |
-
-Como mais máquinas diminuem o tempo, a relação é inversa.
-
-Multiplicamos as grandezas correspondentes:
-
-$$
-3\cdot20 = 5\cdot x
-$$
-
-$$
-60 = 5x
-$$
-
-$$
-x = 12
-$$
-
-Logo, $5$ máquinas levariam $12$ horas.
-
-## Checklist para problemas
-
-Antes de aplicar regra de três, faça três perguntas:
-
-1. Quais são as duas grandezas?
-2. Quando uma aumenta, a outra aumenta ou diminui?
-3. As unidades estão coerentes?
-
-Esse cuidado evita montar contas corretas para uma interpretação errada.
+:::tente
+Uma caixa tem $30$ litros. Ao retirar $x$ litros, sobram $y$ litros. Como $y$ diminui quando $x$ aumenta, podemos concluir que há proporcionalidade inversa?
+:::resposta
+Não. Ao retirar cinco litros, sobram $25$ e o produto é $125$. Ao retirar dez, sobram $20$ e o produto é $200$. Neste problema o que se conserva é a soma $x+y=30$. Não cabe a regra de três inversa.
+:::
 
 ## Exercícios sugeridos
 

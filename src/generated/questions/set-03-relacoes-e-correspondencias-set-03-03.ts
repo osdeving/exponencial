@@ -18,7 +18,7 @@ export const QUESTIONS: Question[] = [
   {
     "id": "set-03-relacoes-e-correspondencias-set-03-03-question-2",
     "lessonId": "set-03-relacoes-e-correspondencias-set-03-03",
-    "text": "A função do exemplo é injetora ao restringir o domínio a $\\{0,1,2\\}$?",
+    "text": "A função $f(x)=x^2$ é injetora ao restringir o domínio a $\\{0,1,2\\}$?",
     "type": "self-check",
     "explanation": "As saídas passam a ser 0, 1 e 4, sem repetição.",
     "number": 2,

@@ -35,3 +35,15 @@ A soma sozinha não substitui o sistema. Conservamos uma equação e substituím
 Pelo **método da comparação**, isole a mesma incógnita nas duas igualdades. Encontramos $x=(12-3y)/2$ e $x=1+y$. Os dois valores de $x$ precisam coincidir. Portanto $12-3y=2+2y$, dando $10=5y$ e $y=2$. Substituir em qualquer expressão de $x$ devolve $3$.
 
 Quando os coeficientes de uma incógnita já são opostos, a adição poupa trabalho. Se a mesma letra já está isolada nas duas condições, a comparação é imediata.
+
+## Quando a substituição faz as letras desaparecerem
+
+Considere $y=3x+1$ e $6x-2y=-2$. Substituindo, vem $6x-2(3x+1)=-2$ e restam $-2=-2$. Isso significa que a segunda equação não acrescenta restrição aos pares que satisfazem a primeira. Toda escolha real $x=t$ serve, desde que se tome $y=3t+1$.
+
+Seria um erro concluir que qualquer par serve. O par $(1,0)$, por exemplo, viola a primeira equação. O que ficou livre foi a escolha de uma das coordenadas, e a outra continua determinada.
+
+:::tente
+Se trocarmos somente o segundo membro da segunda equação por 2, que pares sobram?
+:::resposta
+A substituição produzirá $-2=2$. Essa afirmação é sempre falsa. Nenhum par da primeira reta está na segunda.
+:::

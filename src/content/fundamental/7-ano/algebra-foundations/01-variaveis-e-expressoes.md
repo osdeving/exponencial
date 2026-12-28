@@ -19,140 +19,51 @@ canonicalIds:
   - ALG.01.05
   - ALG.01.07
 ---
-# Variáveis e Expressões
+Um ingresso custa $12$ reais. Para dois ingressos, pagam-se $12+12=24$ reais. Para cinco, $12\cdot5=60$. A operação é a mesma em cada compra. Se chamarmos de $q$ a quantidade de ingressos, podemos escrever o preço total de uma só vez, $12\cdot q$, ou simplesmente $12q$.
 
-Álgebra começa quando usamos letras para representar números. A letra não é um enfeite: ela guarda um valor que pode ser conhecido, desconhecido ou variável.
+A letra $q$ é uma **variável**. O conjunto dos valores que ela pode assumir depende do problema. Aqui admitimos quantidades inteiras não negativas. A conta $12\cdot1{,}5$ tem sentido aritmético, mas uma compra de um ingresso e meio não está prevista. Em outro problema, $q$ poderia medir a distância de uma viagem e assumir valores fracionários.
 
-Exemplo:
+## Traduzir uma frase para a álgebra
 
-> Um ingresso custa R$ 12. Quanto custam $q$ ingressos?
+Uma **expressão algébrica** combina números, letras e operações. O modo de escrever indica em que ordem as operações são feitas.
 
-Se $q$ é a quantidade de ingressos, o preço total é:
-
-$$
-12q
-$$
-
-Isso significa $12 \cdot q$.
-
-## O que é variável
-
-Uma variável é uma letra usada para representar um valor.
-
-| Situação | Variável possível | Significado |
-| --- | --- | --- |
-| número de cadernos | $c$ | quantidade de cadernos |
-| idade de uma pessoa | $i$ | idade |
-| lado de um quadrado | $l$ | medida do lado |
-| tempo de viagem | $t$ | tempo |
-
-Podemos escolher qualquer letra, mas é comum usar uma letra que lembre a grandeza.
-
-## Expressão algébrica
-
-Uma expressão algébrica combina números, letras e operações.
-
-Exemplos:
-
-- $x + 5$
-- $3a$
-- $2n - 1$
-- $l^2$
-- $4p + 10$
-
-Ela não tem necessariamente uma resposta única enquanto o valor da variável não for escolhido.
-
-## Traduzindo linguagem verbal para álgebra
-
-| Frase | Expressão |
+| Em palavras | Expressão |
 | --- | --- |
-| um número mais 7 | $x + 7$ |
-| o dobro de um número | $2x$ |
-| o triplo de um número menos 4 | $3x - 4$ |
-| metade de um número | $\frac{x}{2}$ |
-| o quadrado de um número | $x^2$ |
+| Somar sete a um número | $x+7$ |
+| Dobrar um número | $2x$ |
+| Triplicar um número e retirar quatro do resultado | $3x-4$ |
+| Retirar quatro de um número e triplicar o resultado | $3(x-4)$ |
+| Tomar a metade de um número | $x/2$ |
+| Elevar um número ao quadrado | $x^2$ |
 
-Essa tradução é um dos pontos mais importantes da álgebra. Primeiro entendemos a frase; depois escolhemos uma letra e montamos a expressão.
+Nas duas linhas que envolvem o triplo, compare os resultados para $x=10$. Na primeira, de $30$ retiramos $4$ e sobram $26$. Na segunda, triplicamos $6$ e obtemos $18$. O parêntese fez com que a retirada de $4$ também fosse triplicada.
 
-## Valor numérico
+## Substituir um valor
 
-O valor numérico de uma expressão é o resultado quando substituímos a variável por um número.
-
-Exemplo:
-
-$$
-2x + 3
-$$
-
-Se $x = 5$, então:
+O **valor numérico** de $2x+3$, para $x=5$, é $2\cdot5+3=13$. Já em $a^2-4$, a escolha $a=6$ dá $36-4=32$. Se escolhermos $a=-6$, precisamos substituir a letra pelo número inteiro, incluindo o sinal.
 
 $$
-2\cdot 5 + 3 = 10 + 3 = 13
+(-6)^2-4=(-6)(-6)-4=32.
 $$
 
-Logo, o valor numérico da expressão é 13.
+Escrever $-6^2-4$ daria $-36-4=-40$. Nessa última expressão o sinal de menos fica fora da potência. Os parênteses registram exatamente o que ocupa o lugar da letra.
 
-Outro exemplo:
+## Da expressão à equação
 
-$$
-a^2 - 4
-$$
+Com $3x+2$ podemos calcular uma saída para cada escolha de $x$. Já a **equação** $3x+2=11$ pede os valores de $x$ que tornam a igualdade verdadeira. Como $11-2=9$ e $9/3=3$, a resposta é $x=3$. Substituir esse valor na expressão inicial devolve $3\cdot3+2=11$.
 
-Se $a = 6$:
+Uma corrida custa cinco reais de partida e dois por quilômetro. Para $q$ quilômetros o preço é $5+2q$ reais. Uma viagem de oito quilômetros custa $5+2\cdot8=21$ reais. Se conhecemos só o preço final de $21$ reais, podemos descobrir a distância resolvendo $5+2q=21$. A mesma relação permite calcular em ambos os sentidos.
 
-$$
-6^2 - 4 = 36 - 4 = 32
-$$
+:::tente
+Um grupo compra $q$ ingressos de $12$ reais e paga uma taxa de $3$ reais por compra. Qual é a diferença entre comprar tudo junto e comprar cada ingresso separadamente, para $q\ge1$?
+:::resposta
+Juntos, os ingressos custam $12q+3$ reais. Separados, custam $q(12+3)=15q$ reais. A diferença é $15q-(12q+3)=3(q-1)$ reais. Na compra conjunta evitam-se $q-1$ taxas.
+:::
 
-## Expressão algébrica não é equação
+## Prática de leitura
 
-Uma expressão não tem sinal de igualdade obrigando algo a acontecer.
-
-Exemplo de expressão:
-
-$$
-3x + 2
-$$
-
-Exemplo de equação:
-
-$$
-3x + 2 = 11
-$$
-
-A equação faz uma pergunta: qual valor de $x$ torna a igualdade verdadeira?
-
-## Exemplo contextualizado
-
-Uma corrida de aplicativo cobra R$ 5 de taxa fixa mais R$ 2 por quilômetro. Se $q$ é a quantidade de quilômetros, o preço é:
-
-$$
-5 + 2q
-$$
-
-Se a corrida tem 8 km:
-
-$$
-5 + 2\cdot 8 = 5 + 16 = 21
-$$
-
-O preço é R$ 21.
-
-## Erros comuns
-
-- escrever $x5$ em vez de $5x$;
-- achar que $2x$ significa $2 + x$;
-- substituir a variável e esquecer a ordem das operações;
-- misturar expressão com equação.
-
-## Prática guiada
-
-1. Traduza: "o dobro de um número mais 9".
-2. Traduza: "um número dividido por 4".
-3. Calcule o valor de $3x - 2$ para $x = 6$.
-4. Calcule o valor de $a^2 + 1$ para $a = 4$.
-5. Uma camiseta custa R$ 30. Escreva uma expressão para $q$ camisetas.
-
-## Ideia para guardar
-
-Álgebra é uma linguagem. A letra permite falar de muitos casos ao mesmo tempo, sem precisar repetir uma conta para cada número possível.
+1. Dobre um número e some nove ao resultado. Escreva a expressão.
+2. Represente a quarta parte de um número.
+3. Calcule $3x-2$ para $x=6$.
+4. Calcule $a^2+1$ para $a=4$ e para $a=-4$.
+5. Cada camiseta custa $30$ reais. Escreva uma expressão para o preço de $q$ camisetas.

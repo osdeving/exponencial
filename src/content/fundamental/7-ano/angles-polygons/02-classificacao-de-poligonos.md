@@ -3,7 +3,7 @@ id: polygons-properties
 topicId: angles-polygons
 title: Classificação de Polígonos
 difficulty: Médio
-estimatedMinutes: 16
+estimatedMinutes: 31
 order: 2
 summary: Organiza polígonos por lados, ângulos, convexidade, diagonais e regularidade.
 status: ready
@@ -26,7 +26,7 @@ canonicalIds:
 
 Um polígono é uma figura plana fechada formada por segmentos de reta.
 
-A palavra importante aqui é **fechada**: os lados precisam formar um contorno completo, sem abertura.
+Aqui estudaremos polígonos simples. Ao percorrer a borda, voltamos ao vértice inicial sem cruzar um lado já percorrido nem visitar duas vezes outro vértice. Cada lado encontra os vizinhos apenas nas extremidades. Duas partes consecutivas de um mesmo trecho reto contam como um único lado.
 
 ## O que é e o que não é polígono
 
@@ -93,7 +93,7 @@ Exemplos:
 - quadrado;
 - pentágono regular.
 
-Um retângulo comum não é regular, porque os ângulos são iguais, mas os lados não são todos iguais.
+Um retângulo de lados 3 e 5 tem todos os ângulos retos. Seus lados têm medidas diferentes, de modo que ele falha em uma das condições de regularidade.
 
 ## Diagonais
 
@@ -144,10 +144,6 @@ Isso informa:
 4. O que precisa acontecer para um polígono ser regular?
 5. Um polígono com reentrância é convexo ou côncavo?
 
-## Ideia para guardar
-
-Classificar polígonos é observar propriedades: número de lados, forma dos ângulos, presença de reentrância, diagonais e regularidade.
-
 ## Do centro até cada lado
 
 Num polígono regular convexo, unir o centro aos vértices forma tantos triângulos iguais quantos são os lados. Cada triângulo tem dois lados iguais aos raios da circunferência que passa pelos vértices. O ângulo no centro mede $360^\circ/n$, pois os $n$ ângulos completam uma volta e são iguais.
@@ -161,3 +157,19 @@ A=\frac{nsa}{2}=\frac{Pa}{2}.
 $$
 
 No quadrado de lado $8$, o apótema mede $4$, metade da distância entre lados opostos. O perímetro é $32$ e a área vale $32\cdot4/2=64$. Se um polígono não for regular, não se pode supor que todos os lados estejam à mesma distância de um centro.
+
+### O que uma diagonal pode contar
+
+Escolha um vértice de um octógono convexo. Dos oito vértices, exclua o próprio e os seus dois vizinhos. Sobram cinco para formar diagonais a partir dele. Repetindo a lista em cada vértice, contaríamos $8\cdot5=40$ segmentos. Contudo, a diagonal anotada de $A$ até $D$ reaparece na lista de $D$ até $A$. Como cada diagonal tem exatamente dois extremos, dividimos por 2 e obtemos 20.
+
+O mesmo raciocínio dá $n(n-3)/2$ diagonais em um polígono simples de $n$ lados. Em um polígono côncavo algumas podem passar pelo exterior, pois a definição exige apenas vértices não vizinhos.
+
+### Quais ladrilhos regulares podem encontrar-se num vértice?
+
+Numa pavimentação sem folgas, os ângulos que chegam ao mesmo ponto devem completar uma volta. Se forem todos iguais, cada um deverá caber um número inteiro de vezes em $360^\circ$. Um triângulo equilátero contribui com $60^\circ$ e um quadrado com $90^\circ$. Assim podemos juntar seis triângulos ou quatro quadrados em cada vértice. A exigência é local. Para formar um piso, é preciso repetir o encaixe ao longo de todas as bordas.
+
+:::tente
+Que polígono tem exatamente cinco diagonais partindo de cada vértice? Essas diagonais exigem que a figura seja regular?
+:::resposta
+De $n-3=5$ vem $n=8$. Qualquer octógono simples serve, pois o número de vizinhos não depende do comprimento dos lados.
+:::

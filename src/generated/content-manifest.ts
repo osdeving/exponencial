@@ -1060,7 +1060,7 @@ export const LESSONS: Lesson[] = [
     "title": "Introdução às Frações",
     "content": "",
     "difficulty": "Fácil",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 17,
     "order": 1,
     "summary": "Apresenta a ideia de parte de um todo e a leitura de numerador e denominador.",
     "goals": [
@@ -1088,9 +1088,9 @@ export const LESSONS: Lesson[] = [
     "title": "Operações com Frações",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 16,
+    "estimatedMinutes": 20,
     "order": 2,
-    "summary": "Consolida soma, subtração e multiplicação com frações.",
+    "summary": "Justificar as quatro operações com frações, converter números mistos e interpretar o resto de uma divisão.",
     "goals": [
       "Somar frações com mesmo denominador",
       "Resolver soma com MMC",
@@ -1243,7 +1243,7 @@ export const LESSONS: Lesson[] = [
     "title": "Perímetros e Polígonos",
     "content": "",
     "difficulty": "Fácil",
-    "estimatedMinutes": 13,
+    "estimatedMinutes": 20,
     "order": 1,
     "summary": "Distingue contorno e área com figuras simples.",
     "goals": [
@@ -1267,7 +1267,7 @@ export const LESSONS: Lesson[] = [
     "title": "Triângulos e Áreas",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 15,
+    "estimatedMinutes": 26,
     "order": 2,
     "summary": "Apresenta a fórmula da área do triângulo e a ideia de base e altura.",
     "goals": [
@@ -1294,7 +1294,7 @@ export const LESSONS: Lesson[] = [
     "title": "Medidas, Unidades e Conversões",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 18,
+    "estimatedMinutes": 32,
     "order": 3,
     "summary": "Organiza medidas de comprimento, área e capacidade em situações práticas.",
     "goals": [
@@ -1549,7 +1549,7 @@ export const LESSONS: Lesson[] = [
     "title": "Medida e Classificação de Ângulos",
     "content": "",
     "difficulty": "Fácil",
-    "estimatedMinutes": 14,
+    "estimatedMinutes": 29,
     "order": 1,
     "summary": "Define ângulo, grau, medida angular e classifica ângulos pela abertura.",
     "goals": [
@@ -1573,7 +1573,7 @@ export const LESSONS: Lesson[] = [
     "title": "Classificação de Polígonos",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 16,
+    "estimatedMinutes": 31,
     "order": 2,
     "summary": "Organiza polígonos por lados, ângulos, convexidade, diagonais e regularidade.",
     "goals": [
@@ -1600,7 +1600,7 @@ export const LESSONS: Lesson[] = [
     "title": "Soma dos Ângulos e Triângulos",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 17,
+    "estimatedMinutes": 49,
     "order": 3,
     "summary": "Relaciona soma dos ângulos internos, ângulos externos e classificação de triângulos.",
     "goals": [
@@ -2171,7 +2171,7 @@ export const LESSONS: Lesson[] = [
     "title": "Semelhança de Triângulos",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 26,
     "order": 1,
     "summary": "Reconhecer triângulos semelhantes e deduzir as proporções de Tales.",
     "goals": [
@@ -2193,7 +2193,7 @@ export const LESSONS: Lesson[] = [
     "title": "Teorema de Pitágoras",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 21,
     "order": 2,
     "summary": "Demonstrar a relação entre os quadrados dos catetos e o da hipotenusa.",
     "goals": [
@@ -2213,7 +2213,7 @@ export const LESSONS: Lesson[] = [
     "title": "Relações Métricas no Triângulo Retângulo",
     "content": "",
     "difficulty": "Difícil",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 18,
     "order": 3,
     "summary": "Deduzir relações de projeção e altura usando triângulos semelhantes.",
     "goals": [
@@ -2234,7 +2234,7 @@ export const LESSONS: Lesson[] = [
     "title": "Sólidos Geométricos e Planificações",
     "content": "",
     "difficulty": "Fácil",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 28,
     "order": 1,
     "summary": "Relacionar a forma de um sólido às peças de sua planificação.",
     "goals": [
@@ -2262,7 +2262,7 @@ export const LESSONS: Lesson[] = [
     "title": "Volume de Prismas e Cilindros",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 28,
     "order": 2,
     "summary": "Relacionar o volume às áreas dos cortes feitos paralelamente à base.",
     "goals": [
@@ -2283,7 +2283,7 @@ export const LESSONS: Lesson[] = [
     "title": "Área Total dos Sólidos",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 28,
     "order": 3,
     "summary": "Calcular áreas de superfícies pela decomposição em figuras planas.",
     "goals": [
@@ -3017,7 +3017,7 @@ export const LESSONS: Lesson[] = [
     "title": "Distância entre Pontos e Ponto Médio",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 15,
+    "estimatedMinutes": 24,
     "order": 1,
     "summary": "Calcular distância, ponto médio e área com diferenças de coordenadas.",
     "goals": [
@@ -3040,7 +3040,7 @@ export const LESSONS: Lesson[] = [
     "title": "Equação Reduzida da Reta",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 15,
+    "estimatedMinutes": 19,
     "order": 2,
     "summary": "Determinar uma reta por dois pontos e encontrar cruzamentos.",
     "goals": [
@@ -3062,7 +3062,7 @@ export const LESSONS: Lesson[] = [
     "title": "Paralelismo e Perpendicularidade",
     "content": "",
     "difficulty": "Difícil",
-    "estimatedMinutes": 15,
+    "estimatedMinutes": 21,
     "order": 3,
     "summary": "Comparar direções de retas e calcular a distância perpendicular.",
     "goals": [
@@ -3437,7 +3437,7 @@ export const LESSONS: Lesson[] = [
     "title": "Símbolos, notação e convenções",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 13,
     "order": 1,
     "summary": "Traduzir uma convenção antes de calcular.",
     "goals": [
@@ -3458,7 +3458,7 @@ export const LESSONS: Lesson[] = [
     "title": "Igualdade, desigualdade e equivalência",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 14,
     "order": 2,
     "summary": "Distinguir igualdade de números e equivalência de condições.",
     "goals": [
@@ -3479,7 +3479,7 @@ export const LESSONS: Lesson[] = [
     "title": "Variáveis, constantes, parâmetros e incógnitas",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 13,
     "order": 3,
     "summary": "Distinguir o papel de uma letra pelo que está fixado.",
     "goals": [
@@ -3500,7 +3500,7 @@ export const LESSONS: Lesson[] = [
     "title": "Sentenças matemáticas abertas e fechadas",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 13,
     "order": 4,
     "summary": "Localizar as variáveis livres de uma sentença.",
     "goals": [
@@ -3521,7 +3521,7 @@ export const LESSONS: Lesson[] = [
     "title": "Proposições e valor lógico",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 13,
     "order": 5,
     "summary": "Reconhecer uma proposição e determinar sua verdade.",
     "goals": [
@@ -3544,7 +3544,7 @@ export const LESSONS: Lesson[] = [
     "title": "Conectivos lógicos básicos",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 18,
     "order": 6,
     "summary": "Decidir quando uma implicação falha.",
     "goals": [
@@ -3567,7 +3567,7 @@ export const LESSONS: Lesson[] = [
     "title": "Quantificadores básicos",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 14,
     "order": 7,
     "summary": "Distinguir uma escolha comum de uma escolha que depende da entrada.",
     "goals": [
@@ -3590,7 +3590,7 @@ export const LESSONS: Lesson[] = [
     "title": "Negação de enunciados",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 14,
     "order": 8,
     "summary": "Negar uma afirmação preservando as fronteiras do domínio.",
     "goals": [
@@ -3613,7 +3613,7 @@ export const LESSONS: Lesson[] = [
     "title": "Contraexemplos e verificação de validade",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 16,
     "order": 9,
     "summary": "Verificar se um exemplo atende à hipótese e contraria a conclusão.",
     "goals": [
@@ -3676,7 +3676,7 @@ export const LESSONS: Lesson[] = [
     "title": "Elemento e pertinência",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 13,
     "order": 3,
     "summary": "Reconhecer o objeto à esquerda do símbolo de pertinência.",
     "goals": [
@@ -3697,7 +3697,7 @@ export const LESSONS: Lesson[] = [
     "title": "Subconjunto e inclusão",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 4,
     "summary": "Verificar uma inclusão elemento por elemento.",
     "goals": [
@@ -3718,7 +3718,7 @@ export const LESSONS: Lesson[] = [
     "title": "Igualdade de conjuntos",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 13,
     "order": 5,
     "summary": "Provar igualdade pelas duas inclusões.",
     "goals": [
@@ -3760,7 +3760,7 @@ export const LESSONS: Lesson[] = [
     "title": "União",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 13,
     "order": 7,
     "summary": "Reunir elementos sem contar duas vezes os que se repetem.",
     "goals": [
@@ -3781,7 +3781,7 @@ export const LESSONS: Lesson[] = [
     "title": "Interseção",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 14,
     "order": 8,
     "summary": "Impor duas condições ao mesmo elemento.",
     "goals": [
@@ -3802,7 +3802,7 @@ export const LESSONS: Lesson[] = [
     "title": "Diferença",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 14,
     "order": 9,
     "summary": "Retirar de um conjunto as entradas de outro.",
     "goals": [
@@ -3823,7 +3823,7 @@ export const LESSONS: Lesson[] = [
     "title": "Complementar",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 13,
     "order": 10,
     "summary": "Calcular complementos e justificar as leis de De Morgan.",
     "goals": [
@@ -3844,9 +3844,9 @@ export const LESSONS: Lesson[] = [
     "title": "Diagramas de Venn",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 17,
     "order": 11,
-    "summary": "Preencher as regiões de um diagrama a partir das interseções.",
+    "summary": "Distribuir leitores e alunos por dois ou três conjuntos e distinguir quem pertence a pelo menos dois de quem pertence a exatamente dois.",
     "goals": [
       "Preencher as regiões de um diagrama a partir das interseções"
     ],
@@ -3865,7 +3865,7 @@ export const LESSONS: Lesson[] = [
     "title": "Cardinalidade finita",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 16,
     "order": 12,
     "summary": "Contar uma união finita sem duplicatas.",
     "goals": [
@@ -3886,7 +3886,7 @@ export const LESSONS: Lesson[] = [
     "title": "Partição de conjuntos",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 14,
     "order": 13,
     "summary": "Verificar cobertura e disjunção numa partição.",
     "goals": [
@@ -3908,7 +3908,7 @@ export const LESSONS: Lesson[] = [
     "title": "Produto cartesiano",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 14,
     "order": 14,
     "summary": "Formar pares com a primeira coordenada e a segunda bem determinadas.",
     "goals": [
@@ -3929,7 +3929,7 @@ export const LESSONS: Lesson[] = [
     "title": "Pares ordenados",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 13,
     "order": 1,
     "summary": "Usar a igualdade de pares para determinar coordenadas.",
     "goals": [
@@ -3950,7 +3950,7 @@ export const LESSONS: Lesson[] = [
     "title": "Relação binária",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 16,
     "order": 2,
     "summary": "Construir uma relação a partir de uma condição sobre pares.",
     "goals": [
@@ -3971,7 +3971,7 @@ export const LESSONS: Lesson[] = [
     "title": "Domínio, contradomínio e imagem",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 17,
     "order": 3,
     "summary": "Distinguir os valores de saída admitidos dos efetivamente atingidos.",
     "goals": [
@@ -3993,7 +3993,7 @@ export const LESSONS: Lesson[] = [
     "title": "Representações por conjunto, tabela, diagrama e gráfico",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 4,
     "summary": "Traduzir uma relação entre tabela, setas e gráfico.",
     "goals": [
@@ -4014,7 +4014,7 @@ export const LESSONS: Lesson[] = [
     "title": "Fração como número racional",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 17,
     "order": 1,
     "summary": "Reconhecer escritas diferentes do mesmo racional.",
     "goals": [
@@ -4035,7 +4035,7 @@ export const LESSONS: Lesson[] = [
     "title": "Representação fracionária e decimal",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 16,
     "order": 2,
     "summary": "Passar da escrita decimal à fração e voltar.",
     "goals": [
@@ -4056,7 +4056,7 @@ export const LESSONS: Lesson[] = [
     "title": "Dízima finita e dízima periódica",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 20,
     "order": 3,
     "summary": "Prever se a divisão termina ou passa a repetir algarismos.",
     "goals": [
@@ -4077,13 +4077,18 @@ export const LESSONS: Lesson[] = [
     "title": "Fração geratriz",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 28,
     "order": 4,
-    "summary": "Eliminar uma cauda periódica por subtração.",
+    "summary": "Reconhecer o período, deduzir a regra dos noves e dos zeros e conferir a fração pelos restos da divisão.",
     "goals": [
-      "Eliminar uma cauda periódica por subtração"
+      "Distinguir período de anteperíodo",
+      "Explicar a escolha dos multiplicadores",
+      "Verificar o resultado por divisão"
     ],
-    "prerequisites": [],
+    "prerequisites": [
+      "num-05-numeros-racionais-num-05-02",
+      "num-05-numeros-racionais-num-05-03"
+    ],
     "tags": [
       "num-05-04",
       "intermediario"
@@ -4099,7 +4104,7 @@ export const LESSONS: Lesson[] = [
     "title": "Reta numérica dos racionais",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 17,
     "order": 5,
     "summary": "Localizar racionais negativos e calcular pontos médios.",
     "goals": [
@@ -4120,7 +4125,7 @@ export const LESSONS: Lesson[] = [
     "title": "Comparação e ordem",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 16,
     "order": 6,
     "summary": "Comparar frações respeitando o sinal dos denominadores.",
     "goals": [
@@ -4141,7 +4146,7 @@ export const LESSONS: Lesson[] = [
     "title": "Operações com racionais",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 22,
     "order": 7,
     "summary": "Justificar as quatro operações por meio da unidade escolhida.",
     "goals": [
@@ -4780,7 +4785,7 @@ export const LESSONS: Lesson[] = [
     "title": "Ponto, reta, plano e espaço",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 1,
     "summary": "Identificar os dados que determinam uma reta ou um plano.",
     "goals": [
@@ -4801,7 +4806,7 @@ export const LESSONS: Lesson[] = [
     "title": "Semirreta e segmento",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 14,
     "order": 2,
     "summary": "Distinguir a ordem dos extremos na descrição de um segmento e de uma semirreta.",
     "goals": [
@@ -4822,7 +4827,7 @@ export const LESSONS: Lesson[] = [
     "title": "Posições relativas entre retas",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 14,
     "order": 3,
     "summary": "Classificar retas pela direção e pelos pontos em comum.",
     "goals": [
@@ -4843,7 +4848,7 @@ export const LESSONS: Lesson[] = [
     "title": "Posições relativas entre reta e plano",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 17,
     "order": 4,
     "summary": "Decidir quando uma reta está contida num plano, o atravessa ou é paralela a ele.",
     "goals": [
@@ -4865,7 +4870,7 @@ export const LESSONS: Lesson[] = [
     "title": "Posições relativas entre planos",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 17,
     "order": 5,
     "summary": "Distinguir planos paralelos, coincidentes e secantes.",
     "goals": [
@@ -4887,7 +4892,7 @@ export const LESSONS: Lesson[] = [
     "title": "Paralelogramo",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 18,
     "order": 1,
     "summary": "Deduzir a igualdade de lados opostos a partir do paralelismo.",
     "goals": [
@@ -4908,7 +4913,7 @@ export const LESSONS: Lesson[] = [
     "title": "Retângulo",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 14,
     "order": 2,
     "summary": "Justificar a igualdade das diagonais de um retângulo.",
     "goals": [
@@ -4929,7 +4934,7 @@ export const LESSONS: Lesson[] = [
     "title": "Losango",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 14,
     "order": 3,
     "summary": "Relacionar as diagonais de um losango ao lado e à área.",
     "goals": [
@@ -4950,7 +4955,7 @@ export const LESSONS: Lesson[] = [
     "title": "Quadrado",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 14,
     "order": 4,
     "summary": "Obter o lado ou a área do quadrado conhecendo uma diagonal.",
     "goals": [
@@ -4971,7 +4976,7 @@ export const LESSONS: Lesson[] = [
     "title": "Trapézio",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 19,
     "order": 5,
     "summary": "Deduzir a área do trapézio por duplicação.",
     "goals": [
@@ -4992,7 +4997,7 @@ export const LESSONS: Lesson[] = [
     "title": "Propriedades de diagonais e ângulos",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 6,
     "summary": "Reconhecer um paralelogramo pelo ponto médio de suas diagonais.",
     "goals": [
@@ -5013,7 +5018,7 @@ export const LESSONS: Lesson[] = [
     "title": "Elementos da circunferência",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 1,
     "summary": "Distinguir círculo, circunferência, corda e diâmetro.",
     "goals": [
@@ -5034,7 +5039,7 @@ export const LESSONS: Lesson[] = [
     "title": "Arcos, cordas e setores",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 14,
     "order": 2,
     "summary": "Relacionar a medida de uma corda à distância ao centro.",
     "goals": [
@@ -5055,7 +5060,7 @@ export const LESSONS: Lesson[] = [
     "title": "Ângulo central e ângulo inscrito",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 17,
     "order": 3,
     "summary": "Identificar o arco que determina um ângulo inscrito.",
     "goals": [
@@ -5076,7 +5081,7 @@ export const LESSONS: Lesson[] = [
     "title": "Ângulos na circunferência",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 18,
     "order": 4,
     "summary": "Calcular ângulos formados por cordas ou secantes.",
     "goals": [
@@ -5097,7 +5102,7 @@ export const LESSONS: Lesson[] = [
     "title": "Posições relativas entre reta e circunferência",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 5,
     "summary": "Decidir se uma reta atravessa, toca ou evita a circunferência.",
     "goals": [
@@ -5118,7 +5123,7 @@ export const LESSONS: Lesson[] = [
     "title": "Tangência",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 14,
     "order": 6,
     "summary": "Derivar a igualdade dos segmentos tangentes traçados de um ponto exterior.",
     "goals": [
@@ -5139,7 +5144,7 @@ export const LESSONS: Lesson[] = [
     "title": "Potência de ponto",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 14,
     "order": 7,
     "summary": "Explicar por que o produto dos segmentos de uma secante independe de sua direção.",
     "goals": [
@@ -5160,7 +5165,7 @@ export const LESSONS: Lesson[] = [
     "title": "Comprimento da circunferência",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 14,
     "order": 8,
     "summary": "Passar do diâmetro ao comprimento da volta completa.",
     "goals": [
@@ -5181,7 +5186,7 @@ export const LESSONS: Lesson[] = [
     "title": "Área do círculo",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 9,
     "summary": "Relacionar a área do disco ao raio e ao comprimento da borda.",
     "goals": [
@@ -5202,7 +5207,7 @@ export const LESSONS: Lesson[] = [
     "title": "Coroas e setores circulares",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 10,
     "summary": "Calcular a parte de uma coroa circular delimitada por dois raios.",
     "goals": [
@@ -5223,7 +5228,7 @@ export const LESSONS: Lesson[] = [
     "title": "Translação",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 18,
     "order": 1,
     "summary": "Obter um deslocamento a partir de dois pontos correspondentes e desfazê-lo.",
     "goals": [
@@ -5244,7 +5249,7 @@ export const LESSONS: Lesson[] = [
     "title": "Rotação",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 18,
     "order": 2,
     "summary": "Girar um ponto em torno de um centro escolhido.",
     "goals": [
@@ -5265,7 +5270,7 @@ export const LESSONS: Lesson[] = [
     "title": "Reflexão",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 3,
     "summary": "Construir a imagem de um ponto num espelho plano.",
     "goals": [
@@ -5286,7 +5291,7 @@ export const LESSONS: Lesson[] = [
     "title": "Simetria axial",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 16,
     "order": 4,
     "summary": "Verificar se uma reta é eixo de simetria de uma figura.",
     "goals": [
@@ -5307,7 +5312,7 @@ export const LESSONS: Lesson[] = [
     "title": "Simetria central",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 16,
     "order": 5,
     "summary": "Determinar o centro de uma meia-volta e testar a simetria de uma figura.",
     "goals": [
@@ -5328,7 +5333,7 @@ export const LESSONS: Lesson[] = [
     "title": "Homotetia",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 16,
     "order": 6,
     "summary": "Distinguir o fator de escala dos comprimentos do fator das áreas.",
     "goals": [
@@ -5350,7 +5355,7 @@ export const LESSONS: Lesson[] = [
     "title": "Construções elementares com régua e compasso",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 16,
     "order": 7,
     "summary": "Construir uma mediatriz e uma bissetriz com régua sem marcas e compasso.",
     "goals": [
@@ -5373,7 +5378,7 @@ export const LESSONS: Lesson[] = [
     "title": "Projeção ortogonal",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 8,
     "summary": "Encontrar o pé da perpendicular e justificar a menor distância a uma reta.",
     "goals": [
@@ -5395,7 +5400,7 @@ export const LESSONS: Lesson[] = [
     "title": "Lugares geométricos",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 16,
     "order": 9,
     "summary": "Caracterizar um conjunto de pontos por uma condição de distância.",
     "goals": [
@@ -5439,7 +5444,7 @@ export const LESSONS: Lesson[] = [
     "title": "Paralelismo e perpendicularidade no espaço",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 15,
+    "estimatedMinutes": 16,
     "order": 2,
     "summary": "Usar duas direções independentes para testar perpendicularidade a um plano.",
     "goals": [
@@ -5460,7 +5465,7 @@ export const LESSONS: Lesson[] = [
     "title": "Ângulo entre retas, retas e planos, planos",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 15,
+    "estimatedMinutes": 16,
     "order": 3,
     "summary": "Medir ângulos espaciais com cortes e projeções adequados.",
     "goals": [
@@ -5481,7 +5486,7 @@ export const LESSONS: Lesson[] = [
     "title": "Projeções ortogonais",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 15,
+    "estimatedMinutes": 16,
     "order": 4,
     "summary": "Calcular comprimentos projetados e recuperar uma distância espacial.",
     "goals": [
@@ -5841,7 +5846,7 @@ export const LESSONS: Lesson[] = [
     "title": "Equação reduzida",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 1,
     "summary": "Escrever a equação de uma circunferência a partir do centro e do raio.",
     "goals": [
@@ -5862,7 +5867,7 @@ export const LESSONS: Lesson[] = [
     "title": "Equação geral",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 2,
     "summary": "Passar da forma reduzida à forma geral sem perder o termo constante.",
     "goals": [
@@ -5883,7 +5888,7 @@ export const LESSONS: Lesson[] = [
     "title": "Centro e raio",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 3,
     "summary": "Completar quadrados para recuperar o centro e o raio.",
     "goals": [
@@ -5904,7 +5909,7 @@ export const LESSONS: Lesson[] = [
     "title": "Posições relativas entre ponto e circunferência",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 14,
     "order": 4,
     "summary": "Classificar um ponto pela diferença entre dois quadrados.",
     "goals": [
@@ -5925,7 +5930,7 @@ export const LESSONS: Lesson[] = [
     "title": "Reta e circunferência",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 5,
     "summary": "Calcular os pontos de encontro de uma reta com uma circunferência.",
     "goals": [
@@ -5946,7 +5951,7 @@ export const LESSONS: Lesson[] = [
     "title": "Duas circunferências",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 17,
     "order": 6,
     "summary": "Distinguir tangência interna, tangência externa e interseção de duas circunferências.",
     "goals": [
@@ -5967,7 +5972,7 @@ export const LESSONS: Lesson[] = [
     "title": "Problemas de tangência",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 7,
     "summary": "Obter uma reta tangente sem dividir por um coeficiente angular.",
     "goals": [
@@ -5988,7 +5993,7 @@ export const LESSONS: Lesson[] = [
     "title": "Inequações quadráticas com duas variáveis",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 8,
     "summary": "Descrever regiões circulares por desigualdades e decidir quais bordas pertencem à solução.",
     "goals": [
@@ -6011,7 +6016,7 @@ export const LESSONS: Lesson[] = [
     "title": "Parábola: definição e equação",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 15,
+    "estimatedMinutes": 18,
     "order": 1,
     "summary": "Obter a equação da parábola pela igualdade de duas distâncias.",
     "goals": [
@@ -6137,7 +6142,7 @@ export const LESSONS: Lesson[] = [
     "title": "Reconhecimento de cônica pela equação",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 15,
+    "estimatedMinutes": 24,
     "order": 7,
     "summary": "Reconhecer uma cônica alinhada aos eixos e verificar se ela é degenerada.",
     "goals": [
@@ -6284,7 +6289,7 @@ export const LESSONS: Lesson[] = [
     "title": "Coordenadas de vetor",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 15,
+    "estimatedMinutes": 16,
     "order": 6,
     "summary": "Representar deslocamentos em duas ou três dimensões numa base cartesiana.",
     "goals": [
@@ -6390,7 +6395,7 @@ export const LESSONS: Lesson[] = [
     "title": "Derivada como inclinação da tangente",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 28,
     "order": 2,
     "summary": "Escrever a reta tangente e reconhecer quando a derivada falha.",
     "goals": [

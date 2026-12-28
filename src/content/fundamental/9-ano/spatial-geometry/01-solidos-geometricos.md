@@ -3,7 +3,7 @@ id: spatial-solids
 topicId: spatial-geometry
 title: Sólidos Geométricos e Planificações
 difficulty: Fácil
-estimatedMinutes: 12
+estimatedMinutes: 28
 order: 1
 summary: Relacionar a forma de um sólido às peças de sua planificação.
 status: ready
@@ -50,3 +50,23 @@ Enquanto houver um ciclo fechado é possível continuar. Sobrará uma rede ligad
 Gire uma região retangular de lados $3$ e $5$ em torno do lado de comprimento $5$. Em cada altura, um segmento de comprimento $3$ varre um disco de raio $3$. Obtém-se um cilindro de altura $5$. Girar o mesmo retângulo em torno do outro lado produz um cilindro diferente.
 
 Ao girar um triângulo retângulo em torno de um cateto, os raios dos discos diminuem até zero, formando um cone. Girar um semidisco em torno de seu diâmetro gera uma esfera maciça. A distinção entre a região e seu contorno importa. Girando apenas o arco semicircular, obtemos a superfície da esfera.
+
+### Por que a lista de poliedros regulares é tão curta?
+
+Três quadrados que se encontram num canto do cubo somam $270^\circ$. Um quarto quadrado completaria $360^\circ$ e os quatro ficariam planos. Em cada vértice de um poliedro convexo, a soma dos ângulos das faces deve ficar abaixo de uma volta. Precisamos ainda de pelo menos três faces para formar um canto.
+
+Com triângulos equiláteros, cada um contribui com $60^\circ$. Cabem três, quatro ou cinco em torno de um vértice. São as configurações do tetraedro, do octaedro e do icosaedro. Com quadrados, só cabem três. Com pentágonos regulares, cada ângulo mede $108^\circ$ e três somam $324^\circ$. É o caso do dodecaedro. A partir do hexágono regular cada ângulo mede pelo menos $120^\circ$, o que elimina os polígonos restantes.
+
+A contagem restringe as possibilidades. Podemos conferir uma delas por Euler. Com três pentágonos em cada vértice, contar pontas das faces dá $5F=3V$. Contar suas bordas dá $5F=2E$. Substituindo em $V-E+F=2$, resulta $5F/3-5F/2+F=2$, isto é, $F/6=2$. São doze faces.
+
+### Contar as diagonais de um prisma
+
+Um segmento entre dois vértices que não pertencem a uma mesma face é uma diagonal do sólido. Num prisma pentagonal, escolha um vértice da base inferior. Não podemos ligá-lo a nenhum outro da própria base para formar uma diagonal do sólido. Dos cinco vértices superiores, o que fica na mesma aresta lateral e os dois vizinhos desse vértice compartilham faces com o escolhido. Sobram dois.
+
+Como há cinco escolhas para a ponta inferior, temos $5\cdot2=10$ diagonais do sólido. Cada uma foi contada uma única vez, sempre de baixo para cima. Para bases de $n$ lados obtemos $n(n-3)$. O prisma triangular, por exemplo, não tem diagonais do sólido, embora tenha diagonais nas faces laterais.
+
+:::tente
+Quantos vértices e arestas tem esse dodecaedro?
+:::resposta
+As doze faces dão $60$ ocorrências de pontas e $60$ de bordas. Cada vértice aparece três vezes e cada aresta, duas. Logo $V=20$ e $E=30$.
+:::

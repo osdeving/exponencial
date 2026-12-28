@@ -7,7 +7,7 @@ defaultType: self-check
 ## Questão 1
 
 ### Enunciado
-Quantos leem exatamente um dos gêneros no exemplo?
+Numa turma, 18 leem ficção, 12 leem poesia e 5 leem os dois gêneros. Quantos leem exatamente um deles?
 
 ### Resposta
 20.

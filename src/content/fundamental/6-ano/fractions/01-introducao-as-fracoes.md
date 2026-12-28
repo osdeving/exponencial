@@ -3,7 +3,7 @@ id: fractions-intro
 topicId: fractions
 title: Introdução às Frações
 difficulty: Fácil
-estimatedMinutes: 12
+estimatedMinutes: 17
 order: 1
 summary: Apresenta a ideia de parte de um todo e a leitura de numerador e denominador.
 status: ready
@@ -25,120 +25,50 @@ canonicalIds:
 ---
 # O que é uma Fração?
 
-Usamos frações quando queremos indicar **quantas partes de um todo estamos considerando**. Se uma pizza foi dividida em 8 pedaços iguais e você comeu 3, a quantidade comida pode ser representada por:
+Três pães iguais devem ser repartidos igualmente entre quatro pessoas. Podemos cortar cada pão em quatro e dar um pedaço de cada pão a cada pessoa. Cada uma recebe três quartos de pão. Outra maneira é distribuir primeiro dois pães em metades, uma metade por pessoa, e cortar em quatro o último pão. Cada um recebe meio pão e mais um quarto. Os dois procedimentos repartem a mesma quantidade igualmente.
+
+A fração $3/4$ descreve tanto o resultado da divisão $3\div4$ quanto uma medida formada por três cópias de $1/4$. Ao escolher o pão como unidade, podemos conferir a divisão juntando os quatro quinhões. Doze quartos recompõem três pães.
+
+## O que o denominador mede
+
+Em $3/4$, o **denominador** 4 diz em quantas partes iguais dividimos a unidade. O **numerador** 3 conta quantas dessas partes tomamos. Para medir comprimentos, exigimos comprimentos iguais. Para repartir uma área, exigimos áreas iguais, mesmo que as figuras tenham formatos diferentes.
+
+Marque um segmento de zero a um e divida-o ao meio. Divida ao meio cada metade. As marcas, lidas da esquerda para a direita, são
 
 $$
-\frac{3}{8}
+0,\quad\frac14,\quad\frac24,\quad\frac34,\quad\frac44=1.
 $$
 
-Em uma fração, o número de cima é o **numerador** e o número de baixo é o **denominador**.
+A metade já marcada antes do segundo corte coincide com $2/4$. É por isso que $1/2+1/4$ representa os mesmos três quartos do exemplo.
+
+:::tente
+Uma fita de 12 cm foi cortada em três pedaços de 2 cm, 4 cm e 6 cm. Uma pessoa ficou com um pedaço. Ela recebeu um terço da fita?
+:::resposta
+Só se recebeu o pedaço de 4 cm. Contar um dos três pedaços mede a fração do número de pedaços. Para saber a fração do comprimento, comparamos cada medida com 12 cm. As possibilidades são $2/12$, $4/12$ e $6/12$.
+:::
+
+## A leitura e o tamanho das partes
+
+Lemos $1/2$ como “um meio”, $3/5$ como “três quintos”, $7/10$ como “sete décimos” e $5/12$ como “cinco doze avos”. O nome dá a unidade de contagem. Zero desses pedaços dá zero, logo $0/5=0$. Já $5/0$ exigiria um número que multiplicado por zero produzisse cinco. Tal número não existe. Em qualquer fração o denominador deve ser diferente de zero.
+
+Enquanto trabalharmos com inteiros positivos, dizemos que a fração é **própria** se o numerador é menor que o denominador. Ela fica entre zero e um. Quando ele é maior ou igual, a fração é **imprópria**. Se o numerador é múltiplo do denominador, temos uma fração **aparente**, como $12/4=3$.
+
+Outra classificação olha para a escrita. Uma fração **decimal** tem denominador $10,100,1000,\ldots$. Nesta classificação, chamamos as outras de ordinárias. Um mesmo número pode aparecer das duas maneiras, como $3/5$ e $6/10$. A primeira é **irredutível**, pois 3 e 5 não têm divisor comum maior que 1.
+
+## De cinco terços a um número misto
+
+Prolongue a reta para além de 1. Andando em terços, chegamos a $3/3=1$, depois a $4/3$ e a $5/3$. Cinco terços contêm um grupo completo de três terços e mais dois terços. Escrevemos
 
 $$
-\frac{N}{D}
+\frac53=1+\frac23=1\frac23.
 $$
 
-- **Numerador:** indica quantas partes foram escolhidas.
-- **Denominador:** indica em quantas partes iguais o todo foi dividido.
+Na escrita de um **número misto**, a justaposição indica uma soma. Em fórmulas ou na calculadora, prefira escrever o sinal de adição para evitar que se leia uma multiplicação.
 
-## Leitura de frações
+O mesmo raciocínio vale para $17/3$. Como $17=5\cdot3+2$, ao dividir por 3 obtemos $5+2/3$. No sentido inverso, cada unidade completa fornece três terços. Assim, $5\cdot3+2$ devolve os dezessete terços do começo.
 
-- $1/2$ lê-se "um meio" ou "metade".
-- $1/4$ lê-se "um quarto".
-- $3/5$ lê-se "três quintos".
-- $7/10$ lê-se "sete décimos".
-
-Uma leitura correta já ajuda bastante a interpretar problemas do cotidiano com receita, dinheiro, tempo e medidas.
-
-## Tipos de frações
-
-### Fração própria
-
-É aquela em que o numerador é **menor** do que o denominador.
-
-Exemplos:
-
-- $3/5$
-- $2/7$
-
-### Fração imprópria
-
-É aquela em que o numerador é **maior ou igual** ao denominador.
-
-Exemplos:
-
-- $7/4$
-- $9/9$
-
-### Fração aparente
-
-É uma fração imprópria em que o numerador é múltiplo do denominador, então o resultado é um número inteiro.
-
-Exemplos:
-
-- $6/3 = 2$
-- $12/4 = 3$
-
-### Fração decimal
-
-Tem denominador igual a uma potência de 10.
-
-Exemplos:
-
-- $7/10$
-- $45/100$
-- $3/1000$
-
-### Fração ordinária
-
-É toda fração que **não** é decimal.
-
-Exemplos:
-
-- $4/7$
-- $11/3$
-
-### Fração irredutível
-
-É a fração que já está na forma mais simples, isto é, numerador e denominador não têm divisor comum maior que 1.
-
-Exemplos:
-
-- $2/3$
-- $5/8$
-
-## Número misto
-
-Quando uma fração imprópria representa "uma parte inteira mais uma parte fracionária", podemos escrevê-la como **número misto**.
-
-Exemplo:
-
-$$
-\frac{17}{3} = 5\frac{2}{3}
-$$
-
-Isso significa "cinco inteiros e dois terços".
-
-## Transformando fração imprópria em número misto
-
-Divida o numerador pelo denominador:
-
-$$
-17 \div 3 = 5 \text{ com resto } 2
-$$
-
-Então:
-
-$$
-\frac{17}{3} = 5\frac{2}{3}
-$$
-
-O quociente vira a parte inteira e o resto vira o novo numerador.
-
-## Dica de interpretação
-
-Se o denominador aumenta, cada parte fica menor. Por isso:
-
-- $1/3$ é maior do que $1/5$
-- $2/7$ representa menos do que $2/5$
-
-Antes de operar, vale sempre perguntar: **o denominador indica em quantas partes o inteiro foi dividido?**
+:::tente
+Uma receita usa $2\frac34$ xícaras de farinha. A única medida disponível é de um quarto de xícara. Quantas medidas cheias serão necessárias?
+:::resposta
+Cada xícara inteira pede quatro medidas. Duas xícaras pedem oito. Somando as três medidas restantes, usamos onze. A divisão $11=2\cdot4+3$ recupera o número misto.
+:::

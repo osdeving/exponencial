@@ -36,3 +36,15 @@ Em $ax+b=0$ com $a\ne0$, os dois passos anteriores forçam $x=-b/a$. Substituind
 Se o termo em $x$ desaparecer, examine o que restou. Em $2x+1=2x+3$ restará $1=3$, impossível. Em $2(x+1)=2x+2$, ambos os membros se reduzem à mesma expressão para qualquer valor de $x$.
 
 Fazer a mesma operação em ambos os membros só garante a volta quando a operação mantém as informações necessárias. Multiplicar $x=7$ por zero produz $0=0$. A nova igualdade aceitaria até $x=9$.
+
+## Quando a incógnita aparece nos dois pratos
+
+Em $5x+8=3x+20$, subtraia $3x$ nos dois membros. A parcela retirada depende da incógnita, mas para cada valor que experimentarmos será exatamente a mesma à esquerda e à direita. Assim obtemos $2x+8=20$, depois $2x=12$ e finalmente $x=6$. A conferência dá 38 nos dois membros.
+
+Também seria possível começar subtraindo $5x$. Teríamos $8=-2x+20$, depois $-12=-2x$ e a mesma resposta. A primeira escolha poupa uma divisão entre números negativos. A preferência por ela é uma questão de economia de cálculo.
+
+:::tente
+Para que valor de $k$ a equação $kx+2=4x+2$ tem mais de uma solução? O que ocorre nos demais casos?
+:::resposta
+Subtraia $4x+2$ dos dois membros. Fica $(k-4)x=0$. Para $k=4$, qualquer real resolve a equação. Se $k\ne4$, só $x=0$ serve.
+:::

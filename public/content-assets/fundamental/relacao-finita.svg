@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 530 323" aria-labelledby="title" font-family="system-ui, sans-serif" font-weight="600" text-anchor="middle" font-size="24" fill="#122037">
+  <title id="title">A mesma relação finita por setas e por três pontos</title>
+  <rect x="1" y="1" width="528" height="321" fill="#fcfcfa" stroke="#536575" stroke-width="2"/>
+<defs><marker id="end" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6z" fill="#086b48"/></marker></defs>
+<g font-size="20"><text x="127" y="33">Setas</text><text x="399" y="33">Gráfico</text></g>
+<rect x="24" y="58" width="64" height="234" rx="30" fill="#e2ecfa"/><rect x="166" y="58" width="64" height="234" rx="30" fill="#def4e9"/>
+<g stroke="#086b48" stroke-width="2.5" marker-end="url(#end)"><path d="M79 103L175 93"/><path d="M79 175L175 147"/><path d="M79 247L175 256"/></g>
+<g font-size="22"><text x="55" y="111">−1</text><text x="55" y="182">0</text><text x="55" y="253">2</text>
+<text x="199" y="98">−1</text><text x="199" y="153">1</text><text x="199" y="209">3</text><text x="199" y="264">5</text></g>
+<path d="M263 217h239m-170 -164v239" stroke="#374459" stroke-width="2.5"/>
+<g stroke="#71808e" stroke-width="1.5" stroke-dasharray="5 5"><path d="M332 77h112V217 M332 245H276v-28"/></g>
+<g font-weight="500" font-size="19"><text x="276" y="209">−1</text><text x="444" y="239">2</text><text x="310" y="238">0</text><text x="312" y="194">1</text><text x="312" y="82">5</text><text x="352" y="258">−1</text><text x="352" y="65">y</text><text x="505" y="240">x</text></g>
+<g fill="#0b6247"><circle cx="276" cy="245" r="6"/><circle cx="332" cy="189" r="6"/><circle cx="444" cy="77" r="6"/></g>
+</svg>

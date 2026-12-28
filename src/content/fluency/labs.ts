@@ -1,4 +1,10 @@
 export const labs = {
+  geratriz:{
+    name:'Fração geratriz',skills:['geratriz','ciclo-decimal'],
+    prompt:'Escolha as casas de uma dízima. Preveja quais linhas terão a mesma parte decimal.',
+    why:'Se o anteperíodo ocupa m casas e o período ocupa n, multiplicar por 10ᵐ e depois avançar mais n posições deixa exatamente a mesma sequência depois da vírgula nas duas linhas.',
+    try:'Compare o período 05 com o período 5. Confira cada resultado pela divisão e observe a ordem dos restos.',
+  },
   equivalencia:{
     name:'Frações equivalentes', skills:['equivalencia','porcentagem','decimais','razao','posicao','escala','segmentos','prova-taxa'],
     prompt:'Divida cada pedaço da primeira barra em partes iguais. Quanto da barra continua pintado?',

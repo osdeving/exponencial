@@ -16,170 +16,61 @@ tags:
 canonicalIds:
   - ALG.01.08
 ---
-# Padrões, Sequências e Generalização
+Numere as fileiras de uma arquibancada a partir de $1$. A primeira comporta cinco pessoas e cada fileira seguinte tem quatro lugares a mais que a anterior. Podemos contar os lugares da centésima fileira sem desenhar as outras noventa e nove.
 
-Um padrão aparece quando uma regra se repete. A álgebra entra quando conseguimos transformar essa regra em uma expressão que vale para qualquer posição.
-
-Observe a sequência:
-
-$$
-3,\ 6,\ 9,\ 12,\ 15,\ldots
-$$
-
-Ela aumenta de 3 em 3. Podemos continuar fazendo termo por termo, mas a álgebra permite perguntar: **qual é o termo da posição 100?**
-
-## Sequência e posição
-
-Uma sequência tem termos organizados por posição.
-
-| Posição $n$ | Termo |
-| --- | --- |
-| 1 | 3 |
-| 2 | 6 |
-| 3 | 9 |
-| 4 | 12 |
-| 5 | 15 |
-
-O termo é sempre 3 vezes a posição:
-
-$$
-a_n = 3n
-$$
-
-Se $n = 100$:
-
-$$
-a_{100} = 3\cdot 100 = 300
-$$
-
-## Lei de formação
-
-A lei de formação é a regra que gera os termos.
-
-Exemplo:
-
-$$
-5,\ 9,\ 13,\ 17,\ldots
-$$
-
-A sequência começa em 5 e aumenta de 4 em 4.
-
-Para encontrar a lei, observe:
-
-| Posição $n$ | Termo | Como aparece |
+| Posição $n$ | Número de acréscimos | Lugares |
 | --- | --- | --- |
-| 1 | 5 | $4\cdot1+1$ |
-| 2 | 9 | $4\cdot2+1$ |
-| 3 | 13 | $4\cdot3+1$ |
-| 4 | 17 | $4\cdot4+1$ |
+| $1$ | $0$ | $5$ |
+| $2$ | $1$ | $5+4=9$ |
+| $3$ | $2$ | $5+2\cdot4=13$ |
+| $4$ | $3$ | $5+3\cdot4=17$ |
 
-Então:
+Cada fileira corresponde a um termo de uma **sequência**. Escrevemos $a_n$ para a quantidade de lugares da fileira de índice $n$. Em $a_4=17$, o $4$ indica a posição e $17$ indica o valor naquela posição.
 
-$$
-a_n = 4n + 1
-$$
+## Da contagem à expressão geral
 
-## Padrões figurais
-
-Também podemos criar fórmulas a partir de desenhos.
-
-Imagine uma sequência de fileiras com quadradinhos:
-
-```text
-Figura 1: ■
-Figura 2: ■ ■
-Figura 3: ■ ■ ■
-Figura 4: ■ ■ ■ ■
-```
-
-A figura $n$ tem $n$ quadradinhos.
-
-Agora veja outro padrão:
-
-```text
-Figura 1: ■ ■ ■
-Figura 2: ■ ■ ■ ■ ■
-Figura 3: ■ ■ ■ ■ ■ ■ ■
-```
-
-As quantidades são:
+Para chegar à fileira $n$, partimos da primeira, que já tem cinco lugares, e acrescentamos quatro lugares $n-1$ vezes. Por isso
 
 $$
-3,\ 5,\ 7,\ldots
+a_n=5+4(n-1)=5+4n-4=4n+1.
 $$
 
-Cada figura aumenta 2 quadradinhos. A lei pode ser:
+Essa é uma **lei de formação**. Para $n=100$, obtemos $401$ lugares. Se contássemos cem acréscimos, o resultado seria $405$, capacidade da fileira seguinte.
+
+O raciocínio independe dos números do exemplo. Se o primeiro termo é $a_1$ e a diferença de cada termo para o anterior é sempre $d$, então $a_n=a_1+(n-1)d$. Reorganizando, obtemos $a_n=dn+(a_1-d)$. A constante no final corrige o fato de a contagem começar em um.
+
+Assim, começando em $3$ e somando $3$ a cada passo, obtemos $3n$. Começando em $10$ e somando $5$, obtemos $5n+5$. A diferença entre os termos determina o coeficiente de $n$, mas não basta para determinar a sequência inteira.
+
+## Duas maneiras de contar a mesma figura
+
+Construa uma figura com um quadradinho central e $n$ quadradinhos de cada lado. O quadradinho vazio marca o centro e entra na contagem.
 
 $$
-a_n = 2n + 1
+\begin{array}{c|c}
+1&\blacksquare\ \square\ \blacksquare\\
+2&\blacksquare\blacksquare\ \square\ \blacksquare\blacksquare\\
+3&\blacksquare\blacksquare\blacksquare\ \square\ \blacksquare\blacksquare\blacksquare
+\end{array}
 $$
 
-Testando:
+Contando os lados e o centro, encontramos $n+1+n=2n+1$. Contando os acréscimos desde a primeira figura, encontramos $3+2(n-1)$. As duas expressões concordam para qualquer posição, pois $3+2(n-1)=3+2n-2=2n+1$.
 
-- figura 1: $2\cdot1 + 1 = 3$;
-- figura 2: $2\cdot2 + 1 = 5$;
-- figura 3: $2\cdot3 + 1 = 7$.
+Com $n=1,2,3,\ldots$ produzimos os ímpares a partir de $3$. Para incluir $1$, basta admitir a figura de índice zero, formada só pelo centro.
 
-## Diferença constante
+## O que podemos deduzir de uma lista curta?
 
-Quando a diferença entre termos consecutivos é sempre a mesma, a sequência costuma ter uma lei do tipo:
+Os números $3,5,7$, sozinhos, não dizem como a figura seguinte deve ser construída. Uma regra poderia mandar acrescentar dois sempre. Outra poderia mandar acrescentar dois até a terceira figura e quatro a partir da quarta. Ambas reproduzem o trecho inicial. Foi a informação sobre os dois lados do quadradinho central que permitiu justificar a fórmula para todas as posições.
 
-$$
-a_n = dn + b
-$$
+:::tente
+Uma figura da sequência com quadradinho central pode ter exatamente $50$ quadradinhos? E $51$?
+:::resposta
+Retirado o centro, o restante precisa ser dividido em duas partes iguais, com um número inteiro de quadradinhos de cada lado. De $50$ sobrariam $49$, o que é impossível. De $51$ sobram $50$, isto é, $25$ de cada lado. Essa é a figura de índice $25$.
+:::
 
-Aqui, $d$ é a diferença constante.
+## Prática de generalização
 
-Exemplo:
-
-$$
-10,\ 15,\ 20,\ 25,\ldots
-$$
-
-A diferença é 5, então a fórmula começa com $5n$.
-
-Testando:
-
-- para $n=1$, $5n = 5$, mas queremos 10;
-- faltam 5.
-
-Então:
-
-$$
-a_n = 5n + 5
-$$
-
-## Generalizar
-
-Generalizar é sair do caso específico e criar uma regra geral.
-
-Exemplo:
-
-> O dobro de qualquer número mais 1.
-
-Se o número é $n$, a regra geral é:
-
-$$
-2n + 1
-$$
-
-Isso representa todos os números ímpares positivos quando $n$ é natural começando em 0.
-
-## Erros comuns
-
-- olhar só os dois primeiros termos e criar regra apressada;
-- confundir posição com termo;
-- esquecer de testar a lei em mais de uma posição;
-- achar que todo padrão cresce somando sempre a mesma coisa.
-
-## Prática guiada
-
-1. Encontre a lei de $2,\ 4,\ 6,\ 8,\ldots$.
-2. Encontre a lei de $7,\ 10,\ 13,\ 16,\ldots$.
-3. Qual é o 20º termo da sequência $a_n = 5n - 2$?
-4. Uma figura tem $3n$ palitos na posição $n$. Quantos palitos tem a figura 8?
-5. Crie uma sequência cuja lei seja $a_n = 2n + 4$.
-
-## Ideia para guardar
-
-Um padrão mostra repetição. Uma fórmula mostra a repetição de forma geral, permitindo calcular qualquer posição sem desenhar ou listar tudo.
+1. Admitindo diferença constante, encontre uma lei para $2,4,6,8,\ldots$.
+2. Sob a mesma hipótese, encontre a lei de $7,10,13,16,\ldots$.
+3. Qual é o vigésimo termo de $a_n=5n-2$?
+4. Uma figura usa $3n$ palitos na posição $n$. Quantos usa na posição oito?
+5. Descreva como construir figuras cujas quantidades sejam dadas por $2n+4$.

@@ -24,5 +24,25 @@ export const QUESTIONS: Question[] = [
     "number": 2,
     "source": "Exponencial · Estudo dirigido",
     "answer": "$a=b$."
+  },
+  {
+    "id": "num-05-numeros-racionais-num-05-01-question-901",
+    "lessonId": "num-05-numeros-racionais-num-05-01",
+    "text": "Explique por que $0/7$ existe e $7/0$ não existe.",
+    "type": "self-check",
+    "explanation": "$7x=0$ admite apenas zero. Já $0x=7$ não tem solução.",
+    "number": 901,
+    "source": "Exponencial · Estudo dirigido",
+    "answer": "$0/7=0$. Não há valor para $7/0$."
+  },
+  {
+    "id": "num-05-numeros-racionais-num-05-01-question-902",
+    "lessonId": "num-05-numeros-racionais-num-05-01",
+    "text": "Encontre uma fração equivalente a $14/21$ cujo numerador seja 10.",
+    "type": "self-check",
+    "explanation": "Primeiro reduza a $2/3$. Agora multiplique os dois termos por 5.",
+    "number": 902,
+    "source": "Exponencial · Estudo dirigido",
+    "answer": "$10/15$."
   }
 ];

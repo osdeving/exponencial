@@ -3,7 +3,7 @@ id: geometry-perimeter
 topicId: geometry-basics
 title: Perímetros e Polígonos
 difficulty: Fácil
-estimatedMinutes: 13
+estimatedMinutes: 20
 order: 1
 summary: Distingue contorno e área com figuras simples.
 status: ready
@@ -44,3 +44,15 @@ Um piso retangular mede $5$ m por $3$ m. Se cada ladrilho mede $1$ m de lado, te
 A contagem também explica o produto para lados fracionários. Num retângulo de $2{,}5$ m por $1{,}5$ m cabem cinco colunas e três fileiras de quadrados de meio metro. Cada um ocupa a quarta parte do metro quadrado. A área é $15/4=3{,}75\,\text{m}^2$, o mesmo que $2{,}5\cdot1{,}5$.
 
 Em geral, se os lados medem $b$ e $h$ na mesma unidade, a área é $bh$. Pode-se usar uma malha tão fina quanto necessário para aproximar as medidas. No quadrado os dois lados medem $s$, portanto a área é $s^2$. Duplicar o lado duplica tanto a quantidade de fileiras como a de colunas. A área quadruplica.
+
+### O portão que falta na conta
+
+Um jardim retangular tem 8 m de largura. A cerca de 50 m cobre toda a borda, exceto uma abertura de 2 m para o portão. O perímetro geométrico inclui a abertura. Portanto é de $50+2=52$ m. As duas larguras consomem $2\cdot8=16$ m. Sobram 36 m para os dois comprimentos iguais, cada um com 18 m.
+
+O caminho de volta confere a interpretação. O contorno mede $18+8+18+8=52$ m. Retirando o espaço do portão, são usados os 50 m de cerca disponíveis.
+
+:::tente
+Se um dos lados de 18 m já for ocupado por um muro completo e o portão ficar no lado oposto, quanta cerca é necessária?
+:::resposta
+Restam $52-18-2=32$ m. Também podemos somar só o que será cercado, obtendo $8+16+8=32$ m.
+:::

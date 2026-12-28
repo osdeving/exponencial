@@ -3,7 +3,7 @@ id: pythagoras-theorem
 topicId: geometry-similarity
 title: Teorema de Pitágoras
 difficulty: Médio
-estimatedMinutes: 12
+estimatedMinutes: 21
 order: 2
 summary: Demonstrar a relação entre os quadrados dos catetos e o da hipotenusa.
 status: ready
@@ -59,3 +59,17 @@ $$
 Cada fator é o dobro de um dentre $s,s-a,s-b,s-c$. Divida por $16$ e extraia a raiz positiva. Para $5,5,6$, temos $s=8$ e a área vale $\sqrt{8\cdot3\cdot3\cdot2}=12$.
 
 Antes de usar a fórmula, confira se o lado maior mede menos que a soma dos outros dois. Na igualdade, os três pontos ficam alinhados e a área é zero.
+
+### Como verificar um ângulo sem transferidor
+
+Ao montar uma moldura, um marceneiro mede $60$ cm a partir do canto numa das ripas e $80$ cm na outra. A distância entre as marcas é de $100$ cm. A soma $60^2+80^2=10\,000=100^2$ permite concluir que as ripas formam ângulo reto?
+
+Na demonstração por recortes, partimos de um ângulo que já sabíamos ser reto. Aqui precisamos da **recíproca** do teorema. Desenhe separadamente dois segmentos perpendiculares de comprimentos $60$ e $80$ com origem comum. Pelo teorema já provado, a distância entre as pontas livres vale $100$. O triângulo desenhado e o da moldura têm os três lados correspondentes iguais. São congruentes pelo caso lado, lado, lado. Ao lado de comprimento $100$ se opõe, nos dois desenhos, um ângulo reto.
+
+O argumento independe das medidas particulares. Dados três comprimentos positivos $a,b,c$ com $a^2+b^2=c^2$, construa o ângulo reto entre os lados $a$ e $b$. A congruência faz o resto. Na oficina, o grau de confiança no resultado ainda depende da precisão da trena.
+
+:::tente
+Uma moldura tem lados consecutivos de $9$ e $12$ cm. As pontas livres distam $16$ cm. Qual medida seria necessária para formar um ângulo reto?
+:::resposta
+A diagonal deveria medir $\sqrt{9^2+12^2}=\sqrt{225}=15$ cm. Com as medidas exatas dadas, o canto não é reto.
+:::

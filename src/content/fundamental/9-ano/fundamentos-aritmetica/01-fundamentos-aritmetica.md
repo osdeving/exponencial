@@ -52,6 +52,10 @@ Na segunda parte de uma demonstração por indução, admite-se $P(n)$ para dedu
 
 *Demonstração.* Seja $A$ o conjunto formado pelo zero e por todos os sucessores. Ora, $0\in A$ e, qualquer que seja $n\in A$, tem-se $S(n)\in A$, pela própria constituição de $A$. Portanto $A=\mathbb N$. Segue-se que, se $m\ne0$, existe um $n$ tal que $m=S(n)$. Se também $m=S(p)$, então $S(n)=S(p)$ e, pelo quarto axioma, $n=p$. A esse único número $n$ chamamos *antecessor* de $m$.
 
+### Por que o primeiro caso também é necessário
+
+Considere a afirmação “$n$ é sucessor de algum natural”. A passagem de $n$ a $S(n)$ funciona sem dificuldade, pois $S(n)$ é sucessor do próprio $n$. No entanto, a afirmação é falsa em zero, pelo terceiro axioma. O passo de indução sozinho não basta. Se a propriedade só se pretende válida a partir de 1, podemos aplicar a indução usual à afirmação sobre $S(n)$. A proposição 1 garante que assim se percorrem todos os naturais positivos.
+
 ## Definição da adição e lei do cancelamento
 
 Somar 2 a 3 equivale a tomar o sucessor do sucessor de 3. De modo análogo, uma vez conhecida a soma de $a$ com $b$, a soma de $a$ com o sucessor de $b$ será o sucessor da soma já conhecida.
@@ -81,6 +85,12 @@ S(u+k)=S(v+k).
 $$
 
 O quarto axioma dá $u+k=v+k$. Por hipótese de indução, $u=v$, como queríamos demonstrar.
+
+:::tente
+Prove que nenhum natural coincide com o seu sucessor. Quais dos axiomas excluem essa possibilidade na base e no passo de indução?
+:::resposta
+O terceiro axioma dá $S(0)\ne0$. Suponha agora $S(n)\ne n$. Se $S(S(n))=S(n)$, a injetividade do sucessor, dada pelo quarto axioma, implicaria $S(n)=n$. Isso contradiz a hipótese. Assim $S(S(n))\ne S(n)$, e o quinto axioma estende a afirmação a todos os naturais.
+:::
 
 **Leitura de apoio**
 

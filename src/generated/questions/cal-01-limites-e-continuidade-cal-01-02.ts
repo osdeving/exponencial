@@ -18,7 +18,7 @@ export const QUESTIONS: Question[] = [
   {
     "id": "cal-01-limites-e-continuidade-cal-01-02-question-2",
     "lessonId": "cal-01-limites-e-continuidade-cal-01-02",
-    "text": "E a velocidade instantânea em 2?",
+    "text": "Se $s(t)=t^2$ dá a posição em metros no instante $t$ em segundos, qual é a velocidade instantânea em $t=2$?",
     "type": "self-check",
     "explanation": "O quociente $[(2+h)^2-4]/h$ se reduz a $4+h$ e tende a 4.",
     "number": 2,
