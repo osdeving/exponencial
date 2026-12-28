@@ -1,55 +1,28 @@
 ---
 id: age-05-vetores-age-05-06
 topicId: age-05-vetores
-title: coordenadas de vetor
+title: Coordenadas de vetor
 difficulty: Médio
-estimatedMinutes: 12
+estimatedMinutes: 15
 order: 6
-summary: Estrutura inicial para o item canônico AGE.05.06. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Representar deslocamentos em duas ou três dimensões numa base cartesiana.
+status: ready
 goals:
-  - Entender o conceito central de coordenadas de vetor
-  - Resolver exercícios básicos de coordenadas de vetor
-  - Aplicar coordenadas de vetor em problemas guiados
+  - Representar deslocamentos em duas ou três dimensões numa base cartesiana
 prerequisites:
 tags:
   - age-05-06
 canonicalIds:
   - AGE.05.06
 ---
-# coordenadas de vetor
+## Coordenadas de vetor
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Na malha do plano, $e_1=(1,0)$ e $e_2=(0,1)$ são deslocamentos unitários dos eixos. Escrever $v=(a,b)$ equivale a escrever $v=ae_1+be_2$. As componentes são únicas, pois a primeira parcela só altera a abscissa e a segunda só altera a ordenada.
 
-## Resumo da aula
+No espaço, acrescente o terceiro eixo. A seta de $A=(x_A,y_A,z_A)$ a $B=(x_B,y_B,z_B)$ tem coordenadas $(x_B-x_A,y_B-y_A,z_B-z_A)$, pois somadas a $A$ devem produzir $B$.
 
-Estrutura inicial para o item canônico AGE.05.06. Substitua este placeholder pela teoria definitiva em Markdown.
+### Um deslocamento no espaço
 
-## Objetivos de aprendizagem
+Entre $A=(-1,2,5)$ e $B=(2,6,-7)$ obtemos $(3,4,-12)$. As duas componentes horizontais dão comprimento $\sqrt{3^2+4^2}=5$. A diferença de altura dá o outro cateto, de medida $12$. O módulo total é $\sqrt{5^2+12^2}=13$.
 
-- Entender o conceito central de coordenadas de vetor
-- Resolver exercícios básicos de coordenadas de vetor
-- Aplicar coordenadas de vetor em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+As coordenadas dependem da base. Se a unidade do primeiro eixo passar a valer o dobro da antiga, a mesma componente física nesse eixo será representada pela metade do número original.

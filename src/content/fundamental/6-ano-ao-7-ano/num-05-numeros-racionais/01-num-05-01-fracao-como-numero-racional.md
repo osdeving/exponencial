@@ -1,55 +1,28 @@
 ---
 id: num-05-numeros-racionais-num-05-01
 topicId: num-05-numeros-racionais
-title: fração como número racional
+title: Fração como número racional
 difficulty: Médio
 estimatedMinutes: 12
 order: 1
-summary: Estrutura inicial para o item canônico NUM.05.01. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Reconhecer escritas diferentes do mesmo racional.
+status: ready
 goals:
-  - Entender o conceito central de fração como número racional
-  - Resolver exercícios básicos de fração como número racional
-  - Aplicar fração como número racional em problemas guiados
+  - Reconhecer escritas diferentes do mesmo racional
 prerequisites:
 tags:
   - num-05-01
 canonicalIds:
   - NUM.05.01
 ---
-# fração como número racional
+# Fração como número racional
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Se uma unidade é repartida em quatro partes iguais e tomamos três, obtemos $3/4$. Cortar cada parte ao meio dobra tanto o número de partes tomadas quanto o total. A medida continua a mesma.
 
-## Resumo da aula
+Um racional pode ser escrito $a/b$ com $a,b$ inteiros e $b\ne0$. Fixamos o denominador positivo passando o sinal para o numerador. Com denominadores $b,d>0$, comparar as escritas em partes de tamanho $1/(bd)$ mostra que $a/b=c/d$ exatamente quando $ad=bc$.
 
-Estrutura inicial para o item canônico NUM.05.01. Substitua este placeholder pela teoria definitiva em Markdown.
+## Exemplo resolvido
 
-## Objetivos de aprendizagem
+Para $-12/18$ e $-2/3$, os produtos são $(-12)3=-36$ e $18(-2)=-36$. A igualdade confirma o que se obtém dividindo ambos os termos por 6.
 
-- Entender o conceito central de fração como número racional
-- Resolver exercícios básicos de fração como número racional
-- Aplicar fração como número racional em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Adicionar a mesma quantidade aos dois termos geralmente muda a fração. $1/2$ e $2/3$ têm produtos cruzados 3 e 4.

@@ -5,12 +5,10 @@ title: Amplitude e Dispersão
 difficulty: Médio
 estimatedMinutes: 18
 order: 2
-summary: Introduz medidas que descrevem espalhamento dos dados.
-status: outline
+summary: Medir a dispersão em torno da média.
+status: ready
 goals:
-  - Calcular amplitude
-  - Interpretar dispersão
-  - Comparar conjuntos
+  - Medir a dispersão em torno da média
 prerequisites:
 tags:
 canonicalIds:
@@ -23,37 +21,12 @@ canonicalIds:
 ---
 # Amplitude e Dispersão
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+A amplitude é o maior valor menos o menor. Para levar em conta todas as observações, meça cada desvio em relação à média. Como a soma dos desvios é zero, a média simples desses desvios não distingue dados concentrados de dados dispersos.
 
-## Resumo da aula
+Na variância populacional, elevamos os desvios ao quadrado e tomamos a média dos quadrados. A raiz quadrada é o desvio padrão, expresso na unidade original.
 
-Introduz medidas que descrevem espalhamento dos dados.
+## Exemplo resolvido
 
-## Objetivos de aprendizagem
+Os tempos 2, 4 e 6 segundos têm média 4 e amplitude 4. Os desvios são $-2,0,2$, de soma zero. Os quadrados somam 8. Portanto a variância populacional é $8/3$ segundos quadrados e o desvio padrão é $\sqrt{8/3}$ segundos.
 
-- Calcular amplitude
-- Interpretar dispersão
-- Comparar conjuntos
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Aqui os três tempos são toda a população de interesse. Na estimativa usual da variância populacional por amostra aleatória independente com média desconhecida, usa-se o divisor $n-1$ para $n>1$.

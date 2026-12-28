@@ -5,15 +5,17 @@ title: Probabilidade com Espaço Amostral Finito
 difficulty: Difícil
 estimatedMinutes: 20
 order: 3
-summary: Liga contagem a probabilidade em problemas combinatórios.
-status: outline
+summary: Escolher resultados elementares equiprováveis.
+status: ready
 goals:
-  - Construir espaço amostral
-  - Calcular probabilidades
-  - Usar contagem como apoio
+  - Escolher resultados elementares equiprováveis
 prerequisites:
 tags:
 canonicalIds:
+  - DAT.04.07
+  - DAT.04.08
+  - DAT.04.10
+  - DAT.03.09
   - DAT.04.01
   - DAT.04.02
   - DAT.04.03
@@ -24,37 +26,30 @@ canonicalIds:
 ---
 # Probabilidade com Espaço Amostral Finito
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Um espaço amostral finito $\Omega$ lista os resultados elementares. Um evento é um subconjunto. As probabilidades elementares são não negativas e somam 1. Se todas são iguais, cada uma vale $1/\lvert\Omega\rvert$ e um evento $A$ tem probabilidade $\lvert A\rvert/\lvert\Omega\rvert$.
 
-## Resumo da aula
+Somar probabilidades de eventos disjuntos funciona porque as listas de resultados não se sobrepõem. Para o complemento, $P(A^c)=1-P(A)$.
 
-Liga contagem a probabilidade em problemas combinatórios.
+## Exemplo resolvido
 
-## Objetivos de aprendizagem
+Lance dois dados comuns, honestos e independentes. Distinga o primeiro do segundo. Cada um dos 36 pares tem a mesma chance. Para somar 5 servem $(1,4),(2,3),(3,2),(4,1)$. A probabilidade é $4/36=1/9$.
 
-- Construir espaço amostral
-- Calcular probabilidades
-- Usar contagem como apoio
+Os valores das somas de 2 a 12 não são equiprováveis. O 2 só aparece em $(1,1)$. Já 7 aparece de seis maneiras.
 
-## Pré-requisitos
+## Condicionar e testar independência
 
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
+Uma informação pode reduzir o espaço de resultados. Se $P(B)>0$, a probabilidade de $A$ dado $B$ é $P(A\mid B)=P(A\cap B)/P(B)$. Contamos apenas a parte de $A$ que permanece dentro de $B$ e dividimos pela massa total que permaneceu.
 
-## Desenvolvimento
+Num dado honesto, a chance de sair 6 é $1/6$. Se já sabemos que saiu par, restam 2, 4 e 6, com chances iguais. A probabilidade passa a $1/3$. Portanto sair 6 e sair par são eventos dependentes.
 
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
+Dois eventos são independentes quando $P(A\cap B)=P(A)P(B)$. Para $P(B)>0$ isso equivale a $P(A\mid B)=P(A)$. Eventos disjuntos com probabilidades positivas são dependentes. Sabendo que um ocorreu, o outro se torna impossível.
 
-### Exemplo com KaTeX
+## O número de sucessos
 
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
+Uma distribuição discreta indica os valores possíveis de uma variável e a probabilidade de cada um. Tome $n$ tentativas independentes, com a mesma probabilidade $p$ de sucesso por tentativa. O número $X$ de sucessos tem distribuição binomial. Para $0<p<1$, cada sequência com $k$ sucessos tem probabilidade $p^k(1-p)^{n-k}$ pela independência. Há $\binom nk$ escolhas das posições vitoriosas, mutuamente exclusivas. Logo
 
 $$
-\frac{x+3}{2} = 5
+P(X=k)=\binom nk p^k(1-p)^{n-k},\quad 0\le k\le n.
 $$
 
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Por exemplo, com duas moedas justas independentes, 0, 1 e 2 caras têm probabilidades $1/4,1/2,1/4$. A soma é 1. Se $p=0$ todo o peso fica em zero, e se $p=1$ fica em $n$. Numa retirada sem reposição de uma urna pequena, a chance pode mudar após cada retirada. Nesse caso a hipótese binomial exige revisão.

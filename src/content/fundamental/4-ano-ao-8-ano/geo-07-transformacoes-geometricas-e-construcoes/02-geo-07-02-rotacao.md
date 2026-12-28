@@ -1,55 +1,28 @@
 ---
 id: geo-07-transformacoes-geometricas-e-construcoes-geo-07-02
 topicId: geo-07-transformacoes-geometricas-e-construcoes
-title: rotação
+title: Rotação
 difficulty: Médio
 estimatedMinutes: 12
 order: 2
-summary: Estrutura inicial para o item canônico GEO.07.02. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Girar um ponto em torno de um centro escolhido.
+status: ready
 goals:
-  - Entender o conceito central de rotação
-  - Resolver exercícios básicos de rotação
-  - Aplicar rotação em problemas guiados
+  - Girar um ponto em torno de um centro escolhido
 prerequisites:
 tags:
   - geo-07-02
 canonicalIds:
   - GEO.07.02
 ---
-# rotação
+## Rotação
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Finque a ponta de um compasso em $O$ e a outra em $P$. Ao girar, $P$ descreve uma circunferência. Na **rotação**, cada ponto mantém sua distância ao centro $O$ e gira o mesmo ângulo no mesmo sentido.
 
-## Resumo da aula
+Um quarto de volta no sentido anti-horário leva a direção direita para cima e a direção para cima para a esquerda. O deslocamento $(x,y)$ a partir do centro torna-se $(-y,x)$.
 
-Estrutura inicial para o item canônico GEO.07.02. Substitua este placeholder pela teoria definitiva em Markdown.
+### Quando o centro sai da origem
 
-## Objetivos de aprendizagem
+Gire $P=(5,4)$ em torno de $O=(2,3)$. Primeiro meça a partir de $O$, obtendo $(3,1)$. Um quarto de volta anti-horário dá $(-1,3)$. Volte às coordenadas da malha somando o centro. O destino é $(1,6)$.
 
-- Entender o conceito central de rotação
-- Resolver exercícios básicos de rotação
-- Aplicar rotação em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Usar diretamente $(-4,5)$ como resposta faria a volta em torno da origem. Confira a distância ao centro antes e depois.

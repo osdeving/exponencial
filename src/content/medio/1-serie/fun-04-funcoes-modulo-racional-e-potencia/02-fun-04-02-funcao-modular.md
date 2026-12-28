@@ -1,55 +1,27 @@
 ---
 id: fun-04-funcoes-modulo-racional-e-potencia-fun-04-02
 topicId: fun-04-funcoes-modulo-racional-e-potencia
-title: função modular
+title: Função modular
 difficulty: Médio
 estimatedMinutes: 12
 order: 2
-summary: Estrutura inicial para o item canônico FUN.04.02. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Construção do gráfico modular por reflexão de trechos negativos.
+status: ready
 goals:
-  - Entender o conceito central de função modular
-  - Resolver exercícios básicos de função modular
-  - Aplicar função modular em problemas guiados
+  - Localizar a troca de sinal da expressão interna
+  - Refletir trechos do gráfico e encontrar o mínimo
 prerequisites:
 tags:
   - fun-04-02
 canonicalIds:
   - FUN.04.02
 ---
-# função modular
+Em $g(x)=|f(x)|$ cada saída negativa de $f$ troca de sinal. Uma ordenada $-3$ vira $3$, uma ordenada positiva fica onde estava. Portanto os trechos abaixo do eixo horizontal são refletidos nesse eixo. Os zeros permanecem os mesmos.
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+## Onde o gráfico muda de direção
 
-## Resumo da aula
+Considere $g(x)=|2x-6|$. O sinal interno muda em $x=3$. À esquerda, $g(x)=6-2x$. A partir de $3$, $g(x)=2x-6$. Os ramos se encontram em $(3,0)$ e passam por $(2,2)$ e $(4,2)$.
 
-Estrutura inicial para o item canônico FUN.04.02. Substitua este placeholder pela teoria definitiva em Markdown.
+Em $h(x)=|2x-6|-1$, subtrair uma unidade desloca todos os pontos para baixo. O mínimo agora vale $-1$.
 
-## Objetivos de aprendizagem
-
-- Entender o conceito central de função modular
-- Resolver exercícios básicos de função modular
-- Aplicar função modular em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+O módulo da saída difere de aplicar o módulo à entrada. Para $f(x)=x-2$, em $x=-1$ temos $|f(-1)|=3$ e $f(|-1|)=-1$.

@@ -1,55 +1,28 @@
 ---
 id: age-04-conicas-age-04-07
 topicId: age-04-conicas
-title: reconhecimento de cônica pela equação
+title: Reconhecimento de cônica pela equação
 difficulty: Médio
-estimatedMinutes: 12
+estimatedMinutes: 15
 order: 7
-summary: Estrutura inicial para o item canônico AGE.04.07. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Reconhecer uma cônica alinhada aos eixos e verificar se ela é degenerada.
+status: ready
 goals:
-  - Entender o conceito central de reconhecimento de cônica pela equação
-  - Resolver exercícios básicos de reconhecimento de cônica pela equação
-  - Aplicar reconhecimento de cônica pela equação em problemas guiados
+  - Reconhecer uma cônica alinhada aos eixos e verificar se ela é degenerada
 prerequisites:
 tags:
   - age-04-07
 canonicalIds:
   - AGE.04.07
 ---
-# reconhecimento de cônica pela equação
+## Reconhecimento de cônica pela equação
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Para uma equação quadrática sem termo $xy$, agrupe as parcelas em $x$ e em $y$. Complete quadrados. Se houver dois quadrados com coeficientes do mesmo sinal, uma soma positiva após normalização indica elipse, inclusive a circunferência. Com sinais opostos e constante não nula, surge uma hipérbole.
 
-## Resumo da aula
+Se apenas uma variável aparece ao quadrado e a outra aparece linearmente com coeficiente não nulo, podemos isolar a variável linear e obter uma parábola.
 
-Estrutura inicial para o item canônico AGE.04.07. Substitua este placeholder pela teoria definitiva em Markdown.
+### Antes de dividir
 
-## Objetivos de aprendizagem
+Em $4x^2+y^2-8x+6y=3$, complete os quadrados. A forma $4(x-1)^2+(y+3)^2=16$ dá, após a divisão por $16$, $(x-1)^2/4+(y+3)^2/16=1$. É uma elipse de centro $(1,-3)$.
 
-- Entender o conceito central de reconhecimento de cônica pela equação
-- Resolver exercícios básicos de reconhecimento de cônica pela equação
-- Aplicar reconhecimento de cônica pela equação em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Para $x^2-y^2=0$ não é possível dividir pelo segundo membro. Fatorando, $(x-y)(x+y)=0$ dá duas retas. Com termo $xy$, pode ser preciso girar os eixos antes de aplicar a classificação.

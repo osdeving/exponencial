@@ -1,55 +1,30 @@
 ---
 id: age-03-circunferencia-age-03-02
 topicId: age-03-circunferencia
-title: equação geral
+title: Equação geral
 difficulty: Médio
 estimatedMinutes: 12
 order: 2
-summary: Estrutura inicial para o item canônico AGE.03.02. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Passar da forma reduzida à forma geral sem perder o termo constante.
+status: ready
 goals:
-  - Entender o conceito central de equação geral
-  - Resolver exercícios básicos de equação geral
-  - Aplicar equação geral em problemas guiados
+  - Passar da forma reduzida à forma geral sem perder o termo constante
 prerequisites:
 tags:
   - age-03-02
 canonicalIds:
   - AGE.03.02
 ---
-# equação geral
+## Equação geral
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Expanda $(x-a)^2+(y-b)^2=r^2$. O primeiro quadrado produz $x^2-2ax+a^2$ e o segundo, $y^2-2by+b^2$. Reunindo tudo no primeiro membro, fica
 
-## Resumo da aula
+$x^2+y^2-2ax-2by+(a^2+b^2-r^2)=0$.
 
-Estrutura inicial para o item canônico AGE.03.02. Substitua este placeholder pela teoria definitiva em Markdown.
+Na forma geral $x^2+y^2+Dx+Ey+F=0$, o centro tem coordenadas $-D/2$ e $-E/2$. O termo $F$ mistura o raio com a posição do centro.
 
-## Objetivos de aprendizagem
+### Uma borda pela origem
 
-- Entender o conceito central de equação geral
-- Resolver exercícios básicos de equação geral
-- Aplicar equação geral em problemas guiados
+Para $(x-3)^2+(y+4)^2=25$, os termos constantes somam $9+16-25=0$. A equação é $x^2+y^2-6x+8y=0$. O desaparecimento da constante indica que $(0,0)$ está na curva.
 
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Se o coeficiente comum dos quadrados é $2$, divida a equação inteira por $2$ antes de ler $D$ e $E$.

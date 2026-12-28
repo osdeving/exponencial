@@ -6,86 +6,183 @@ import type { Question } from '../../types';
 
 export const QUESTIONS: Question[] = [
   {
-    "id": "fractions-intro-question-1",
+    "id": "fractions-intro-question-501",
     "lessonId": "fractions-intro",
-    "text": "Dentre as frações $\\frac{3}{4}$, $\\frac{5}{6}$, $\\frac{9}{7}$, $\\frac{11}{10}$, $\\frac{100}{3}$, $\\frac{6}{3}$, $\\frac{3}{1000}$ e $\\frac{36}{4}$, determine:\n  a) a(s) própria(s);\n  b) a(s) imprópria(s);\n  c) a(s) aparente(s);\n  d) a(s) decimal(is);\n  e) a(s) ordinária(s).",
+    "text": "Qual a fração de uma unidade repartida em 3 partes iguais se tomamos 2 delas?",
     "type": "self-check",
-    "explanation": "a) próprias: `3/4` e `5/6`\nb) impróprias: `9/7`, `11/10`, `100/3` e `36/4`\nc) aparentes: `6/3` e `36/4`\nd) decimais: `11/10` e `3/1000`\ne) ordinárias: `3/4`, `5/6`, `9/7`, `100/3`, `6/3` e `36/4`",
-    "hint": "Classifique a fração olhando primeiro para a relação entre numerador e denominador.",
-    "number": 1,
-    "section": "Conceito, tipos e leitura",
-    "source": "TQM - Frações.pdf",
-    "misconceptionTags": [
-      "classificação de frações",
-      "leitura de numerador e denominador"
-    ],
-    "prerequisiteCanonicalIds": [
-      "NUM.06.05",
-      "NUM.06.06"
-    ],
-    "recoveryLessonIds": [
-      "fractions-intro"
-    ],
-    "answer": "a) próprias: `3/4` e `5/6`\nb) impróprias: `9/7`, `11/10`, `100/3` e `36/4`\nc) aparentes: `6/3` e `36/4`\nd) decimais: `11/10` e `3/1000`\ne) ordinárias: `3/4`, `5/6`, `9/7`, `100/3`, `6/3` e `36/4`"
+    "explanation": "Cada parte mede $1/3$ da unidade. Tomamos 2 parcelas desse tamanho.",
+    "number": 501,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "$2/3$."
   },
   {
-    "id": "fractions-intro-question-2",
+    "id": "fractions-intro-question-502",
     "lessonId": "fractions-intro",
-    "text": "Coloque as frações $\\frac{3}{4}$, $\\frac{2}{3}$, $\\frac{5}{6}$ e $\\frac{1}{2}$ em ordem crescente.",
+    "text": "Quantas unidades inteiras e que parte da próxima há em $7/3$?",
     "type": "self-check",
-    "explanation": "`1/2 < 2/3 < 3/4 < 5/6`",
-    "hint": "Classifique a fração olhando primeiro para a relação entre numerador e denominador.",
-    "number": 2,
-    "section": "Conceito, tipos e leitura",
-    "source": "TQM - Frações.pdf",
-    "answer": "`1/2 < 2/3 < 3/4 < 5/6`"
+    "explanation": "Divida o numerador por 3. O quociente é 2 e o resto é 1.",
+    "number": 502,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "2 unidades e $1/3$."
   },
   {
-    "id": "fractions-intro-question-3",
+    "id": "fractions-intro-question-503",
     "lessonId": "fractions-intro",
-    "text": "Na festa de aniversário de Tubério, seus amigos Anfilóquio, Tobias e Élbio comeram, respectivamente, $\\frac{2}{7}$, $\\frac{1}{3}$ e $\\frac{1}{5}$ do bolo. Se o restante do bolo foi comido pelo aniversariante, diga quais foram o mais e o menos \"gulosos\" deles.",
+    "text": "Quantos minutos são $2/3$ de um período de 24 minutos?",
     "type": "self-check",
-    "explanation": "Tobias e Tubério.",
-    "hint": "Classifique a fração olhando primeiro para a relação entre numerador e denominador.",
-    "number": 3,
-    "section": "Conceito, tipos e leitura",
-    "source": "TQM - Frações.pdf",
-    "answer": "Tobias e Tubério."
+    "explanation": "Cada parte vale $24/3=8$ minutos. Multiplique 8 por 2.",
+    "number": 503,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "16 minutos."
   },
   {
-    "id": "fractions-intro-question-4",
+    "id": "fractions-intro-question-504",
     "lessonId": "fractions-intro",
-    "text": "Três corredores partem juntos, do mesmo ponto, para uma corrida. Após 20 minutos, constatou-se que o primeiro havia percorrido $\\frac{2}{3}$, o segundo $\\frac{9}{16}$ e o terceiro $\\frac{5}{6}$ do trajeto total. Pergunta-se: nesse momento, qual dos três está mais próximo da linha de chegada?",
+    "text": "Qual a fração de uma unidade repartida em 4 partes iguais se tomamos 3 delas?",
     "type": "self-check",
-    "explanation": "Alternativa B.",
-    "hint": "Classifique a fração olhando primeiro para a relação entre numerador e denominador.",
-    "number": 4,
-    "section": "Conceito, tipos e leitura",
-    "source": "TQM - Frações.pdf",
-    "answer": "Alternativa B."
+    "explanation": "Cada parte mede $1/4$ da unidade. Tomamos 3 parcelas desse tamanho.",
+    "number": 504,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "$3/4$."
   },
   {
-    "id": "fractions-intro-question-5",
+    "id": "fractions-intro-question-505",
     "lessonId": "fractions-intro",
-    "text": "Calcule $\\frac{2}{3}$ de 600 azeitonas.",
+    "text": "Quantas unidades inteiras e que parte da próxima há em $13/4$?",
     "type": "self-check",
-    "explanation": "400 azeitonas.",
-    "hint": "Classifique a fração olhando primeiro para a relação entre numerador e denominador.",
-    "number": 5,
-    "section": "Conceito, tipos e leitura",
-    "source": "TQM - Frações.pdf",
-    "answer": "400 azeitonas."
+    "explanation": "Divida o numerador por 4. O quociente é 3 e o resto é 1.",
+    "number": 505,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "3 unidades e $1/4$."
   },
   {
-    "id": "fractions-intro-question-6",
+    "id": "fractions-intro-question-506",
     "lessonId": "fractions-intro",
-    "text": "Determine $\\frac{3}{4}$ dos $\\frac{6}{5}$ dos $\\frac{7}{12}$ de 120 caracóis.",
+    "text": "Quantos minutos são $3/4$ de um período de 32 minutos?",
     "type": "self-check",
-    "explanation": "63 caracóis.",
-    "hint": "Classifique a fração olhando primeiro para a relação entre numerador e denominador.",
-    "number": 6,
-    "section": "Conceito, tipos e leitura",
-    "source": "TQM - Frações.pdf",
-    "answer": "63 caracóis."
+    "explanation": "Cada parte vale $32/4=8$ minutos. Multiplique 8 por 3.",
+    "number": 506,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "24 minutos."
+  },
+  {
+    "id": "fractions-intro-question-507",
+    "lessonId": "fractions-intro",
+    "text": "Qual a fração de uma unidade repartida em 5 partes iguais se tomamos 4 delas?",
+    "type": "self-check",
+    "explanation": "Cada parte mede $1/5$ da unidade. Tomamos 4 parcelas desse tamanho.",
+    "number": 507,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "$4/5$."
+  },
+  {
+    "id": "fractions-intro-question-508",
+    "lessonId": "fractions-intro",
+    "text": "Quantas unidades inteiras e que parte da próxima há em $21/5$?",
+    "type": "self-check",
+    "explanation": "Divida o numerador por 5. O quociente é 4 e o resto é 1.",
+    "number": 508,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "4 unidades e $1/5$."
+  },
+  {
+    "id": "fractions-intro-question-509",
+    "lessonId": "fractions-intro",
+    "text": "Quantos minutos são $4/5$ de um período de 40 minutos?",
+    "type": "self-check",
+    "explanation": "Cada parte vale $40/5=8$ minutos. Multiplique 8 por 4.",
+    "number": 509,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "32 minutos."
+  },
+  {
+    "id": "fractions-intro-question-510",
+    "lessonId": "fractions-intro",
+    "text": "Qual a fração de uma unidade repartida em 6 partes iguais se tomamos 5 delas?",
+    "type": "self-check",
+    "explanation": "Cada parte mede $1/6$ da unidade. Tomamos 5 parcelas desse tamanho.",
+    "number": 510,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "$5/6$."
+  },
+  {
+    "id": "fractions-intro-question-511",
+    "lessonId": "fractions-intro",
+    "text": "Quantas unidades inteiras e que parte da próxima há em $31/6$?",
+    "type": "self-check",
+    "explanation": "Divida o numerador por 6. O quociente é 5 e o resto é 1.",
+    "number": 511,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "5 unidades e $1/6$."
+  },
+  {
+    "id": "fractions-intro-question-512",
+    "lessonId": "fractions-intro",
+    "text": "Quantos minutos são $5/6$ de um período de 48 minutos?",
+    "type": "self-check",
+    "explanation": "Cada parte vale $48/6=8$ minutos. Multiplique 8 por 5.",
+    "number": 512,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "40 minutos."
+  },
+  {
+    "id": "fractions-intro-question-513",
+    "lessonId": "fractions-intro",
+    "text": "Qual a fração de uma unidade repartida em 7 partes iguais se tomamos 6 delas?",
+    "type": "self-check",
+    "explanation": "Cada parte mede $1/7$ da unidade. Tomamos 6 parcelas desse tamanho.",
+    "number": 513,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "$6/7$."
+  },
+  {
+    "id": "fractions-intro-question-514",
+    "lessonId": "fractions-intro",
+    "text": "Quantas unidades inteiras e que parte da próxima há em $43/7$?",
+    "type": "self-check",
+    "explanation": "Divida o numerador por 7. O quociente é 6 e o resto é 1.",
+    "number": 514,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "6 unidades e $1/7$."
+  },
+  {
+    "id": "fractions-intro-question-515",
+    "lessonId": "fractions-intro",
+    "text": "Quantos minutos são $6/7$ de um período de 56 minutos?",
+    "type": "self-check",
+    "explanation": "Cada parte vale $56/7=8$ minutos. Multiplique 8 por 6.",
+    "number": 515,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "48 minutos."
+  },
+  {
+    "id": "fractions-intro-question-516",
+    "lessonId": "fractions-intro",
+    "text": "Qual a fração de uma unidade repartida em 8 partes iguais se tomamos 7 delas?",
+    "type": "self-check",
+    "explanation": "Cada parte mede $1/8$ da unidade. Tomamos 7 parcelas desse tamanho.",
+    "number": 516,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "$7/8$."
+  },
+  {
+    "id": "fractions-intro-question-517",
+    "lessonId": "fractions-intro",
+    "text": "Quantas unidades inteiras e que parte da próxima há em $57/8$?",
+    "type": "self-check",
+    "explanation": "Divida o numerador por 8. O quociente é 7 e o resto é 1.",
+    "number": 517,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "7 unidades e $1/8$."
+  },
+  {
+    "id": "fractions-intro-question-518",
+    "lessonId": "fractions-intro",
+    "text": "Quantos minutos são $7/8$ de um período de 64 minutos?",
+    "type": "self-check",
+    "explanation": "Cada parte vale $64/8=8$ minutos. Multiplique 8 por 7.",
+    "number": 518,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "56 minutos."
   }
 ];

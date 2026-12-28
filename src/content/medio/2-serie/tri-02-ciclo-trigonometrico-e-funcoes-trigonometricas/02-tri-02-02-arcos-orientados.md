@@ -1,55 +1,28 @@
 ---
 id: tri-02-ciclo-trigonometrico-e-funcoes-trigonometricas-tri-02-02
 topicId: tri-02-ciclo-trigonometrico-e-funcoes-trigonometricas
-title: arcos orientados
+title: Arcos orientados
 difficulty: Médio
-estimatedMinutes: 12
+estimatedMinutes: 15
 order: 2
-summary: Estrutura inicial para o item canônico TRI.02.02. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Reconhecer arcos com a mesma extremidade e números diferentes de voltas.
+status: ready
 goals:
-  - Entender o conceito central de arcos orientados
-  - Resolver exercícios básicos de arcos orientados
-  - Aplicar arcos orientados em problemas guiados
+  - Reconhecer arcos com a mesma extremidade e números diferentes de voltas
 prerequisites:
 tags:
   - tri-02-02
 canonicalIds:
   - TRI.02.02
 ---
-# arcos orientados
+## Arcos orientados
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Fixe o início em $(1,0)$ na circunferência de raio $1$ centrada na origem. Adotamos medidas positivas para o percurso anti-horário e negativas para o horário. A medida orientada conserva a informação sobre o sentido e o número de voltas.
 
-## Resumo da aula
+Os números $\alpha$ e $\beta$ levam ao mesmo ponto exatamente quando $\alpha-\beta=2k\pi$ para algum inteiro $k$. De fato, percorrer a diferença permite voltar ao ponto inicial, o que exige um número inteiro de voltas completas.
 
-Estrutura inicial para o item canônico TRI.02.02. Substitua este placeholder pela teoria definitiva em Markdown.
+### Uma volta para trás
 
-## Objetivos de aprendizagem
+Para representar $-7\pi/3$ no intervalo $[0,2\pi)$, some uma volta. Obtemos $-\pi/3$, ainda negativo. Somando mais $2\pi$, chegamos a $5\pi/3$. Os dois extremos coincidem, embora os percursos sejam diferentes.
 
-- Entender o conceito central de arcos orientados
-- Resolver exercícios básicos de arcos orientados
-- Aplicar arcos orientados em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+O intervalo é fechado à esquerda e aberto à direita para que o ponto $(1,0)$ tenha um só representante, o número zero.

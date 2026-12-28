@@ -5,12 +5,10 @@ title: Gráficos e Leitura Crítica
 difficulty: Médio
 estimatedMinutes: 17
 order: 1
-summary: Compara escalas, eixos e possíveis distorções visuais.
-status: outline
+summary: Verificar a escala e a população antes de comparar gráficos.
+status: ready
 goals:
-  - Ler gráficos criticamente
-  - Comparar escalas
-  - Evitar interpretações apressadas
+  - Verificar a escala e a população antes de comparar gráficos
 prerequisites:
 tags:
 canonicalIds:
@@ -27,37 +25,12 @@ canonicalIds:
 ---
 # Gráficos e Leitura Crítica
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Um gráfico de barras compara categorias pelo comprimento das barras. A escala precisa ser comum e o zero deve aparecer quando o comprimento representa o valor. Um gráfico de linhas destaca a evolução de uma medida ao longo de uma sequência ordenada.
 
-## Resumo da aula
+Num histograma com classes de larguras diferentes, é a área que deve representar a frequência. Por isso a altura é a frequência dividida pela largura.
 
-Compara escalas, eixos e possíveis distorções visuais.
+## Exemplo resolvido
 
-## Objetivos de aprendizagem
+Dois valores, 98 e 100, viram barras de alturas 2 e 4 quando o eixo começa em 96. A segunda parece o dobro. Usando zero como origem, a razão real é $100/98\approx1{,}0204$. O aumento é de cerca de 2,04%.
 
-- Ler gráficos criticamente
-- Comparar escalas
-- Evitar interpretações apressadas
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Mesmo com escala correta, comparar totais pode esconder a população de referência. Dez falhas em mil testes e cinco em cem dão taxas de 1% e 5%.

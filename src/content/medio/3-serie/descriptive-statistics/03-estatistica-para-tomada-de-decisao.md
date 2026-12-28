@@ -5,12 +5,10 @@ title: Estatística para Tomada de Decisão
 difficulty: Difícil
 estimatedMinutes: 19
 order: 3
-summary: Aplica leitura de dados em contextos reais e argumentação.
-status: outline
+summary: Escolher uma medida de acordo com a decisão.
+status: ready
 goals:
-  - Interpretar indicadores
-  - Justificar decisões com dados
-  - Comparar cenários
+  - Escolher uma medida de acordo com a decisão
 prerequisites:
 tags:
 canonicalIds:
@@ -22,37 +20,10 @@ canonicalIds:
 ---
 # Estatística para Tomada de Decisão
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+A média divide o total pelo número de observações. A mediana, após ordenar, é o termo central ou a média dos dois centrais. A moda é um valor de frequência máxima. Para orçar o custo total interessa a média. Para descrever o centro de dados com valores extremos, a mediana costuma ser mais informativa.
 
-## Resumo da aula
+## Exemplo resolvido
 
-Aplica leitura de dados em contextos reais e argumentação.
+Os tempos de espera, em minutos, foram 2, 3, 3, 4 e 48. O total é 60, logo a média é 12. A mediana e a moda são 3. Usar 3 para estimar o total daria 15 minutos, ignorando o custo da espera longa.
 
-## Objetivos de aprendizagem
-
-- Interpretar indicadores
-- Justificar decisões com dados
-- Comparar cenários
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Ao reunir turmas, multiplique a média de cada turma pelo seu tamanho para recuperar os totais. Uma média simples das médias pode dar peso excessivo à turma menor.

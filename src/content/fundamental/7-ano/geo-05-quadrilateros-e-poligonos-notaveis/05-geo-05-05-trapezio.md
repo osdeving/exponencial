@@ -1,55 +1,28 @@
 ---
 id: geo-05-quadrilateros-e-poligonos-notaveis-geo-05-05
 topicId: geo-05-quadrilateros-e-poligonos-notaveis
-title: trapézio
+title: Trapézio
 difficulty: Médio
 estimatedMinutes: 12
 order: 5
-summary: Estrutura inicial para o item canônico GEO.05.05. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Deduzir a área do trapézio por duplicação.
+status: ready
 goals:
-  - Entender o conceito central de trapézio
-  - Resolver exercícios básicos de trapézio
-  - Aplicar trapézio em problemas guiados
+  - Deduzir a área do trapézio por duplicação
 prerequisites:
 tags:
   - geo-05-05
 canonicalIds:
   - GEO.05.05
 ---
-# trapézio
+## Trapézio
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Adotaremos a convenção de chamar **trapézio** ao quadrilátero convexo com pelo menos um par de lados paralelos. Esses lados são as bases, de comprimentos $B$ e $b$. A altura $h$ mede a distância perpendicular entre elas.
 
-## Resumo da aula
+Faça uma cópia e dê meia-volta em torno do ponto médio de uma lateral. Juntando as duas peças pela lateral comum, surge um paralelogramo de base $B+b$ e altura $h$. Cada trapézio ocupa metade da área. Assim $A=(B+b)h/2$.
 
-Estrutura inicial para o item canônico GEO.05.05. Substitua este placeholder pela teoria definitiva em Markdown.
+### Altura desconhecida
 
-## Objetivos de aprendizagem
+Uma peça de bases $11$ e $5$ ocupa $48$ unidades quadradas. Duas peças ocupam $96$. A base do paralelogramo é $16$, de modo que $h=96/16=6$.
 
-- Entender o conceito central de trapézio
-- Resolver exercícios básicos de trapézio
-- Aplicar trapézio em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Alguns livros exigem exatamente um par de lados paralelos. A fórmula continua válida se $B=b$, caso em que recuperamos a área de um paralelogramo.

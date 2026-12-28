@@ -1,55 +1,28 @@
 ---
 id: set-02-teoria-elementar-dos-conjuntos-set-02-04
 topicId: set-02-teoria-elementar-dos-conjuntos
-title: subconjunto e inclusão
+title: Subconjunto e inclusão
 difficulty: Médio
 estimatedMinutes: 12
 order: 4
-summary: Estrutura inicial para o item canônico SET.02.04. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Verificar uma inclusão elemento por elemento.
+status: ready
 goals:
-  - Entender o conceito central de subconjunto e inclusão
-  - Resolver exercícios básicos de subconjunto e inclusão
-  - Aplicar subconjunto e inclusão em problemas guiados
+  - Verificar uma inclusão elemento por elemento
 prerequisites:
 tags:
   - set-02-04
 canonicalIds:
   - SET.02.04
 ---
-# subconjunto e inclusão
+# Subconjunto e inclusão
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Dizemos que $A\subseteq B$ quando cada elemento de $A$ também pertence a $B$. Admite-se igualdade. Para exigir inclusão própria, escrevemos $A\subsetneq B$.
 
-## Resumo da aula
+Uma prova de inclusão começa com um elemento arbitrário de $A$ e termina mostrando que ele está em $B$.
 
-Estrutura inicial para o item canônico SET.02.04. Substitua este placeholder pela teoria definitiva em Markdown.
+## Exemplo resolvido
 
-## Objetivos de aprendizagem
+Se $A$ é o conjunto dos múltiplos inteiros de 6 e $B$ o dos múltiplos inteiros de 3, todo $a\in A$ tem a forma $6k=3(2k)$. Logo $A\subseteq B$. O número 3 mostra que a inclusão é própria.
 
-- Entender o conceito central de subconjunto e inclusão
-- Resolver exercícios básicos de subconjunto e inclusão
-- Aplicar subconjunto e inclusão em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Para refutar $A\subseteq B$, é preciso achar um elemento de $A$ fora de $B$. Um elemento de $B$ fora de $A$ refuta a inclusão inversa.

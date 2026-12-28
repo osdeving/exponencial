@@ -1,55 +1,28 @@
 ---
 id: set-01-linguagem-matematica-e-estruturas-logicas-set-01-09
 topicId: set-01-linguagem-matematica-e-estruturas-logicas
-title: contraexemplos e verificação de validade
+title: Contraexemplos e verificação de validade
 difficulty: Médio
 estimatedMinutes: 12
 order: 9
-summary: Estrutura inicial para o item canônico SET.01.09. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Verificar se um exemplo atende à hipótese e contraria a conclusão.
+status: ready
 goals:
-  - Entender o conceito central de contraexemplos e verificação de validade
-  - Resolver exercícios básicos de contraexemplos e verificação de validade
-  - Aplicar contraexemplos e verificação de validade em problemas guiados
+  - Verificar se um exemplo atende à hipótese e contraria a conclusão
 prerequisites:
 tags:
   - set-01-09
 canonicalIds:
   - SET.01.09
 ---
-# contraexemplos e verificação de validade
+# Contraexemplos e verificação de validade
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Um contraexemplo a “todo $x$ com $P(x)$ satisfaz $Q(x)$” deve satisfazer $P$ e violar $Q$. Uma única entrada basta, pois a afirmação inclui essa entrada.
 
-## Resumo da aula
+Testar casos favoráveis prova uma afirmação universal apenas se cobrir todo o domínio ou se um argumento reduzir a questão aos casos testados.
 
-Estrutura inicial para o item canônico SET.01.09. Substitua este placeholder pela teoria definitiva em Markdown.
+## Exemplo resolvido
 
-## Objetivos de aprendizagem
+Considere a conjectura de que $n^2+n+1$ é primo para todo natural positivo. Para 1 e 2 obtemos 3 e 7. Para 3 obtemos 13. Mas para 4 o resultado é $21=3\cdot7$. A afirmação cai no quarto teste.
 
-- Entender o conceito central de contraexemplos e verificação de validade
-- Resolver exercícios básicos de contraexemplos e verificação de validade
-- Aplicar contraexemplos e verificação de validade em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Já para a paridade de $n^2+n$ há uma divisão exaustiva. Ou $n$ é par ou seu sucessor é par. O produto $n(n+1)$ é sempre par.

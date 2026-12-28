@@ -1,55 +1,27 @@
 ---
 id: fun-04-funcoes-modulo-racional-e-potencia-fun-04-04
 topicId: fun-04-funcoes-modulo-racional-e-potencia
-title: função inversamente proporcional y=k/x
+title: Função inversamente proporcional y=k/x
 difficulty: Médio
 estimatedMinutes: 12
 order: 4
-summary: Estrutura inicial para o item canônico FUN.04.04. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Proporcionalidade inversa como conservação de um produto.
+status: ready
 goals:
-  - Entender o conceito central de função inversamente proporcional y=k/x
-  - Resolver exercícios básicos de função inversamente proporcional y=k/x
-  - Aplicar função inversamente proporcional y=k/x em problemas guiados
+  - Verificar quando o produto das grandezas é constante
+  - Analisar os sinais e o domínio de uma razão inversa
 prerequisites:
 tags:
   - fun-04-04
 canonicalIds:
   - FUN.04.04
 ---
-# função inversamente proporcional y=k/x
+Para um percurso de $120$ km a velocidade constante, fazer $60$ km por hora exige $2$ horas. A $40$ km por hora, são $3$ horas. Em cada par, o produto da velocidade pelo tempo é o mesmo.
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Se $xy=k$ com $k\ne0$ constante, então $y=k/x$, com $x\ne0$. Substituir $x$ por $cx$, para $c\ne0$, troca $y$ por $y/c$. Esse é o sentido da proporcionalidade inversa.
 
-## Resumo da aula
+## Tempo e velocidade num percurso fixo
 
-Estrutura inicial para o item canônico FUN.04.04. Substitua este placeholder pela teoria definitiva em Markdown.
+No gráfico completo de $y=12/x$, os pares $(2,6)$ e $(4,3)$ ficam no primeiro quadrante. Os pares $(-2,-6)$ e $(-4,-3)$ ficam no terceiro. Nenhum eixo é atingido porque o produto não é zero. No problema do percurso só o ramo positivo faz sentido.
 
-## Objetivos de aprendizagem
-
-- Entender o conceito central de função inversamente proporcional y=k/x
-- Resolver exercícios básicos de função inversamente proporcional y=k/x
-- Aplicar função inversamente proporcional y=k/x em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Uma função decrescente pode não ser inversamente proporcional. Em $y=10-x$, os produtos em $x=1$ e $x=2$ valem $9$ e $16$.

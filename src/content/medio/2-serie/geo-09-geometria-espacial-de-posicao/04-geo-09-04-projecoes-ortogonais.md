@@ -1,55 +1,28 @@
 ---
 id: geo-09-geometria-espacial-de-posicao-geo-09-04
 topicId: geo-09-geometria-espacial-de-posicao
-title: projeções ortogonais
+title: Projeções ortogonais
 difficulty: Médio
-estimatedMinutes: 12
+estimatedMinutes: 15
 order: 4
-summary: Estrutura inicial para o item canônico GEO.09.04. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Calcular comprimentos projetados e recuperar uma distância espacial.
+status: ready
 goals:
-  - Entender o conceito central de projeções ortogonais
-  - Resolver exercícios básicos de projeções ortogonais
-  - Aplicar projeções ortogonais em problemas guiados
+  - Calcular comprimentos projetados e recuperar uma distância espacial
 prerequisites:
 tags:
   - geo-09-04
 canonicalIds:
   - GEO.09.04
 ---
-# projeções ortogonais
+## Projeções ortogonais
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+A projeção ortogonal num plano leva cada ponto ao pé de sua perpendicular. No plano $z=0$, a imagem de $(x,y,z)$ é $(x,y,0)$. O deslocamento entre as imagens conserva as duas primeiras componentes e perde a variação vertical.
 
-## Resumo da aula
+Se um segmento de comprimento $L$ faz ângulo $\theta$ com o plano, sua projeção mede $L\cos\theta$. Num corte vertical, ela é o cateto adjacente. Com desnível $h$, a mesma relação dá $L^2=L_{\rm proj}^2+h^2$.
 
-Estrutura inicial para o item canônico GEO.09.04. Substitua este placeholder pela teoria definitiva em Markdown.
+### O comprimento de um cabo
 
-## Objetivos de aprendizagem
+Entre $(1,2,3)$ e $(4,6,15)$, a vista de cima mostra diferenças de $3$ e $4$. A projeção mede $5$. O desnível é $12$, portanto o comprimento real é $\sqrt{25+144}=13$.
 
-- Entender o conceito central de projeções ortogonais
-- Resolver exercícios básicos de projeções ortogonais
-- Aplicar projeções ortogonais em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+A projeção preserva o comprimento quando as alturas são iguais, mesmo que os pontos estejam longe do piso.

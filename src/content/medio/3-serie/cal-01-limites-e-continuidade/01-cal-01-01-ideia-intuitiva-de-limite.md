@@ -1,55 +1,28 @@
 ---
 id: cal-01-limites-e-continuidade-cal-01-01
 topicId: cal-01-limites-e-continuidade
-title: ideia intuitiva de limite
+title: Ideia intuitiva de limite
 difficulty: Médio
 estimatedMinutes: 12
 order: 1
-summary: Estrutura inicial para o item canônico CAL.01.01. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Separar o comportamento perto de um ponto do valor nesse ponto.
+status: ready
 goals:
-  - Entender o conceito central de ideia intuitiva de limite
-  - Resolver exercícios básicos de ideia intuitiva de limite
-  - Aplicar ideia intuitiva de limite em problemas guiados
+  - Separar o comportamento perto de um ponto do valor nesse ponto
 prerequisites:
 tags:
   - cal-01-01
 canonicalIds:
   - CAL.01.01
 ---
-# ideia intuitiva de limite
+# Ideia intuitiva de limite
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Considere $f(x)=(x^2-1)/(x-1)$. Se $x\ne1$, a fatoração $x^2-1=(x-1)(x+1)$ permite cancelar o fator e obter $x+1$. A expressão original continua indefinida em 1.
 
-## Resumo da aula
+O limite $\lim_{x\to a}f(x)=L$ descreve o que acontece com as saídas ao tomar entradas do domínio arbitrariamente próximas de $a$, diferentes de $a$. Supomos que tais entradas existam.
 
-Estrutura inicial para o item canônico CAL.01.01. Substitua este placeholder pela teoria definitiva em Markdown.
+## Exemplo resolvido
 
-## Objetivos de aprendizagem
+Para $x=0{,}99$ e $1{,}01$, as saídas são $1{,}99$ e $2{,}01$. Mais precisamente, para $x\ne1$, $\lvert f(x)-2\rvert=\lvert x-1\rvert$. Para garantir erro menor que qualquer tolerância positiva, basta tomar a distância a 1 menor que essa tolerância. O limite é 2.
 
-- Entender o conceito central de ideia intuitiva de limite
-- Resolver exercícios básicos de ideia intuitiva de limite
-- Aplicar ideia intuitiva de limite em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Em $x/\lvert x\rvert$ perto de zero, os valores à esquerda são $-1$ e à direita são 1. Não existe limite bilateral, pois não há uma única saída da qual ambos se aproximem.

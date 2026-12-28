@@ -53,6 +53,7 @@ function parseScalar(rawValue) {
 }
 
 export function parseFrontmatter(source, filePath) {
+  source = source.replace(/^\uFEFF/, '').replace(/\r\n/g, '\n');
   if (!source.startsWith('---\n')) {
     throw new Error(`Arquivo sem frontmatter YAML: ${filePath}`);
   }

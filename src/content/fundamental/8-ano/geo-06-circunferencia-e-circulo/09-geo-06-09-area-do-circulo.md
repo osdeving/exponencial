@@ -1,55 +1,28 @@
 ---
 id: geo-06-circunferencia-e-circulo-geo-06-09
 topicId: geo-06-circunferencia-e-circulo
-title: área do círculo
+title: Área do círculo
 difficulty: Médio
 estimatedMinutes: 12
 order: 9
-summary: Estrutura inicial para o item canônico GEO.06.09. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Relacionar a área do disco ao raio e ao comprimento da borda.
+status: ready
 goals:
-  - Entender o conceito central de área do círculo
-  - Resolver exercícios básicos de área do círculo
-  - Aplicar área do círculo em problemas guiados
+  - Relacionar a área do disco ao raio e ao comprimento da borda
 prerequisites:
 tags:
   - geo-06-09
 canonicalIds:
   - GEO.06.09
 ---
-# área do círculo
+## Área do círculo
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Inscreva no círculo um polígono regular e ligue cada vértice ao centro. Os triângulos formados têm a mesma altura $h$, medida do centro até cada lado. Ao somar as áreas, as bases somam o perímetro $p$. Logo a área do polígono é $ph/2$.
 
-## Resumo da aula
+Aumentando indefinidamente o número de lados, o perímetro se aproxima de $2\pi r$ e a altura se aproxima de $r$. Os polígonos regulares circunscritos dão o mesmo limite por fora. Essa passagem ao limite explica a fórmula $A=2\pi r\cdot r/2=\pi r^2$.
 
-Estrutura inicial para o item canônico GEO.06.09. Substitua este placeholder pela teoria definitiva em Markdown.
+### De um contorno à área
 
-## Objetivos de aprendizagem
+Um jardim circular tem contorno $12\pi$ m. Divida por $2\pi$ para obter o raio $6$ m. A área é $\pi\cdot6^2=36\pi$ metros quadrados.
 
-- Entender o conceito central de área do círculo
-- Resolver exercícios básicos de área do círculo
-- Aplicar área do círculo em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Uma volta tem unidade de comprimento. Uma área tem unidade ao quadrado. Multiplicar o contorno pelo raio sem dividir por dois contaria a área duas vezes.

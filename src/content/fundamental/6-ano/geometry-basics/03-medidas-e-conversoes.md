@@ -24,6 +24,7 @@ canonicalIds:
   - GEO.08.16
   - GEO.08.17
   - GEO.08.18
+  - GEO.08.19
 ---
 # Medidas, Unidades e Conversões
 
@@ -183,3 +184,17 @@ Escolher unidade é escolher uma forma de representação. Como no sistema posic
 4. Converta $2,4$ kg para gramas.
 5. Explique por que $1\text{ m}^2$ não é igual a $100\text{ cm}^2$.
 6. Escolha a unidade mais adequada para medir: uma estrada, uma borracha, uma piscina e um pacote de arroz.
+
+## Uma conversão que desloca o zero
+
+À temperatura de $0\,^\circ\mathrm C$ corresponde $32\,^\circ\mathrm F$. A $100\,^\circ\mathrm C$ correspondem $212\,^\circ\mathrm F$. Como as duas escalas têm divisões uniformes, a uma variação de cem graus Celsius corresponde uma variação de $212-32=180$ graus Fahrenheit. Portanto cada grau de variação em Celsius representa $180/100=9/5$ de grau em Fahrenheit.
+
+Para uma leitura $C$ em graus Celsius, a leitura $F$ em graus Fahrenheit satisfaz
+
+$$
+F=32+\frac95 C,\qquad C=\frac59(F-32).
+$$
+
+Por exemplo, $20\,^\circ\mathrm C$ correspondem a $32+36=68\,^\circ\mathrm F$. Uma **variação** de $20\,^\circ\mathrm C$ corresponde a apenas $36\,^\circ\mathrm F$, pois o deslocamento de $32$ aparece nas duas leituras e se cancela na diferença.
+
+A escala Kelvin usa intervalos do mesmo tamanho da escala Celsius. O que muda é a origem. A temperatura em kelvin é dada por $T=C+273{,}15$. Assim, $0\,^\circ\mathrm C$ corresponde a $273{,}15\,\mathrm K$. Escreve-se o símbolo K sem o sinal de grau.

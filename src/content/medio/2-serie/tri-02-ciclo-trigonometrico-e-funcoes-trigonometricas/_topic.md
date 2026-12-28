@@ -1,7 +1,7 @@
 ---
 id: tri-02-ciclo-trigonometrico-e-funcoes-trigonometricas
 title: Ciclo trigonométrico e funções trigonométricas
-description: Estrutura canônica de ciclo trigonométrico e funções trigonométricas, pronta para receber teoria, exercícios e gabaritos em Markdown.
+description: Do comprimento do arco às coordenadas, aos gráficos e às funções inversas.
 level: Médio
 stage: 2ª série
 category: Trigonometria
@@ -16,4 +16,4 @@ canonicalIds:
 ---
 # Ciclo trigonométrico e funções trigonométricas
 
-Este módulo foi scaffoldado a partir da taxonomia canônica (TRI.02). O conteúdo ainda pode ser expandido e refinado, mas a estrutura inicial já existe para filtro, agrupamento e edição posterior em Markdown.
+Do comprimento do arco às coordenadas, aos gráficos e às funções inversas.

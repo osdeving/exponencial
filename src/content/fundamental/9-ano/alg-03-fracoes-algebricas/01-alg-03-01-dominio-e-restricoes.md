@@ -1,55 +1,27 @@
 ---
 id: alg-03-fracoes-algebricas-alg-03-01
 topicId: alg-03-fracoes-algebricas
-title: domínio e restrições
+title: Domínio e restrições
 difficulty: Médio
 estimatedMinutes: 12
 order: 1
-summary: Estrutura inicial para o item canônico ALG.03.01. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Restrições que os denominadores impõem aos valores das variáveis.
+status: ready
 goals:
-  - Entender o conceito central de domínio e restrições
-  - Resolver exercícios básicos de domínio e restrições
-  - Aplicar domínio e restrições em problemas guiados
+  - Determinar onde o denominador se anula
+  - Explicar por que uma simplificação pode alterar o domínio aparente
 prerequisites:
 tags:
   - alg-03-01
 canonicalIds:
   - ALG.03.01
 ---
-# domínio e restrições
+A fração $A/B$ procura o único número $q$ tal que $Bq=A$. Quando $B=0$ e $A\ne0$, nenhum número serve. Se também $A=0$, todos servem. Em ambos os casos falta um quociente único.
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Para polinômios reais $P,Q$, o domínio real de $P(x)/Q(x)$ consiste nos valores em que $Q(x)\ne0$.
 
-## Resumo da aula
+## Domínio antes da simplificação
 
-Estrutura inicial para o item canônico ALG.03.01. Substitua este placeholder pela teoria definitiva em Markdown.
+Em $\frac{x-3}{x^2-9}$, fatoramos o denominador em $(x-3)(x+3)$. Ele se anula para $x=3$ ou $x=-3$. Nos demais pontos a fração vale $1/(x+3)$. Em $x=3$, esta última fórmula daria $1/6$, mas a expressão original continha $0/0$.
 
-## Objetivos de aprendizagem
-
-- Entender o conceito central de domínio e restrições
-- Resolver exercícios básicos de domínio e restrições
-- Aplicar domínio e restrições em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Um zero do numerador sozinho é permitido. Por exemplo, em $(x-1)/(x+1)$, o valor $x=1$ dá $0/2=0$.

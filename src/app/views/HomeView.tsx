@@ -1,3 +1,5 @@
+import { isLessonUnlockBypassEnabled } from '../../config/featureFlags';
+import { Install } from '../Install';
 import React from 'react';
 import { ArrowRight, BookOpenCheck, Dumbbell, Layout, Layers3, Sparkles, Trophy } from 'lucide-react';
 import { MOCK_RANKING } from '../../config';
@@ -5,6 +7,7 @@ import { getContentLibraryStats } from '../../lib/contentStats';
 import { LearningPath, Lesson, Topic, UserProfile, UserProgress } from '../../types';
 
 interface HomeViewProps {
+  onStudy:()=>void;
   communitySectionRef: React.RefObject<HTMLDivElement | null>;
   nextRecommendedLesson?: Lesson;
   nextRecommendedTopic?: Topic;
@@ -20,6 +23,7 @@ interface HomeViewProps {
 }
 
 export function HomeView({
+  onStudy,
   communitySectionRef,
   nextRecommendedLesson,
   nextRecommendedTopic,
@@ -34,6 +38,7 @@ export function HomeView({
   onStartRecommendedFlow,
 }: HomeViewProps) {
   const libraryStats = getContentLibraryStats();
+  const freeReading = isLessonUnlockBypassEnabled();
   const proofCards = [
     {
       label: 'Tópicos mapeados',
@@ -56,32 +61,42 @@ export function HomeView({
   ];
 
   return (
-    <div className="mx-auto max-w-7xl px-6">
+    <div className="exp-view exp-home mx-auto max-w-7xl px-6">
       <div className="mb-20 grid grid-cols-1 items-center gap-12 lg:grid-cols-[1.1fr_0.9fr]">
         <div>
           <div className="mb-6 inline-flex items-center gap-2 bg-brand px-3 py-1 brutal-border">
             <Sparkles size={14} />
-            <span className="text-[10px] font-bold uppercase tracking-widest">Aprenda Matemática com Fluxo Completo</span>
+            <span className="text-[10px] font-bold uppercase tracking-widest">Estudo e revisão</span>
           </div>
           <h1 className="mb-6 font-display text-7xl uppercase leading-[0.85] md:text-8xl">
-            Domine a <br />
+            Estude <br />
             <span className="text-brand">Matemática</span>
           </h1>
           <p className="mb-8 max-w-xl text-xl font-medium">
-            Um catálogo vivo com {libraryStats.topicCount} tópicos, {libraryStats.lessonCount} aulas e {libraryStats.exerciseCount}{' '}
-            exercícios para estudar teoria, praticar, revisar lacunas e acompanhar seu progresso em um só lugar.
+            {libraryStats.lessonCount} aulas e {libraryStats.exerciseCount} questões. Escolha um assunto para ler a teoria ou pratique uma regra de cada vez, com correção a cada passo.
           </p>
-          <div className="flex flex-wrap gap-4">
+          <div className="exp-start flex flex-wrap gap-4">
             <button onClick={onStartRecommendedFlow} className="brutal-btn bg-brand px-8 py-4 text-xl">
               Começar Agora
             </button>
+            <button className="brutal-btn bg-dark text-white px-8 py-4 text-xl" onClick={onStudy}>Treinar por etapas</button>
             <button onClick={onOpenPaths} className="brutal-btn bg-white px-8 py-4 text-xl">
               Ver Trilhas
             </button>
-            <button onClick={onOpenRoadmap} className="brutal-btn bg-white px-8 py-4 text-xl">
+            <button onClick={onOpenCatalog} className="exp-explore brutal-btn bg-white px-8 py-4 text-xl">
+              Explorar aulas
+            </button>
+            <button onClick={onOpenRoadmap} className="exp-map brutal-btn bg-white px-8 py-4 text-xl">
               Ver Roadmap
             </button>
           </div>
+          <div className="mt-7 text-sm">
+            <button aria-pressed={freeReading} onClick={()=>{
+              const url=new URL(location.href);url.searchParams.set('unlockLessons',freeReading?'0':'1');url.searchParams.delete('aula');url.searchParams.delete('topico');location.assign(url.href);
+            }} className="underline font-bold py-2 underline-offset-4">{freeReading?'Retomar ordem das aulas':'Ativar consulta livre'}</button>
+            <p>{freeReading?'Todas as aulas estão disponíveis para revisão.':'Consulte qualquer aula sem alterar seu progresso.'}</p>
+          </div>
+          <Install/>
         </div>
 
         <div className="grid gap-4">

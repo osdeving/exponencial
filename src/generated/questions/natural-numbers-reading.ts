@@ -20,5 +20,25 @@ export const QUESTIONS: Question[] = [
       "12.035"
     ],
     "correctAnswer": 1
+  },
+  {
+    "id": "natural-numbers-reading-question-801",
+    "lessonId": "natural-numbers-reading",
+    "text": "Qual número é formado por seis milhares e oito unidades?",
+    "type": "self-check",
+    "explanation": "As ordens de centena e dezena ficam com zero. Assim $6\\cdot1000+8=6008$.",
+    "hint": "Compare os algarismos da esquerda para a direita.",
+    "number": 801,
+    "answer": "6008."
+  },
+  {
+    "id": "natural-numbers-reading-question-802",
+    "lessonId": "natural-numbers-reading",
+    "text": "Qual o antecessor de cem mil?",
+    "type": "self-check",
+    "explanation": "Ao diminuir 100 000 em uma unidade, o último bloco de cinco algarismos passa a ser formado por noves.",
+    "hint": "Compare os algarismos da esquerda para a direita.",
+    "number": 802,
+    "answer": "99 999."
   }
 ];

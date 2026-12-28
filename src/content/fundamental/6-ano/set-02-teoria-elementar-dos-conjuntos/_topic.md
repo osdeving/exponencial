@@ -1,7 +1,7 @@
 ---
 id: set-02-teoria-elementar-dos-conjuntos
 title: Teoria elementar dos conjuntos
-description: Estrutura canônica de teoria elementar dos conjuntos, pronta para receber teoria, exercícios e gabaritos em Markdown.
+description: Elementos, inclusão e operações entre conjuntos. Conte regiões, construa partições e enumere produtos cartesianos.
 level: Fundamental
 stage: 6º ano
 category: Lógica, linguagem matemática e conjuntos
@@ -15,4 +15,4 @@ canonicalIds:
 ---
 # Teoria elementar dos conjuntos
 
-Este módulo foi scaffoldado a partir da taxonomia canônica (SET.02). O conteúdo ainda pode ser expandido e refinado, mas a estrutura inicial já existe para filtro, agrupamento e edição posterior em Markdown.
+Elementos, inclusão e operações entre conjuntos. Conte regiões, construa partições e enumere produtos cartesianos.

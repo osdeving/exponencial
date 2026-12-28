@@ -1,55 +1,28 @@
 ---
 id: tri-02-ciclo-trigonometrico-e-funcoes-trigonometricas-tri-02-04
 topicId: tri-02-ciclo-trigonometrico-e-funcoes-trigonometricas
-title: redução ao primeiro quadrante
+title: Redução ao primeiro quadrante
 difficulty: Médio
-estimatedMinutes: 12
+estimatedMinutes: 15
 order: 4
-summary: Estrutura inicial para o item canônico TRI.02.04. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Recuperar os sinais das razões trigonométricas por reflexão.
+status: ready
 goals:
-  - Entender o conceito central de redução ao primeiro quadrante
-  - Resolver exercícios básicos de redução ao primeiro quadrante
-  - Aplicar redução ao primeiro quadrante em problemas guiados
+  - Recuperar os sinais das razões trigonométricas por reflexão
 prerequisites:
 tags:
   - tri-02-04
 canonicalIds:
   - TRI.02.04
 ---
-# redução ao primeiro quadrante
+## Redução ao primeiro quadrante
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Uma reflexão no eixo vertical troca o sinal da abscissa e conserva a ordenada. Assim, para um ângulo agudo $\alpha$, $\cos(\pi-\alpha)=-\cos\alpha$ e $\sin(\pi-\alpha)=\sin\alpha$.
 
-## Resumo da aula
+Uma meia-volta leva $(x,y)$ a $(-x,-y)$, caso de $\pi+\alpha$. A reflexão no eixo horizontal leva a $(x,-y)$, caso de $2\pi-\alpha$. Para obter a tangente, divida a ordenada pela abscissa, se esta for diferente de zero.
 
-Estrutura inicial para o item canônico TRI.02.04. Substitua este placeholder pela teoria definitiva em Markdown.
+### O ângulo de 210 graus
 
-## Objetivos de aprendizagem
+Escreva $210^\circ=180^\circ+30^\circ$. O ponto de $30^\circ$ é $(\sqrt3/2,1/2)$. A meia-volta troca os dois sinais. Temos $\cos210^\circ=-\sqrt3/2$ e $\sin210^\circ=-1/2$. A tangente é positiva, igual a $1/\sqrt3$.
 
-- Entender o conceito central de redução ao primeiro quadrante
-- Resolver exercícios básicos de redução ao primeiro quadrante
-- Aplicar redução ao primeiro quadrante em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Nos pontos sobre os eixos, leia as coordenadas diretamente. Em $90^\circ$, a abscissa nula impede calcular a tangente.

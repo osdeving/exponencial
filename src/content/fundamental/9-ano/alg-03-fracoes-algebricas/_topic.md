@@ -1,7 +1,7 @@
 ---
 id: alg-03-fracoes-algebricas
 title: Frações algébricas
-description: Estrutura canônica de frações algébricas, pronta para receber teoria, exercícios e gabaritos em Markdown.
+description: Restrições de domínio, simplificação e operações com quocientes de polinômios.
 level: Fundamental
 stage: 9º ano
 category: Álgebra, expressões, equações, polinômios e estruturas simbólicas
@@ -14,4 +14,4 @@ canonicalIds:
 ---
 # Frações algébricas
 
-Este módulo foi scaffoldado a partir da taxonomia canônica (ALG.03). O conteúdo ainda pode ser expandido e refinado, mas a estrutura inicial já existe para filtro, agrupamento e edição posterior em Markdown.
+Restrições de domínio, simplificação e operações com quocientes de polinômios.

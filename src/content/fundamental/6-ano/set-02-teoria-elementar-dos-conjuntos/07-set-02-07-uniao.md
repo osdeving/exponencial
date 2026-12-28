@@ -1,55 +1,26 @@
 ---
 id: set-02-teoria-elementar-dos-conjuntos-set-02-07
 topicId: set-02-teoria-elementar-dos-conjuntos
-title: união
+title: União
 difficulty: Médio
 estimatedMinutes: 12
 order: 7
-summary: Estrutura inicial para o item canônico SET.02.07. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Reunir elementos sem contar duas vezes os que se repetem.
+status: ready
 goals:
-  - Entender o conceito central de união
-  - Resolver exercícios básicos de união
-  - Aplicar união em problemas guiados
+  - Reunir elementos sem contar duas vezes os que se repetem
 prerequisites:
 tags:
   - set-02-07
 canonicalIds:
   - SET.02.07
 ---
-# união
+# União
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+$A\cup B$ contém os objetos que pertencem a $A$, a $B$ ou a ambos. Como a ordem do “ou” não afeta a resposta, $A\cup B=B\cup A$. Pelo mesmo motivo, $A\cup A=A$.
 
-## Resumo da aula
+## Exemplo resolvido
 
-Estrutura inicial para o item canônico SET.02.07. Substitua este placeholder pela teoria definitiva em Markdown.
+Para $A=\{1,3,5\}$ e $B=\{3,4\}$, copie primeiro as entradas de $A$. Ao percorrer $B$, o 3 já consta e só entra o 4. A união é $\{1,3,4,5\}$.
 
-## Objetivos de aprendizagem
-
-- Entender o conceito central de união
-- Resolver exercícios básicos de união
-- Aplicar união em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Em intervalos reais, $[0,1)\cup(1,2]$ deixa uma lacuna. O ponto 1 foi excluído nas duas partes.

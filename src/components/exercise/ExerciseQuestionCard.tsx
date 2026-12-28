@@ -1,3 +1,5 @@
+import { QuickCheck } from './QuickCheck';
+import { StudyTools } from '../study-tools/StudyTools';
 import { AnimatePresence, motion } from 'motion/react';
 import { ArrowLeft, ArrowRight, Check, ClipboardList, Lightbulb, RotateCcw, X } from 'lucide-react';
 import { Question } from '../../types';
@@ -53,8 +55,8 @@ export function ExerciseQuestionCard({
   const isMultipleChoice = isMultipleChoiceQuestion(question);
 
   return (
-    <div className="mx-auto max-w-4xl p-6">
-      <div className="mb-8 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+    <div className="expo-practice mx-auto max-w-4xl px-3 py-2 sm:p-6">
+      <div className="mb-4 md:mb-8 flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
         <div>
           <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.3em] opacity-50">{lessonTitle}</p>
           <span className="font-display text-2xl uppercase">
@@ -66,7 +68,7 @@ export function ExerciseQuestionCard({
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-3">
-          <div className="h-2 w-48 overflow-hidden bg-dark/10 brutal-border">
+          <div className="h-2 flex-1 min-w-9 md:w-48 overflow-hidden bg-dark/10 brutal-border">
             <motion.div className="h-full bg-brand" initial={{ width: 0 }} animate={{ width: `${progressPercent}%` }} />
           </div>
           <button onClick={onOpenAnswerSheet} className="brutal-btn flex items-center gap-2 bg-white text-xs">
@@ -86,16 +88,19 @@ export function ExerciseQuestionCard({
           initial={{ opacity: 0, x: 20 }}
           animate={{ opacity: 1, x: 0 }}
           exit={{ opacity: 0, x: -20 }}
-          className="mb-8 brutal-border bg-white p-8"
+          className="mb-5 md:mb-8 brutal-border bg-white p-4 md:p-8"
         >
           {question.source && (
             <p className="mb-3 text-[10px] font-bold uppercase tracking-[0.2em] opacity-50">{question.source}</p>
           )}
 
-          <MarkdownContent
-            content={question.text}
-            className="prose-lg prose-p:my-3 prose-ul:my-3 prose-ol:my-3 prose-headings:mb-4"
-          />
+          <div data-study-question>
+            <MarkdownContent
+              content={question.text}
+              className="prose-lg prose-p:my-3 prose-ul:my-3 prose-ol:my-3 prose-headings:mb-4"
+            />
+          </div>
+          {isMultipleChoice && <StudyTools key={question.id} scope={"questao:"+question.id} />}
 
           {isMultipleChoice && (
             <div className="mt-8 grid gap-4">
@@ -130,16 +135,9 @@ export function ExerciseQuestionCard({
 
           {!isMultipleChoice && (
             <div className="mt-8 grid gap-4">
-              <label className="block">
-                <span className="mb-2 block text-[10px] font-bold uppercase tracking-[0.2em] opacity-50">Sua resposta</span>
-                <textarea
-                  value={studentAnswer}
-                  onChange={(event) => onStudentAnswerChange(event.target.value)}
-                  placeholder="Escreva sua conta, ideia ou resposta final. Depois use o gabarito para conferir."
-                  className="min-h-32 w-full brutal-border p-4 font-medium outline-none"
-                />
-              </label>
+              <StudyTools key={question.id} scope={"questao:"+question.id} answer={studentAnswer} onAnswer={onStudentAnswerChange} />
 
+              {!showAnswer&&<QuickCheck answer={studentAnswer} expected={officialAnswer}/>}
               {!showAnswer && (
                 <button
                   onClick={onRevealAnswer}
@@ -173,7 +171,7 @@ export function ExerciseQuestionCard({
 
           {showAnswer && (
             <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="mt-6 border-l-4 border-dark bg-dark/5 p-5">
-              <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.2em] opacity-60">Gabarito oficial</p>
+              <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.2em] opacity-60">Resposta comentada</p>
               <MarkdownContent
                 content={officialAnswer}
                 className="prose-base prose-p:my-2 prose-ul:my-2 prose-ol:my-2 prose-strong:text-dark"
@@ -193,6 +191,7 @@ export function ExerciseQuestionCard({
 
               {!isMultipleChoice && !isAnswered && (
                 <div className="mt-5 grid gap-3 md:grid-cols-2">
+                  <p className="md:col-span-2 text-sm">Compare as etapas. Se a regra estava certa e você já corrigiu a conta, registre o acerto. Para uma demonstração, confira cada hipótese e a conclusão.</p>
                   <button
                     onClick={() => onSelfCheck(true)}
                     className="brutal-btn flex w-full items-center justify-center gap-2 bg-brand py-3 text-dark"
@@ -204,7 +203,7 @@ export function ExerciseQuestionCard({
                     onClick={() => onSelfCheck(false)}
                     className="brutal-btn flex w-full items-center justify-center gap-2 bg-white py-3 text-dark"
                   >
-                    Errei
+                    Rever a regra
                     <X size={18} />
                   </button>
                 </div>

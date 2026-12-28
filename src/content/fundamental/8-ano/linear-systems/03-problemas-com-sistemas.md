@@ -5,8 +5,8 @@ title: Problemas com Sistemas
 difficulty: Difícil
 estimatedMinutes: 20
 order: 3
-summary: Modela situações com duas informações e duas incógnitas.
-status: outline
+summary: Como extrair duas condições independentes e interpretar o resultado.
+status: ready
 goals:
   - Montar sistemas por texto
   - Interpretar solução
@@ -16,39 +16,12 @@ tags:
 canonicalIds:
   - ALG.05.07
 ---
-# Problemas com Sistemas
+Uma caixa contém 11 peças, umas de 2 g e outras de 5 g. O conteúdo pesa 37 g. Se $x$ e $y$ contam, respectivamente, as leves e as pesadas, as duas contagens dão $x+y=11$ e $2x+5y=37$. O primeiro total é de peças e o segundo, de gramas.
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+## Substituição ou eliminação
 
-## Resumo da aula
+Por substituição, $x=11-y$ leva a $22-2y+5y=37$. Assim $3y=15$, $y=5$ e $x=6$.
 
-Modela situações com duas informações e duas incógnitas.
+Por eliminação, subtraia o dobro da primeira equação da segunda. Sobram os mesmos $3y=15$. Isso equivale a pesar as peças como se todas fossem leves e atribuir a cada pesada os $3$ g excedentes.
 
-## Objetivos de aprendizagem
-
-- Montar sistemas por texto
-- Interpretar solução
-- Comparar métodos
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Se o peso fosse $38$ g, obteríamos $y=16/3$. O sistema ainda teria solução real, mas não existiria tal caixa de peças inteiras.

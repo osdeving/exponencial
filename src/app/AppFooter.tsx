@@ -11,7 +11,7 @@ interface AppFooterProps {
 
 export function AppFooter({ onOpenCatalog, onOpenHomeSection, onOpenRoadmap, onStartRecommendedFlow }: AppFooterProps) {
   return (
-    <footer className="mt-20 border-t-4 border-dark bg-white py-12">
+    <footer className="exp-footer mt-20 border-t-4 border-dark bg-white py-12">
       <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 px-6 md:grid-cols-4">
         <div className="col-span-2">
           <div className="mb-6 flex items-center gap-3">

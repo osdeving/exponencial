@@ -1,55 +1,28 @@
 ---
 id: geo-06-circunferencia-e-circulo-geo-06-05
 topicId: geo-06-circunferencia-e-circulo
-title: posições relativas entre reta e circunferência
+title: Posições relativas entre reta e circunferência
 difficulty: Médio
 estimatedMinutes: 12
 order: 5
-summary: Estrutura inicial para o item canônico GEO.06.05. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Decidir se uma reta atravessa, toca ou evita a circunferência.
+status: ready
 goals:
-  - Entender o conceito central de posições relativas entre reta e circunferência
-  - Resolver exercícios básicos de posições relativas entre reta e circunferência
-  - Aplicar posições relativas entre reta e circunferência em problemas guiados
+  - Decidir se uma reta atravessa, toca ou evita a circunferência
 prerequisites:
 tags:
   - geo-06-05
 canonicalIds:
   - GEO.06.05
 ---
-# posições relativas entre reta e circunferência
+## Posições relativas entre reta e circunferência
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Trace do centro $O$ a perpendicular à reta, com pé $H$. Ponha $OH=d$. Para qualquer ponto $P$ da reta, $OP^2=d^2+HP^2$. Encontrar um ponto da circunferência exige então $HP^2=r^2-d^2$.
 
-## Resumo da aula
+Se $d<r$, há dois pontos simétricos em relação a $H$ e a reta é secante. Se $d=r$, apenas $H$ serve e a reta é tangente. Se $d>r$, o quadrado teria de ser negativo e a reta é exterior.
 
-Estrutura inicial para o item canônico GEO.06.05. Substitua este placeholder pela teoria definitiva em Markdown.
+### Três retas horizontais
 
-## Objetivos de aprendizagem
+Numa circunferência centrada na origem e de raio $4$, as retas $y=-2$, $y=4$ e $y=5$ distam $2$, $4$ e $5$ do centro. Há respectivamente dois, um e nenhum encontro.
 
-- Entender o conceito central de posições relativas entre reta e circunferência
-- Resolver exercícios básicos de posições relativas entre reta e circunferência
-- Aplicar posições relativas entre reta e circunferência em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Uma distância é sempre não negativa. A reta $y=-6$ fica a seis unidades da origem.

@@ -20,6 +20,7 @@ tags:
   - sistema-decimal
   - bases-numericas
 canonicalIds:
+  - NUM.01.08
   - NUM.01.01
   - NUM.01.02
   - NUM.01.03
@@ -686,3 +687,9 @@ Isso mostra que "binário" não significa obrigatoriamente usar os desenhos $0$ 
 O sistema numérico posicional permite escrever infinitos números usando poucos algarismos. A ideia central é simples, mas poderosa: cada algarismo tem um valor próprio e um valor que depende da posição.
 
 No sistema decimal, as posições são potências de $10$. Em outras bases, as posições são potências da base escolhida. Por isso, compreender valor absoluto, valor relativo, ordem, classe e base é essencial para ler números com segurança e para entender conteúdos futuros, como operações, potências, notação científica e sistemas de computação.
+
+## Troco em centavos
+
+Um real corresponde a cem centavos. Para pagar 13 reais e 78 centavos com uma nota de 20, escreva o pagamento e o preço na mesma unidade. São $2000-1378=622$ centavos. O quociente da divisão por 100 conta os reais e o resto conta os centavos. Portanto o troco é de 6 reais e 22 centavos.
+
+Uma segunda conta serve de verificação. Acrescente 22 centavos ao preço para chegar a 14 reais e mais 6 reais para chegar a 20. A soma dessas duas parcelas coincide com o troco. Em um programa, guardar centavos inteiros também evita arredondar uma quantia com duas casas ao fazer uma subtração.

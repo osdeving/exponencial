@@ -20,5 +20,25 @@ export const QUESTIONS: Question[] = [
       "10"
     ],
     "correctAnswer": 1
+  },
+  {
+    "id": "ratio-concept-question-801",
+    "lessonId": "ratio-concept",
+    "text": "Há 3 bolas vermelhas e 5 azuis. Qual a razão entre vermelhas e o total?",
+    "type": "self-check",
+    "explanation": "O segundo termo da razão é o total de 8. A fração $3/5$ compararia as vermelhas só com as azuis.",
+    "hint": "Multiplique a medida do mapa pelo fator da escala.",
+    "number": 801,
+    "answer": "$3/8$."
+  },
+  {
+    "id": "ratio-concept-question-802",
+    "lessonId": "ratio-concept",
+    "text": "Uma mistura usa duas medidas de tinta para três de água. Com 12 medidas de tinta, quantas de água mantêm a proporção?",
+    "type": "self-check",
+    "explanation": "A primeira parcela foi multiplicada por 6. A segunda deve ser também, pois $12/18=2/3$.",
+    "hint": "Multiplique a medida do mapa pelo fator da escala.",
+    "number": 802,
+    "answer": "18."
   }
 ];

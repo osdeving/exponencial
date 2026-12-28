@@ -1,55 +1,28 @@
 ---
 id: geo-06-circunferencia-e-circulo-geo-06-04
 topicId: geo-06-circunferencia-e-circulo
-title: ângulos na circunferência
+title: Ângulos na circunferência
 difficulty: Médio
 estimatedMinutes: 12
 order: 4
-summary: Estrutura inicial para o item canônico GEO.06.04. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Calcular ângulos formados por cordas ou secantes.
+status: ready
 goals:
-  - Entender o conceito central de ângulos na circunferência
-  - Resolver exercícios básicos de ângulos na circunferência
-  - Aplicar ângulos na circunferência em problemas guiados
+  - Calcular ângulos formados por cordas ou secantes
 prerequisites:
 tags:
   - geo-06-04
 canonicalIds:
   - GEO.06.04
 ---
-# ângulos na circunferência
+## Ângulos na circunferência
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Duas cordas $AC$ e $BD$ se cruzam em $P$. O ângulo $APB$ é externo ao triângulo $BPC$. Logo é a soma de $PBC$ e $BCP$, ângulos inscritos que veem os arcos $DC$ e $BA$. Assim o ângulo procurado vale a metade da soma dessas medidas.
 
-## Resumo da aula
+Se $P$ está fora e as secantes passam por $A,C$ e $B,D$, nessa ordem a partir de $P$, considere o triângulo $PAD$. O ângulo externo $CAD$ é a soma do ângulo em $P$ com $PDA$. Isolando o ângulo em $P$, fica metade da diferença entre o arco distante $CD$ e o próximo $AB$.
 
-Estrutura inicial para o item canônico GEO.06.04. Substitua este placeholder pela teoria definitiva em Markdown.
+### Um encontro dentro do disco
 
-## Objetivos de aprendizagem
+As cordas interceptam arcos opostos de $64^\circ$ e $90^\circ$. A soma dá $154^\circ$. Divida por dois para obter $77^\circ$. O ângulo vizinho mede $180^\circ-77^\circ=103^\circ$.
 
-- Entender o conceito central de ângulos na circunferência
-- Resolver exercícios básicos de ângulos na circunferência
-- Aplicar ângulos na circunferência em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+As medidas dos arcos são angulares. Comprimentos em centímetros não podem entrar diretamente nessa conta.

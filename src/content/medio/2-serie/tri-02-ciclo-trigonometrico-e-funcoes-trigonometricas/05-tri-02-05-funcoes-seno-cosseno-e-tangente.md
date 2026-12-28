@@ -1,55 +1,28 @@
 ---
 id: tri-02-ciclo-trigonometrico-e-funcoes-trigonometricas-tri-02-05
 topicId: tri-02-ciclo-trigonometrico-e-funcoes-trigonometricas
-title: funções seno, cosseno e tangente
+title: Funções seno, cosseno e tangente
 difficulty: Médio
-estimatedMinutes: 12
+estimatedMinutes: 15
 order: 5
-summary: Estrutura inicial para o item canônico TRI.02.05. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Interpretar a tangente como inclinação e relacioná-la ao seno e ao cosseno.
+status: ready
 goals:
-  - Entender o conceito central de funções seno, cosseno e tangente
-  - Resolver exercícios básicos de funções seno, cosseno e tangente
-  - Aplicar funções seno, cosseno e tangente em problemas guiados
+  - Interpretar a tangente como inclinação e relacioná-la ao seno e ao cosseno
 prerequisites:
 tags:
   - tri-02-05
 canonicalIds:
   - TRI.02.05
 ---
-# funções seno, cosseno e tangente
+## Funções seno, cosseno e tangente
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+O número real $t$ determina um ponto $(\cos t,\sin t)$ no círculo unitário. A inclinação da reta que liga o centro ao ponto é a razão entre variação vertical e horizontal. Logo $\tan t=\sin t/\cos t$ quando $\cos t\ne0$.
 
-## Resumo da aula
+Prolongue essa reta até $x=1$. Sua ordenada ali vale $\tan t$, pois a variação horizontal é uma unidade. Embora seno e cosseno fiquem entre $-1$ e $1$, a ordenada do prolongamento pode ser tão grande quanto se queira.
 
-Estrutura inicial para o item canônico TRI.02.05. Substitua este placeholder pela teoria definitiva em Markdown.
+### Do ponto à inclinação
 
-## Objetivos de aprendizagem
+Se o ponto é $(-3/5,4/5)$, temos $\cos t=-3/5$ e $\sin t=4/5$. A divisão dá $\tan t=(4/5)(-5/3)=-4/3$. O valor negativo indica uma reta que desce da esquerda para a direita.
 
-- Entender o conceito central de funções seno, cosseno e tangente
-- Resolver exercícios básicos de funções seno, cosseno e tangente
-- Aplicar funções seno, cosseno e tangente em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Quando a reta é vertical, ela não encontra a linha $x=1$. A tangente é indefinida nesses ângulos.

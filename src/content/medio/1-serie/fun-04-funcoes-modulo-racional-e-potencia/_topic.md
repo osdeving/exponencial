@@ -1,7 +1,7 @@
 ---
 id: fun-04-funcoes-modulo-racional-e-potencia
 title: Funções módulo, racional e potência
-description: Estrutura canônica de funções módulo, racional e potência, pronta para receber teoria, exercícios e gabaritos em Markdown.
+description: Compare funções definidas por partes, quocientes e potências pela forma dos gráficos e pelo domínio.
 level: Médio
 stage: 1ª série
 category: Funções e modelagem algébrica
@@ -14,4 +14,4 @@ canonicalIds:
 ---
 # Funções módulo, racional e potência
 
-Este módulo foi scaffoldado a partir da taxonomia canônica (FUN.04). O conteúdo ainda pode ser expandido e refinado, mas a estrutura inicial já existe para filtro, agrupamento e edição posterior em Markdown.
+Compare funções definidas por partes, quocientes e potências pela forma dos gráficos e pelo domínio.

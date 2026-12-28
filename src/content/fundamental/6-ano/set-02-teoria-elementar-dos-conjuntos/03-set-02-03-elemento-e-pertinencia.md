@@ -1,55 +1,26 @@
 ---
 id: set-02-teoria-elementar-dos-conjuntos-set-02-03
 topicId: set-02-teoria-elementar-dos-conjuntos
-title: elemento e pertinência
+title: Elemento e pertinência
 difficulty: Médio
 estimatedMinutes: 12
 order: 3
-summary: Estrutura inicial para o item canônico SET.02.03. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Reconhecer o objeto à esquerda do símbolo de pertinência.
+status: ready
 goals:
-  - Entender o conceito central de elemento e pertinência
-  - Resolver exercícios básicos de elemento e pertinência
-  - Aplicar elemento e pertinência em problemas guiados
+  - Reconhecer o objeto à esquerda do símbolo de pertinência
 prerequisites:
 tags:
   - set-02-03
 canonicalIds:
   - SET.02.03
 ---
-# elemento e pertinência
+# Elemento e pertinência
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+$x\in A$ significa que $x$ é um dos elementos de $A$. A escrita $x\notin A$ nega essa relação. Um elemento pode ser ele próprio um conjunto.
 
-## Resumo da aula
+## Exemplo resolvido
 
-Estrutura inicial para o item canônico SET.02.03. Substitua este placeholder pela teoria definitiva em Markdown.
+Em $A=\{1,\{2\},3\}$, as três entradas são 1, o conjunto unitário $\{2\}$ e 3. Portanto $\{2\}\in A$ e $2\notin A$. Abrir as chaves internas mudaria a coleção.
 
-## Objetivos de aprendizagem
-
-- Entender o conceito central de elemento e pertinência
-- Resolver exercícios básicos de elemento e pertinência
-- Aplicar elemento e pertinência em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+A pertinência não é transitiva. Temos $2\in\{2\}$ e $\{2\}\in A$ sem que $2\in A$.

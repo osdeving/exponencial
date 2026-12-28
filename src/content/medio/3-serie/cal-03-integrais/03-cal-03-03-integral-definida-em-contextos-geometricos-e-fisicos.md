@@ -1,55 +1,28 @@
 ---
 id: cal-03-integrais-cal-03-03
 topicId: cal-03-integrais
-title: integral definida em contextos geométricos e físicos
+title: Integral definida em contextos geométricos e físicos
 difficulty: Médio
 estimatedMinutes: 12
 order: 3
-summary: Estrutura inicial para o item canônico CAL.03.03. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Distinguir variação líquida e quantidade total percorrida.
+status: ready
 goals:
-  - Entender o conceito central de integral definida em contextos geométricos e físicos
-  - Resolver exercícios básicos de integral definida em contextos geométricos e físicos
-  - Aplicar integral definida em contextos geométricos e físicos em problemas guiados
+  - Distinguir variação líquida e quantidade total percorrida
 prerequisites:
 tags:
   - cal-03-03
 canonicalIds:
   - CAL.03.03
 ---
-# integral definida em contextos geométricos e físicos
+# Integral definida em contextos geométricos e físicos
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Para uma função contínua $f$, a acumulação $G(x)=\int_a^x f(t)\,dt$ satisfaz $G'(x)=f(x)$ no interior. De fato, o quociente de diferenças de $G$ é a média de $f$ em um intervalo que encolhe. Essa média fica entre os valores mínimo e máximo ali, e ambos tendem a $f(x)$ pela continuidade.
 
-## Resumo da aula
+Como duas primitivas diferem por constante e $G(a)=0$, segue $\int_a^b f(t)\,dt=F(b)-F(a)$ para qualquer primitiva $F$.
 
-Estrutura inicial para o item canônico CAL.03.03. Substitua este placeholder pela teoria definitiva em Markdown.
+## Exemplo resolvido
 
-## Objetivos de aprendizagem
+Se $v(t)=2t-2$ entre 0 e 2 segundos, uma primitiva é $t^2-2t$. Seus valores em 0, 1 e 2 são 0, $-1$ e 0. O deslocamento total é zero. Como a velocidade troca de sinal em 1, o móvel percorre uma unidade para trás e uma para frente. A distância total é 2.
 
-- Entender o conceito central de integral definida em contextos geométricos e físicos
-- Resolver exercícios básicos de integral definida em contextos geométricos e físicos
-- Aplicar integral definida em contextos geométricos e físicos em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Uma integral pode ser negativa. Para distância total, integre o módulo da velocidade, separando os intervalos em que o sinal muda.

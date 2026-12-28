@@ -1,4 +1,6 @@
 import React from 'react';
+import {blockSize} from '../lib/practiceSet';
+import { StudyTools } from './study-tools/StudyTools';
 import { useLessonContent } from '../content/useLessonContent';
 import { getContentStatusLabel } from '../lib/learning';
 import { Lesson, Topic } from '../types';
@@ -6,6 +8,7 @@ import { ArrowLeft, BookOpen, Play, Clock3, Target, CheckCircle2 } from 'lucide-
 import { MarkdownContent } from './MarkdownContent';
 
 interface LessonViewProps {
+  onStudy:()=>void;
   lesson: Lesson;
   topic?: Topic;
   questionCount: number;
@@ -22,6 +25,7 @@ interface LessonViewProps {
 
 // Tela de teoria: recebe metadados da licao por props e carrega o corpo Markdown sob demanda.
 export const LessonView: React.FC<LessonViewProps> = ({
+  onStudy,
   lesson,
   topic,
   questionCount,
@@ -40,8 +44,9 @@ export const LessonView: React.FC<LessonViewProps> = ({
   const isRecoveryRetryStep = Boolean(recoverySummary && recoveryTargetTitle === lesson.title);
 
   return (
-    <div className="max-w-4xl mx-auto p-6">
-      <div className="flex justify-between items-center mb-8">
+    <div className="expo-lesson max-w-6xl mx-auto px-3 py-2 sm:p-6">
+      <StudyTools key={lesson.id} scope={`teoria:${lesson.id}`}/>
+      <div className="flex justify-between items-center gap-3 text-xs sm:text-base mb-4 sm:mb-8">
         <button 
           onClick={onBack}
           className="flex items-center gap-2 font-bold uppercase hover:underline"
@@ -62,13 +67,13 @@ export const LessonView: React.FC<LessonViewProps> = ({
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-        <div className="lg:col-span-2">
-          <div className="brutal-border p-8 bg-white mb-8">
+        <div className="lg:col-span-2 min-w-0">
+          <div className="brutal-border p-4 sm:p-8 bg-white mb-5 sm:mb-8">
             <div className="flex items-center gap-2 text-brand-dark mb-4">
               <BookOpen size={20} />
               <span className="font-bold uppercase text-xs tracking-widest">Teoria</span>
             </div>
-            <h1 className="font-display text-5xl uppercase mb-8 leading-none">{lesson.title}</h1>
+            <h1 className="font-display text-3xl sm:text-5xl uppercase mb-5 leading-none">{lesson.title}</h1>
             {topic && (
               <div className="flex flex-wrap gap-3 mb-8">
                 <span className="brutal-border bg-brand px-3 py-1 text-[10px] font-bold uppercase">{topic.title}</span>
@@ -85,6 +90,11 @@ export const LessonView: React.FC<LessonViewProps> = ({
               </div>
             )}
             
+            <div className="flex flex-wrap gap-3 mb-7 text-sm">
+              <button onClick={onStudy} className="brutal-btn bg-brand">Treinar por etapas</button>
+              <button onClick={onStartExercises} className="brutal-btn bg-white">Questões da aula</button>
+            </div>
+            {questionCount>blockSize&&<p className="mb-6 text-sm">A prática reúne {blockSize} das {questionCount} questões por vez. Salve o resultado para começar outro bloco na próxima visita.</p>}
             {isLoading ? (
               <div className="space-y-4">
                 <div className="h-6 w-2/3 bg-dark/10 brutal-border" />
@@ -101,13 +111,13 @@ export const LessonView: React.FC<LessonViewProps> = ({
         </div>
 
         <div className="lg:col-span-1">
-          <div className="sticky top-6 flex flex-col gap-6">
+          <div className="lg:sticky lg:top-24 flex flex-col gap-6">
             <div className="brutal-border p-6 bg-brand">
               <h3 className="font-display text-2xl uppercase mb-2">Pronto para praticar?</h3>
               <p className="font-medium mb-6">
                 {recoverySummary
                   ? `${recoverySummary}${recoveryTargetTitle && !isRecoveryRetryStep ? ` Primeiro passo: ${recoveryTargetTitle}.` : ''}`
-                  : 'Teste seus conhecimentos com exercícios interativos.'}
+                  : 'Responda às questões da aula e compare seu raciocínio com a resolução.'}
               </p>
               <button 
                 onClick={onStartExercises}

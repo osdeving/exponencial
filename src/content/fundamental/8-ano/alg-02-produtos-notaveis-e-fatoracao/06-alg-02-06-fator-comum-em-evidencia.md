@@ -1,55 +1,25 @@
 ---
 id: alg-02-produtos-notaveis-e-fatoracao-alg-02-06
 topicId: alg-02-produtos-notaveis-e-fatoracao
-title: fator comum em evidência
+title: Fator comum em evidência
 difficulty: Médio
 estimatedMinutes: 12
 order: 6
-summary: Estrutura inicial para o item canônico ALG.02.06. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: A distributividade lida da soma para o produto.
+status: ready
 goals:
-  - Entender o conceito central de fator comum em evidência
-  - Resolver exercícios básicos de fator comum em evidência
-  - Aplicar fator comum em evidência em problemas guiados
+  - Extrair o MDC dos coeficientes e as menores potências comuns
+  - Fatorar sem eliminar soluções nulas
 prerequisites:
 tags:
   - alg-02-06
 canonicalIds:
   - ALG.02.06
 ---
-# fator comum em evidência
+Em $7\cdot19+7\cdot81$, contar os grupos de sete de uma vez dá $7(19+81)=700$. A identidade $uv+uw=u(v+w)$ vale inclusive para $u=0$. Fatorar apenas reescreve a expressão. Nenhuma parcela foi dividida por uma incógnita.
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+## O maior fator comum dos monômios
 
-## Resumo da aula
+Considere $12x^3y-18x^2y^2$. Os coeficientes têm máximo divisor comum $6$. Os expoentes de $x$ têm mínimo $2$, e os de $y$, mínimo $1$. Assim, o fator comum é $6x^2y$. Os fatores que faltam em cada parcela são $2x$ e $-3y$, o que dá $6x^2y(2x-3y)$.
 
-Estrutura inicial para o item canônico ALG.02.06. Substitua este placeholder pela teoria definitiva em Markdown.
-
-## Objetivos de aprendizagem
-
-- Entender o conceito central de fator comum em evidência
-- Resolver exercícios básicos de fator comum em evidência
-- Aplicar fator comum em evidência em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Em $x^2+x$ é preciso conservar o $1$ dentro dos parênteses. Desenvolvendo $x(x+1)$ reaparece $x$ na segunda parcela. Escrever $x(x)$ eliminaria essa parcela.

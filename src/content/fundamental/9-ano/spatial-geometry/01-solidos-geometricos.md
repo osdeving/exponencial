@@ -3,14 +3,12 @@ id: spatial-solids
 topicId: spatial-geometry
 title: Sólidos Geométricos e Planificações
 difficulty: Fácil
-estimatedMinutes: 15
+estimatedMinutes: 12
 order: 1
-summary: Apresenta prismas, pirâmides, cones, cilindros e esferas.
-status: outline
+summary: Relacionar a forma de um sólido às peças de sua planificação.
+status: ready
 goals:
-  - Reconhecer sólidos
-  - Relacionar faces, vértices e arestas
-  - Interpretar planificações
+  - Relacionar a forma de um sólido às peças de sua planificação
 prerequisites:
 tags:
 canonicalIds:
@@ -22,40 +20,33 @@ canonicalIds:
   - GEO.10.08
   - GEO.10.10
   - GEO.10.15
+  - GEO.10.02
+  - GEO.10.13
 ---
-# Sólidos Geométricos e Planificações
+## Sólidos Geométricos e Planificações
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Uma caixa fechada aberta pelas arestas produz uma **planificação**. Ao dobrar, duas bordas do papel podem formar uma só aresta do sólido. Num poliedro convexo, as faces são polígonos e todo segmento entre dois pontos do sólido permanece nele.
 
-## Resumo da aula
+Um prisma de base com $n$ lados tem duas bases congruentes e paralelas e $n$ paralelogramos laterais. Numa pirâmide há uma base e $n$ triângulos unidos num vértice. Os cinco poliedros regulares convexos são o tetraedro, o cubo, o octaedro, o dodecaedro e o icosaedro. Em cada um as faces são polígonos regulares congruentes e os vértices têm a mesma configuração.
 
-Apresenta prismas, pirâmides, cones, cilindros e esferas.
+Em um cilindro circular reto, a lateral se abre em retângulo e as bases são discos. A lateral de um cone circular reto se abre num setor de disco. A superfície esférica não pode ser achatada inteira sem deformação, como se percebe ao tentar alisar a casca de uma laranja.
 
-## Objetivos de aprendizagem
+### Contagem sem dobrar o papel
 
-- Reconhecer sólidos
-- Relacionar faces, vértices e arestas
-- Interpretar planificações
+Um prisma triangular tem duas bases de três lados e três faces de quatro lados. Somando as bordas, obtemos $2\cdot3+3\cdot4=18$. Cada aresta pertence a duas faces. Logo o prisma tem $9$ arestas. São ainda $5$ faces e $6$ vértices.
 
-## Pré-requisitos
+Seis quadrados iguais não formam automaticamente uma planificação de cubo. Com os seis em uma única tira reta, após quatro dobras as faces começam a se sobrepor.
 
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
+## A relação de Euler
 
-## Desenvolvimento
+Conte no cubo os vértices $V=8$, as arestas $E=12$ e as faces $F=6$. O resultado $8-12+6=2$ também vale na pirâmide de base quadrada, com $5-8+5=2$.
 
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
+Para todo poliedro convexo, $V-E+F=2$. Imagine retirar uma face e estender o restante da superfície em um desenho plano sem cruzamentos. A região exterior representa a face retirada. Se uma aresta separa duas regiões distintas, apague-a. As regiões se fundem e tanto $E$ quanto $F$ diminuem de uma unidade. A diferença permanece a mesma.
 
-### Exemplo com KaTeX
+Enquanto houver um ciclo fechado é possível continuar. Sobrará uma rede ligada sem ciclos, chamada árvore, com apenas a região exterior. Numa árvore com mais de um vértice, a extremidade de um caminho de comprimento máximo tem só uma aresta incidente. Retire essa ponta e sua aresta. Desta vez $V$ e $E$ diminuem juntos. Ao fim, há um vértice e uma região, resultando em $1-0+1=2$. A justificativa depende da forma da superfície. Não aplique essa contagem automaticamente a poliedros com túneis.
 
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
+## Sólidos obtidos por rotação
 
-$$
-\frac{x+3}{2} = 5
-$$
+Gire uma região retangular de lados $3$ e $5$ em torno do lado de comprimento $5$. Em cada altura, um segmento de comprimento $3$ varre um disco de raio $3$. Obtém-se um cilindro de altura $5$. Girar o mesmo retângulo em torno do outro lado produz um cilindro diferente.
 
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Ao girar um triângulo retângulo em torno de um cateto, os raios dos discos diminuem até zero, formando um cone. Girar um semidisco em torno de seu diâmetro gera uma esfera maciça. A distinção entre a região e seu contorno importa. Girando apenas o arco semicircular, obtemos a superfície da esfera.

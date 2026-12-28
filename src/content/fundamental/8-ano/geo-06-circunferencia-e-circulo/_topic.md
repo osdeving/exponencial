@@ -1,7 +1,7 @@
 ---
 id: geo-06-circunferencia-e-circulo
 title: Circunferência e círculo
-description: Estrutura canônica de circunferência e círculo, pronta para receber teoria, exercícios e gabaritos em Markdown.
+description: Cordas, arcos, tangentes, ângulos e áreas obtidas por decomposição.
 level: Fundamental
 stage: 8º ano
 category: Geometria plana, espacial, medidas e construções
@@ -14,4 +14,4 @@ canonicalIds:
 ---
 # Circunferência e círculo
 
-Este módulo foi scaffoldado a partir da taxonomia canônica (GEO.06). O conteúdo ainda pode ser expandido e refinado, mas a estrutura inicial já existe para filtro, agrupamento e edição posterior em Markdown.
+Cordas, arcos, tangentes, ângulos e áreas obtidas por decomposição.

@@ -1,55 +1,29 @@
 ---
 id: fun-04-funcoes-modulo-racional-e-potencia-fun-04-06
 topicId: fun-04-funcoes-modulo-racional-e-potencia
-title: funções radicais básicas
+title: Funções radicais básicas
 difficulty: Médio
 estimatedMinutes: 12
 order: 6
-summary: Estrutura inicial para o item canônico FUN.04.06. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Raízes de índice par e ímpar, domínio e inversão de potências.
+status: ready
 goals:
-  - Entender o conceito central de funções radicais básicas
-  - Resolver exercícios básicos de funções radicais básicas
-  - Aplicar funções radicais básicas em problemas guiados
+  - Determinar domínio e imagem de uma função com raiz quadrada
+  - Explicar por que a raiz cúbica admite entradas negativas
 prerequisites:
 tags:
   - fun-04-06
 canonicalIds:
   - FUN.04.06
 ---
-# funções radicais básicas
+Tanto $3$ como $-3$ têm quadrado $9$. Para associar a $9$ uma única raiz quadrada real, convencionamos escolher a não negativa. Por isso $x\mapsto\sqrt{x}$ é a inversa do quadrado restrito a $x\ge0$.
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+A função cúbica, em contraste, percorre todos os reais sem repetição. Para $u>v$, a diferença $u^3-v^3=(u-v)(u^2+uv+v^2)$ é positiva, pois o segundo fator é $(u+v/2)^2+3v^2/4$ e não pode zerar nesse caso. Assim $\sqrt[3]{-8}=-2$ é a única raiz cúbica real de $-8$.
 
-## Resumo da aula
+## Deslocamento da raiz quadrada
 
-Estrutura inicial para o item canônico FUN.04.06. Substitua este placeholder pela teoria definitiva em Markdown.
+Em $g(x)=\sqrt{2x-6}+1$, exija $2x-6\ge0$, logo $x\ge3$. O menor valor é $1$, em $x=3$. Todo $y\ge1$ ocorre, pois $x=((y-1)^2+6)/2$ satisfaz $g(x)=y$.
 
-## Objetivos de aprendizagem
+Para encontrar a entrada de saída $5$, a raiz deve valer $4$. Então $2x-6=16$ e $x=11$.
 
-- Entender o conceito central de funções radicais básicas
-- Resolver exercícios básicos de funções radicais básicas
-- Aplicar funções radicais básicas em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+A regra $\sqrt{u+v}=\sqrt u+\sqrt v$ já falha em $u=9,v=16$. Os resultados são $5$ e $7$.

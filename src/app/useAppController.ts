@@ -1,7 +1,7 @@
-import { useMemo } from 'react';
+import { useMemo, useEffect, useRef } from 'react';
 import { getPathById } from '../config';
 import { appendAnalyticsEvent, buildAnalyticsSummary } from '../lib/analytics';
-import { getLessonById, getLessonsByTopic, getTopicById } from '../lib/learning';
+import { getLessonGate, getLessonById, getLessonsByTopic, getTopicById } from '../lib/learning';
 import { markRecoveryLessonVisited } from '../lib/recovery';
 import { ProductAnalyticsEvent, SearchResult } from '../types';
 import { buildStorageSnapshot, createLocalSessionDescriptor, exportSnapshotToBrowser, parseStorageSnapshot } from './storage';
@@ -36,6 +36,17 @@ export function useAppController() {
     });
     navigation.actions.selectLesson(lesson);
   };
+  // Um endereço compartilhado segue as mesmas regras de acesso do catálogo.
+  const handledLink = useRef(false);
+  useEffect(() => {
+    if (handledLink.current) return;
+    handledLink.current = true;
+    const params = new URLSearchParams(window.location.search);
+    const lesson = getLessonById(params.get('aula') || '');
+    const topic = getTopicById(lesson?.topicId || params.get('topico') || '');
+    if (lesson && !getLessonGate(lesson, progress).isLocked) openLesson(lesson);
+    else if (topic) navigation.actions.selectTopic(topic);
+  }, []);
   const profileActions = useProfileActions({
     profile,
     setProfile,

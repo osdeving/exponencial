@@ -1,55 +1,28 @@
 ---
 id: geo-05-quadrilateros-e-poligonos-notaveis-geo-05-02
 topicId: geo-05-quadrilateros-e-poligonos-notaveis
-title: retângulo
+title: Retângulo
 difficulty: Médio
 estimatedMinutes: 12
 order: 2
-summary: Estrutura inicial para o item canônico GEO.05.02. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Justificar a igualdade das diagonais de um retângulo.
+status: ready
 goals:
-  - Entender o conceito central de retângulo
-  - Resolver exercícios básicos de retângulo
-  - Aplicar retângulo em problemas guiados
+  - Justificar a igualdade das diagonais de um retângulo
 prerequisites:
 tags:
   - geo-05-02
 canonicalIds:
   - GEO.05.02
 ---
-# retângulo
+## Retângulo
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+O **retângulo** é o quadrilátero com quatro ângulos retos. Retas perpendiculares à mesma reta do plano são paralelas, logo os lados opostos são paralelos e iguais.
 
-## Resumo da aula
+Ao traçar uma diagonal, obtemos um triângulo retângulo de catetos $a$ e $b$, as dimensões da figura. A outra diagonal também é hipotenusa de um triângulo com esses catetos. Ambas medem $\sqrt{a^2+b^2}$, por Pitágoras.
 
-Estrutura inicial para o item canônico GEO.05.02. Substitua este placeholder pela teoria definitiva em Markdown.
+### Recuperar a altura
 
-## Objetivos de aprendizagem
+Uma tela tem diagonal de $17$ e largura de $15$. A altura $h$ satisfaz $h^2+225=289$. Assim $h^2=64$ e $h=8$, porque uma medida de comprimento é positiva.
 
-- Entender o conceito central de retângulo
-- Resolver exercícios básicos de retângulo
-- Aplicar retângulo em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Diagonais iguais por si sós não caracterizam um retângulo. Um trapézio isósceles de bases desiguais também tem diagonais iguais por reflexão.

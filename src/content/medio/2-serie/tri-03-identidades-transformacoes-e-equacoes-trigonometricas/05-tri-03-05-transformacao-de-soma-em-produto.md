@@ -1,55 +1,28 @@
 ---
 id: tri-03-identidades-transformacoes-e-equacoes-trigonometricas-tri-03-05
 topicId: tri-03-identidades-transformacoes-e-equacoes-trigonometricas
-title: transformação de soma em produto
+title: Transformação de soma em produto
 difficulty: Médio
-estimatedMinutes: 12
+estimatedMinutes: 15
 order: 5
-summary: Estrutura inicial para o item canônico TRI.03.05. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Fatorar somas de senos e cossenos usando a média dos ângulos.
+status: ready
 goals:
-  - Entender o conceito central de transformação de soma em produto
-  - Resolver exercícios básicos de transformação de soma em produto
-  - Aplicar transformação de soma em produto em problemas guiados
+  - Fatorar somas de senos e cossenos usando a média dos ângulos
 prerequisites:
 tags:
   - tri-03-05
 canonicalIds:
   - TRI.03.05
 ---
-# transformação de soma em produto
+## Transformação de soma em produto
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Dados $u,v$, ponha $m=(u+v)/2$ e $d=(u-v)/2$. Assim $u=m+d$ e $v=m-d$. Ao somar as expansões de $\sin(m+d)$ e $\sin(m-d)$, as parcelas com $\sin d$ se cancelam. Resulta $\sin u+\sin v=2\sin m\cos d$.
 
-## Resumo da aula
+Subtraindo as expansões obtemos $\sin u-\sin v=2\cos m\sin d$. Para os cossenos, o mesmo cálculo dá $\cos u+\cos v=2\cos m\cos d$ e $\cos u-\cos v=-2\sin m\sin d$.
 
-Estrutura inicial para o item canônico TRI.03.05. Substitua este placeholder pela teoria definitiva em Markdown.
+### Uma soma que desaparece
 
-## Objetivos de aprendizagem
+Em $\cos110^\circ+\cos70^\circ$, a média vale $90^\circ$ e a meia diferença é $20^\circ$. A soma vira $2\cos90^\circ\cos20^\circ=0$. O valor de $\cos20^\circ$ não precisa ser calculado.
 
-- Entender o conceito central de transformação de soma em produto
-- Resolver exercícios básicos de transformação de soma em produto
-- Aplicar transformação de soma em produto em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+O fator $2$ vem das duas parcelas iguais que sobrevivem. Tome $u=v$ e confira se a fórmula da soma devolve o dobro da função.

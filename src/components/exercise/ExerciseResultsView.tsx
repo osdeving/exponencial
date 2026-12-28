@@ -39,7 +39,7 @@ export function ExerciseResultsView({
         <p className="mt-4 font-bold uppercase">{percentage}% de aproveitamento</p>
         <p className="mt-3 font-medium">
           {isPerfect
-            ? 'Execução perfeita. Pode avançar.'
+            ? 'Você concluiu o bloco e pode avançar.'
             : isPassed
               ? `Corte mínimo de ${passThreshold}% atingido. A próxima etapa foi liberada.`
               : `Você ainda não atingiu o corte mínimo de ${passThreshold}%. Revise a teoria e tente novamente para destravar a próxima etapa.`}
@@ -51,7 +51,7 @@ export function ExerciseResultsView({
           onClick={onOpenAnswerSheet}
           className="brutal-btn flex w-full items-center justify-center gap-2 bg-white py-4 text-xl text-dark"
         >
-          Ver Gabarito Completo
+          Conferir este bloco
           <ClipboardList size={22} />
         </button>
         {canContinue && isPassed && (

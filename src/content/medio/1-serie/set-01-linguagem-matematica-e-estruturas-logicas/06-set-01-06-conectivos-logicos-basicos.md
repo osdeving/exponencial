@@ -1,16 +1,14 @@
 ---
 id: set-01-linguagem-matematica-e-estruturas-logicas-set-01-06
 topicId: set-01-linguagem-matematica-e-estruturas-logicas
-title: conectivos lógicos básicos
+title: Conectivos lógicos básicos
 difficulty: Médio
 estimatedMinutes: 12
 order: 6
-summary: Estrutura inicial para o item canônico SET.01.06. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Decidir quando uma implicação falha.
+status: ready
 goals:
-  - Entender o conceito central de conectivos lógicos básicos
-  - Resolver exercícios básicos de conectivos lógicos básicos
-  - Aplicar conectivos lógicos básicos em problemas guiados
+  - Decidir quando uma implicação falha
 prerequisites:
 tags:
   - set-01-06
@@ -19,39 +17,16 @@ tags:
 canonicalIds:
   - SET.01.06
 ---
-# conectivos lógicos básicos
+# Conectivos lógicos básicos
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Para afirmações $P,Q$, a conjunção $P\land Q$ exige ambas. A disjunção $P\lor Q$ admite pelo menos uma, inclusive as duas. A negação $\neg P$ troca o valor lógico.
 
-## Resumo da aula
+A implicação $P\Rightarrow Q$ proíbe exatamente o caso $P$ verdadeiro e $Q$ falso. Por isso equivale a $\neg P\lor Q$. O bicondicional $P\iff Q$ exige as duas implicações.
 
-Estrutura inicial para o item canônico SET.01.06. Substitua este placeholder pela teoria definitiva em Markdown.
+## Exemplo resolvido
 
-## Objetivos de aprendizagem
+Para um inteiro $n$, tome $P$ como “4 divide $n$” e $Q$ como “2 divide $n$”. Com $n=6$, $P$ é falsa e $Q$ verdadeira. Assim, $P\Rightarrow Q$ não falha nesse teste, mas a recíproca falha.
 
-- Entender o conceito central de conectivos lógicos básicos
-- Resolver exercícios básicos de conectivos lógicos básicos
-- Aplicar conectivos lógicos básicos em problemas guiados
+No geral, $n=4k=2(2k)$ prova a primeira implicação.
 
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Testar $n=8$ faria as duas condições verdadeiras e esconderia o erro da recíproca.

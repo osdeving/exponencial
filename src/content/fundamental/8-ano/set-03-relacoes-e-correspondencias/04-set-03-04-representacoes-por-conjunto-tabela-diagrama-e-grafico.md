@@ -1,55 +1,26 @@
 ---
 id: set-03-relacoes-e-correspondencias-set-03-04
 topicId: set-03-relacoes-e-correspondencias
-title: representações por conjunto, tabela, diagrama e gráfico
+title: Representações por conjunto, tabela, diagrama e gráfico
 difficulty: Médio
 estimatedMinutes: 12
 order: 4
-summary: Estrutura inicial para o item canônico SET.03.04. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Traduzir uma relação entre tabela, setas e gráfico.
+status: ready
 goals:
-  - Entender o conceito central de representações por conjunto, tabela, diagrama e gráfico
-  - Resolver exercícios básicos de representações por conjunto, tabela, diagrama e gráfico
-  - Aplicar representações por conjunto, tabela, diagrama e gráfico em problemas guiados
+  - Traduzir uma relação entre tabela, setas e gráfico
 prerequisites:
 tags:
   - set-03-04
 canonicalIds:
   - SET.03.04
 ---
-# representações por conjunto, tabela, diagrama e gráfico
+# Representações por conjunto, tabela, diagrama e gráfico
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Cada par $(x,y)$ de uma relação pode virar uma linha de tabela, uma seta de $x$ para $y$ ou um ponto de abscissa $x$ e ordenada $y$. Alteramos a representação, mantendo a informação de quais pares são admitidos.
 
-## Resumo da aula
+## Exemplo resolvido
 
-Estrutura inicial para o item canônico SET.03.04. Substitua este placeholder pela teoria definitiva em Markdown.
+Para $x\in\{-1,0,2\}$ e $y=2x+1$, as substituições dão $-1,1,5$. A tabela tem três linhas e as setas são $-1\mapsto-1$, $0\mapsto1$ e $2\mapsto5$. Os três pontos do gráfico são $(-1,-1),(0,1),(2,5)$.
 
-## Objetivos de aprendizagem
-
-- Entender o conceito central de representações por conjunto, tabela, diagrama e gráfico
-- Resolver exercícios básicos de representações por conjunto, tabela, diagrama e gráfico
-- Aplicar representações por conjunto, tabela, diagrama e gráfico em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Unir os pontos por segmentos introduziria, por exemplo, $(1,3)$. A entrada 1 não faz parte do domínio dado.

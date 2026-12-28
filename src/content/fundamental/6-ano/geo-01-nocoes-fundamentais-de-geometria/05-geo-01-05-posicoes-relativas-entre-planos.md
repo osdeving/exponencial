@@ -1,16 +1,14 @@
 ---
 id: geo-01-nocoes-fundamentais-de-geometria-geo-01-05
 topicId: geo-01-nocoes-fundamentais-de-geometria
-title: posições relativas entre planos
+title: Posições relativas entre planos
 difficulty: Médio
 estimatedMinutes: 12
 order: 5
-summary: Estrutura inicial para o item canônico GEO.01.05. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Distinguir planos paralelos, coincidentes e secantes.
+status: ready
 goals:
-  - Entender o conceito central de posições relativas entre planos
-  - Resolver exercícios básicos de posições relativas entre planos
-  - Aplicar posições relativas entre planos em problemas guiados
+  - Distinguir planos paralelos, coincidentes e secantes
 prerequisites:
 tags:
   - geo-01-05
@@ -18,39 +16,14 @@ tags:
 canonicalIds:
   - GEO.01.05
 ---
-# posições relativas entre planos
+## Posições relativas entre planos
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Duas paredes vizinhas encontram-se ao longo de uma quina. Estendendo ambas em todas as direções, obtemos dois planos secantes. Na geometria do espaço, admite-se que dois planos distintos com um ponto em comum se cortam segundo uma reta.
 
-## Resumo da aula
+Um terceiro ponto comum fora dessa reta obrigaria à coincidência. Afinal, três pontos não alinhados determinam um único plano. Sem pontos comuns, os planos são paralelos.
 
-Estrutura inicial para o item canônico GEO.01.05. Substitua este placeholder pela teoria definitiva em Markdown.
+### Dois valores fixos
 
-## Objetivos de aprendizagem
+Em $z=2$ e $x=5$, a coordenada $y$ pode tomar qualquer valor. O conjunto comum é a reta formada pelos pontos $(5,y,2)$. Já os planos $z=2$ e $z=7$ não se encontram, pois nenhuma altura vale ao mesmo tempo $2$ e $7$.
 
-- Entender o conceito central de posições relativas entre planos
-- Resolver exercícios básicos de posições relativas entre planos
-- Aplicar posições relativas entre planos em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Dois pedaços de papel separados podem representar planos secantes. O encontro pode estar além das bordas.

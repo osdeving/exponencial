@@ -1,16 +1,14 @@
 ---
 id: geo-01-nocoes-fundamentais-de-geometria-geo-01-04
 topicId: geo-01-nocoes-fundamentais-de-geometria
-title: posições relativas entre reta e plano
+title: Posições relativas entre reta e plano
 difficulty: Médio
 estimatedMinutes: 12
 order: 4
-summary: Estrutura inicial para o item canônico GEO.01.04. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Decidir quando uma reta está contida num plano, o atravessa ou é paralela a ele.
+status: ready
 goals:
-  - Entender o conceito central de posições relativas entre reta e plano
-  - Resolver exercícios básicos de posições relativas entre reta e plano
-  - Aplicar posições relativas entre reta e plano em problemas guiados
+  - Decidir quando uma reta está contida num plano, o atravessa ou é paralela a ele
 prerequisites:
 tags:
   - geo-01-04
@@ -18,39 +16,14 @@ tags:
 canonicalIds:
   - GEO.01.04
 ---
-# posições relativas entre reta e plano
+## Posições relativas entre reta e plano
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Imagine uma agulha e uma folha estendidas sem limite. Se dois pontos distintos da reta pertencem ao plano, a reta toda lhe pertence. Essa é uma propriedade básica do plano euclidiano.
 
-## Resumo da aula
+Resta a possibilidade de um ponto em comum, quando a reta é **secante**, ou de nenhum, quando é paralela ao plano em sentido estrito.
 
-Estrutura inicial para o item canônico GEO.01.04. Substitua este placeholder pela teoria definitiva em Markdown.
+### Altura em relação ao piso
 
-## Objetivos de aprendizagem
+Considere o piso $z=0$. Uma reta passa por $(0,0,2)$ e $(2,0,0)$. O segundo ponto está no piso, o primeiro não. Já sabemos que há um encontro. Outro encontro obrigaria a reta inteira a ficar no piso, o que é impossível.
 
-- Entender o conceito central de posições relativas entre reta e plano
-- Resolver exercícios básicos de posições relativas entre reta e plano
-- Aplicar posições relativas entre reta e plano em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+A perpendicular é só um caso de secante. Uma rampa atravessa o nível do piso obliquamente.

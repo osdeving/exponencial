@@ -13,6 +13,7 @@ tags:
   - triangulos
 canonicalIds:
   - GEO.04
+  - GEO.08
 ---
 # Semelhança e Relações Métricas
 

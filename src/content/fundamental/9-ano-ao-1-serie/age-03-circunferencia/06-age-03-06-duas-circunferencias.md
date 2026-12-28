@@ -1,55 +1,28 @@
 ---
 id: age-03-circunferencia-age-03-06
 topicId: age-03-circunferencia
-title: duas circunferências
+title: Duas circunferências
 difficulty: Médio
 estimatedMinutes: 12
 order: 6
-summary: Estrutura inicial para o item canônico AGE.03.06. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Distinguir tangência interna, tangência externa e interseção de duas circunferências.
+status: ready
 goals:
-  - Entender o conceito central de duas circunferências
-  - Resolver exercícios básicos de duas circunferências
-  - Aplicar duas circunferências em problemas guiados
+  - Distinguir tangência interna, tangência externa e interseção de duas circunferências
 prerequisites:
 tags:
   - age-03-06
 canonicalIds:
   - AGE.03.06
 ---
-# duas circunferências
+## Duas circunferências
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Ligue os centros a um ponto comum. Os comprimentos formados são os raios $R,r$ e a distância $d$ entre os centros. Para $d>0$, um triângulo não achatado é possível exatamente quando $\lvert R-r\rvert<d<R+r$. Há então duas soluções espelhadas na linha dos centros.
 
-## Resumo da aula
+No limite $d=R+r$, há tangência externa. No limite $d=\lvert R-r\rvert>0$, há tangência interna. Fora do intervalo fechado, não há ponto comum.
 
-Estrutura inicial para o item canônico AGE.03.06. Substitua este placeholder pela teoria definitiva em Markdown.
+### Duas marcas no mapa
 
-## Objetivos de aprendizagem
+Os centros $(1,2)$ e $(4,6)$ distam $\sqrt{3^2+4^2}=5$. Com raios $6$ e $2$, temos $4<5<8$. As duas bordas se cruzam duas vezes.
 
-- Entender o conceito central de duas circunferências
-- Resolver exercícios básicos de duas circunferências
-- Aplicar duas circunferências em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Se $d=0$, os círculos são concêntricos. Com raios iguais as circunferências coincidem, caso contrário não se encontram.

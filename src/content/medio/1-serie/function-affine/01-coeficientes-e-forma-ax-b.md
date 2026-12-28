@@ -1,12 +1,12 @@
 ---
 id: affine-concept
 topicId: function-affine
-title: Coeficientes e Forma $ax+b$
+title: Coeficientes da função afim
 difficulty: Médio
 estimatedMinutes: 17
 order: 1
-summary: Interpreta coeficientes angular e linear.
-status: outline
+summary: Taxa de variação, valor inicial e distinção entre função afim e linear.
+status: ready
 goals:
   - Reconhecer forma afim
   - Ler coeficientes
@@ -18,39 +18,18 @@ canonicalIds:
   - FUN.02.02
   - FUN.02.06
 ---
-# Coeficientes e Forma $ax+b$
+Uma corrida custa $5$ unidades na partida e mais $2$ por quilômetro. Para $x$ quilômetros, o custo é $2x+5$. O valor fixo permanece o mesmo, qualquer que seja a distância.
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
-
-## Resumo da aula
-
-Interpreta coeficientes angular e linear.
-
-## Objetivos de aprendizagem
-
-- Reconhecer forma afim
-- Ler coeficientes
-- Relacionar regra e gráfico
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
+Uma função afim tem a forma $f(x)=ax+b$, com $a,b$ constantes reais. O coeficiente linear $b$ é $f(0)$. O coeficiente angular $a$ mede a variação por unidade de entrada, pois, para $u\ne v$,
 
 $$
-\frac{x+3}{2} = 5
+
+\frac{f(v)-f(u)}{v-u}=\frac{a(v-u)}{v-u}=a.
+
 $$
 
-## Exercícios sugeridos
+## Como recuperar a regra
 
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Sabendo que uma função afim satisfaz $f(2)=11$ e $f(5)=23$, determine $a=(23-11)/(5-2)=4$. Substituir o primeiro par dá $11=8+b$, daí $b=3$. A regra é $f(x)=4x+3$.
+
+Chamamos de linear a função com $b=0$. Nela, dobrar a entrada dobra a saída. Na corrida, $f(2)=9$ e $f(4)=13$ porque a partida se paga uma só vez. Admitimos aqui também funções afins constantes, com $a=0$.

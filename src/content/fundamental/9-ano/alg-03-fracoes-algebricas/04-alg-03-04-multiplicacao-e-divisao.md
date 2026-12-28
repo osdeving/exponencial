@@ -1,55 +1,25 @@
 ---
 id: alg-03-fracoes-algebricas-alg-03-04
 topicId: alg-03-fracoes-algebricas
-title: multiplicação e divisão
+title: Multiplicação e divisão
 difficulty: Médio
 estimatedMinutes: 12
 order: 4
-summary: Estrutura inicial para o item canônico ALG.03.04. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Produto, divisão e valores proibidos pelo inverso da segunda fração.
+status: ready
 goals:
-  - Entender o conceito central de multiplicação e divisão
-  - Resolver exercícios básicos de multiplicação e divisão
-  - Aplicar multiplicação e divisão em problemas guiados
+  - Identificar as entradas que anulam o divisor
+  - Reduzir o produto pelo inverso sem perder restrições
 prerequisites:
 tags:
   - alg-03-04
 canonicalIds:
   - ALG.03.04
 ---
-# multiplicação e divisão
+O produto de $A/B$ e $C/D$, com $B,D\ne0$, é $AC/(BD)$. De fato, multiplicar o produto por $BD$ devolve $AC$. Para dividir por $C/D$, exige-se ainda $C\ne0$, pois seu inverso $D/C$ precisa existir. Multiplicar por esse inverso desfaz a multiplicação pelo divisor.
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+## A restrição que desaparece da escrita
 
-## Resumo da aula
+Em $\frac{x}{x-2}\div\frac{x+1}{x-2}$, exclua primeiro $x=2$. Exclua também $x=-1$, que anularia o divisor. Inverta apenas a segunda fração. O produto $\frac{x}{x-2}\cdot\frac{x-2}{x+1}$ dá $\frac{x}{x+1}$ no domínio indicado.
 
-Estrutura inicial para o item canônico ALG.03.04. Substitua este placeholder pela teoria definitiva em Markdown.
-
-## Objetivos de aprendizagem
-
-- Entender o conceito central de multiplicação e divisão
-- Resolver exercícios básicos de multiplicação e divisão
-- Aplicar multiplicação e divisão em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Em $x=2$, o resultado simplificado teria valor $2/3$, embora as duas frações de partida sejam indefinidas. Em $x=0$, o dividendo é zero e a divisão é válida.

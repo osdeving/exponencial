@@ -1,55 +1,28 @@
 ---
 id: set-02-teoria-elementar-dos-conjuntos-set-02-06
 topicId: set-02-teoria-elementar-dos-conjuntos
-title: conjunto vazio e conjunto universo
+title: Conjunto vazio e conjunto universo
 difficulty: Médio
 estimatedMinutes: 12
 order: 6
-summary: Estrutura inicial para o item canônico SET.02.06. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Identificar o conjunto vazio e fixar o universo.
+status: ready
 goals:
-  - Entender o conceito central de conjunto vazio e conjunto universo
-  - Resolver exercícios básicos de conjunto vazio e conjunto universo
-  - Aplicar conjunto vazio e conjunto universo em problemas guiados
+  - Identificar o conjunto vazio e fixar o universo
 prerequisites:
 tags:
   - set-02-06
 canonicalIds:
   - SET.02.06
 ---
-# conjunto vazio e conjunto universo
+# Conjunto vazio e conjunto universo
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+O conjunto sem elementos é o vazio, escrito $\varnothing$. Se houvesse dois conjuntos vazios, nada pertenceria exclusivamente a um deles. Pela igualdade de conjuntos, seriam o mesmo.
 
-## Resumo da aula
+O universo $U$ delimita quais objetos estão em discussão. Uma condição pode não ter solução num universo e ter em outro.
 
-Estrutura inicial para o item canônico SET.02.06. Substitua este placeholder pela teoria definitiva em Markdown.
+## Exemplo resolvido
 
-## Objetivos de aprendizagem
+A equação $2x=1$ equivale a $x=1/2$. Em $\mathbb Z$ o conjunto solução é vazio. Em $\mathbb Q$ é $\{1/2\}$. A equação permaneceu a mesma.
 
-- Entender o conceito central de conjunto vazio e conjunto universo
-- Resolver exercícios básicos de conjunto vazio e conjunto universo
-- Aplicar conjunto vazio e conjunto universo em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+$\varnothing$ é subconjunto de todo conjunto, pois não há elemento seu que possa violar a inclusão. Já $\{\varnothing\}$ tem um elemento.

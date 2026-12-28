@@ -1,55 +1,28 @@
 ---
 id: geo-06-circunferencia-e-circulo-geo-06-08
 topicId: geo-06-circunferencia-e-circulo
-title: comprimento da circunferência
+title: Comprimento da circunferência
 difficulty: Médio
 estimatedMinutes: 12
 order: 8
-summary: Estrutura inicial para o item canônico GEO.06.08. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Passar do diâmetro ao comprimento da volta completa.
+status: ready
 goals:
-  - Entender o conceito central de comprimento da circunferência
-  - Resolver exercícios básicos de comprimento da circunferência
-  - Aplicar comprimento da circunferência em problemas guiados
+  - Passar do diâmetro ao comprimento da volta completa
 prerequisites:
 tags:
   - geo-06-08
 canonicalIds:
   - GEO.06.08
 ---
-# comprimento da circunferência
+## Comprimento da circunferência
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Enrole um barbante sobre a borda de uma tampa e estique-o junto de uma régua. A razão entre o comprimento da volta $C$ e o diâmetro $d$ é aproximadamente $3{,}14$.
 
-## Resumo da aula
+Por semelhança, ao ampliar a figura tanto a borda quanto o diâmetro são multiplicados pelo mesmo fator. O quociente é constante. Denotamos esse valor exato por $\pi$. Então $C=\pi d=2\pi r$.
 
-Estrutura inicial para o item canônico GEO.06.08. Substitua este placeholder pela teoria definitiva em Markdown.
+### Distância por giro
 
-## Objetivos de aprendizagem
+Uma roda de diâmetro $70$ cm avança $70\pi$ cm por volta, se não deslizar. Em dez voltas avança $700\pi$ cm. Convertendo para metros, são $7\pi$ m, cerca de $21{,}99$ m.
 
-- Entender o conceito central de comprimento da circunferência
-- Resolver exercícios básicos de comprimento da circunferência
-- Aplicar comprimento da circunferência em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Ao usar $3{,}14$ no lugar de $\pi$, escreva uma aproximação. O erro de um único giro também se acumula nos seguintes.

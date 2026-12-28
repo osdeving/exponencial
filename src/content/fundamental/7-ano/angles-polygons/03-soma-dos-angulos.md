@@ -18,6 +18,11 @@ canonicalIds:
   - GEO.02.06
   - GEO.03.04
   - GEO.03.05
+  - GEO.04.05
+  - GEO.04.07
+  - GEO.04.08
+  - GEO.04.09
+  - GEO.04.10
 ---
 # Soma dos Ângulos e Triângulos
 
@@ -165,3 +170,35 @@ $$
 ## Ideia para guardar
 
 Triângulos somam $180^\circ$. Polígonos maiores podem ser divididos em triângulos, por isso a fórmula $(n-2)\cdot180^\circ$ aparece naturalmente.
+
+## Quando dois triângulos coincidem
+
+Dois triângulos são congruentes se podem ser sobrepostos por deslocamentos, rotações ou reflexões. As medidas correspondentes de lados e ângulos ficam iguais. Eis três maneiras de decidir a congruência sem medir os seis elementos.
+
+- **Lado, lado, lado (LLL).** Fixada uma base, o terceiro vértice deve ficar nas duas circunferências com centros nas extremidades da base e raios iguais aos outros lados. Se há duas posições, uma é o reflexo da outra.
+- **Lado, ângulo, lado (LAL).** Fixados dois lados e o ângulo entre eles, colocamos os dois comprimentos sobre os raios do ângulo. Basta unir as pontas.
+- **Ângulo, lado, ângulo (ALA).** Fixado um lado e os ângulos junto a suas extremidades, os dois raios se encontram no terceiro vértice. Escolher o outro lado da reta da base apenas reflete o desenho.
+
+Em todos os casos supomos que os dados formem triângulos não degenerados. Conhecer os três ângulos não fixa o tamanho. Dois equiláteros com lados $2$ e $5$ têm os mesmos ângulos e não são congruentes.
+
+## Quatro pontos que se distinguem pela construção
+
+No triângulo $ABC$, marque o ponto médio $M$ do lado $BC$. A **mediana** $AM$ divide o triângulo em dois de mesma área. As bases $BM$ e $MC$ são iguais e a altura a partir de $A$ é comum. As três medianas se encontram no **baricentro** $G$. A distância de $A$ a $G$ é o dobro da distância de $G$ a $M$. Por exemplo, se $AM=12$, então $AG=8$ e $GM=4$.
+
+Para justificar a divisão, acompanhe uma coordenada de cada ponto no plano, horizontal ou vertical. Denote por $a,b,c$ os valores dessa coordenada nos vértices. No ponto médio $M$, ela vale $(b+c)/2$. A dois terços do caminho de $A$ a $M$, seu valor é
+
+$$
+a+\frac23\left(\frac{b+c}2-a\right)=\frac{a+b+c}{3}.
+$$
+
+A mesma conta vale para a outra coordenada. Como o resultado não muda ao escolher outro vértice inicial, as três construções chegam ao mesmo ponto.
+
+Uma **bissetriz interna** divide um ângulo em duas partes iguais. Os pontos dessa semirreta ficam à mesma distância perpendicular das duas retas dos lados. De fato, traçando as duas perpendiculares, formam-se dois triângulos retângulos com a hipotenusa comum e os mesmos ângulos. Reciprocamente, para um ponto interior equidistante das retas, os dois triângulos têm hipotenusa e um cateto iguais e são congruentes.
+
+No encontro de duas bissetrizes internas, as distâncias às três retas são iguais. Portanto a terceira bissetriz passa pelo mesmo ponto. Esse é o **incentro**, centro da circunferência inscrita, tangente aos três lados.
+
+A **mediatriz** de um segmento é a perpendicular pelo seu ponto médio. Cada ponto dessa reta fica à mesma distância das extremidades, pois os dois triângulos retângulos construídos com a perpendicular são congruentes. Inversamente, um ponto equidistante das extremidades está nessa reta, pela simetria do triângulo isósceles que ele forma com o segmento. Assim o encontro de duas mediatrizes está igualmente distante dos três vértices e pertence à terceira. É o **circuncentro**, centro da circunferência que passa pelos vértices.
+
+Uma **altura** parte de um vértice e é perpendicular à reta do lado oposto. As retas das três alturas encontram-se no **ortocentro**. Para ver por que, trace por cada vértice a paralela ao lado oposto. Surge um triângulo maior. Cada vértice do original é ponto médio de um lado do maior, pois os dois trechos adjacentes são lados opostos ao mesmo segmento em dois paralelogramos. Assim as alturas do triângulo original são mediatrizes do maior.
+
+Num triângulo retângulo, os próprios catetos são duas alturas. O ortocentro fica no vértice do ângulo reto. Já o circuncentro fica no ponto médio da hipotenusa. Os centros, portanto, não precisam coincidir.

@@ -1,55 +1,28 @@
 ---
 id: set-02-teoria-elementar-dos-conjuntos-set-02-12
 topicId: set-02-teoria-elementar-dos-conjuntos
-title: cardinalidade finita
+title: Cardinalidade finita
 difficulty: Médio
 estimatedMinutes: 12
 order: 12
-summary: Estrutura inicial para o item canônico SET.02.12. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Contar uma união finita sem duplicatas.
+status: ready
 goals:
-  - Entender o conceito central de cardinalidade finita
-  - Resolver exercícios básicos de cardinalidade finita
-  - Aplicar cardinalidade finita em problemas guiados
+  - Contar uma união finita sem duplicatas
 prerequisites:
 tags:
   - set-02-12
 canonicalIds:
   - SET.02.12
 ---
-# cardinalidade finita
+# Cardinalidade finita
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+A cardinalidade $\lvert A\rvert$ de um conjunto finito é seu número de elementos. Contá-los consiste em emparelhar cada um exatamente uma vez com um índice de 1 a $n$. Ao vazio corresponde 0.
 
-## Resumo da aula
+Na soma dos tamanhos de $A$ e $B$, as entradas comuns aparecem duas vezes. Para contar a união basta subtrair uma cópia da interseção.
 
-Estrutura inicial para o item canônico SET.02.12. Substitua este placeholder pela teoria definitiva em Markdown.
+## Exemplo resolvido
 
-## Objetivos de aprendizagem
+De 1 até 30 há 15 múltiplos de 2 e 10 múltiplos de 3. Os comuns são os 5 múltiplos de 6. Logo há $15+10-5=20$ inteiros divisíveis por 2 ou por 3.
 
-- Entender o conceito central de cardinalidade finita
-- Resolver exercícios básicos de cardinalidade finita
-- Aplicar cardinalidade finita em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Ter a mesma cardinalidade não implica igualdade. Os pares e os ímpares de 1 a 10 têm cinco entradas cada e nenhuma em comum.

@@ -1,55 +1,28 @@
 ---
 id: cal-03-integrais-cal-03-02
 topicId: cal-03-integrais
-title: integral indefinida como antiderivada
+title: Integral indefinida como antiderivada
 difficulty: Médio
 estimatedMinutes: 12
 order: 2
-summary: Estrutura inicial para o item canônico CAL.03.02. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Conferir uma primitiva por derivação.
+status: ready
 goals:
-  - Entender o conceito central de integral indefinida como antiderivada
-  - Resolver exercícios básicos de integral indefinida como antiderivada
-  - Aplicar integral indefinida como antiderivada em problemas guiados
+  - Conferir uma primitiva por derivação
 prerequisites:
 tags:
   - cal-03-02
 canonicalIds:
   - CAL.03.02
 ---
-# integral indefinida como antiderivada
+# Integral indefinida como antiderivada
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Uma primitiva de $f$ em um intervalo é uma função $F$ com $F'=f$. A integral indefinida $\int f(x)\,dx$ representa a família de primitivas. Se $F$ serve, $F+C$ também serve, pois a derivada da constante é zero.
 
-## Resumo da aula
+Se duas primitivas têm a mesma derivada, a diferença tem derivada zero. Pelo teorema do valor médio, sua taxa média entre quaisquer dois pontos do intervalo é zero. Logo a diferença é constante.
 
-Estrutura inicial para o item canônico CAL.03.02. Substitua este placeholder pela teoria definitiva em Markdown.
+## Exemplo resolvido
 
-## Objetivos de aprendizagem
+Para $f(x)=2x+3$, tente $F(x)=x^2+3x$. Derivando, obtemos $2x+3$. Se também exigirmos $F(1)=9$, precisamos de $1+3+C=9$, ou seja, $C=5$.
 
-- Entender o conceito central de integral indefinida como antiderivada
-- Resolver exercícios básicos de integral indefinida como antiderivada
-- Aplicar integral indefinida como antiderivada em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Em um domínio separado em intervalos, pode haver uma constante em cada parte. A comparação pelo valor médio precisa do intervalo inteiro entre os dois pontos.

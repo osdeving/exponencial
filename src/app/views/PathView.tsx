@@ -19,7 +19,7 @@ export function PathView({ path, progress, onBack, onLessonSelect, onStartPath, 
     .filter((topic): topic is Topic => Boolean(topic));
 
   return (
-    <div className="mx-auto max-w-5xl px-6">
+    <div className="exp-view exp-path mx-auto max-w-5xl px-6">
       <button onClick={onBack} className="mb-8 flex items-center gap-2 text-sm font-bold uppercase">
         ← Voltar
       </button>

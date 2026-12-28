@@ -1,55 +1,28 @@
 ---
 id: age-03-circunferencia-age-03-03
 topicId: age-03-circunferencia
-title: centro e raio
+title: Centro e raio
 difficulty: Médio
 estimatedMinutes: 12
 order: 3
-summary: Estrutura inicial para o item canônico AGE.03.03. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Completar quadrados para recuperar o centro e o raio.
+status: ready
 goals:
-  - Entender o conceito central de centro e raio
-  - Resolver exercícios básicos de centro e raio
-  - Aplicar centro e raio em problemas guiados
+  - Completar quadrados para recuperar o centro e o raio
 prerequisites:
 tags:
   - age-03-03
 canonicalIds:
   - AGE.03.03
 ---
-# centro e raio
+## Centro e raio
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+A expansão de $(x+u)^2$ fornece $x^2+2ux+u^2$. Portanto, para transformar $x^2+Dx$ em quadrado, acrescente o quadrado da metade de $D$. É preciso acrescentar o mesmo valor ao outro membro.
 
-## Resumo da aula
+Aplicando o processo também a $y$, a forma $x^2+y^2+Dx+Ey+F=0$ dá $r^2=(D^2+E^2)/4-F$. Esse número precisa ser positivo para termos uma circunferência não degenerada.
 
-Estrutura inicial para o item canônico AGE.03.03. Substitua este placeholder pela teoria definitiva em Markdown.
+### Onde fica o centro?
 
-## Objetivos de aprendizagem
+Em $x^2-6x+y^2+2y=15$, some $9$ e $1$ a ambos os membros. Resulta $(x-3)^2+(y+1)^2=25$. O centro é $(3,-1)$ e o raio mede $5$.
 
-- Entender o conceito central de centro e raio
-- Resolver exercícios básicos de centro e raio
-- Aplicar centro e raio em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Quando o segundo membro se reduz a zero, os dois quadrados devem ser nulos. Resta só o centro.

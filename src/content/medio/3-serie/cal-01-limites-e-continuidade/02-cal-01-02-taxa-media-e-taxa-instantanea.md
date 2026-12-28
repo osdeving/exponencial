@@ -1,16 +1,14 @@
 ---
 id: cal-01-limites-e-continuidade-cal-01-02
 topicId: cal-01-limites-e-continuidade
-title: taxa média e taxa instantânea
+title: Taxa média e taxa instantânea
 difficulty: Médio
 estimatedMinutes: 12
 order: 2
-summary: Estrutura inicial para o item canônico CAL.01.02. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Passar de uma velocidade média à velocidade em um instante.
+status: ready
 goals:
-  - Entender o conceito central de taxa média e taxa instantânea
-  - Resolver exercícios básicos de taxa média e taxa instantânea
-  - Aplicar taxa média e taxa instantânea em problemas guiados
+  - Passar de uma velocidade média à velocidade em um instante
 prerequisites:
 tags:
   - cal-01-02
@@ -18,39 +16,14 @@ tags:
 canonicalIds:
   - CAL.01.02
 ---
-# taxa média e taxa instantânea
+# Taxa média e taxa instantânea
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Um móvel percorre uma reta com posição $s(t)$ em metros e tempo em segundos. A velocidade média no intervalo de $t$ a $t+h$ é a variação de posição dividida pelo tempo decorrido, $[s(t+h)-s(t)]/h$ para $h>0$.
 
-## Resumo da aula
+Se esse quociente tem um limite comum para incrementos positivos e negativos tendendo a zero, o limite define a velocidade instantânea num instante interior.
 
-Estrutura inicial para o item canônico CAL.01.02. Substitua este placeholder pela teoria definitiva em Markdown.
+## Exemplo resolvido
 
-## Objetivos de aprendizagem
+Para $s(t)=t^2$, em $t=3$ temos $[(3+h)^2-9]/h=(6h+h^2)/h=6+h$ com $h\ne0$. No intervalo de 3 a 4 a média é 7. Em intervalos cada vez menores perto de 3, o quociente tende a 6 metros por segundo.
 
-- Entender o conceito central de taxa média e taxa instantânea
-- Resolver exercícios básicos de taxa média e taxa instantânea
-- Aplicar taxa média e taxa instantânea em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Substituir $h=0$ no quociente original causa divisão por zero. Cancelar para $h\ne0$ primeiro é o que permite examinar a aproximação.

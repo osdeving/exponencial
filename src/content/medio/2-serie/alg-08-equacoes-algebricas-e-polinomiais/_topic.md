@@ -1,7 +1,7 @@
 ---
 id: alg-08-equacoes-algebricas-e-polinomiais
 title: Equações algébricas e polinomiais
-description: Estrutura canônica de equações algébricas e polinomiais, pronta para receber teoria, exercícios e gabaritos em Markdown.
+description: Reconheça a estrutura de uma equação polinomial, reduza o grau e confira as raízes.
 level: Médio
 stage: 2ª série
 category: Álgebra, expressões, equações, polinômios e estruturas simbólicas
@@ -16,4 +16,4 @@ canonicalIds:
 ---
 # Equações algébricas e polinomiais
 
-Este módulo foi scaffoldado a partir da taxonomia canônica (ALG.08). O conteúdo ainda pode ser expandido e refinado, mas a estrutura inicial já existe para filtro, agrupamento e edição posterior em Markdown.
+Reconheça a estrutura de uma equação polinomial, reduza o grau e confira as raízes.

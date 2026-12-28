@@ -1,55 +1,28 @@
 ---
 id: age-03-circunferencia-age-03-04
 topicId: age-03-circunferencia
-title: posições relativas entre ponto e circunferência
+title: Posições relativas entre ponto e circunferência
 difficulty: Médio
 estimatedMinutes: 12
 order: 4
-summary: Estrutura inicial para o item canônico AGE.03.04. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Classificar um ponto pela diferença entre dois quadrados.
+status: ready
 goals:
-  - Entender o conceito central de posições relativas entre ponto e circunferência
-  - Resolver exercícios básicos de posições relativas entre ponto e circunferência
-  - Aplicar posições relativas entre ponto e circunferência em problemas guiados
+  - Classificar um ponto pela diferença entre dois quadrados
 prerequisites:
 tags:
   - age-03-04
 canonicalIds:
   - AGE.03.04
 ---
-# posições relativas entre ponto e circunferência
+## Posições relativas entre ponto e circunferência
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Se a distância ao centro é $d$ e o raio é $r>0$, o sinal de $d^2-r^2=(d-r)(d+r)$ é o mesmo de $d-r$, pois $d+r>0$. Isso permite evitar a raiz quadrada.
 
-## Resumo da aula
+Para uma circunferência de centro $(a,b)$, calcule $S=(x-a)^2+(y-b)^2-r^2$. Um ponto interior dá $S<0$, um ponto da borda dá zero e um exterior dá $S>0$.
 
-Estrutura inicial para o item canônico AGE.03.04. Substitua este placeholder pela teoria definitiva em Markdown.
+### Teste de colisão
 
-## Objetivos de aprendizagem
+Um disco de centro $(3,4)$ e raio $5$ recebe um clique em $(6,7)$. As duas diferenças valem $3$, logo $S=9+9-25=-7$. O clique caiu dentro. Se a borda também contar, o teste no programa é $S\le0$.
 
-- Entender o conceito central de posições relativas entre ponto e circunferência
-- Resolver exercícios básicos de posições relativas entre ponto e circunferência
-- Aplicar posições relativas entre ponto e circunferência em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+O valor $-7$ não mede a distância à borda. Trata-se de uma diferença de quadrados, em unidades de área.

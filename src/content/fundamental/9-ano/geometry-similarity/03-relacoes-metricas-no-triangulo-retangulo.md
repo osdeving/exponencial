@@ -3,53 +3,48 @@ id: metric-relations
 topicId: geometry-similarity
 title: Relações Métricas no Triângulo Retângulo
 difficulty: Difícil
-estimatedMinutes: 20
+estimatedMinutes: 12
 order: 3
-summary: Amplia Pitágoras para projeções e alturas.
-status: outline
+summary: Deduzir relações de projeção e altura usando triângulos semelhantes.
+status: ready
 goals:
-  - Usar relações métricas
-  - Relacionar projeções
-  - Resolver questões mais elaboradas
+  - Deduzir relações de projeção e altura usando triângulos semelhantes
 prerequisites:
 tags:
 canonicalIds:
   - GEO.04.13
   - GEO.04.15
+  - GEO.04.16
 ---
-# Relações Métricas no Triângulo Retângulo
+## Relações Métricas no Triângulo Retângulo
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+No triângulo $ABC$, retângulo em $A$, baixe a altura $AH=h$ até a hipotenusa $BC=a$. Marque $BH=m$ e $HC=n$. Logo $m+n=a$.
 
-## Resumo da aula
+Os triângulos $ABH$ e $CBA$ têm um ângulo reto e o mesmo ângulo em $B$. Pela semelhança, $AB/a=m/AB$ e portanto $AB^2=am$. Do outro lado, $AC^2=an$. Os dois triângulos menores também são semelhantes. Comparando os catetos, $m/h=h/n$, isto é, $h^2=mn$.
 
-Amplia Pitágoras para projeções e alturas.
+Há outra verificação. A área com base na hipotenusa é $ah/2$ e com base num cateto é $AB\cdot AC/2$. As duas medidas precisam coincidir.
 
-## Objetivos de aprendizagem
+### Reconstrução pelas projeções
 
-- Usar relações métricas
-- Relacionar projeções
-- Resolver questões mais elaboradas
+Tome $m=4$ e $n=9$. A hipotenusa mede $13$ e a altura mede $\sqrt{36}=6$. Os catetos medem $\sqrt{52}=2\sqrt{13}$ e $\sqrt{117}=3\sqrt{13}$. O produto de ambos é $78$, o mesmo que $13\cdot6$.
 
-## Pré-requisitos
+Se o ângulo em $A$ não é reto, a semelhança pode desaparecer. Ainda se pode baixar a perpendicular. Com o pé dentro da base, Pitágoras fornece $AB^2=m^2+h^2$ e $AC^2=n^2+h^2$ sem supor $h^2=mn$.
 
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
+## Uma relação para qualquer ceviana
 
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
+Uma ceviana liga um vértice ao lado oposto. Num triângulo $ABC$, marque $D$ entre $B$ e $C$ e escreva $BD=m$, $DC=n$, $AD=d$. A **relação de Stewart** é
 
 $$
-\frac{x+3}{2} = 5
+n\,AB^2+m\,AC^2=(m+n)(d^2+mn).
 $$
 
-## Exercícios sugeridos
+O peso de $AB^2$ é a medida do segmento mais afastado de $B$. Para justificar essa troca, coloque $D$ na origem, $B$ na posição $-m$ e $C$ em $n$ sobre uma reta horizontal. Se $A$ tem coordenadas $(x,h)$, então $d^2=x^2+h^2$. Por Pitágoras,
 
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+$$
+AB^2=d^2+2mx+m^2,\qquad
+AC^2=d^2-2nx+n^2.
+$$
+
+Multiplique a primeira igualdade por $n$ e a segunda por $m$. Ao somar, $2mnx$ se cancela com $-2mnx$. Resta a relação anunciada.
+
+Por exemplo, tome $AB=5$, $AC=7$, $BD=2$ e $DC=4$. Temos $4\cdot25+2\cdot49=6(d^2+8)$. Logo $d^2=198/6-8=25$ e $AD=5$. A ceviana não precisa ser perpendicular à base.

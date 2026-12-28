@@ -1,55 +1,28 @@
 ---
 id: age-03-circunferencia-age-03-07
 topicId: age-03-circunferencia
-title: problemas de tangência
+title: Problemas de tangência
 difficulty: Médio
 estimatedMinutes: 12
 order: 7
-summary: Estrutura inicial para o item canônico AGE.03.07. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Obter uma reta tangente sem dividir por um coeficiente angular.
+status: ready
 goals:
-  - Entender o conceito central de problemas de tangência
-  - Resolver exercícios básicos de problemas de tangência
-  - Aplicar problemas de tangência em problemas guiados
+  - Obter uma reta tangente sem dividir por um coeficiente angular
 prerequisites:
 tags:
   - age-03-07
 canonicalIds:
   - AGE.03.07
 ---
-# problemas de tangência
+## Problemas de tangência
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+No ponto de contato $T=(u,v)$, a tangente é perpendicular ao raio que vem do centro $C=(a,b)$. Para um ponto $P=(x,y)$ dessa reta, Pitágoras dá $CP^2=CT^2+TP^2$.
 
-## Resumo da aula
+Expanda $x-a=(x-u)+(u-a)$ e faça o mesmo em $y$. Os termos quadrados se cancelam e sobram os produtos cruzados. Divida por dois para obter $(u-a)(x-u)+(v-b)(y-v)=0$.
 
-Estrutura inicial para o item canônico AGE.03.07. Substitua este placeholder pela teoria definitiva em Markdown.
+### Contato num ponto conhecido
 
-## Objetivos de aprendizagem
+Em $x^2+y^2=25$, o ponto $(3,4)$ pertence à borda, pois $9+16=25$. A reta procurada satisfaz $3(x-3)+4(y-4)=0$, isto é, $3x+4y=25$.
 
-- Entender o conceito central de problemas de tangência
-- Resolver exercícios básicos de problemas de tangência
-- Aplicar problemas de tangência em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Confira primeiro se $T$ está na circunferência. Um ponto interior não pode ser ponto de tangência.

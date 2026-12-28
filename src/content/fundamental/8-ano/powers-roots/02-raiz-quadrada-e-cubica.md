@@ -14,6 +14,8 @@ goals:
 prerequisites:
 tags:
 canonicalIds:
+  - NUM.11.06
+  - NUM.11.10
   - NUM.11.01
   - NUM.11.02
   - NUM.11.03
@@ -22,211 +24,39 @@ canonicalIds:
 ---
 # Radiciação, Propriedades e Extração
 
-A radiciação aparece como operação inversa da potenciação, mas no capítulo de radicais ela vai além disso: precisamos interpretar o índice, simplificar, operar e reconhecer quando uma raiz existe no conjunto dos números reais.
+Um quadrado tem área 36. Procuramos o comprimento não negativo cujo quadrado é 36. O número $-6$ também resolve $x^2=36$, mas não é a medida de um lado. Assim, $\sqrt{36}=6$ e, para qualquer real $x$, $\sqrt{x^2}=\lvert x\rvert$.
 
-## Definição de radical
+## O índice e o sinal
 
-Se
+Para um inteiro $n\ge2$, a raiz $\sqrt[n]{A}$ elevada a $n$ deve dar $A$. Se $n$ é par, só admitimos $A\ge0$ nos reais e escolhemos a raiz não negativa. Se é ímpar, o radicando pode ser negativo. Por exemplo, $\sqrt[3]{-8}=-2$.
 
-$$
-\sqrt[n]{A} = b
-$$
+Dois números não negativos distintos não podem servir. Se $0\le u<v$, então $v^n-u^n=(v-u)(v^{n-1}+v^{n-2}u+\cdots+u^{n-1})>0$. Para índice ímpar o caso negativo se reduz a este pela troca de sinal. A existência das raízes reais positivas usa a completude da reta real, discutida na aula de fundamentos sobre raízes.
 
-então
+## Produto e quociente
 
-$$
-b^n = A
-$$
+Para $a,b\ge0$, o produto $\sqrt[n]a\sqrt[n]b$ é não negativo e sua potência de ordem $n$ vale $ab$. Pela unicidade, é $\sqrt[n]{ab}$. Para $b>0$, elevar o quociente à mesma potência prova também que $\sqrt[n]{a/b}=\sqrt[n]a/\sqrt[n]b$.
 
-com $n \in \mathbb{N}$ e $n \geq 2$.
+A condição do produto importa. $\sqrt{(-4)(-9)}$ está definida nos reais, mas as raízes isoladas não estão. Outra cautela é o sinal de um fator que passa para dentro de uma raiz par. $-3\sqrt2$ não pode virar $\sqrt{18}$, pois a segunda expressão é positiva.
 
-## Raiz aritmética
+## Extrair fatores e agrupar termos
 
-Quando o índice é **par**, trabalhamos com a raiz aritmética, isto é, a raiz **não negativa**.
+Para $a>0$, escrevemos $a^{m/n}=\sqrt[n]{a^m}$, com $m$ inteiro e $n$ positivo. Separe grupos completos de $n$ fatores. Por exemplo, $\sqrt[3]{54}=\sqrt[3]{27\cdot2}=3\sqrt[3]2$.
 
-Exemplos:
+Para calcular $\sqrt{72}-\sqrt8$, tire os quadrados perfeitos. Resultam $6\sqrt2-2\sqrt2=(6-2)\sqrt2=4\sqrt2$. A última passagem é distributividade. A simplificação não vale para uma soma dentro da raiz. $\sqrt{9+16}=5$, ao passo que $3+4=7$.
 
-- $\sqrt{4} = 2$
-- $\sqrt{9} = 3$
-- $\sqrt{16} = 4$
+## Racionalizar uma fração
 
-Por isso, no conjunto dos reais:
+O denominador radical é válido. Às vezes convém trocá-lo por um racional para comparar ou somar parcelas. Multiplique o quociente por uma expressão de valor 1.
 
 $$
-\sqrt{4} \neq -2
+\frac3{\sqrt2}=\frac{3\sqrt2}2,\qquad
+\frac1{3-\sqrt5}=\frac{3+\sqrt5}{9-5}.
 $$
 
-## Expoente fracionário
+No segundo exemplo usamos o conjugado. O produto $(u-v)(u+v)=u^2-v^2$ cancela os termos cruzados. Confira se o conjugado também é diferente de zero.
 
-Todo expoente fracionário pode ser escrito como radical:
+## Distância e módulo
 
-$$
-a^{\frac{m}{n}} = \sqrt[n]{a^m}
-$$
+O módulo de um real é sua distância a zero. Se $x\ge0$, essa distância é $x$. Se $x<0$, é $-x$. A distância de $a$ a $b$ é $\lvert a-b\rvert$, pois subtrair $b$ de todas as coordenadas põe o segundo ponto na origem sem alterar as distâncias.
 
-Exemplos:
-
-$$
-5^{\frac{2}{3}} = \sqrt[3]{5^2}
-\qquad
-\text{e}
-\qquad
-x^{\frac{3}{4}} = \sqrt[4]{x^3}
-$$
-
-## Propriedades básicas
-
-### Raiz de uma potência
-
-Para extrair a raiz de uma potência, dividimos o expoente pelo índice do radical:
-
-$$
-\sqrt[n]{a^m} = a^{\frac{m}{n}}
-$$
-
-Se a divisão não for exata, uma parte sai do radical e outra permanece.
-
-### Raiz de produto
-
-$$
-\sqrt[n]{ab} = \sqrt[n]{a} \cdot \sqrt[n]{b}
-$$
-
-### Raiz de quociente
-
-$$
-\sqrt[n]{\frac{a}{b}} = \frac{\sqrt[n]{a}}{\sqrt[n]{b}}
-\qquad (b \neq 0)
-$$
-
-### Radicais equivalentes
-
-Podemos multiplicar ou dividir o índice e o expoente do radicando pelo mesmo número sem alterar a raiz:
-
-$$
-\sqrt[n]{a^m} = \sqrt[kn]{a^{km}}
-$$
-
-Isso ajuda bastante na redução ao mesmo índice.
-
-## Simplificação e extração de fatores
-
-O objetivo aqui é procurar potências perfeitas dentro do radicando.
-
-Exemplo:
-
-$$
-\sqrt{72} = \sqrt{36 \cdot 2} = 6\sqrt{2}
-$$
-
-Outro exemplo:
-
-$$
-\sqrt[3]{54} = \sqrt[3]{27 \cdot 2} = 3\sqrt[3]{2}
-$$
-
-Se o expoente do fator for menor do que o índice, ele não sai do radical.
-
-## Operações com radicais
-
-### Radicais semelhantes
-
-Só podemos somar ou subtrair radicais que tenham **mesmo índice** e **mesmo radicando**.
-
-Exemplo:
-
-$$
-7\sqrt{2} + 4\sqrt{2} = 11\sqrt{2}
-$$
-
-### Multiplicação e divisão
-
-Quando os índices são iguais, conservamos o índice e operamos os radicandos:
-
-$$
-\sqrt{3} \cdot \sqrt{12} = \sqrt{36} = 6
-$$
-
-Se os índices forem diferentes, primeiro reduzimos ao mesmo índice.
-
-## Introdução de fator no radical
-
-Se um fator estiver fora do radical, podemos introduzi-lo no radicando elevando-o ao índice:
-
-$$
-3\sqrt{2} = \sqrt{3^2 \cdot 2} = \sqrt{18}
-$$
-
-Esse movimento ajuda em simplificações e comparações.
-
-## Racionalização de denominadores
-
-Não deixamos radical no denominador quando podemos eliminá-lo.
-
-### Denominador com um único radical quadrado
-
-$$
-\frac{3}{\sqrt{2}} = \frac{3\sqrt{2}}{2}
-$$
-
-### Denominador com radical de índice diferente de 2
-
-Escolhemos um fator racionalizante que complete a potência necessária.
-
-### Denominador com soma ou diferença de radicais
-
-Usamos o **conjugado**:
-
-$$
-\frac{1}{\sqrt{a}+\sqrt{b}}
-\cdot
-\frac{\sqrt{a}-\sqrt{b}}{\sqrt{a}-\sqrt{b}}
-$$
-
-## Radical duplo
-
-Em alguns casos, expressões como
-
-$$
-\sqrt{A + \sqrt{B}}
-$$
-
-podem ser reescritas como soma de radicais mais simples. Isso aparece nas questões de treino e em parte das questões de concurso do capítulo.
-
-## Extração da raiz quadrada por falta
-
-Quando a raiz não é exata, podemos obter uma raiz **por falta** e estudar o resto.
-
-Exemplo clássico:
-
-se a raiz quadrada por falta de um número é $N$, o resto máximo possível é:
-
-$$
-2N
-$$
-
-Já na raiz cúbica, o maior resto possível é:
-
-$$
-3N^2 + 3N
-$$
-
-## Erro inferior a um valor dado
-
-Para obter $\sqrt{N}$ com erro inferior a $1/d$, calculamos:
-
-$$
-\frac{\sqrt{N \cdot d^2}}{d}
-$$
-
-Essa ideia aparece nas questões finais antes do bloco de concursos.
-
-## O que treinar nesta lição
-
-No site, esta aula reúne os itens **1 a 140** do material-base de radiciação. O bloco cobre:
-
-- simplificação de radicais;
-- operações e potências;
-- racionalização;
-- extração de raízes;
-- restos e erros de aproximação.
+Assim $\lvert x-3\rvert<2$ pede os pontos a menos de 2 unidades de 3. As extremidades são 1 e 5, excluídas. Algebricamente, $-2<x-3<2$ equivale a $1<x<5$ ao somar 3 nos três membros.

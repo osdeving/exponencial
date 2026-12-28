@@ -1,55 +1,28 @@
 ---
 id: geo-09-geometria-espacial-de-posicao-geo-09-03
 topicId: geo-09-geometria-espacial-de-posicao
-title: ângulo entre retas, retas e planos, planos
+title: Ângulo entre retas, retas e planos, planos
 difficulty: Médio
-estimatedMinutes: 12
+estimatedMinutes: 15
 order: 3
-summary: Estrutura inicial para o item canônico GEO.09.03. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Medir ângulos espaciais com cortes e projeções adequados.
+status: ready
 goals:
-  - Entender o conceito central de ângulo entre retas, retas e planos, planos
-  - Resolver exercícios básicos de ângulo entre retas, retas e planos, planos
-  - Aplicar ângulo entre retas, retas e planos, planos em problemas guiados
+  - Medir ângulos espaciais com cortes e projeções adequados
 prerequisites:
 tags:
   - geo-09-03
 canonicalIds:
   - GEO.09.03
 ---
-# ângulo entre retas, retas e planos, planos
+## Ângulo entre retas, retas e planos, planos
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Para medir o menor ângulo entre duas retas, transporte suas direções para um ponto comum. Isso funciona até com retas reversas. O ângulo entre uma reta oblíqua e um plano é o ângulo agudo entre a reta e sua projeção ortogonal sobre o plano.
 
-## Resumo da aula
+Para dois planos secantes, faça um corte perpendicular à reta de interseção. O ângulo agudo ou reto entre os dois traços no corte mede a inclinação entre os planos. Um corte inclinado pode alterar a medida.
 
-Estrutura inicial para o item canônico GEO.09.03. Substitua este placeholder pela teoria definitiva em Markdown.
+### A inclinação de uma escada
 
-## Objetivos de aprendizagem
+Uma escada de $6$ m vence uma altura de $3$ m. No corte vertical que contém a escada, a altura é o cateto oposto ao ângulo $\theta$ com o piso. Assim $\sin\theta=3/6=1/2$ e $\theta=30^\circ$. O ângulo com a vertical vale $60^\circ$.
 
-- Entender o conceito central de ângulo entre retas, retas e planos, planos
-- Resolver exercícios básicos de ângulo entre retas, retas e planos, planos
-- Aplicar ângulo entre retas, retas e planos, planos em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+A projeção de uma reta perpendicular ao plano se reduz a um ponto. Nesse caso a inclinação é definida como $90^\circ$. Para uma direção paralela ao plano, a inclinação é zero.

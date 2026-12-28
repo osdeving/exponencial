@@ -1,55 +1,28 @@
 ---
 id: age-05-vetores-age-05-05
 topicId: age-05-vetores
-title: multiplicação por escalar
+title: Multiplicação por escalar
 difficulty: Médio
-estimatedMinutes: 12
+estimatedMinutes: 15
 order: 5
-summary: Estrutura inicial para o item canônico AGE.05.05. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Prever o efeito de um fator real no comprimento e no sentido de uma seta.
+status: ready
 goals:
-  - Entender o conceito central de multiplicação por escalar
-  - Resolver exercícios básicos de multiplicação por escalar
-  - Aplicar multiplicação por escalar em problemas guiados
+  - Prever o efeito de um fator real no comprimento e no sentido de uma seta
 prerequisites:
 tags:
   - age-05-05
 canonicalIds:
   - AGE.05.05
 ---
-# multiplicação por escalar
+## Multiplicação por escalar
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Se $v=(a,b)$ e $k$ é um número real, definimos $kv=(ka,kb)$. Para $k$ inteiro positivo, a regra coincide com somar $v$ a si mesmo $k$ vezes. Para $k=1/2$, fornece o deslocamento até o ponto médio.
 
-## Resumo da aula
+Pelo cálculo do comprimento, $\lVert kv\rVert=\sqrt{k^2(a^2+b^2)}=\lvert k\rvert\lVert v\rVert$. Com $v\ne0$, um fator positivo conserva o sentido, um negativo o inverte e o fator zero anula a seta.
 
-Estrutura inicial para o item canônico AGE.05.05. Substitua este placeholder pela teoria definitiva em Markdown.
+### Um ponto no segmento
 
-## Objetivos de aprendizagem
+Se $A=(2,4)$ e $B=(10,0)$, o deslocamento total é $(8,-4)$. Para avançar três quartos do caminho, multiplique por $3/4$, obtendo $(6,-3)$. Somando a origem, chegamos a $(8,1)$.
 
-- Entender o conceito central de multiplicação por escalar
-- Resolver exercícios básicos de multiplicação por escalar
-- Aplicar multiplicação por escalar em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+O vetor $(6,-3)$ indicava quanto andar. Só seria o ponto de chegada se a caminhada começasse na origem das coordenadas.

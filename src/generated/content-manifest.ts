@@ -150,7 +150,9 @@ export const TOPICS: Topic[] = [
     ],
     "canonicalIds": [
       "GEO.02",
-      "GEO.03"
+      "GEO.03",
+      "GEO.04",
+      "GEO.08"
     ]
   },
   {
@@ -278,7 +280,8 @@ export const TOPICS: Topic[] = [
       "triangulos"
     ],
     "canonicalIds": [
-      "GEO.04"
+      "GEO.04",
+      "GEO.08"
     ]
   },
   {
@@ -296,7 +299,35 @@ export const TOPICS: Topic[] = [
       "solidos"
     ],
     "canonicalIds": [
-      "GEO.10"
+      "GEO.10",
+      "GEO.08"
+    ]
+  },
+  {
+    "id": "fundamentos-aritmetica",
+    "title": "Fundamentos de aritmética",
+    "description": "Construa as operações desde os naturais, teste as regras em programas e justifique quando elas continuam válidas nos inteiros, racionais e reais.",
+    "level": "Fundamental",
+    "stage": "9º ano",
+    "category": "Números e Operações",
+    "icon": "Divide",
+    "order": 165,
+    "tags": [
+      "aritmética",
+      "demonstrações",
+      "programação"
+    ],
+    "canonicalIds": [
+      "NUM.01",
+      "NUM.02",
+      "NUM.03",
+      "NUM.04",
+      "NUM.05",
+      "NUM.06",
+      "NUM.10",
+      "NUM.11",
+      "SET.01",
+      "SET.03"
     ]
   },
   {
@@ -515,7 +546,7 @@ export const TOPICS: Topic[] = [
   {
     "id": "set-01-linguagem-matematica-e-estruturas-logicas",
     "title": "Linguagem matemática e estruturas lógicas",
-    "description": "Estrutura canônica de linguagem matemática e estruturas lógicas, pronta para receber teoria, exercícios e gabaritos em Markdown.",
+    "description": "De uma frase com letras livres à demonstração. Use implicações, negue afirmações e construa contraexemplos.",
     "level": "Médio",
     "stage": "1ª série",
     "category": "Lógica, linguagem matemática e conjuntos",
@@ -533,7 +564,7 @@ export const TOPICS: Topic[] = [
   {
     "id": "set-02-teoria-elementar-dos-conjuntos",
     "title": "Teoria elementar dos conjuntos",
-    "description": "Estrutura canônica de teoria elementar dos conjuntos, pronta para receber teoria, exercícios e gabaritos em Markdown.",
+    "description": "Elementos, inclusão e operações entre conjuntos. Conte regiões, construa partições e enumere produtos cartesianos.",
     "level": "Fundamental",
     "stage": "6º ano",
     "category": "Lógica, linguagem matemática e conjuntos",
@@ -550,7 +581,7 @@ export const TOPICS: Topic[] = [
   {
     "id": "set-03-relacoes-e-correspondencias",
     "title": "Relações e correspondências",
-    "description": "Estrutura canônica de relações e correspondências, pronta para receber teoria, exercícios e gabaritos em Markdown.",
+    "description": "Pares ordenados, relações e funções. Passe de uma condição para uma tabela ou um gráfico.",
     "level": "Fundamental",
     "stage": "8º ano",
     "category": "Lógica, linguagem matemática e conjuntos",
@@ -567,7 +598,7 @@ export const TOPICS: Topic[] = [
   {
     "id": "num-05-numeros-racionais",
     "title": "Números racionais",
-    "description": "Estrutura canônica de números racionais, pronta para receber teoria, exercícios e gabaritos em Markdown.",
+    "description": "Frações, dízimas e operações. Decida quando duas escritas representam o mesmo número e justifique as regras de cálculo.",
     "level": "Fundamental",
     "stage": "6º ano ao 7º ano",
     "category": "Números, operações, frações, razão e estruturas aritméticas",
@@ -584,7 +615,7 @@ export const TOPICS: Topic[] = [
   {
     "id": "alg-02-produtos-notaveis-e-fatoracao",
     "title": "Produtos notáveis e fatoração",
-    "description": "Estrutura canônica de produtos notáveis e fatoração, pronta para receber teoria, exercícios e gabaritos em Markdown.",
+    "description": "Dois usos da distributividade. Expanda produtos, reconheça quadrados e escreva somas como produtos.",
     "level": "Fundamental",
     "stage": "8º ano",
     "category": "Álgebra, expressões, equações, polinômios e estruturas simbólicas",
@@ -601,7 +632,7 @@ export const TOPICS: Topic[] = [
   {
     "id": "alg-03-fracoes-algebricas",
     "title": "Frações algébricas",
-    "description": "Estrutura canônica de frações algébricas, pronta para receber teoria, exercícios e gabaritos em Markdown.",
+    "description": "Restrições de domínio, simplificação e operações com quocientes de polinômios.",
     "level": "Fundamental",
     "stage": "9º ano",
     "category": "Álgebra, expressões, equações, polinômios e estruturas simbólicas",
@@ -617,7 +648,7 @@ export const TOPICS: Topic[] = [
   {
     "id": "alg-08-equacoes-algebricas-e-polinomiais",
     "title": "Equações algébricas e polinomiais",
-    "description": "Estrutura canônica de equações algébricas e polinomiais, pronta para receber teoria, exercícios e gabaritos em Markdown.",
+    "description": "Reconheça a estrutura de uma equação polinomial, reduza o grau e confira as raízes.",
     "level": "Médio",
     "stage": "2ª série",
     "category": "Álgebra, expressões, equações, polinômios e estruturas simbólicas",
@@ -635,7 +666,7 @@ export const TOPICS: Topic[] = [
   {
     "id": "fun-04-funcoes-modulo-racional-e-potencia",
     "title": "Funções módulo, racional e potência",
-    "description": "Estrutura canônica de funções módulo, racional e potência, pronta para receber teoria, exercícios e gabaritos em Markdown.",
+    "description": "Compare funções definidas por partes, quocientes e potências pela forma dos gráficos e pelo domínio.",
     "level": "Médio",
     "stage": "1ª série",
     "category": "Funções e modelagem algébrica",
@@ -651,7 +682,7 @@ export const TOPICS: Topic[] = [
   {
     "id": "geo-01-nocoes-fundamentais-de-geometria",
     "title": "Noções fundamentais de geometria",
-    "description": "Estrutura canônica de noções fundamentais de geometria, pronta para receber teoria, exercícios e gabaritos em Markdown.",
+    "description": "Como localizar pontos e distinguir encontros, paralelismo e coincidência no espaço.",
     "level": "Fundamental",
     "stage": "6º ano",
     "category": "Geometria plana, espacial, medidas e construções",
@@ -668,7 +699,7 @@ export const TOPICS: Topic[] = [
   {
     "id": "geo-05-quadrilateros-e-poligonos-notaveis",
     "title": "Quadriláteros e polígonos notáveis",
-    "description": "Estrutura canônica de quadriláteros e polígonos notáveis, pronta para receber teoria, exercícios e gabaritos em Markdown.",
+    "description": "O que os lados, os ângulos e as diagonais dizem sobre cada quadrilátero.",
     "level": "Fundamental",
     "stage": "7º ano",
     "category": "Geometria plana, espacial, medidas e construções",
@@ -684,7 +715,7 @@ export const TOPICS: Topic[] = [
   {
     "id": "geo-06-circunferencia-e-circulo",
     "title": "Circunferência e círculo",
-    "description": "Estrutura canônica de circunferência e círculo, pronta para receber teoria, exercícios e gabaritos em Markdown.",
+    "description": "Cordas, arcos, tangentes, ângulos e áreas obtidas por decomposição.",
     "level": "Fundamental",
     "stage": "8º ano",
     "category": "Geometria plana, espacial, medidas e construções",
@@ -700,7 +731,7 @@ export const TOPICS: Topic[] = [
   {
     "id": "geo-07-transformacoes-geometricas-e-construcoes",
     "title": "Transformações geométricas e construções",
-    "description": "Estrutura canônica de transformações geométricas e construções, pronta para receber teoria, exercícios e gabaritos em Markdown.",
+    "description": "Construções com régua e compasso, movimentos no plano, ampliações e projeções.",
     "level": "Fundamental",
     "stage": "4º ano ao 8º ano",
     "category": "Geometria plana, espacial, medidas e construções",
@@ -720,7 +751,7 @@ export const TOPICS: Topic[] = [
   {
     "id": "geo-09-geometria-espacial-de-posicao",
     "title": "Geometria espacial de posição",
-    "description": "Estrutura canônica de geometria espacial de posição, pronta para receber teoria, exercícios e gabaritos em Markdown.",
+    "description": "Como medir inclinações, projetar segmentos e reconhecer retas em planos distintos.",
     "level": "Médio",
     "stage": "2ª série",
     "category": "Geometria plana, espacial, medidas e construções",
@@ -736,7 +767,7 @@ export const TOPICS: Topic[] = [
   {
     "id": "tri-02-ciclo-trigonometrico-e-funcoes-trigonometricas",
     "title": "Ciclo trigonométrico e funções trigonométricas",
-    "description": "Estrutura canônica de ciclo trigonométrico e funções trigonométricas, pronta para receber teoria, exercícios e gabaritos em Markdown.",
+    "description": "Do comprimento do arco às coordenadas, aos gráficos e às funções inversas.",
     "level": "Médio",
     "stage": "2ª série",
     "category": "Trigonometria",
@@ -754,7 +785,7 @@ export const TOPICS: Topic[] = [
   {
     "id": "tri-03-identidades-transformacoes-e-equacoes-trigonometricas",
     "title": "Identidades, transformações e equações trigonométricas",
-    "description": "Estrutura canônica de identidades, transformações e equações trigonométricas, pronta para receber teoria, exercícios e gabaritos em Markdown.",
+    "description": "Identidades deduzidas de rotações, métodos de resolução e restrições de domínio.",
     "level": "Médio",
     "stage": "2ª série",
     "category": "Trigonometria",
@@ -771,7 +802,7 @@ export const TOPICS: Topic[] = [
   {
     "id": "age-03-circunferencia",
     "title": "Circunferência",
-    "description": "Estrutura canônica de circunferência, pronta para receber teoria, exercícios e gabaritos em Markdown.",
+    "description": "Da distância ao centro às equações e interseções de circunferências no plano cartesiano.",
     "level": "Fundamental",
     "stage": "9º ano ao 1ª série",
     "category": "Geometria analítica e vetores",
@@ -789,7 +820,7 @@ export const TOPICS: Topic[] = [
   {
     "id": "age-04-conicas",
     "title": "Cônicas",
-    "description": "Estrutura canônica de cônicas, pronta para receber teoria, exercícios e gabaritos em Markdown.",
+    "description": "Parábolas, elipses e hipérboles descritas por distâncias, equações e cortes.",
     "level": "Médio",
     "stage": "2ª série",
     "category": "Geometria analítica e vetores",
@@ -806,7 +837,7 @@ export const TOPICS: Topic[] = [
   {
     "id": "age-05-vetores",
     "title": "Vetores",
-    "description": "Estrutura canônica de vetores, pronta para receber teoria, exercícios e gabaritos em Markdown.",
+    "description": "Deslocamentos representados por setas e coordenadas no plano e no espaço.",
     "level": "Médio",
     "stage": "3ª série",
     "category": "Geometria analítica e vetores",
@@ -824,7 +855,7 @@ export const TOPICS: Topic[] = [
   {
     "id": "cal-01-limites-e-continuidade",
     "title": "Limites e continuidade",
-    "description": "Estrutura canônica de limites e continuidade, pronta para receber teoria, exercícios e gabaritos em Markdown.",
+    "description": "Compare valores em torno de um ponto, calcule taxas médias e identifique descontinuidades.",
     "level": "Médio",
     "stage": "3ª série",
     "category": "Pré-cálculo e introduções avançadas [opcional/avançado]",
@@ -842,7 +873,7 @@ export const TOPICS: Topic[] = [
   {
     "id": "cal-02-derivadas",
     "title": "Derivadas",
-    "description": "Estrutura canônica de derivadas, pronta para receber teoria, exercícios e gabaritos em Markdown.",
+    "description": "Da taxa de variação à reta tangente. Localize candidatos a máximo e verifique a resposta.",
     "level": "Médio",
     "stage": "3ª série",
     "category": "Pré-cálculo e introduções avançadas [opcional/avançado]",
@@ -859,7 +890,7 @@ export const TOPICS: Topic[] = [
   {
     "id": "cal-03-integrais",
     "title": "Integrais",
-    "description": "Estrutura canônica de integrais, pronta para receber teoria, exercícios e gabaritos em Markdown.",
+    "description": "Aproxime áreas por retângulos, encontre primitivas e separe o deslocamento da distância percorrida.",
     "level": "Médio",
     "stage": "3ª série",
     "category": "Pré-cálculo e introduções avançadas [opcional/avançado]",
@@ -876,7 +907,7 @@ export const TOPICS: Topic[] = [
   {
     "id": "cal-04-outros-topicos-avancados",
     "title": "Outros tópicos avançados",
-    "description": "Estrutura canônica de outros tópicos avançados, pronta para receber teoria, exercícios e gabaritos em Markdown.",
+    "description": "Três aplicações de funções e vetores em taxas de variação, otimização com restrições e transformações lineares.",
     "level": "Médio",
     "stage": "3ª série",
     "category": "Pré-cálculo e introduções avançadas [opcional/avançado]",
@@ -921,6 +952,7 @@ export const LESSONS: Lesson[] = [
     ],
     "status": "ready",
     "canonicalIds": [
+      "NUM.01.08",
       "NUM.01.01",
       "NUM.01.02",
       "NUM.01.03",
@@ -1013,6 +1045,7 @@ export const LESSONS: Lesson[] = [
     "tags": [],
     "status": "ready",
     "canonicalIds": [
+      "NUM.03.07",
       "NUM.03.01",
       "NUM.03.02",
       "NUM.03.03",
@@ -1112,11 +1145,11 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Médio",
     "estimatedMinutes": 24,
     "order": 4,
-    "summary": "Fecha o capítulo com exercícios aplicados, questões de prova e gabarito oficial.",
+    "summary": "Fecha o capítulo com exercícios aplicados, questões de prova e gabarito comentado.",
     "goals": [
       "Revisar tipos, equivalência e operações",
       "Resolver problemas com frações em contexto",
-      "Conferir respostas com gabarito oficial"
+      "Conferir respostas com gabarito comentado"
     ],
     "prerequisites": [
       "fractions-intro",
@@ -1224,7 +1257,8 @@ export const LESSONS: Lesson[] = [
       "GEO.03.01",
       "GEO.03.03",
       "GEO.03.08",
-      "GEO.08.05"
+      "GEO.08.05",
+      "GEO.08.06"
     ]
   },
   {
@@ -1248,7 +1282,10 @@ export const LESSONS: Lesson[] = [
       "GEO.04.02",
       "GEO.04.03",
       "GEO.04.04",
-      "GEO.08.08"
+      "GEO.08.08",
+      "GEO.08.07",
+      "GEO.08.09",
+      "GEO.08.10"
     ]
   },
   {
@@ -1279,7 +1316,8 @@ export const LESSONS: Lesson[] = [
       "GEO.08.15",
       "GEO.08.16",
       "GEO.08.17",
-      "GEO.08.18"
+      "GEO.08.18",
+      "GEO.08.19"
     ]
   },
   {
@@ -1551,7 +1589,9 @@ export const LESSONS: Lesson[] = [
       "GEO.03.02",
       "GEO.03.03",
       "GEO.03.06",
-      "GEO.03.08"
+      "GEO.03.08",
+      "GEO.03.07",
+      "GEO.08.11"
     ]
   },
   {
@@ -1575,7 +1615,12 @@ export const LESSONS: Lesson[] = [
       "GEO.02.05",
       "GEO.02.06",
       "GEO.03.04",
-      "GEO.03.05"
+      "GEO.03.05",
+      "GEO.04.05",
+      "GEO.04.07",
+      "GEO.04.08",
+      "GEO.04.09",
+      "GEO.04.10"
     ]
   },
   {
@@ -1630,7 +1675,7 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Difícil",
     "estimatedMinutes": 19,
     "order": 3,
-    "summary": "Amplia o repertório para equações lineares mais elaboradas.",
+    "summary": "Operações reversíveis numa equação com denominadores constantes.",
     "goals": [
       "Resolver distributiva em equações",
       "Lidar com frações em equações",
@@ -1640,10 +1685,13 @@ export const LESSONS: Lesson[] = [
       "linear-problems"
     ],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.04.02",
-      "ALG.04.03"
+      "ALG.04.03",
+      "ALG.04.05",
+      "ALG.04.06",
+      "ALG.04.07"
     ]
   },
   {
@@ -1654,7 +1702,7 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Médio",
     "estimatedMinutes": 16,
     "order": 1,
-    "summary": "Apresenta o que significa resolver um sistema linear 2x2.",
+    "summary": "Interseção dos conjuntos de soluções de duas equações.",
     "goals": [
       "Interpretar solução de sistema",
       "Relacionar pares ordenados",
@@ -1662,7 +1710,7 @@ export const LESSONS: Lesson[] = [
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.05.01",
       "ALG.05.05",
@@ -1677,7 +1725,7 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Médio",
     "estimatedMinutes": 18,
     "order": 2,
-    "summary": "Resolve sistemas isolando uma variável e substituindo.",
+    "summary": "Por que substituir uma variável pelo seu valor preserva as soluções.",
     "goals": [
       "Isolar variáveis",
       "Substituir corretamente",
@@ -1685,9 +1733,11 @@ export const LESSONS: Lesson[] = [
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
-      "ALG.05.02"
+      "ALG.05.02",
+      "ALG.05.03",
+      "ALG.05.04"
     ]
   },
   {
@@ -1698,7 +1748,7 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Difícil",
     "estimatedMinutes": 20,
     "order": 3,
-    "summary": "Modela situações com duas informações e duas incógnitas.",
+    "summary": "Como extrair duas condições independentes e interpretar o resultado.",
     "goals": [
       "Montar sistemas por texto",
       "Interpretar solução",
@@ -1706,7 +1756,7 @@ export const LESSONS: Lesson[] = [
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.05.07"
     ]
@@ -1719,11 +1769,11 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Médio",
     "estimatedMinutes": 16,
     "order": 1,
-    "summary": "Apresenta base, expoente e regras iniciais.",
+    "summary": "Justificar as leis dos expoentes inteiros e aplicá-las com sinais, frações e decimais.",
     "goals": [
-      "Ler potências",
-      "Aplicar propriedades simples",
-      "Comparar ordens de grandeza"
+      "Interpretar os parênteses e o sinal",
+      "Deduzir as leis dos expoentes inteiros",
+      "Elevar frações e decimais a potências"
     ],
     "prerequisites": [
       "Multiplicação e divisão de números inteiros e racionais",
@@ -1765,6 +1815,8 @@ export const LESSONS: Lesson[] = [
     "tags": [],
     "status": "ready",
     "canonicalIds": [
+      "NUM.11.06",
+      "NUM.11.10",
       "NUM.11.01",
       "NUM.11.02",
       "NUM.11.03",
@@ -1780,7 +1832,7 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Médio",
     "estimatedMinutes": 18,
     "order": 3,
-    "summary": "Aplica potências de 10 à escrita científica.",
+    "summary": "Normalizar medições, operar em potências de dez e determinar a ordem de grandeza.",
     "goals": [
       "Escrever em notação científica",
       "Comparar ordens de grandeza",
@@ -1806,16 +1858,16 @@ export const LESSONS: Lesson[] = [
   {
     "id": "powers-chapter-review",
     "topicId": "powers-roots",
-    "title": "Revisão e Gabarito de Potenciação",
+    "title": "Revisão de potenciação",
     "content": "",
     "difficulty": "Difícil",
     "estimatedMinutes": 28,
     "order": 4,
-    "summary": "Consolida o capítulo com aplicações, questões de prova e gabarito completo.",
+    "summary": "Reunir fatores, comparar potências e distinguir um erro na escolha da regra de um erro de cálculo.",
     "goals": [
-      "Revisar propriedades de potência",
-      "Aplicar potências de 10 e ordem de grandeza",
-      "Conferir respostas com gabarito oficial"
+      "Identificar a operação entre potências",
+      "Preservar as restrições na simplificação",
+      "Conferir cálculos por caminhos diferentes"
     ],
     "prerequisites": [
       "Potências e Propriedades",
@@ -1823,8 +1875,8 @@ export const LESSONS: Lesson[] = [
     ],
     "tags": [
       "revisao",
-      "gabarito",
-      "lista-completa"
+      "potenciacao",
+      "notacao-cientifica"
     ],
     "status": "ready",
     "canonicalIds": [
@@ -1850,11 +1902,11 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Difícil",
     "estimatedMinutes": 26,
     "order": 5,
-    "summary": "Consolida a parte de radicais com questões de concurso e gabarito oficial por item.",
+    "summary": "Consolida a parte de radicais com problemas de revisão e gabarito comentado por item.",
     "goals": [
       "Revisar simplificação, racionalização e extração",
-      "Resolver questões de concurso com radicais",
-      "Conferir respostas no gabarito oficial integrado"
+      "Resolver problemas de revisão com radicais",
+      "Conferir respostas no gabarito comentado"
     ],
     "prerequisites": [
       "roots-square"
@@ -1989,7 +2041,12 @@ export const LESSONS: Lesson[] = [
     "canonicalIds": [
       "FUN.01.01",
       "FUN.01.02",
-      "FUN.01.03"
+      "FUN.01.03",
+      "FUN.01.09",
+      "FUN.01.10",
+      "FUN.01.11",
+      "FUN.01.13",
+      "FUN.01.14"
     ]
   },
   {
@@ -2013,7 +2070,9 @@ export const LESSONS: Lesson[] = [
       "FUN.01.05",
       "FUN.01.06",
       "FUN.01.07",
-      "FUN.01.08"
+      "FUN.01.08",
+      "FUN.01.12",
+      "FUN.01.15"
     ]
   },
   {
@@ -2024,7 +2083,7 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Médio",
     "estimatedMinutes": 17,
     "order": 3,
-    "summary": "Conecta localização no plano a leitura de gráficos e tabelas.",
+    "summary": "Ordem das coordenadas, eixos e leitura de um gráfico.",
     "goals": [
       "Localizar pontos",
       "Ler eixos",
@@ -2032,7 +2091,7 @@ export const LESSONS: Lesson[] = [
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "FUN.01.04"
     ]
@@ -2045,7 +2104,7 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Médio",
     "estimatedMinutes": 16,
     "order": 1,
-    "summary": "Apresenta o que caracteriza uma equação do 2º grau.",
+    "summary": "Reconhecimento do grau depois da redução e número de raízes reais.",
     "goals": [
       "Identificar equações quadráticas",
       "Organizar a forma geral",
@@ -2053,7 +2112,7 @@ export const LESSONS: Lesson[] = [
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.06.01",
       "ALG.06.04",
@@ -2068,7 +2127,7 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Médio",
     "estimatedMinutes": 18,
     "order": 2,
-    "summary": "Resolve equações fatoráveis com interpretação das raízes.",
+    "summary": "Uso do produto nulo sem eliminar raízes pelo caminho.",
     "goals": [
       "Fatorar expressões",
       "Aplicar produto nulo",
@@ -2076,9 +2135,11 @@ export const LESSONS: Lesson[] = [
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
-      "ALG.06.02"
+      "ALG.06.02",
+      "ALG.06.08",
+      "ALG.06.09"
     ]
   },
   {
@@ -2089,7 +2150,7 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Difícil",
     "estimatedMinutes": 20,
     "order": 3,
-    "summary": "Usa discriminante e fórmula para resolver equações gerais.",
+    "summary": "Dedução da fórmula resolutiva e conferência pela soma e pelo produto das raízes.",
     "goals": [
       "Calcular delta",
       "Aplicar Bhaskara",
@@ -2097,7 +2158,7 @@ export const LESSONS: Lesson[] = [
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.06.03",
       "ALG.06.06",
@@ -2110,20 +2171,20 @@ export const LESSONS: Lesson[] = [
     "title": "Semelhança de Triângulos",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 17,
+    "estimatedMinutes": 12,
     "order": 1,
-    "summary": "Trabalha proporcionalidade entre lados correspondentes.",
+    "summary": "Reconhecer triângulos semelhantes e deduzir as proporções de Tales.",
     "goals": [
-      "Reconhecer figuras semelhantes",
-      "Montar proporções",
-      "Comparar escalas"
+      "Reconhecer triângulos semelhantes e deduzir as proporções de Tales"
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.04.06",
-      "GEO.04.11"
+      "GEO.04.11",
+      "GEO.04.12",
+      "GEO.08.12"
     ]
   },
   {
@@ -2132,19 +2193,18 @@ export const LESSONS: Lesson[] = [
     "title": "Teorema de Pitágoras",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 18,
+    "estimatedMinutes": 12,
     "order": 2,
-    "summary": "Aplica a relação $a^2+b^2=c^2$ em problemas clássicos.",
+    "summary": "Demonstrar a relação entre os quadrados dos catetos e o da hipotenusa.",
     "goals": [
-      "Identificar hipotenusa",
-      "Aplicar Pitágoras",
-      "Resolver problemas geométricos"
+      "Demonstrar a relação entre os quadrados dos catetos e o da hipotenusa"
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
-      "GEO.04.14"
+      "GEO.04.14",
+      "GEO.04.17"
     ]
   },
   {
@@ -2153,20 +2213,19 @@ export const LESSONS: Lesson[] = [
     "title": "Relações Métricas no Triângulo Retângulo",
     "content": "",
     "difficulty": "Difícil",
-    "estimatedMinutes": 20,
+    "estimatedMinutes": 12,
     "order": 3,
-    "summary": "Amplia Pitágoras para projeções e alturas.",
+    "summary": "Deduzir relações de projeção e altura usando triângulos semelhantes.",
     "goals": [
-      "Usar relações métricas",
-      "Relacionar projeções",
-      "Resolver questões mais elaboradas"
+      "Deduzir relações de projeção e altura usando triângulos semelhantes"
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.04.13",
-      "GEO.04.15"
+      "GEO.04.15",
+      "GEO.04.16"
     ]
   },
   {
@@ -2175,17 +2234,15 @@ export const LESSONS: Lesson[] = [
     "title": "Sólidos Geométricos e Planificações",
     "content": "",
     "difficulty": "Fácil",
-    "estimatedMinutes": 15,
+    "estimatedMinutes": 12,
     "order": 1,
-    "summary": "Apresenta prismas, pirâmides, cones, cilindros e esferas.",
+    "summary": "Relacionar a forma de um sólido às peças de sua planificação.",
     "goals": [
-      "Reconhecer sólidos",
-      "Relacionar faces, vértices e arestas",
-      "Interpretar planificações"
+      "Relacionar a forma de um sólido às peças de sua planificação"
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.10.01",
       "GEO.10.03",
@@ -2194,7 +2251,9 @@ export const LESSONS: Lesson[] = [
       "GEO.10.07",
       "GEO.10.08",
       "GEO.10.10",
-      "GEO.10.15"
+      "GEO.10.15",
+      "GEO.10.02",
+      "GEO.10.13"
     ]
   },
   {
@@ -2203,19 +2262,19 @@ export const LESSONS: Lesson[] = [
     "title": "Volume de Prismas e Cilindros",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 18,
+    "estimatedMinutes": 12,
     "order": 2,
-    "summary": "Calcula volume e compara capacidade.",
+    "summary": "Relacionar o volume às áreas dos cortes feitos paralelamente à base.",
     "goals": [
-      "Usar fórmulas de volume",
-      "Comparar unidades cúbicas",
-      "Resolver problemas práticos"
+      "Relacionar o volume às áreas dos cortes feitos paralelamente à base"
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
-      "GEO.10.12"
+      "GEO.10.12",
+      "GEO.10.06",
+      "GEO.10.09"
     ]
   },
   {
@@ -2224,30 +2283,320 @@ export const LESSONS: Lesson[] = [
     "title": "Área Total dos Sólidos",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 18,
+    "estimatedMinutes": 12,
     "order": 3,
-    "summary": "Calcula superfície total a partir das faces e planificações.",
+    "summary": "Calcular áreas de superfícies pela decomposição em figuras planas.",
     "goals": [
-      "Somar áreas de faces",
-      "Relacionar planificação e sólido",
-      "Escolher fórmula adequada"
+      "Calcular áreas de superfícies pela decomposição em figuras planas"
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
-      "GEO.10.11"
+      "GEO.10.11",
+      "GEO.08.13",
+      "GEO.08.14",
+      "GEO.10.14"
+    ]
+  },
+  {
+    "id": "fundamentos-aritmetica-01",
+    "topicId": "fundamentos-aritmetica",
+    "title": "Naturais, sucessor e indução",
+    "content": "",
+    "difficulty": "Médio",
+    "estimatedMinutes": 25,
+    "order": 1,
+    "summary": "Os números naturais e a definição de adição",
+    "goals": [
+      "Noções primitivas e axiomas de Peano",
+      "O princípio de indução",
+      "Definição da adição e lei do cancelamento"
+    ],
+    "prerequisites": [],
+    "tags": [
+      "aritmética",
+      "investigação"
+    ],
+    "status": "ready",
+    "canonicalIds": [
+      "NUM.01.01",
+      "NUM.02.01",
+      "SET.01.09"
+    ]
+  },
+  {
+    "id": "fundamentos-aritmetica-02",
+    "topicId": "fundamentos-aritmetica",
+    "title": "As leis da soma e da multiplicação",
+    "content": "",
+    "difficulty": "Médio",
+    "estimatedMinutes": 30,
+    "order": 2,
+    "summary": "Propriedades das operações em ℕ",
+    "goals": [
+      "Propriedades da adição",
+      "Relação de ordem em ℕ",
+      "Multiplicação e distributividade"
+    ],
+    "prerequisites": [
+      "fundamentos-aritmetica-01"
+    ],
+    "tags": [
+      "aritmética",
+      "investigação"
+    ],
+    "status": "ready",
+    "canonicalIds": [
+      "NUM.02.01",
+      "NUM.02.03",
+      "NUM.02.07",
+      "NUM.01.03"
+    ]
+  },
+  {
+    "id": "fundamentos-aritmetica-03",
+    "topicId": "fundamentos-aritmetica",
+    "title": "Inteiros como pares de naturais",
+    "content": "",
+    "difficulty": "Difícil",
+    "estimatedMinutes": 35,
+    "order": 3,
+    "summary": "Construção do conjunto dos números inteiros",
+    "goals": [
+      "Diferenças de naturais e classes de equivalência",
+      "Adição, subtração e ordem em ℤ",
+      "Multiplicação de inteiros e regra dos sinais"
+    ],
+    "prerequisites": [
+      "fundamentos-aritmetica-02"
+    ],
+    "tags": [
+      "aritmética",
+      "investigação"
+    ],
+    "status": "ready",
+    "canonicalIds": [
+      "NUM.04.02",
+      "NUM.04.04",
+      "NUM.04.05",
+      "SET.03.01"
+    ]
+  },
+  {
+    "id": "fundamentos-aritmetica-04",
+    "topicId": "fundamentos-aritmetica",
+    "title": "Divisão, resto e divisibilidade",
+    "content": "",
+    "difficulty": "Médio",
+    "estimatedMinutes": 25,
+    "order": 4,
+    "summary": "Divisão e divisibilidade",
+    "goals": [
+      "A divisão euclidiana",
+      "A divisão com dividendo negativo",
+      "Divisibilidade em ℤ"
+    ],
+    "prerequisites": [
+      "fundamentos-aritmetica-03"
+    ],
+    "tags": [
+      "aritmética",
+      "investigação"
+    ],
+    "status": "ready",
+    "canonicalIds": [
+      "NUM.02.04",
+      "NUM.03.01",
+      "NUM.04.05"
+    ]
+  },
+  {
+    "id": "fundamentos-aritmetica-05",
+    "topicId": "fundamentos-aritmetica",
+    "title": "MDC, MMC e cancelamento",
+    "content": "",
+    "difficulty": "Médio",
+    "estimatedMinutes": 30,
+    "order": 5,
+    "summary": "Divisores e múltiplos comuns",
+    "goals": [
+      "O máximo divisor comum",
+      "Números primos entre si",
+      "O mínimo múltiplo comum"
+    ],
+    "prerequisites": [
+      "fundamentos-aritmetica-04"
+    ],
+    "tags": [
+      "aritmética",
+      "investigação"
+    ],
+    "status": "ready",
+    "canonicalIds": [
+      "NUM.03.01",
+      "NUM.03.05",
+      "NUM.03.06"
+    ]
+  },
+  {
+    "id": "fundamentos-aritmetica-06",
+    "topicId": "fundamentos-aritmetica",
+    "title": "A construção dos números racionais",
+    "content": "",
+    "difficulty": "Médio",
+    "estimatedMinutes": 30,
+    "order": 6,
+    "summary": "Quando duas frações são o mesmo número?",
+    "goals": [
+      "A divisão em ℤ",
+      "A construção dos números racionais",
+      "Representação irredutível e relação de ordem"
+    ],
+    "prerequisites": [
+      "fundamentos-aritmetica-05"
+    ],
+    "tags": [
+      "aritmética",
+      "investigação"
+    ],
+    "status": "ready",
+    "canonicalIds": [
+      "NUM.05.01",
+      "NUM.05.06",
+      "NUM.06.09",
+      "NUM.06.10",
+      "NUM.06.11"
+    ]
+  },
+  {
+    "id": "fundamentos-aritmetica-07",
+    "topicId": "fundamentos-aritmetica",
+    "title": "Operações com frações e inversos",
+    "content": "",
+    "difficulty": "Médio",
+    "estimatedMinutes": 30,
+    "order": 7,
+    "summary": "Por que a segunda fração vira de cabeça para baixo?",
+    "goals": [
+      "Adição e subtração em ℚ",
+      "A multiplicação em ℚ",
+      "O inverso multiplicativo e a divisão"
+    ],
+    "prerequisites": [
+      "fundamentos-aritmetica-06"
+    ],
+    "tags": [
+      "aritmética",
+      "investigação"
+    ],
+    "status": "ready",
+    "canonicalIds": [
+      "NUM.05.07",
+      "NUM.06.12",
+      "NUM.06.13",
+      "NUM.06.14",
+      "NUM.06.15",
+      "NUM.06.16"
+    ]
+  },
+  {
+    "id": "fundamentos-aritmetica-08",
+    "topicId": "fundamentos-aritmetica",
+    "title": "Potências e produtos repetidos",
+    "content": "",
+    "difficulty": "Médio",
+    "estimatedMinutes": 25,
+    "order": 8,
+    "summary": "A potência como uma regra de repetição",
+    "goals": [
+      "Definição de potência",
+      "Propriedades das potências",
+      "O expoente zero"
+    ],
+    "prerequisites": [
+      "fundamentos-aritmetica-07"
+    ],
+    "tags": [
+      "aritmética",
+      "investigação"
+    ],
+    "status": "ready",
+    "canonicalIds": [
+      "NUM.10.01",
+      "NUM.10.02",
+      "NUM.10.03",
+      "NUM.10.04"
+    ]
+  },
+  {
+    "id": "fundamentos-aritmetica-09",
+    "topicId": "fundamentos-aritmetica",
+    "title": "Raízes, irracionais e completude",
+    "content": "",
+    "difficulty": "Difícil",
+    "estimatedMinutes": 35,
+    "order": 9,
+    "summary": "Uma medida que nenhuma fração alcança",
+    "goals": [
+      "A insuficiência dos números racionais",
+      "Aproximações por falta e por excesso",
+      "O supremo e a raiz quadrada de 2"
+    ],
+    "prerequisites": [
+      "fundamentos-aritmetica-08"
+    ],
+    "tags": [
+      "aritmética",
+      "investigação"
+    ],
+    "status": "ready",
+    "canonicalIds": [
+      "NUM.11.01",
+      "NUM.11.07",
+      "NUM.11.08",
+      "NUM.11.09"
+    ]
+  },
+  {
+    "id": "fundamentos-aritmetica-10",
+    "topicId": "fundamentos-aritmetica",
+    "title": "Expoentes negativos e fracionários",
+    "content": "",
+    "difficulty": "Difícil",
+    "estimatedMinutes": 35,
+    "order": 10,
+    "summary": "Até onde podemos estender os expoentes?",
+    "goals": [
+      "Potências de expoente inteiro negativo",
+      "A raiz de índice n e o expoente fracionário",
+      "Potências de expoente racional"
+    ],
+    "prerequisites": [
+      "fundamentos-aritmetica-09"
+    ],
+    "tags": [
+      "aritmética",
+      "investigação"
+    ],
+    "status": "ready",
+    "canonicalIds": [
+      "NUM.10.03",
+      "NUM.10.05",
+      "NUM.10.06",
+      "NUM.11.02",
+      "NUM.11.03"
     ]
   },
   {
     "id": "affine-concept",
     "topicId": "function-affine",
-    "title": "Coeficientes e Forma $ax+b$",
+    "title": "Coeficientes da função afim",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 17,
     "order": 1,
-    "summary": "Interpreta coeficientes angular e linear.",
+    "summary": "Taxa de variação, valor inicial e distinção entre função afim e linear.",
     "goals": [
       "Reconhecer forma afim",
       "Ler coeficientes",
@@ -2255,7 +2604,7 @@ export const LESSONS: Lesson[] = [
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "FUN.02.01",
       "FUN.02.02",
@@ -2270,7 +2619,7 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Médio",
     "estimatedMinutes": 18,
     "order": 2,
-    "summary": "Constrói retas a partir de pares ordenados e interceptos.",
+    "summary": "Construção da reta, raiz e sinal de uma função afim.",
     "goals": [
       "Encontrar pontos",
       "Traçar reta",
@@ -2278,7 +2627,7 @@ export const LESSONS: Lesson[] = [
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "FUN.02.03",
       "FUN.02.04",
@@ -2293,7 +2642,7 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Difícil",
     "estimatedMinutes": 19,
     "order": 3,
-    "summary": "Aplica função afim em custo fixo, tarifa e variação constante.",
+    "summary": "Escolha de uma taxa constante e verificação do intervalo em que ela vale.",
     "goals": [
       "Modelar situações reais",
       "Identificar taxa constante",
@@ -2301,7 +2650,7 @@ export const LESSONS: Lesson[] = [
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "FUN.02.07"
     ]
@@ -2309,12 +2658,12 @@ export const LESSONS: Lesson[] = [
   {
     "id": "quadratic-function-concept",
     "topicId": "function-quadratic",
-    "title": "Forma $ax^2+bx+c$",
+    "title": "Forma geral e concavidade da parábola",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 17,
     "order": 1,
-    "summary": "Identifica coeficientes e concavidade da parábola.",
+    "summary": "Termo quadrático, concavidade e simetria da parábola.",
     "goals": [
       "Reconhecer função quadrática",
       "Interpretar coeficiente a",
@@ -2322,7 +2671,7 @@ export const LESSONS: Lesson[] = [
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "FUN.03.01",
       "FUN.03.02",
@@ -2337,7 +2686,7 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Médio",
     "estimatedMinutes": 19,
     "order": 2,
-    "summary": "Relaciona raízes da equação aos pontos no eixo x.",
+    "summary": "Zeros, interseções e sinal de uma função quadrática.",
     "goals": [
       "Encontrar zeros",
       "Relacionar equação e gráfico",
@@ -2345,7 +2694,7 @@ export const LESSONS: Lesson[] = [
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "FUN.03.07",
       "FUN.03.08"
@@ -2359,7 +2708,7 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Difícil",
     "estimatedMinutes": 20,
     "order": 3,
-    "summary": "Usa o vértice para interpretar extremos e problemas.",
+    "summary": "Otimização por quadrados e limites impostos pelo domínio.",
     "goals": [
       "Calcular vértice",
       "Interpretar máximos e mínimos",
@@ -2367,7 +2716,7 @@ export const LESSONS: Lesson[] = [
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "FUN.03.04",
       "FUN.03.05",
@@ -2406,8 +2755,8 @@ export const LESSONS: Lesson[] = [
     "order": 2,
     "summary": "Organiza senos e cossenos de 30°, 45° e 60°.",
     "goals": [
-      "Memorizar valores clássicos",
-      "Resolver problemas rápidos"
+      "Deduzir valores exatos por dois desenhos",
+      "Relacionar seno e cosseno de ângulos complementares"
     ],
     "prerequisites": [],
     "tags": [],
@@ -2422,17 +2771,15 @@ export const LESSONS: Lesson[] = [
     "title": "Aplicações no Triângulo Retângulo",
     "content": "",
     "difficulty": "Difícil",
-    "estimatedMinutes": 20,
+    "estimatedMinutes": 12,
     "order": 3,
-    "summary": "Resolve altura, distância e inclinação com trigonometria.",
+    "summary": "Escolher razões trigonométricas e resolver triângulos oblíquos por projeção.",
     "goals": [
-      "Escolher razão adequada",
-      "Montar equação trigonométrica simples",
-      "Interpretar contexto geométrico"
+      "Escolher razões trigonométricas e resolver triângulos oblíquos por projeção"
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "TRI.01.04",
       "TRI.01.05",
@@ -2448,16 +2795,15 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Médio",
     "estimatedMinutes": 17,
     "order": 1,
-    "summary": "Conta possibilidades por multiplicação de etapas.",
+    "summary": "Contar caminhos sem repetir um resultado.",
     "goals": [
-      "Separar etapas",
-      "Aplicar princípio multiplicativo",
-      "Evitar dupla contagem"
+      "Contar caminhos sem repetir um resultado"
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
+      "DAT.03.08",
       "DAT.03.01",
       "DAT.03.02",
       "DAT.03.03"
@@ -2471,15 +2817,13 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Difícil",
     "estimatedMinutes": 21,
     "order": 2,
-    "summary": "Organiza quando ordem importa e quando não importa.",
+    "summary": "Reconhecer quando a ordem distingue resultados.",
     "goals": [
-      "Distinguir tipos de contagem",
-      "Escolher fórmula adequada",
-      "Interpretar ordem"
+      "Reconhecer quando a ordem distingue resultados"
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "DAT.03.04",
       "DAT.03.05",
@@ -2495,16 +2839,18 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Difícil",
     "estimatedMinutes": 20,
     "order": 3,
-    "summary": "Liga contagem a probabilidade em problemas combinatórios.",
+    "summary": "Escolher resultados elementares equiprováveis.",
     "goals": [
-      "Construir espaço amostral",
-      "Calcular probabilidades",
-      "Usar contagem como apoio"
+      "Escolher resultados elementares equiprováveis"
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
+      "DAT.04.07",
+      "DAT.04.08",
+      "DAT.04.10",
+      "DAT.03.09",
       "DAT.04.01",
       "DAT.04.02",
       "DAT.04.03",
@@ -2522,7 +2868,7 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Médio",
     "estimatedMinutes": 18,
     "order": 1,
-    "summary": "Apresenta crescimento e decrescimento exponencial.",
+    "summary": "Potências de base positiva, crescimento e comparação de expoentes.",
     "goals": [
       "Ler potência com variável no expoente",
       "Comparar crescimento",
@@ -2530,7 +2876,7 @@ export const LESSONS: Lesson[] = [
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "FUN.05.01",
       "FUN.05.02",
@@ -2548,7 +2894,7 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Difícil",
     "estimatedMinutes": 20,
     "order": 2,
-    "summary": "Mostra logaritmo como operação inversa da exponenciação.",
+    "summary": "Definição, propriedades e domínio da função logarítmica.",
     "goals": [
       "Relacionar exponencial e logaritmo",
       "Resolver igualdades simples",
@@ -2556,7 +2902,7 @@ export const LESSONS: Lesson[] = [
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "FUN.05.07",
       "FUN.05.08",
@@ -2564,7 +2910,8 @@ export const LESSONS: Lesson[] = [
       "FUN.05.10",
       "FUN.05.11",
       "FUN.05.12",
-      "FUN.05.13"
+      "FUN.05.13",
+      "FUN.05.14"
     ]
   },
   {
@@ -2575,7 +2922,7 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Difícil",
     "estimatedMinutes": 21,
     "order": 3,
-    "summary": "Conecta exponenciais e logaritmos a juros compostos e escalas.",
+    "summary": "Do fator multiplicativo ao tempo necessário para alcançar uma meta.",
     "goals": [
       "Modelar crescimento percentual",
       "Interpretar escalas logarítmicas",
@@ -2583,7 +2930,7 @@ export const LESSONS: Lesson[] = [
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "FUN.05.02",
       "FUN.05.03",
@@ -2600,7 +2947,7 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Fácil",
     "estimatedMinutes": 15,
     "order": 1,
-    "summary": "Identifica regularidades antes de formalizar PA e PG.",
+    "summary": "Índices, termos e a diferença entre supor um padrão e definir uma sequência.",
     "goals": [
       "Descrever regularidades",
       "Comparar variações",
@@ -2608,10 +2955,13 @@ export const LESSONS: Lesson[] = [
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.10.01",
-      "ALG.10.02"
+      "ALG.10.02",
+      "ALG.10.10",
+      "ALG.10.11",
+      "ALG.10.12"
     ]
   },
   {
@@ -2622,7 +2972,7 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Médio",
     "estimatedMinutes": 18,
     "order": 2,
-    "summary": "Trabalha razão, termo geral e soma de termos.",
+    "summary": "O número de intervalos entre termos e a soma dos extremos de uma PA.",
     "goals": [
       "Calcular razão",
       "Encontrar termo geral",
@@ -2630,7 +2980,7 @@ export const LESSONS: Lesson[] = [
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.10.03",
       "ALG.10.04",
@@ -2645,7 +2995,7 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Difícil",
     "estimatedMinutes": 20,
     "order": 3,
-    "summary": "Apresenta crescimento multiplicativo e soma finita.",
+    "summary": "Fator constante, somas finitas e condição de convergência de uma PG.",
     "goals": [
       "Calcular razão geométrica",
       "Encontrar termos",
@@ -2653,7 +3003,7 @@ export const LESSONS: Lesson[] = [
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.10.06",
       "ALG.10.07",
@@ -2667,17 +3017,15 @@ export const LESSONS: Lesson[] = [
     "title": "Distância entre Pontos e Ponto Médio",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 18,
+    "estimatedMinutes": 15,
     "order": 1,
-    "summary": "Calcula medidas no plano cartesiano.",
+    "summary": "Calcular distância, ponto médio e área com diferenças de coordenadas.",
     "goals": [
-      "Aplicar fórmula da distância",
-      "Encontrar ponto médio",
-      "Interpretar coordenadas"
+      "Calcular distância, ponto médio e área com diferenças de coordenadas"
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "AGE.01.01",
       "AGE.01.02",
@@ -2692,21 +3040,20 @@ export const LESSONS: Lesson[] = [
     "title": "Equação Reduzida da Reta",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 19,
+    "estimatedMinutes": 15,
     "order": 2,
-    "summary": "Relaciona inclinação, intercepto e equação da reta.",
+    "summary": "Determinar uma reta por dois pontos e encontrar cruzamentos.",
     "goals": [
-      "Ler coeficiente angular",
-      "Montar equação da reta",
-      "Relacionar gráfico e equação"
+      "Determinar uma reta por dois pontos e encontrar cruzamentos"
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "AGE.02.01",
       "AGE.02.02",
-      "AGE.02.03"
+      "AGE.02.03",
+      "AGE.02.09"
     ]
   },
   {
@@ -2715,22 +3062,21 @@ export const LESSONS: Lesson[] = [
     "title": "Paralelismo e Perpendicularidade",
     "content": "",
     "difficulty": "Difícil",
-    "estimatedMinutes": 20,
+    "estimatedMinutes": 15,
     "order": 3,
-    "summary": "Usa coeficientes angulares para comparar retas.",
+    "summary": "Comparar direções de retas e calcular a distância perpendicular.",
     "goals": [
-      "Comparar inclinações",
-      "Reconhecer paralelismo",
-      "Resolver problemas analíticos"
+      "Comparar direções de retas e calcular a distância perpendicular"
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "AGE.02.04",
       "AGE.02.05",
       "AGE.02.06",
-      "AGE.02.07"
+      "AGE.02.07",
+      "AGE.02.08"
     ]
   },
   {
@@ -2741,7 +3087,7 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Médio",
     "estimatedMinutes": 18,
     "order": 1,
-    "summary": "Apresenta ordem, elementos e operações iniciais.",
+    "summary": "Entradas, formatos e operações que representam a composição de transformações.",
     "goals": [
       "Ler matrizes",
       "Somar matrizes",
@@ -2749,7 +3095,7 @@ export const LESSONS: Lesson[] = [
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.09.01",
       "ALG.09.02",
@@ -2767,7 +3113,7 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Difícil",
     "estimatedMinutes": 20,
     "order": 2,
-    "summary": "Calcula determinantes simples e interpreta singularidade.",
+    "summary": "Cálculo de determinantes e efeito das operações de linha.",
     "goals": [
       "Calcular determinantes",
       "Usar regra de Sarrus",
@@ -2775,7 +3121,7 @@ export const LESSONS: Lesson[] = [
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.09.07",
       "ALG.09.08"
@@ -2789,7 +3135,7 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Difícil",
     "estimatedMinutes": 21,
     "order": 3,
-    "summary": "Conecta sistema linear a matriz associada e resolução.",
+    "summary": "Escalonamento da matriz aumentada e leitura do conjunto de soluções.",
     "goals": [
       "Montar matriz aumentada",
       "Interpretar soluções",
@@ -2797,7 +3143,7 @@ export const LESSONS: Lesson[] = [
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.09.09",
       "ALG.09.10"
@@ -2811,7 +3157,7 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Médio",
     "estimatedMinutes": 18,
     "order": 1,
-    "summary": "Soma, subtração e multiplicação algébrica entre polinômios.",
+    "summary": "Igualdade, grau e operações com polinômios em uma variável.",
     "goals": [
       "Organizar termos",
       "Multiplicar polinômios",
@@ -2819,7 +3165,7 @@ export const LESSONS: Lesson[] = [
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.07.01",
       "ALG.07.02",
@@ -2835,7 +3181,7 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Difícil",
     "estimatedMinutes": 20,
     "order": 2,
-    "summary": "Apresenta casos clássicos de fatoração e expansão.",
+    "summary": "Produtos notáveis, multiplicidade de raízes e fatoração conforme o conjunto de coeficientes.",
     "goals": [
       "Reconhecer produtos notáveis",
       "Fatorar expressões",
@@ -2843,10 +3189,11 @@ export const LESSONS: Lesson[] = [
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.07.09",
-      "ALG.07.10"
+      "ALG.07.10",
+      "ALG.07.12"
     ]
   },
   {
@@ -2857,7 +3204,7 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Difícil",
     "estimatedMinutes": 22,
     "order": 3,
-    "summary": "Amplia o repertório para divisão e análise de raízes.",
+    "summary": "Divisão euclidiana, teorema do resto e dispositivo de Briot-Ruffini.",
     "goals": [
       "Executar divisão algébrica",
       "Aplicar teorema do resto",
@@ -2865,12 +3212,13 @@ export const LESSONS: Lesson[] = [
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.07.05",
       "ALG.07.06",
       "ALG.07.07",
-      "ALG.07.08"
+      "ALG.07.08",
+      "ALG.07.11"
     ]
   },
   {
@@ -2881,7 +3229,7 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Médio",
     "estimatedMinutes": 17,
     "order": 1,
-    "summary": "Introduz $i$ e a escrita $a+bi$.",
+    "summary": "Construção da unidade imaginária e representação no plano complexo.",
     "goals": [
       "Reconhecer unidade imaginária",
       "Escrever forma algébrica",
@@ -2889,7 +3237,7 @@ export const LESSONS: Lesson[] = [
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "NUM.12.01",
       "NUM.12.02",
@@ -2904,7 +3252,7 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Difícil",
     "estimatedMinutes": 20,
     "order": 2,
-    "summary": "Soma, subtração, multiplicação e potências de $i$.",
+    "summary": "Conjugação, módulo, operações e ciclo das potências de i.",
     "goals": [
       "Operar complexos",
       "Usar ciclo de potências de i",
@@ -2912,7 +3260,7 @@ export const LESSONS: Lesson[] = [
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "NUM.12.03",
       "NUM.12.04"
@@ -2926,7 +3274,7 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Difícil",
     "estimatedMinutes": 21,
     "order": 3,
-    "summary": "Relaciona complexos a equações sem solução real.",
+    "summary": "Potências, raízes complexas e redução de uma equação trinomial.",
     "goals": [
       "Resolver exemplos simples",
       "Interpretar raízes complexas",
@@ -2934,7 +3282,7 @@ export const LESSONS: Lesson[] = [
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "NUM.12.06",
       "NUM.12.07",
@@ -2951,15 +3299,13 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Médio",
     "estimatedMinutes": 17,
     "order": 1,
-    "summary": "Compara escalas, eixos e possíveis distorções visuais.",
+    "summary": "Verificar a escala e a população antes de comparar gráficos.",
     "goals": [
-      "Ler gráficos criticamente",
-      "Comparar escalas",
-      "Evitar interpretações apressadas"
+      "Verificar a escala e a população antes de comparar gráficos"
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "DAT.01.01",
       "DAT.01.02",
@@ -2981,15 +3327,13 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Médio",
     "estimatedMinutes": 18,
     "order": 2,
-    "summary": "Introduz medidas que descrevem espalhamento dos dados.",
+    "summary": "Medir a dispersão em torno da média.",
     "goals": [
-      "Calcular amplitude",
-      "Interpretar dispersão",
-      "Comparar conjuntos"
+      "Medir a dispersão em torno da média"
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "DAT.02.01",
       "DAT.02.02",
@@ -3007,15 +3351,13 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Difícil",
     "estimatedMinutes": 19,
     "order": 3,
-    "summary": "Aplica leitura de dados em contextos reais e argumentação.",
+    "summary": "Escolher uma medida de acordo com a decisão.",
     "goals": [
-      "Interpretar indicadores",
-      "Justificar decisões com dados",
-      "Comparar cenários"
+      "Escolher uma medida de acordo com a decisão"
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "DAT.02.03",
       "DAT.02.04",
@@ -3032,15 +3374,13 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Médio",
     "estimatedMinutes": 16,
     "order": 1,
-    "summary": "Revisa percentuais em cenários de aumento e desconto.",
+    "summary": "Identificar a base de uma variação percentual.",
     "goals": [
-      "Calcular variações percentuais",
-      "Interpretar crescimento e queda",
-      "Ler preços e taxas"
+      "Identificar a base de uma variação percentual"
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "NUM.09.01",
       "NUM.09.02",
@@ -3057,15 +3397,13 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Médio",
     "estimatedMinutes": 18,
     "order": 2,
-    "summary": "Modela crescimento linear de capital por taxa e tempo.",
+    "summary": "Distinguir o juro do período do montante acumulado.",
     "goals": [
-      "Aplicar fórmula de juros simples",
-      "Interpretar montante",
-      "Resolver problemas básicos"
+      "Distinguir o juro do período do montante acumulado"
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "NUM.09.06",
       "NUM.09.08",
@@ -3080,15 +3418,13 @@ export const LESSONS: Lesson[] = [
     "difficulty": "Difícil",
     "estimatedMinutes": 20,
     "order": 3,
-    "summary": "Trabalha crescimento exponencial e comparação de propostas.",
+    "summary": "Comparar quantias na mesma data em um modelo de juros compostos.",
     "goals": [
-      "Aplicar juros compostos",
-      "Comparar parcelamentos",
-      "Interpretar custo total"
+      "Comparar quantias na mesma data em um modelo de juros compostos"
     ],
     "prerequisites": [],
     "tags": [],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "NUM.09.07",
       "NUM.09.08",
@@ -3098,22 +3434,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "set-01-linguagem-matematica-e-estruturas-logicas-set-01-01",
     "topicId": "set-01-linguagem-matematica-e-estruturas-logicas",
-    "title": "símbolos, notação e convenções",
+    "title": "Símbolos, notação e convenções",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 1,
-    "summary": "Estrutura inicial para o item canônico SET.01.01. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Traduzir uma convenção antes de calcular.",
     "goals": [
-      "Entender o conceito central de símbolos, notação e convenções",
-      "Resolver exercícios básicos de símbolos, notação e convenções",
-      "Aplicar símbolos, notação e convenções em problemas guiados"
+      "Traduzir uma convenção antes de calcular"
     ],
     "prerequisites": [],
     "tags": [
       "set-01-01"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "SET.01.01"
     ]
@@ -3121,22 +3455,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "set-01-linguagem-matematica-e-estruturas-logicas-set-01-02",
     "topicId": "set-01-linguagem-matematica-e-estruturas-logicas",
-    "title": "igualdade, desigualdade e equivalência",
+    "title": "Igualdade, desigualdade e equivalência",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 2,
-    "summary": "Estrutura inicial para o item canônico SET.01.02. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Distinguir igualdade de números e equivalência de condições.",
     "goals": [
-      "Entender o conceito central de igualdade, desigualdade e equivalência",
-      "Resolver exercícios básicos de igualdade, desigualdade e equivalência",
-      "Aplicar igualdade, desigualdade e equivalência em problemas guiados"
+      "Distinguir igualdade de números e equivalência de condições"
     ],
     "prerequisites": [],
     "tags": [
       "set-01-02"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "SET.01.02"
     ]
@@ -3144,22 +3476,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "set-01-linguagem-matematica-e-estruturas-logicas-set-01-03",
     "topicId": "set-01-linguagem-matematica-e-estruturas-logicas",
-    "title": "variáveis, constantes, parâmetros e incógnitas",
+    "title": "Variáveis, constantes, parâmetros e incógnitas",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 3,
-    "summary": "Estrutura inicial para o item canônico SET.01.03. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Distinguir o papel de uma letra pelo que está fixado.",
     "goals": [
-      "Entender o conceito central de variáveis, constantes, parâmetros e incógnitas",
-      "Resolver exercícios básicos de variáveis, constantes, parâmetros e incógnitas",
-      "Aplicar variáveis, constantes, parâmetros e incógnitas em problemas guiados"
+      "Distinguir o papel de uma letra pelo que está fixado"
     ],
     "prerequisites": [],
     "tags": [
       "set-01-03"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "SET.01.03"
     ]
@@ -3167,22 +3497,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "set-01-linguagem-matematica-e-estruturas-logicas-set-01-04",
     "topicId": "set-01-linguagem-matematica-e-estruturas-logicas",
-    "title": "sentenças matemáticas abertas e fechadas",
+    "title": "Sentenças matemáticas abertas e fechadas",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 4,
-    "summary": "Estrutura inicial para o item canônico SET.01.04. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Localizar as variáveis livres de uma sentença.",
     "goals": [
-      "Entender o conceito central de sentenças matemáticas abertas e fechadas",
-      "Resolver exercícios básicos de sentenças matemáticas abertas e fechadas",
-      "Aplicar sentenças matemáticas abertas e fechadas em problemas guiados"
+      "Localizar as variáveis livres de uma sentença"
     ],
     "prerequisites": [],
     "tags": [
       "set-01-04"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "SET.01.04"
     ]
@@ -3190,16 +3518,14 @@ export const LESSONS: Lesson[] = [
   {
     "id": "set-01-linguagem-matematica-e-estruturas-logicas-set-01-05",
     "topicId": "set-01-linguagem-matematica-e-estruturas-logicas",
-    "title": "proposições e valor lógico",
+    "title": "Proposições e valor lógico",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 5,
-    "summary": "Estrutura inicial para o item canônico SET.01.05. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Reconhecer uma proposição e determinar sua verdade.",
     "goals": [
-      "Entender o conceito central de proposições e valor lógico",
-      "Resolver exercícios básicos de proposições e valor lógico",
-      "Aplicar proposições e valor lógico em problemas guiados"
+      "Reconhecer uma proposição e determinar sua verdade"
     ],
     "prerequisites": [],
     "tags": [
@@ -3207,7 +3533,7 @@ export const LESSONS: Lesson[] = [
       "opcional",
       "avancado"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "SET.01.05"
     ]
@@ -3215,16 +3541,14 @@ export const LESSONS: Lesson[] = [
   {
     "id": "set-01-linguagem-matematica-e-estruturas-logicas-set-01-06",
     "topicId": "set-01-linguagem-matematica-e-estruturas-logicas",
-    "title": "conectivos lógicos básicos",
+    "title": "Conectivos lógicos básicos",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 6,
-    "summary": "Estrutura inicial para o item canônico SET.01.06. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Decidir quando uma implicação falha.",
     "goals": [
-      "Entender o conceito central de conectivos lógicos básicos",
-      "Resolver exercícios básicos de conectivos lógicos básicos",
-      "Aplicar conectivos lógicos básicos em problemas guiados"
+      "Decidir quando uma implicação falha"
     ],
     "prerequisites": [],
     "tags": [
@@ -3232,7 +3556,7 @@ export const LESSONS: Lesson[] = [
       "opcional",
       "avancado"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "SET.01.06"
     ]
@@ -3240,16 +3564,14 @@ export const LESSONS: Lesson[] = [
   {
     "id": "set-01-linguagem-matematica-e-estruturas-logicas-set-01-07",
     "topicId": "set-01-linguagem-matematica-e-estruturas-logicas",
-    "title": "quantificadores básicos",
+    "title": "Quantificadores básicos",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 7,
-    "summary": "Estrutura inicial para o item canônico SET.01.07. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Distinguir uma escolha comum de uma escolha que depende da entrada.",
     "goals": [
-      "Entender o conceito central de quantificadores básicos",
-      "Resolver exercícios básicos de quantificadores básicos",
-      "Aplicar quantificadores básicos em problemas guiados"
+      "Distinguir uma escolha comum de uma escolha que depende da entrada"
     ],
     "prerequisites": [],
     "tags": [
@@ -3257,7 +3579,7 @@ export const LESSONS: Lesson[] = [
       "opcional",
       "avancado"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "SET.01.07"
     ]
@@ -3265,16 +3587,14 @@ export const LESSONS: Lesson[] = [
   {
     "id": "set-01-linguagem-matematica-e-estruturas-logicas-set-01-08",
     "topicId": "set-01-linguagem-matematica-e-estruturas-logicas",
-    "title": "negação de enunciados",
+    "title": "Negação de enunciados",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 8,
-    "summary": "Estrutura inicial para o item canônico SET.01.08. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Negar uma afirmação preservando as fronteiras do domínio.",
     "goals": [
-      "Entender o conceito central de negação de enunciados",
-      "Resolver exercícios básicos de negação de enunciados",
-      "Aplicar negação de enunciados em problemas guiados"
+      "Negar uma afirmação preservando as fronteiras do domínio"
     ],
     "prerequisites": [],
     "tags": [
@@ -3282,7 +3602,7 @@ export const LESSONS: Lesson[] = [
       "opcional",
       "avancado"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "SET.01.08"
     ]
@@ -3290,22 +3610,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "set-01-linguagem-matematica-e-estruturas-logicas-set-01-09",
     "topicId": "set-01-linguagem-matematica-e-estruturas-logicas",
-    "title": "contraexemplos e verificação de validade",
+    "title": "Contraexemplos e verificação de validade",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 9,
-    "summary": "Estrutura inicial para o item canônico SET.01.09. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Verificar se um exemplo atende à hipótese e contraria a conclusão.",
     "goals": [
-      "Entender o conceito central de contraexemplos e verificação de validade",
-      "Resolver exercícios básicos de contraexemplos e verificação de validade",
-      "Aplicar contraexemplos e verificação de validade em problemas guiados"
+      "Verificar se um exemplo atende à hipótese e contraria a conclusão"
     ],
     "prerequisites": [],
     "tags": [
       "set-01-09"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "SET.01.09"
     ]
@@ -3313,22 +3631,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "set-02-teoria-elementar-dos-conjuntos-set-02-01",
     "topicId": "set-02-teoria-elementar-dos-conjuntos",
-    "title": "noção de conjunto",
+    "title": "Noção de conjunto",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 1,
-    "summary": "Estrutura inicial para o item canônico SET.02.01. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Decidir quais objetos pertencem a uma coleção.",
     "goals": [
-      "Entender o conceito central de noção de conjunto",
-      "Resolver exercícios básicos de noção de conjunto",
-      "Aplicar noção de conjunto em problemas guiados"
+      "Decidir quais objetos pertencem a uma coleção"
     ],
     "prerequisites": [],
     "tags": [
       "set-02-01"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "SET.02.01"
     ]
@@ -3336,22 +3652,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "set-02-teoria-elementar-dos-conjuntos-set-02-02",
     "topicId": "set-02-teoria-elementar-dos-conjuntos",
-    "title": "representação de conjuntos",
+    "title": "Representação de conjuntos",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 2,
-    "summary": "Estrutura inicial para o item canônico SET.02.02. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Passar de uma condição para uma enumeração.",
     "goals": [
-      "Entender o conceito central de representação de conjuntos",
-      "Resolver exercícios básicos de representação de conjuntos",
-      "Aplicar representação de conjuntos em problemas guiados"
+      "Passar de uma condição para uma enumeração"
     ],
     "prerequisites": [],
     "tags": [
       "set-02-02"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "SET.02.02"
     ]
@@ -3359,22 +3673,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "set-02-teoria-elementar-dos-conjuntos-set-02-03",
     "topicId": "set-02-teoria-elementar-dos-conjuntos",
-    "title": "elemento e pertinência",
+    "title": "Elemento e pertinência",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 3,
-    "summary": "Estrutura inicial para o item canônico SET.02.03. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Reconhecer o objeto à esquerda do símbolo de pertinência.",
     "goals": [
-      "Entender o conceito central de elemento e pertinência",
-      "Resolver exercícios básicos de elemento e pertinência",
-      "Aplicar elemento e pertinência em problemas guiados"
+      "Reconhecer o objeto à esquerda do símbolo de pertinência"
     ],
     "prerequisites": [],
     "tags": [
       "set-02-03"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "SET.02.03"
     ]
@@ -3382,22 +3694,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "set-02-teoria-elementar-dos-conjuntos-set-02-04",
     "topicId": "set-02-teoria-elementar-dos-conjuntos",
-    "title": "subconjunto e inclusão",
+    "title": "Subconjunto e inclusão",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 4,
-    "summary": "Estrutura inicial para o item canônico SET.02.04. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Verificar uma inclusão elemento por elemento.",
     "goals": [
-      "Entender o conceito central de subconjunto e inclusão",
-      "Resolver exercícios básicos de subconjunto e inclusão",
-      "Aplicar subconjunto e inclusão em problemas guiados"
+      "Verificar uma inclusão elemento por elemento"
     ],
     "prerequisites": [],
     "tags": [
       "set-02-04"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "SET.02.04"
     ]
@@ -3405,22 +3715,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "set-02-teoria-elementar-dos-conjuntos-set-02-05",
     "topicId": "set-02-teoria-elementar-dos-conjuntos",
-    "title": "igualdade de conjuntos",
+    "title": "Igualdade de conjuntos",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 5,
-    "summary": "Estrutura inicial para o item canônico SET.02.05. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Provar igualdade pelas duas inclusões.",
     "goals": [
-      "Entender o conceito central de igualdade de conjuntos",
-      "Resolver exercícios básicos de igualdade de conjuntos",
-      "Aplicar igualdade de conjuntos em problemas guiados"
+      "Provar igualdade pelas duas inclusões"
     ],
     "prerequisites": [],
     "tags": [
       "set-02-05"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "SET.02.05"
     ]
@@ -3428,22 +3736,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "set-02-teoria-elementar-dos-conjuntos-set-02-06",
     "topicId": "set-02-teoria-elementar-dos-conjuntos",
-    "title": "conjunto vazio e conjunto universo",
+    "title": "Conjunto vazio e conjunto universo",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 6,
-    "summary": "Estrutura inicial para o item canônico SET.02.06. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Identificar o conjunto vazio e fixar o universo.",
     "goals": [
-      "Entender o conceito central de conjunto vazio e conjunto universo",
-      "Resolver exercícios básicos de conjunto vazio e conjunto universo",
-      "Aplicar conjunto vazio e conjunto universo em problemas guiados"
+      "Identificar o conjunto vazio e fixar o universo"
     ],
     "prerequisites": [],
     "tags": [
       "set-02-06"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "SET.02.06"
     ]
@@ -3451,22 +3757,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "set-02-teoria-elementar-dos-conjuntos-set-02-07",
     "topicId": "set-02-teoria-elementar-dos-conjuntos",
-    "title": "união",
+    "title": "União",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 7,
-    "summary": "Estrutura inicial para o item canônico SET.02.07. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Reunir elementos sem contar duas vezes os que se repetem.",
     "goals": [
-      "Entender o conceito central de união",
-      "Resolver exercícios básicos de união",
-      "Aplicar união em problemas guiados"
+      "Reunir elementos sem contar duas vezes os que se repetem"
     ],
     "prerequisites": [],
     "tags": [
       "set-02-07"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "SET.02.07"
     ]
@@ -3474,22 +3778,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "set-02-teoria-elementar-dos-conjuntos-set-02-08",
     "topicId": "set-02-teoria-elementar-dos-conjuntos",
-    "title": "interseção",
+    "title": "Interseção",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 8,
-    "summary": "Estrutura inicial para o item canônico SET.02.08. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Impor duas condições ao mesmo elemento.",
     "goals": [
-      "Entender o conceito central de interseção",
-      "Resolver exercícios básicos de interseção",
-      "Aplicar interseção em problemas guiados"
+      "Impor duas condições ao mesmo elemento"
     ],
     "prerequisites": [],
     "tags": [
       "set-02-08"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "SET.02.08"
     ]
@@ -3497,22 +3799,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "set-02-teoria-elementar-dos-conjuntos-set-02-09",
     "topicId": "set-02-teoria-elementar-dos-conjuntos",
-    "title": "diferença",
+    "title": "Diferença",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 9,
-    "summary": "Estrutura inicial para o item canônico SET.02.09. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Retirar de um conjunto as entradas de outro.",
     "goals": [
-      "Entender o conceito central de diferença",
-      "Resolver exercícios básicos de diferença",
-      "Aplicar diferença em problemas guiados"
+      "Retirar de um conjunto as entradas de outro"
     ],
     "prerequisites": [],
     "tags": [
       "set-02-09"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "SET.02.09"
     ]
@@ -3520,22 +3820,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "set-02-teoria-elementar-dos-conjuntos-set-02-10",
     "topicId": "set-02-teoria-elementar-dos-conjuntos",
-    "title": "complementar",
+    "title": "Complementar",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 10,
-    "summary": "Estrutura inicial para o item canônico SET.02.10. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Calcular complementos e justificar as leis de De Morgan.",
     "goals": [
-      "Entender o conceito central de complementar",
-      "Resolver exercícios básicos de complementar",
-      "Aplicar complementar em problemas guiados"
+      "Calcular complementos e justificar as leis de De Morgan"
     ],
     "prerequisites": [],
     "tags": [
       "set-02-10"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "SET.02.10"
     ]
@@ -3543,22 +3841,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "set-02-teoria-elementar-dos-conjuntos-set-02-11",
     "topicId": "set-02-teoria-elementar-dos-conjuntos",
-    "title": "diagramas de Venn",
+    "title": "Diagramas de Venn",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 11,
-    "summary": "Estrutura inicial para o item canônico SET.02.11. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Preencher as regiões de um diagrama a partir das interseções.",
     "goals": [
-      "Entender o conceito central de diagramas de venn",
-      "Resolver exercícios básicos de diagramas de venn",
-      "Aplicar diagramas de venn em problemas guiados"
+      "Preencher as regiões de um diagrama a partir das interseções"
     ],
     "prerequisites": [],
     "tags": [
       "set-02-11"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "SET.02.11"
     ]
@@ -3566,22 +3862,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "set-02-teoria-elementar-dos-conjuntos-set-02-12",
     "topicId": "set-02-teoria-elementar-dos-conjuntos",
-    "title": "cardinalidade finita",
+    "title": "Cardinalidade finita",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 12,
-    "summary": "Estrutura inicial para o item canônico SET.02.12. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Contar uma união finita sem duplicatas.",
     "goals": [
-      "Entender o conceito central de cardinalidade finita",
-      "Resolver exercícios básicos de cardinalidade finita",
-      "Aplicar cardinalidade finita em problemas guiados"
+      "Contar uma união finita sem duplicatas"
     ],
     "prerequisites": [],
     "tags": [
       "set-02-12"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "SET.02.12"
     ]
@@ -3589,23 +3883,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "set-02-teoria-elementar-dos-conjuntos-set-02-13",
     "topicId": "set-02-teoria-elementar-dos-conjuntos",
-    "title": "partição de conjuntos",
+    "title": "Partição de conjuntos",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 13,
-    "summary": "Estrutura inicial para o item canônico SET.02.13. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Verificar cobertura e disjunção numa partição.",
     "goals": [
-      "Entender o conceito central de partição de conjuntos",
-      "Resolver exercícios básicos de partição de conjuntos",
-      "Aplicar partição de conjuntos em problemas guiados"
+      "Verificar cobertura e disjunção numa partição"
     ],
     "prerequisites": [],
     "tags": [
       "set-02-13",
       "opcional"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "SET.02.13"
     ]
@@ -3613,22 +3905,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "set-02-teoria-elementar-dos-conjuntos-set-02-14",
     "topicId": "set-02-teoria-elementar-dos-conjuntos",
-    "title": "produto cartesiano",
+    "title": "Produto cartesiano",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 14,
-    "summary": "Estrutura inicial para o item canônico SET.02.14. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Formar pares com a primeira coordenada e a segunda bem determinadas.",
     "goals": [
-      "Entender o conceito central de produto cartesiano",
-      "Resolver exercícios básicos de produto cartesiano",
-      "Aplicar produto cartesiano em problemas guiados"
+      "Formar pares com a primeira coordenada e a segunda bem determinadas"
     ],
     "prerequisites": [],
     "tags": [
       "set-02-14"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "SET.02.14"
     ]
@@ -3636,22 +3926,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "set-03-relacoes-e-correspondencias-set-03-01",
     "topicId": "set-03-relacoes-e-correspondencias",
-    "title": "pares ordenados",
+    "title": "Pares ordenados",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 1,
-    "summary": "Estrutura inicial para o item canônico SET.03.01. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Usar a igualdade de pares para determinar coordenadas.",
     "goals": [
-      "Entender o conceito central de pares ordenados",
-      "Resolver exercícios básicos de pares ordenados",
-      "Aplicar pares ordenados em problemas guiados"
+      "Usar a igualdade de pares para determinar coordenadas"
     ],
     "prerequisites": [],
     "tags": [
       "set-03-01"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "SET.03.01"
     ]
@@ -3659,22 +3947,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "set-03-relacoes-e-correspondencias-set-03-02",
     "topicId": "set-03-relacoes-e-correspondencias",
-    "title": "relação binária",
+    "title": "Relação binária",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 2,
-    "summary": "Estrutura inicial para o item canônico SET.03.02. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Construir uma relação a partir de uma condição sobre pares.",
     "goals": [
-      "Entender o conceito central de relação binária",
-      "Resolver exercícios básicos de relação binária",
-      "Aplicar relação binária em problemas guiados"
+      "Construir uma relação a partir de uma condição sobre pares"
     ],
     "prerequisites": [],
     "tags": [
       "set-03-02"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "SET.03.02"
     ]
@@ -3682,23 +3968,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "set-03-relacoes-e-correspondencias-set-03-03",
     "topicId": "set-03-relacoes-e-correspondencias",
-    "title": "domínio, contradomínio e imagem",
+    "title": "Domínio, contradomínio e imagem",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 3,
-    "summary": "Estrutura inicial para o item canônico SET.03.03. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Distinguir os valores de saída admitidos dos efetivamente atingidos.",
     "goals": [
-      "Entender o conceito central de domínio, contradomínio e imagem",
-      "Resolver exercícios básicos de domínio, contradomínio e imagem",
-      "Aplicar domínio, contradomínio e imagem em problemas guiados"
+      "Distinguir os valores de saída admitidos dos efetivamente atingidos"
     ],
     "prerequisites": [],
     "tags": [
       "set-03-03",
       "ponte"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "SET.03.03"
     ]
@@ -3706,22 +3990,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "set-03-relacoes-e-correspondencias-set-03-04",
     "topicId": "set-03-relacoes-e-correspondencias",
-    "title": "representações por conjunto, tabela, diagrama e gráfico",
+    "title": "Representações por conjunto, tabela, diagrama e gráfico",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 4,
-    "summary": "Estrutura inicial para o item canônico SET.03.04. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Traduzir uma relação entre tabela, setas e gráfico.",
     "goals": [
-      "Entender o conceito central de representações por conjunto, tabela, diagrama e gráfico",
-      "Resolver exercícios básicos de representações por conjunto, tabela, diagrama e gráfico",
-      "Aplicar representações por conjunto, tabela, diagrama e gráfico em problemas guiados"
+      "Traduzir uma relação entre tabela, setas e gráfico"
     ],
     "prerequisites": [],
     "tags": [
       "set-03-04"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "SET.03.04"
     ]
@@ -3729,22 +4011,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "num-05-numeros-racionais-num-05-01",
     "topicId": "num-05-numeros-racionais",
-    "title": "fração como número racional",
+    "title": "Fração como número racional",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 1,
-    "summary": "Estrutura inicial para o item canônico NUM.05.01. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Reconhecer escritas diferentes do mesmo racional.",
     "goals": [
-      "Entender o conceito central de fração como número racional",
-      "Resolver exercícios básicos de fração como número racional",
-      "Aplicar fração como número racional em problemas guiados"
+      "Reconhecer escritas diferentes do mesmo racional"
     ],
     "prerequisites": [],
     "tags": [
       "num-05-01"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "NUM.05.01"
     ]
@@ -3752,22 +4032,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "num-05-numeros-racionais-num-05-02",
     "topicId": "num-05-numeros-racionais",
-    "title": "representação fracionária e decimal",
+    "title": "Representação fracionária e decimal",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 2,
-    "summary": "Estrutura inicial para o item canônico NUM.05.02. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Passar da escrita decimal à fração e voltar.",
     "goals": [
-      "Entender o conceito central de representação fracionária e decimal",
-      "Resolver exercícios básicos de representação fracionária e decimal",
-      "Aplicar representação fracionária e decimal em problemas guiados"
+      "Passar da escrita decimal à fração e voltar"
     ],
     "prerequisites": [],
     "tags": [
       "num-05-02"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "NUM.05.02"
     ]
@@ -3775,22 +4053,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "num-05-numeros-racionais-num-05-03",
     "topicId": "num-05-numeros-racionais",
-    "title": "dízima finita e dízima periódica",
+    "title": "Dízima finita e dízima periódica",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 3,
-    "summary": "Estrutura inicial para o item canônico NUM.05.03. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Prever se a divisão termina ou passa a repetir algarismos.",
     "goals": [
-      "Entender o conceito central de dízima finita e dízima periódica",
-      "Resolver exercícios básicos de dízima finita e dízima periódica",
-      "Aplicar dízima finita e dízima periódica em problemas guiados"
+      "Prever se a divisão termina ou passa a repetir algarismos"
     ],
     "prerequisites": [],
     "tags": [
       "num-05-03"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "NUM.05.03"
     ]
@@ -3798,23 +4074,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "num-05-numeros-racionais-num-05-04",
     "topicId": "num-05-numeros-racionais",
-    "title": "fração geratriz",
+    "title": "Fração geratriz",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 4,
-    "summary": "Estrutura inicial para o item canônico NUM.05.04. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Eliminar uma cauda periódica por subtração.",
     "goals": [
-      "Entender o conceito central de fração geratriz",
-      "Resolver exercícios básicos de fração geratriz",
-      "Aplicar fração geratriz em problemas guiados"
+      "Eliminar uma cauda periódica por subtração"
     ],
     "prerequisites": [],
     "tags": [
       "num-05-04",
       "intermediario"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "NUM.05.04"
     ]
@@ -3822,22 +4096,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "num-05-numeros-racionais-num-05-05",
     "topicId": "num-05-numeros-racionais",
-    "title": "reta numérica dos racionais",
+    "title": "Reta numérica dos racionais",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 5,
-    "summary": "Estrutura inicial para o item canônico NUM.05.05. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Localizar racionais negativos e calcular pontos médios.",
     "goals": [
-      "Entender o conceito central de reta numérica dos racionais",
-      "Resolver exercícios básicos de reta numérica dos racionais",
-      "Aplicar reta numérica dos racionais em problemas guiados"
+      "Localizar racionais negativos e calcular pontos médios"
     ],
     "prerequisites": [],
     "tags": [
       "num-05-05"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "NUM.05.05"
     ]
@@ -3845,22 +4117,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "num-05-numeros-racionais-num-05-06",
     "topicId": "num-05-numeros-racionais",
-    "title": "comparação e ordem",
+    "title": "Comparação e ordem",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 6,
-    "summary": "Estrutura inicial para o item canônico NUM.05.06. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Comparar frações respeitando o sinal dos denominadores.",
     "goals": [
-      "Entender o conceito central de comparação e ordem",
-      "Resolver exercícios básicos de comparação e ordem",
-      "Aplicar comparação e ordem em problemas guiados"
+      "Comparar frações respeitando o sinal dos denominadores"
     ],
     "prerequisites": [],
     "tags": [
       "num-05-06"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "NUM.05.06"
     ]
@@ -3868,22 +4138,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "num-05-numeros-racionais-num-05-07",
     "topicId": "num-05-numeros-racionais",
-    "title": "operações com racionais",
+    "title": "Operações com racionais",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 7,
-    "summary": "Estrutura inicial para o item canônico NUM.05.07. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Justificar as quatro operações por meio da unidade escolhida.",
     "goals": [
-      "Entender o conceito central de operações com racionais",
-      "Resolver exercícios básicos de operações com racionais",
-      "Aplicar operações com racionais em problemas guiados"
+      "Justificar as quatro operações por meio da unidade escolhida"
     ],
     "prerequisites": [],
     "tags": [
       "num-05-07"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "NUM.05.07"
     ]
@@ -3891,22 +4159,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "alg-02-produtos-notaveis-e-fatoracao-alg-02-01",
     "topicId": "alg-02-produtos-notaveis-e-fatoracao",
-    "title": "quadrado da soma",
+    "title": "Quadrado da soma",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 1,
-    "summary": "Estrutura inicial para o item canônico ALG.02.01. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "As duas parcelas cruzadas na área de um quadrado.",
     "goals": [
-      "Entender o conceito central de quadrado da soma",
-      "Resolver exercícios básicos de quadrado da soma",
-      "Aplicar quadrado da soma em problemas guiados"
+      "Contar as duas áreas de termos mistos",
+      "Obter a expansão pela distributividade"
     ],
     "prerequisites": [],
     "tags": [
       "alg-02-01"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.02.01"
     ]
@@ -3914,22 +4181,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "alg-02-produtos-notaveis-e-fatoracao-alg-02-02",
     "topicId": "alg-02-produtos-notaveis-e-fatoracao",
-    "title": "quadrado da diferença",
+    "title": "Quadrado da diferença",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 2,
-    "summary": "Estrutura inicial para o item canônico ALG.02.02. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "O sinal da parcela mista quando se eleva uma diferença ao quadrado.",
     "goals": [
-      "Entender o conceito central de quadrado da diferença",
-      "Resolver exercícios básicos de quadrado da diferença",
-      "Aplicar quadrado da diferença em problemas guiados"
+      "Justificar o sinal positivo do último termo",
+      "Reconhecer a diferença entre o quadrado de uma diferença e a diferença de quadrados"
     ],
     "prerequisites": [],
     "tags": [
       "alg-02-02"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.02.02"
     ]
@@ -3937,22 +4203,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "alg-02-produtos-notaveis-e-fatoracao-alg-02-03",
     "topicId": "alg-02-produtos-notaveis-e-fatoracao",
-    "title": "produto da soma pela diferença",
+    "title": "Produto da soma pela diferença",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 3,
-    "summary": "Estrutura inicial para o item canônico ALG.02.03. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Produtos de dois números à mesma distância de um valor central.",
     "goals": [
-      "Entender o conceito central de produto da soma pela diferença",
-      "Resolver exercícios básicos de produto da soma pela diferença",
-      "Aplicar produto da soma pela diferença em problemas guiados"
+      "Identificar termos cruzados que se anulam",
+      "Calcular um produto usando a média dos fatores"
     ],
     "prerequisites": [],
     "tags": [
       "alg-02-03"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.02.03"
     ]
@@ -3960,23 +4225,22 @@ export const LESSONS: Lesson[] = [
   {
     "id": "alg-02-produtos-notaveis-e-fatoracao-alg-02-04",
     "topicId": "alg-02-produtos-notaveis-e-fatoracao",
-    "title": "cubo da soma",
+    "title": "Cubo da soma",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 4,
-    "summary": "Estrutura inicial para o item canônico ALG.02.04. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "A origem dos coeficientes 1, 3, 3 e 1 no cubo de uma soma.",
     "goals": [
-      "Entender o conceito central de cubo da soma",
-      "Resolver exercícios básicos de cubo da soma",
-      "Aplicar cubo da soma em problemas guiados"
+      "Contar escolhas em três fatores",
+      "Usar os termos mistos para recuperar uma soma de cubos"
     ],
     "prerequisites": [],
     "tags": [
       "alg-02-04",
       "opcional"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.02.04"
     ]
@@ -3984,23 +4248,22 @@ export const LESSONS: Lesson[] = [
   {
     "id": "alg-02-produtos-notaveis-e-fatoracao-alg-02-05",
     "topicId": "alg-02-produtos-notaveis-e-fatoracao",
-    "title": "cubo da diferença",
+    "title": "Cubo da diferença",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 5,
-    "summary": "Estrutura inicial para o item canônico ALG.02.05. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Sinais na expansão do cubo de uma diferença.",
     "goals": [
-      "Entender o conceito central de cubo da diferença",
-      "Resolver exercícios básicos de cubo da diferença",
-      "Aplicar cubo da diferença em problemas guiados"
+      "Prever o sinal de cada termo a partir da paridade",
+      "Distinguir a ordem das parcelas num cubo de diferença"
     ],
     "prerequisites": [],
     "tags": [
       "alg-02-05",
       "opcional"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.02.05"
     ]
@@ -4008,22 +4271,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "alg-02-produtos-notaveis-e-fatoracao-alg-02-06",
     "topicId": "alg-02-produtos-notaveis-e-fatoracao",
-    "title": "fator comum em evidência",
+    "title": "Fator comum em evidência",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 6,
-    "summary": "Estrutura inicial para o item canônico ALG.02.06. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "A distributividade lida da soma para o produto.",
     "goals": [
-      "Entender o conceito central de fator comum em evidência",
-      "Resolver exercícios básicos de fator comum em evidência",
-      "Aplicar fator comum em evidência em problemas guiados"
+      "Extrair o MDC dos coeficientes e as menores potências comuns",
+      "Fatorar sem eliminar soluções nulas"
     ],
     "prerequisites": [],
     "tags": [
       "alg-02-06"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.02.06"
     ]
@@ -4031,22 +4293,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "alg-02-produtos-notaveis-e-fatoracao-alg-02-07",
     "topicId": "alg-02-produtos-notaveis-e-fatoracao",
-    "title": "agrupamento",
+    "title": "Agrupamento",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 7,
-    "summary": "Estrutura inicial para o item canônico ALG.02.07. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Duas aplicações sucessivas da distributividade para formar um fator comum.",
     "goals": [
-      "Entender o conceito central de agrupamento",
-      "Resolver exercícios básicos de agrupamento",
-      "Aplicar agrupamento em problemas guiados"
+      "Reordenar parcelas para formar binômios iguais",
+      "Escolher o sinal do fator externo e conferir o termo constante"
     ],
     "prerequisites": [],
     "tags": [
       "alg-02-07"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.02.07"
     ]
@@ -4054,22 +4315,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "alg-02-produtos-notaveis-e-fatoracao-alg-02-08",
     "topicId": "alg-02-produtos-notaveis-e-fatoracao",
-    "title": "trinômio quadrado perfeito",
+    "title": "Trinômio quadrado perfeito",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 8,
-    "summary": "Estrutura inicial para o item canônico ALG.02.08. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Como reconhecer o quadrado de um binômio pelo termo misto.",
     "goals": [
-      "Entender o conceito central de trinômio quadrado perfeito",
-      "Resolver exercícios básicos de trinômio quadrado perfeito",
-      "Aplicar trinômio quadrado perfeito em problemas guiados"
+      "Comparar o termo misto com o dobro do produto das bases",
+      "Completar o quadrado e determinar um mínimo"
     ],
     "prerequisites": [],
     "tags": [
       "alg-02-08"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.02.08"
     ]
@@ -4077,22 +4337,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "alg-02-produtos-notaveis-e-fatoracao-alg-02-09",
     "topicId": "alg-02-produtos-notaveis-e-fatoracao",
-    "title": "diferença de quadrados",
+    "title": "Diferença de quadrados",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 9,
-    "summary": "Estrutura inicial para o item canônico ALG.02.09. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Fatoração de uma diferença de quadrados e aplicações à divisibilidade.",
     "goals": [
-      "Entender o conceito central de diferença de quadrados",
-      "Resolver exercícios básicos de diferença de quadrados",
-      "Aplicar diferença de quadrados em problemas guiados"
+      "Reconhecer dois quadrados e decompor sua diferença",
+      "Justificar a paridade da diferença de quadrados consecutivos"
     ],
     "prerequisites": [],
     "tags": [
       "alg-02-09"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.02.09"
     ]
@@ -4100,22 +4359,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "alg-02-produtos-notaveis-e-fatoracao-alg-02-10",
     "topicId": "alg-02-produtos-notaveis-e-fatoracao",
-    "title": "fatoração de trinômio do 2º grau",
+    "title": "Fatoração de trinômio do 2º grau",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 10,
-    "summary": "Estrutura inicial para o item canônico ALG.02.10. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Escolha de fatores lineares pela soma e pelo produto.",
     "goals": [
-      "Entender o conceito central de fatoração de trinômio do 2º grau",
-      "Resolver exercícios básicos de fatoração de trinômio do 2º grau",
-      "Aplicar fatoração de trinômio do 2º grau em problemas guiados"
+      "Escolher duas parcelas pela soma e pelo produto",
+      "Decompor o termo linear e fatorar por agrupamento"
     ],
     "prerequisites": [],
     "tags": [
       "alg-02-10"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.02.10"
     ]
@@ -4123,22 +4381,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "alg-03-fracoes-algebricas-alg-03-01",
     "topicId": "alg-03-fracoes-algebricas",
-    "title": "domínio e restrições",
+    "title": "Domínio e restrições",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 1,
-    "summary": "Estrutura inicial para o item canônico ALG.03.01. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Restrições que os denominadores impõem aos valores das variáveis.",
     "goals": [
-      "Entender o conceito central de domínio e restrições",
-      "Resolver exercícios básicos de domínio e restrições",
-      "Aplicar domínio e restrições em problemas guiados"
+      "Determinar onde o denominador se anula",
+      "Explicar por que uma simplificação pode alterar o domínio aparente"
     ],
     "prerequisites": [],
     "tags": [
       "alg-03-01"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.03.01"
     ]
@@ -4146,22 +4403,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "alg-03-fracoes-algebricas-alg-03-02",
     "topicId": "alg-03-fracoes-algebricas",
-    "title": "simplificação por fatoração",
+    "title": "Simplificação por fatoração",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 2,
-    "summary": "Estrutura inicial para o item canônico ALG.03.02. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Cancelamento de fatores com conservação do domínio da expressão original.",
     "goals": [
-      "Entender o conceito central de simplificação por fatoração",
-      "Resolver exercícios básicos de simplificação por fatoração",
-      "Aplicar simplificação por fatoração em problemas guiados"
+      "Cancelar fatores sem cancelar parcelas",
+      "Conservar as restrições originais ao reduzir a fração"
     ],
     "prerequisites": [],
     "tags": [
       "alg-03-02"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.03.02"
     ]
@@ -4169,22 +4425,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "alg-03-fracoes-algebricas-alg-03-03",
     "topicId": "alg-03-fracoes-algebricas",
-    "title": "adição e subtração",
+    "title": "Adição e subtração",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 3,
-    "summary": "Estrutura inicial para o item canônico ALG.03.03. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Escolha de um denominador comum e distribuição do sinal de subtração.",
     "goals": [
-      "Entender o conceito central de adição e subtração",
-      "Resolver exercícios básicos de adição e subtração",
-      "Aplicar adição e subtração em problemas guiados"
+      "Construir um denominador comum por fatoração",
+      "Distribuir o sinal de subtração sobre todo o numerador"
     ],
     "prerequisites": [],
     "tags": [
       "alg-03-03"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.03.03"
     ]
@@ -4192,22 +4447,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "alg-03-fracoes-algebricas-alg-03-04",
     "topicId": "alg-03-fracoes-algebricas",
-    "title": "multiplicação e divisão",
+    "title": "Multiplicação e divisão",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 4,
-    "summary": "Estrutura inicial para o item canônico ALG.03.04. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Produto, divisão e valores proibidos pelo inverso da segunda fração.",
     "goals": [
-      "Entender o conceito central de multiplicação e divisão",
-      "Resolver exercícios básicos de multiplicação e divisão",
-      "Aplicar multiplicação e divisão em problemas guiados"
+      "Identificar as entradas que anulam o divisor",
+      "Reduzir o produto pelo inverso sem perder restrições"
     ],
     "prerequisites": [],
     "tags": [
       "alg-03-04"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.03.04"
     ]
@@ -4215,22 +4469,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "alg-03-fracoes-algebricas-alg-03-05",
     "topicId": "alg-03-fracoes-algebricas",
-    "title": "expressões complexas com frações algébricas",
+    "title": "Expressões complexas com frações algébricas",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 5,
-    "summary": "Estrutura inicial para o item canônico ALG.03.05. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Como reduzir frações de frações sem perder as condições de existência.",
     "goals": [
-      "Entender o conceito central de expressões complexas com frações algébricas",
-      "Resolver exercícios básicos de expressões complexas com frações algébricas",
-      "Aplicar expressões complexas com frações algébricas em problemas guiados"
+      "Localizar a divisão principal",
+      "Eliminar frações internas preservando o domínio"
     ],
     "prerequisites": [],
     "tags": [
       "alg-03-05"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.03.05"
     ]
@@ -4238,22 +4491,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "alg-08-equacoes-algebricas-e-polinomiais-alg-08-01",
     "topicId": "alg-08-equacoes-algebricas-e-polinomiais",
-    "title": "equações biquadradas",
+    "title": "Equações biquadradas",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 1,
-    "summary": "Estrutura inicial para o item canônico ALG.08.01. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Como resolver uma equação quadrática em uma potência de x.",
     "goals": [
-      "Entender o conceito central de equações biquadradas",
-      "Resolver exercícios básicos de equações biquadradas",
-      "Aplicar equações biquadradas em problemas guiados"
+      "Reduzir o quarto grau por substituição",
+      "Contar raízes reais sem admitir quadrados negativos"
     ],
     "prerequisites": [],
     "tags": [
       "alg-08-01"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.08.01"
     ]
@@ -4261,22 +4513,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "alg-08-equacoes-algebricas-e-polinomiais-alg-08-02",
     "topicId": "alg-08-equacoes-algebricas-e-polinomiais",
-    "title": "equações irracionais",
+    "title": "Equações irracionais",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 2,
-    "summary": "Estrutura inicial para o item canônico ALG.08.02. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Condições para elevar os dois membros de uma equação ao quadrado.",
     "goals": [
-      "Entender o conceito central de equações irracionais",
-      "Resolver exercícios básicos de equações irracionais",
-      "Aplicar equações irracionais em problemas guiados"
+      "Registrar as restrições de sinal antes de elevar ao quadrado",
+      "Eliminar candidatos que falham na equação inicial"
     ],
     "prerequisites": [],
     "tags": [
       "alg-08-02"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.08.02"
     ]
@@ -4284,22 +4535,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "alg-08-equacoes-algebricas-e-polinomiais-alg-08-03",
     "topicId": "alg-08-equacoes-algebricas-e-polinomiais",
-    "title": "equações recíprocas",
+    "title": "Equações recíprocas",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 3,
-    "summary": "Estrutura inicial para o item canônico ALG.08.03. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "A simetria dos coeficientes e os pares de raízes inversas.",
     "goals": [
-      "Entender o conceito central de equações recíprocas",
-      "Resolver exercícios básicos de equações recíprocas",
-      "Aplicar equações recíprocas em problemas guiados"
+      "Identificar a simetria dos coeficientes",
+      "Reduzir o grau usando a soma de uma raiz com seu inverso"
     ],
     "prerequisites": [],
     "tags": [
       "alg-08-03"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.08.03"
     ]
@@ -4307,22 +4557,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "alg-08-equacoes-algebricas-e-polinomiais-alg-08-04",
     "topicId": "alg-08-equacoes-algebricas-e-polinomiais",
-    "title": "transformações aditiva e multiplicativa",
+    "title": "Transformações aditiva e multiplicativa",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 4,
-    "summary": "Estrutura inicial para o item canônico ALG.08.04. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Como transportar raízes por translação ou mudança de escala.",
     "goals": [
-      "Entender o conceito central de transformações aditiva e multiplicativa",
-      "Resolver exercícios básicos de transformações aditiva e multiplicativa",
-      "Aplicar transformações aditiva e multiplicativa em problemas guiados"
+      "Obter a mudança inversa da variável",
+      "Construir polinômios com raízes deslocadas ou multiplicadas"
     ],
     "prerequisites": [],
     "tags": [
       "alg-08-04"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.08.04"
     ]
@@ -4330,22 +4579,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "alg-08-equacoes-algebricas-e-polinomiais-alg-08-05",
     "topicId": "alg-08-equacoes-algebricas-e-polinomiais",
-    "title": "raízes racionais",
+    "title": "Raízes racionais",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 5,
-    "summary": "Estrutura inicial para o item canônico ALG.08.05. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Como restringir a busca de raízes racionais a uma lista de candidatos.",
     "goals": [
-      "Entender o conceito central de raízes racionais",
-      "Resolver exercícios básicos de raízes racionais",
-      "Aplicar raízes racionais em problemas guiados"
+      "Deduzir as condições de divisibilidade de uma raiz racional",
+      "Listar e verificar candidatos na forma reduzida"
     ],
     "prerequisites": [],
     "tags": [
       "alg-08-05"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.08.05"
     ]
@@ -4353,22 +4601,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "alg-08-equacoes-algebricas-e-polinomiais-alg-08-06",
     "topicId": "alg-08-equacoes-algebricas-e-polinomiais",
-    "title": "relações de Girard",
+    "title": "Relações de Girard",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 6,
-    "summary": "Estrutura inicial para o item canônico ALG.08.06. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Leitura das somas e dos produtos das raízes nos coeficientes.",
     "goals": [
-      "Entender o conceito central de relações de girard",
-      "Resolver exercícios básicos de relações de girard",
-      "Aplicar relações de girard em problemas guiados"
+      "Relacionar produtos de raízes aos coeficientes",
+      "Calcular somas de quadrados contando multiplicidades"
     ],
     "prerequisites": [],
     "tags": [
       "alg-08-06"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.08.06"
     ]
@@ -4376,22 +4623,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "alg-08-equacoes-algebricas-e-polinomiais-alg-08-07",
     "topicId": "alg-08-equacoes-algebricas-e-polinomiais",
-    "title": "teorema de Bolzano",
+    "title": "Teorema de Bolzano",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 7,
-    "summary": "Estrutura inicial para o item canônico ALG.08.07. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "O que a troca de sinal garante sobre as raízes de uma função contínua.",
     "goals": [
-      "Entender o conceito central de teorema de bolzano",
-      "Resolver exercícios básicos de teorema de bolzano",
-      "Aplicar teorema de bolzano em problemas guiados"
+      "Usar continuidade e sinais opostos para localizar uma raiz",
+      "Estreitar um intervalo sem supor unicidade"
     ],
     "prerequisites": [],
     "tags": [
       "alg-08-07"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "ALG.08.07"
     ]
@@ -4399,22 +4645,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "fun-04-funcoes-modulo-racional-e-potencia-fun-04-01",
     "topicId": "fun-04-funcoes-modulo-racional-e-potencia",
-    "title": "módulo de número real",
+    "title": "Módulo de número real",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 1,
-    "summary": "Estrutura inicial para o item canônico FUN.04.01. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Distância à origem, distância entre dois reais e raiz de um quadrado.",
     "goals": [
-      "Entender o conceito central de módulo de número real",
-      "Resolver exercícios básicos de módulo de número real",
-      "Aplicar módulo de número real em problemas guiados"
+      "Interpretar o módulo como distância",
+      "Simplificar a raiz quadrada de um quadrado conforme o sinal da base"
     ],
     "prerequisites": [],
     "tags": [
       "fun-04-01"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "FUN.04.01"
     ]
@@ -4422,22 +4667,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "fun-04-funcoes-modulo-racional-e-potencia-fun-04-02",
     "topicId": "fun-04-funcoes-modulo-racional-e-potencia",
-    "title": "função modular",
+    "title": "Função modular",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 2,
-    "summary": "Estrutura inicial para o item canônico FUN.04.02. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Construção do gráfico modular por reflexão de trechos negativos.",
     "goals": [
-      "Entender o conceito central de função modular",
-      "Resolver exercícios básicos de função modular",
-      "Aplicar função modular em problemas guiados"
+      "Localizar a troca de sinal da expressão interna",
+      "Refletir trechos do gráfico e encontrar o mínimo"
     ],
     "prerequisites": [],
     "tags": [
       "fun-04-02"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "FUN.04.02"
     ]
@@ -4445,22 +4689,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "fun-04-funcoes-modulo-racional-e-potencia-fun-04-03",
     "topicId": "fun-04-funcoes-modulo-racional-e-potencia",
-    "title": "equações e inequações modulares",
+    "title": "Equações e inequações modulares",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 3,
-    "summary": "Estrutura inicial para o item canônico FUN.04.03. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Equações e desigualdades que descrevem distâncias na reta.",
     "goals": [
-      "Entender o conceito central de equações e inequações modulares",
-      "Resolver exercícios básicos de equações e inequações modulares",
-      "Aplicar equações e inequações modulares em problemas guiados"
+      "Decompor uma condição de distância em desigualdades",
+      "Distinguir o intervalo interior das duas regiões exteriores"
     ],
     "prerequisites": [],
     "tags": [
       "fun-04-03"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "FUN.04.03"
     ]
@@ -4468,22 +4711,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "fun-04-funcoes-modulo-racional-e-potencia-fun-04-04",
     "topicId": "fun-04-funcoes-modulo-racional-e-potencia",
-    "title": "função inversamente proporcional y=k/x",
+    "title": "Função inversamente proporcional y=k/x",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 4,
-    "summary": "Estrutura inicial para o item canônico FUN.04.04. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Proporcionalidade inversa como conservação de um produto.",
     "goals": [
-      "Entender o conceito central de função inversamente proporcional y=k/x",
-      "Resolver exercícios básicos de função inversamente proporcional y=k/x",
-      "Aplicar função inversamente proporcional y=k/x em problemas guiados"
+      "Verificar quando o produto das grandezas é constante",
+      "Analisar os sinais e o domínio de uma razão inversa"
     ],
     "prerequisites": [],
     "tags": [
       "fun-04-04"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "FUN.04.04"
     ]
@@ -4491,22 +4733,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "fun-04-funcoes-modulo-racional-e-potencia-fun-04-05",
     "topicId": "fun-04-funcoes-modulo-racional-e-potencia",
-    "title": "funções potência básicas",
+    "title": "Funções potência básicas",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 5,
-    "summary": "Estrutura inicial para o item canônico FUN.04.05. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Simetria, domínio e escala de potências com expoente inteiro.",
     "goals": [
-      "Entender o conceito central de funções potência básicas",
-      "Resolver exercícios básicos de funções potência básicas",
-      "Aplicar funções potência básicas em problemas guiados"
+      "Prever simetrias a partir da paridade do expoente",
+      "Calcular o fator que multiplica a saída ao dobrar a entrada"
     ],
     "prerequisites": [],
     "tags": [
       "fun-04-05"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "FUN.04.05"
     ]
@@ -4514,22 +4755,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "fun-04-funcoes-modulo-racional-e-potencia-fun-04-06",
     "topicId": "fun-04-funcoes-modulo-racional-e-potencia",
-    "title": "funções radicais básicas",
+    "title": "Funções radicais básicas",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 6,
-    "summary": "Estrutura inicial para o item canônico FUN.04.06. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Raízes de índice par e ímpar, domínio e inversão de potências.",
     "goals": [
-      "Entender o conceito central de funções radicais básicas",
-      "Resolver exercícios básicos de funções radicais básicas",
-      "Aplicar funções radicais básicas em problemas guiados"
+      "Determinar domínio e imagem de uma função com raiz quadrada",
+      "Explicar por que a raiz cúbica admite entradas negativas"
     ],
     "prerequisites": [],
     "tags": [
       "fun-04-06"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "FUN.04.06"
     ]
@@ -4537,22 +4777,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-01-nocoes-fundamentais-de-geometria-geo-01-01",
     "topicId": "geo-01-nocoes-fundamentais-de-geometria",
-    "title": "ponto, reta, plano e espaço",
+    "title": "Ponto, reta, plano e espaço",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 1,
-    "summary": "Estrutura inicial para o item canônico GEO.01.01. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Identificar os dados que determinam uma reta ou um plano.",
     "goals": [
-      "Entender o conceito central de ponto, reta, plano e espaço",
-      "Resolver exercícios básicos de ponto, reta, plano e espaço",
-      "Aplicar ponto, reta, plano e espaço em problemas guiados"
+      "Identificar os dados que determinam uma reta ou um plano"
     ],
     "prerequisites": [],
     "tags": [
       "geo-01-01"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.01.01"
     ]
@@ -4560,22 +4798,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-01-nocoes-fundamentais-de-geometria-geo-01-02",
     "topicId": "geo-01-nocoes-fundamentais-de-geometria",
-    "title": "semirreta e segmento",
+    "title": "Semirreta e segmento",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 2,
-    "summary": "Estrutura inicial para o item canônico GEO.01.02. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Distinguir a ordem dos extremos na descrição de um segmento e de uma semirreta.",
     "goals": [
-      "Entender o conceito central de semirreta e segmento",
-      "Resolver exercícios básicos de semirreta e segmento",
-      "Aplicar semirreta e segmento em problemas guiados"
+      "Distinguir a ordem dos extremos na descrição de um segmento e de uma semirreta"
     ],
     "prerequisites": [],
     "tags": [
       "geo-01-02"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.01.02"
     ]
@@ -4583,22 +4819,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-01-nocoes-fundamentais-de-geometria-geo-01-03",
     "topicId": "geo-01-nocoes-fundamentais-de-geometria",
-    "title": "posições relativas entre retas",
+    "title": "Posições relativas entre retas",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 3,
-    "summary": "Estrutura inicial para o item canônico GEO.01.03. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Classificar retas pela direção e pelos pontos em comum.",
     "goals": [
-      "Entender o conceito central de posições relativas entre retas",
-      "Resolver exercícios básicos de posições relativas entre retas",
-      "Aplicar posições relativas entre retas em problemas guiados"
+      "Classificar retas pela direção e pelos pontos em comum"
     ],
     "prerequisites": [],
     "tags": [
       "geo-01-03"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.01.03"
     ]
@@ -4606,23 +4840,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-01-nocoes-fundamentais-de-geometria-geo-01-04",
     "topicId": "geo-01-nocoes-fundamentais-de-geometria",
-    "title": "posições relativas entre reta e plano",
+    "title": "Posições relativas entre reta e plano",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 4,
-    "summary": "Estrutura inicial para o item canônico GEO.01.04. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Decidir quando uma reta está contida num plano, o atravessa ou é paralela a ele.",
     "goals": [
-      "Entender o conceito central de posições relativas entre reta e plano",
-      "Resolver exercícios básicos de posições relativas entre reta e plano",
-      "Aplicar posições relativas entre reta e plano em problemas guiados"
+      "Decidir quando uma reta está contida num plano, o atravessa ou é paralela a ele"
     ],
     "prerequisites": [],
     "tags": [
       "geo-01-04",
       "intermediario"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.01.04"
     ]
@@ -4630,23 +4862,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-01-nocoes-fundamentais-de-geometria-geo-01-05",
     "topicId": "geo-01-nocoes-fundamentais-de-geometria",
-    "title": "posições relativas entre planos",
+    "title": "Posições relativas entre planos",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 5,
-    "summary": "Estrutura inicial para o item canônico GEO.01.05. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Distinguir planos paralelos, coincidentes e secantes.",
     "goals": [
-      "Entender o conceito central de posições relativas entre planos",
-      "Resolver exercícios básicos de posições relativas entre planos",
-      "Aplicar posições relativas entre planos em problemas guiados"
+      "Distinguir planos paralelos, coincidentes e secantes"
     ],
     "prerequisites": [],
     "tags": [
       "geo-01-05",
       "intermediario"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.01.05"
     ]
@@ -4654,22 +4884,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-05-quadrilateros-e-poligonos-notaveis-geo-05-01",
     "topicId": "geo-05-quadrilateros-e-poligonos-notaveis",
-    "title": "paralelogramo",
+    "title": "Paralelogramo",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 1,
-    "summary": "Estrutura inicial para o item canônico GEO.05.01. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Deduzir a igualdade de lados opostos a partir do paralelismo.",
     "goals": [
-      "Entender o conceito central de paralelogramo",
-      "Resolver exercícios básicos de paralelogramo",
-      "Aplicar paralelogramo em problemas guiados"
+      "Deduzir a igualdade de lados opostos a partir do paralelismo"
     ],
     "prerequisites": [],
     "tags": [
       "geo-05-01"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.05.01"
     ]
@@ -4677,22 +4905,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-05-quadrilateros-e-poligonos-notaveis-geo-05-02",
     "topicId": "geo-05-quadrilateros-e-poligonos-notaveis",
-    "title": "retângulo",
+    "title": "Retângulo",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 2,
-    "summary": "Estrutura inicial para o item canônico GEO.05.02. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Justificar a igualdade das diagonais de um retângulo.",
     "goals": [
-      "Entender o conceito central de retângulo",
-      "Resolver exercícios básicos de retângulo",
-      "Aplicar retângulo em problemas guiados"
+      "Justificar a igualdade das diagonais de um retângulo"
     ],
     "prerequisites": [],
     "tags": [
       "geo-05-02"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.05.02"
     ]
@@ -4700,22 +4926,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-05-quadrilateros-e-poligonos-notaveis-geo-05-03",
     "topicId": "geo-05-quadrilateros-e-poligonos-notaveis",
-    "title": "losango",
+    "title": "Losango",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 3,
-    "summary": "Estrutura inicial para o item canônico GEO.05.03. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Relacionar as diagonais de um losango ao lado e à área.",
     "goals": [
-      "Entender o conceito central de losango",
-      "Resolver exercícios básicos de losango",
-      "Aplicar losango em problemas guiados"
+      "Relacionar as diagonais de um losango ao lado e à área"
     ],
     "prerequisites": [],
     "tags": [
       "geo-05-03"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.05.03"
     ]
@@ -4723,22 +4947,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-05-quadrilateros-e-poligonos-notaveis-geo-05-04",
     "topicId": "geo-05-quadrilateros-e-poligonos-notaveis",
-    "title": "quadrado",
+    "title": "Quadrado",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 4,
-    "summary": "Estrutura inicial para o item canônico GEO.05.04. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Obter o lado ou a área do quadrado conhecendo uma diagonal.",
     "goals": [
-      "Entender o conceito central de quadrado",
-      "Resolver exercícios básicos de quadrado",
-      "Aplicar quadrado em problemas guiados"
+      "Obter o lado ou a área do quadrado conhecendo uma diagonal"
     ],
     "prerequisites": [],
     "tags": [
       "geo-05-04"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.05.04"
     ]
@@ -4746,22 +4968,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-05-quadrilateros-e-poligonos-notaveis-geo-05-05",
     "topicId": "geo-05-quadrilateros-e-poligonos-notaveis",
-    "title": "trapézio",
+    "title": "Trapézio",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 5,
-    "summary": "Estrutura inicial para o item canônico GEO.05.05. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Deduzir a área do trapézio por duplicação.",
     "goals": [
-      "Entender o conceito central de trapézio",
-      "Resolver exercícios básicos de trapézio",
-      "Aplicar trapézio em problemas guiados"
+      "Deduzir a área do trapézio por duplicação"
     ],
     "prerequisites": [],
     "tags": [
       "geo-05-05"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.05.05"
     ]
@@ -4769,22 +4989,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-05-quadrilateros-e-poligonos-notaveis-geo-05-06",
     "topicId": "geo-05-quadrilateros-e-poligonos-notaveis",
-    "title": "propriedades de diagonais e ângulos",
+    "title": "Propriedades de diagonais e ângulos",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 6,
-    "summary": "Estrutura inicial para o item canônico GEO.05.06. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Reconhecer um paralelogramo pelo ponto médio de suas diagonais.",
     "goals": [
-      "Entender o conceito central de propriedades de diagonais e ângulos",
-      "Resolver exercícios básicos de propriedades de diagonais e ângulos",
-      "Aplicar propriedades de diagonais e ângulos em problemas guiados"
+      "Reconhecer um paralelogramo pelo ponto médio de suas diagonais"
     ],
     "prerequisites": [],
     "tags": [
       "geo-05-06"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.05.06"
     ]
@@ -4792,22 +5010,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-06-circunferencia-e-circulo-geo-06-01",
     "topicId": "geo-06-circunferencia-e-circulo",
-    "title": "elementos da circunferência",
+    "title": "Elementos da circunferência",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 1,
-    "summary": "Estrutura inicial para o item canônico GEO.06.01. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Distinguir círculo, circunferência, corda e diâmetro.",
     "goals": [
-      "Entender o conceito central de elementos da circunferência",
-      "Resolver exercícios básicos de elementos da circunferência",
-      "Aplicar elementos da circunferência em problemas guiados"
+      "Distinguir círculo, circunferência, corda e diâmetro"
     ],
     "prerequisites": [],
     "tags": [
       "geo-06-01"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.06.01"
     ]
@@ -4815,22 +5031,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-06-circunferencia-e-circulo-geo-06-02",
     "topicId": "geo-06-circunferencia-e-circulo",
-    "title": "arcos, cordas e setores",
+    "title": "Arcos, cordas e setores",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 2,
-    "summary": "Estrutura inicial para o item canônico GEO.06.02. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Relacionar a medida de uma corda à distância ao centro.",
     "goals": [
-      "Entender o conceito central de arcos, cordas e setores",
-      "Resolver exercícios básicos de arcos, cordas e setores",
-      "Aplicar arcos, cordas e setores em problemas guiados"
+      "Relacionar a medida de uma corda à distância ao centro"
     ],
     "prerequisites": [],
     "tags": [
       "geo-06-02"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.06.02"
     ]
@@ -4838,22 +5052,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-06-circunferencia-e-circulo-geo-06-03",
     "topicId": "geo-06-circunferencia-e-circulo",
-    "title": "ângulo central e ângulo inscrito",
+    "title": "Ângulo central e ângulo inscrito",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 3,
-    "summary": "Estrutura inicial para o item canônico GEO.06.03. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Identificar o arco que determina um ângulo inscrito.",
     "goals": [
-      "Entender o conceito central de ângulo central e ângulo inscrito",
-      "Resolver exercícios básicos de ângulo central e ângulo inscrito",
-      "Aplicar ângulo central e ângulo inscrito em problemas guiados"
+      "Identificar o arco que determina um ângulo inscrito"
     ],
     "prerequisites": [],
     "tags": [
       "geo-06-03"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.06.03"
     ]
@@ -4861,22 +5073,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-06-circunferencia-e-circulo-geo-06-04",
     "topicId": "geo-06-circunferencia-e-circulo",
-    "title": "ângulos na circunferência",
+    "title": "Ângulos na circunferência",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 4,
-    "summary": "Estrutura inicial para o item canônico GEO.06.04. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Calcular ângulos formados por cordas ou secantes.",
     "goals": [
-      "Entender o conceito central de ângulos na circunferência",
-      "Resolver exercícios básicos de ângulos na circunferência",
-      "Aplicar ângulos na circunferência em problemas guiados"
+      "Calcular ângulos formados por cordas ou secantes"
     ],
     "prerequisites": [],
     "tags": [
       "geo-06-04"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.06.04"
     ]
@@ -4884,22 +5094,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-06-circunferencia-e-circulo-geo-06-05",
     "topicId": "geo-06-circunferencia-e-circulo",
-    "title": "posições relativas entre reta e circunferência",
+    "title": "Posições relativas entre reta e circunferência",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 5,
-    "summary": "Estrutura inicial para o item canônico GEO.06.05. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Decidir se uma reta atravessa, toca ou evita a circunferência.",
     "goals": [
-      "Entender o conceito central de posições relativas entre reta e circunferência",
-      "Resolver exercícios básicos de posições relativas entre reta e circunferência",
-      "Aplicar posições relativas entre reta e circunferência em problemas guiados"
+      "Decidir se uma reta atravessa, toca ou evita a circunferência"
     ],
     "prerequisites": [],
     "tags": [
       "geo-06-05"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.06.05"
     ]
@@ -4907,22 +5115,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-06-circunferencia-e-circulo-geo-06-06",
     "topicId": "geo-06-circunferencia-e-circulo",
-    "title": "tangência",
+    "title": "Tangência",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 6,
-    "summary": "Estrutura inicial para o item canônico GEO.06.06. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Derivar a igualdade dos segmentos tangentes traçados de um ponto exterior.",
     "goals": [
-      "Entender o conceito central de tangência",
-      "Resolver exercícios básicos de tangência",
-      "Aplicar tangência em problemas guiados"
+      "Derivar a igualdade dos segmentos tangentes traçados de um ponto exterior"
     ],
     "prerequisites": [],
     "tags": [
       "geo-06-06"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.06.06"
     ]
@@ -4930,22 +5136,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-06-circunferencia-e-circulo-geo-06-07",
     "topicId": "geo-06-circunferencia-e-circulo",
-    "title": "potência de ponto",
+    "title": "Potência de ponto",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 7,
-    "summary": "Estrutura inicial para o item canônico GEO.06.07. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Explicar por que o produto dos segmentos de uma secante independe de sua direção.",
     "goals": [
-      "Entender o conceito central de potência de ponto",
-      "Resolver exercícios básicos de potência de ponto",
-      "Aplicar potência de ponto em problemas guiados"
+      "Explicar por que o produto dos segmentos de uma secante independe de sua direção"
     ],
     "prerequisites": [],
     "tags": [
       "geo-06-07"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.06.07"
     ]
@@ -4953,22 +5157,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-06-circunferencia-e-circulo-geo-06-08",
     "topicId": "geo-06-circunferencia-e-circulo",
-    "title": "comprimento da circunferência",
+    "title": "Comprimento da circunferência",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 8,
-    "summary": "Estrutura inicial para o item canônico GEO.06.08. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Passar do diâmetro ao comprimento da volta completa.",
     "goals": [
-      "Entender o conceito central de comprimento da circunferência",
-      "Resolver exercícios básicos de comprimento da circunferência",
-      "Aplicar comprimento da circunferência em problemas guiados"
+      "Passar do diâmetro ao comprimento da volta completa"
     ],
     "prerequisites": [],
     "tags": [
       "geo-06-08"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.06.08"
     ]
@@ -4976,22 +5178,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-06-circunferencia-e-circulo-geo-06-09",
     "topicId": "geo-06-circunferencia-e-circulo",
-    "title": "área do círculo",
+    "title": "Área do círculo",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 9,
-    "summary": "Estrutura inicial para o item canônico GEO.06.09. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Relacionar a área do disco ao raio e ao comprimento da borda.",
     "goals": [
-      "Entender o conceito central de área do círculo",
-      "Resolver exercícios básicos de área do círculo",
-      "Aplicar área do círculo em problemas guiados"
+      "Relacionar a área do disco ao raio e ao comprimento da borda"
     ],
     "prerequisites": [],
     "tags": [
       "geo-06-09"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.06.09"
     ]
@@ -4999,22 +5199,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-06-circunferencia-e-circulo-geo-06-10",
     "topicId": "geo-06-circunferencia-e-circulo",
-    "title": "coroas e setores circulares",
+    "title": "Coroas e setores circulares",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 10,
-    "summary": "Estrutura inicial para o item canônico GEO.06.10. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Calcular a parte de uma coroa circular delimitada por dois raios.",
     "goals": [
-      "Entender o conceito central de coroas e setores circulares",
-      "Resolver exercícios básicos de coroas e setores circulares",
-      "Aplicar coroas e setores circulares em problemas guiados"
+      "Calcular a parte de uma coroa circular delimitada por dois raios"
     ],
     "prerequisites": [],
     "tags": [
       "geo-06-10"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.06.10"
     ]
@@ -5022,22 +5220,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-07-transformacoes-geometricas-e-construcoes-geo-07-01",
     "topicId": "geo-07-transformacoes-geometricas-e-construcoes",
-    "title": "translação",
+    "title": "Translação",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 1,
-    "summary": "Estrutura inicial para o item canônico GEO.07.01. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Obter um deslocamento a partir de dois pontos correspondentes e desfazê-lo.",
     "goals": [
-      "Entender o conceito central de translação",
-      "Resolver exercícios básicos de translação",
-      "Aplicar translação em problemas guiados"
+      "Obter um deslocamento a partir de dois pontos correspondentes e desfazê-lo"
     ],
     "prerequisites": [],
     "tags": [
       "geo-07-01"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.07.01"
     ]
@@ -5045,22 +5241,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-07-transformacoes-geometricas-e-construcoes-geo-07-02",
     "topicId": "geo-07-transformacoes-geometricas-e-construcoes",
-    "title": "rotação",
+    "title": "Rotação",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 2,
-    "summary": "Estrutura inicial para o item canônico GEO.07.02. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Girar um ponto em torno de um centro escolhido.",
     "goals": [
-      "Entender o conceito central de rotação",
-      "Resolver exercícios básicos de rotação",
-      "Aplicar rotação em problemas guiados"
+      "Girar um ponto em torno de um centro escolhido"
     ],
     "prerequisites": [],
     "tags": [
       "geo-07-02"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.07.02"
     ]
@@ -5068,22 +5262,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-07-transformacoes-geometricas-e-construcoes-geo-07-03",
     "topicId": "geo-07-transformacoes-geometricas-e-construcoes",
-    "title": "reflexão",
+    "title": "Reflexão",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 3,
-    "summary": "Estrutura inicial para o item canônico GEO.07.03. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Construir a imagem de um ponto num espelho plano.",
     "goals": [
-      "Entender o conceito central de reflexão",
-      "Resolver exercícios básicos de reflexão",
-      "Aplicar reflexão em problemas guiados"
+      "Construir a imagem de um ponto num espelho plano"
     ],
     "prerequisites": [],
     "tags": [
       "geo-07-03"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.07.03"
     ]
@@ -5091,22 +5283,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-07-transformacoes-geometricas-e-construcoes-geo-07-04",
     "topicId": "geo-07-transformacoes-geometricas-e-construcoes",
-    "title": "simetria axial",
+    "title": "Simetria axial",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 4,
-    "summary": "Estrutura inicial para o item canônico GEO.07.04. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Verificar se uma reta é eixo de simetria de uma figura.",
     "goals": [
-      "Entender o conceito central de simetria axial",
-      "Resolver exercícios básicos de simetria axial",
-      "Aplicar simetria axial em problemas guiados"
+      "Verificar se uma reta é eixo de simetria de uma figura"
     ],
     "prerequisites": [],
     "tags": [
       "geo-07-04"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.07.04"
     ]
@@ -5114,22 +5304,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-07-transformacoes-geometricas-e-construcoes-geo-07-05",
     "topicId": "geo-07-transformacoes-geometricas-e-construcoes",
-    "title": "simetria central",
+    "title": "Simetria central",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 5,
-    "summary": "Estrutura inicial para o item canônico GEO.07.05. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Determinar o centro de uma meia-volta e testar a simetria de uma figura.",
     "goals": [
-      "Entender o conceito central de simetria central",
-      "Resolver exercícios básicos de simetria central",
-      "Aplicar simetria central em problemas guiados"
+      "Determinar o centro de uma meia-volta e testar a simetria de uma figura"
     ],
     "prerequisites": [],
     "tags": [
       "geo-07-05"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.07.05"
     ]
@@ -5137,23 +5325,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-07-transformacoes-geometricas-e-construcoes-geo-07-06",
     "topicId": "geo-07-transformacoes-geometricas-e-construcoes",
-    "title": "homotetia",
+    "title": "Homotetia",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 6,
-    "summary": "Estrutura inicial para o item canônico GEO.07.06. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Distinguir o fator de escala dos comprimentos do fator das áreas.",
     "goals": [
-      "Entender o conceito central de homotetia",
-      "Resolver exercícios básicos de homotetia",
-      "Aplicar homotetia em problemas guiados"
+      "Distinguir o fator de escala dos comprimentos do fator das áreas"
     ],
     "prerequisites": [],
     "tags": [
       "geo-07-06",
       "intermediario"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.07.06"
     ]
@@ -5161,16 +5347,14 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-07-transformacoes-geometricas-e-construcoes-geo-07-07",
     "topicId": "geo-07-transformacoes-geometricas-e-construcoes",
-    "title": "construções elementares com régua e compasso",
+    "title": "Construções elementares com régua e compasso",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 7,
-    "summary": "Estrutura inicial para o item canônico GEO.07.07. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Construir uma mediatriz e uma bissetriz com régua sem marcas e compasso.",
     "goals": [
-      "Entender o conceito central de construções elementares com régua e compasso",
-      "Resolver exercícios básicos de construções elementares com régua e compasso",
-      "Aplicar construções elementares com régua e compasso em problemas guiados"
+      "Construir uma mediatriz e uma bissetriz com régua sem marcas e compasso"
     ],
     "prerequisites": [],
     "tags": [
@@ -5178,7 +5362,7 @@ export const LESSONS: Lesson[] = [
       "opcional",
       "elementar"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.07.07"
     ]
@@ -5186,23 +5370,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-07-transformacoes-geometricas-e-construcoes-geo-07-08",
     "topicId": "geo-07-transformacoes-geometricas-e-construcoes",
-    "title": "projeção ortogonal",
+    "title": "Projeção ortogonal",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 8,
-    "summary": "Estrutura inicial para o item canônico GEO.07.08. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Encontrar o pé da perpendicular e justificar a menor distância a uma reta.",
     "goals": [
-      "Entender o conceito central de projeção ortogonal",
-      "Resolver exercícios básicos de projeção ortogonal",
-      "Aplicar projeção ortogonal em problemas guiados"
+      "Encontrar o pé da perpendicular e justificar a menor distância a uma reta"
     ],
     "prerequisites": [],
     "tags": [
       "geo-07-08",
       "intermediario"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.07.08"
     ]
@@ -5210,16 +5392,14 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-07-transformacoes-geometricas-e-construcoes-geo-07-09",
     "topicId": "geo-07-transformacoes-geometricas-e-construcoes",
-    "title": "lugares geométricos",
+    "title": "Lugares geométricos",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 9,
-    "summary": "Estrutura inicial para o item canônico GEO.07.09. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Caracterizar um conjunto de pontos por uma condição de distância.",
     "goals": [
-      "Entender o conceito central de lugares geométricos",
-      "Resolver exercícios básicos de lugares geométricos",
-      "Aplicar lugares geométricos em problemas guiados"
+      "Caracterizar um conjunto de pontos por uma condição de distância"
     ],
     "prerequisites": [],
     "tags": [
@@ -5227,7 +5407,7 @@ export const LESSONS: Lesson[] = [
       "intermediario",
       "avancado"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.07.09"
     ]
@@ -5235,22 +5415,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-09-geometria-espacial-de-posicao-geo-09-01",
     "topicId": "geo-09-geometria-espacial-de-posicao",
-    "title": "retas reversas",
+    "title": "Retas reversas",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 1,
-    "summary": "Estrutura inicial para o item canônico GEO.09.01. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Distinguir retas reversas de paralelas no espaço.",
     "goals": [
-      "Entender o conceito central de retas reversas",
-      "Resolver exercícios básicos de retas reversas",
-      "Aplicar retas reversas em problemas guiados"
+      "Distinguir retas reversas de paralelas no espaço"
     ],
     "prerequisites": [],
     "tags": [
       "geo-09-01"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.09.01"
     ]
@@ -5258,22 +5436,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-09-geometria-espacial-de-posicao-geo-09-02",
     "topicId": "geo-09-geometria-espacial-de-posicao",
-    "title": "paralelismo e perpendicularidade no espaço",
+    "title": "Paralelismo e perpendicularidade no espaço",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 2,
-    "summary": "Estrutura inicial para o item canônico GEO.09.02. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Usar duas direções independentes para testar perpendicularidade a um plano.",
     "goals": [
-      "Entender o conceito central de paralelismo e perpendicularidade no espaço",
-      "Resolver exercícios básicos de paralelismo e perpendicularidade no espaço",
-      "Aplicar paralelismo e perpendicularidade no espaço em problemas guiados"
+      "Usar duas direções independentes para testar perpendicularidade a um plano"
     ],
     "prerequisites": [],
     "tags": [
       "geo-09-02"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.09.02"
     ]
@@ -5281,22 +5457,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-09-geometria-espacial-de-posicao-geo-09-03",
     "topicId": "geo-09-geometria-espacial-de-posicao",
-    "title": "ângulo entre retas, retas e planos, planos",
+    "title": "Ângulo entre retas, retas e planos, planos",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 3,
-    "summary": "Estrutura inicial para o item canônico GEO.09.03. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Medir ângulos espaciais com cortes e projeções adequados.",
     "goals": [
-      "Entender o conceito central de ângulo entre retas, retas e planos, planos",
-      "Resolver exercícios básicos de ângulo entre retas, retas e planos, planos",
-      "Aplicar ângulo entre retas, retas e planos, planos em problemas guiados"
+      "Medir ângulos espaciais com cortes e projeções adequados"
     ],
     "prerequisites": [],
     "tags": [
       "geo-09-03"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.09.03"
     ]
@@ -5304,22 +5478,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "geo-09-geometria-espacial-de-posicao-geo-09-04",
     "topicId": "geo-09-geometria-espacial-de-posicao",
-    "title": "projeções ortogonais",
+    "title": "Projeções ortogonais",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 4,
-    "summary": "Estrutura inicial para o item canônico GEO.09.04. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Calcular comprimentos projetados e recuperar uma distância espacial.",
     "goals": [
-      "Entender o conceito central de projeções ortogonais",
-      "Resolver exercícios básicos de projeções ortogonais",
-      "Aplicar projeções ortogonais em problemas guiados"
+      "Calcular comprimentos projetados e recuperar uma distância espacial"
     ],
     "prerequisites": [],
     "tags": [
       "geo-09-04"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "GEO.09.04"
     ]
@@ -5327,22 +5499,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "tri-02-ciclo-trigonometrico-e-funcoes-trigonometricas-tri-02-01",
     "topicId": "tri-02-ciclo-trigonometrico-e-funcoes-trigonometricas",
-    "title": "grau e radiano",
+    "title": "Grau e radiano",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 1,
-    "summary": "Estrutura inicial para o item canônico TRI.02.01. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Medir um ângulo pelo comprimento de arco em unidades do raio.",
     "goals": [
-      "Entender o conceito central de grau e radiano",
-      "Resolver exercícios básicos de grau e radiano",
-      "Aplicar grau e radiano em problemas guiados"
+      "Medir um ângulo pelo comprimento de arco em unidades do raio"
     ],
     "prerequisites": [],
     "tags": [
       "tri-02-01"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "TRI.02.01"
     ]
@@ -5350,22 +5520,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "tri-02-ciclo-trigonometrico-e-funcoes-trigonometricas-tri-02-02",
     "topicId": "tri-02-ciclo-trigonometrico-e-funcoes-trigonometricas",
-    "title": "arcos orientados",
+    "title": "Arcos orientados",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 2,
-    "summary": "Estrutura inicial para o item canônico TRI.02.02. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Reconhecer arcos com a mesma extremidade e números diferentes de voltas.",
     "goals": [
-      "Entender o conceito central de arcos orientados",
-      "Resolver exercícios básicos de arcos orientados",
-      "Aplicar arcos orientados em problemas guiados"
+      "Reconhecer arcos com a mesma extremidade e números diferentes de voltas"
     ],
     "prerequisites": [],
     "tags": [
       "tri-02-02"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "TRI.02.02"
     ]
@@ -5373,22 +5541,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "tri-02-ciclo-trigonometrico-e-funcoes-trigonometricas-tri-02-03",
     "topicId": "tri-02-ciclo-trigonometrico-e-funcoes-trigonometricas",
-    "title": "círculo trigonométrico",
+    "title": "Círculo trigonométrico",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 3,
-    "summary": "Estrutura inicial para o item canônico TRI.02.03. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Ler seno e cosseno como coordenadas de um ponto da circunferência unitária.",
     "goals": [
-      "Entender o conceito central de círculo trigonométrico",
-      "Resolver exercícios básicos de círculo trigonométrico",
-      "Aplicar círculo trigonométrico em problemas guiados"
+      "Ler seno e cosseno como coordenadas de um ponto da circunferência unitária"
     ],
     "prerequisites": [],
     "tags": [
       "tri-02-03"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "TRI.02.03"
     ]
@@ -5396,22 +5562,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "tri-02-ciclo-trigonometrico-e-funcoes-trigonometricas-tri-02-04",
     "topicId": "tri-02-ciclo-trigonometrico-e-funcoes-trigonometricas",
-    "title": "redução ao primeiro quadrante",
+    "title": "Redução ao primeiro quadrante",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 4,
-    "summary": "Estrutura inicial para o item canônico TRI.02.04. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Recuperar os sinais das razões trigonométricas por reflexão.",
     "goals": [
-      "Entender o conceito central de redução ao primeiro quadrante",
-      "Resolver exercícios básicos de redução ao primeiro quadrante",
-      "Aplicar redução ao primeiro quadrante em problemas guiados"
+      "Recuperar os sinais das razões trigonométricas por reflexão"
     ],
     "prerequisites": [],
     "tags": [
       "tri-02-04"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "TRI.02.04"
     ]
@@ -5419,22 +5583,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "tri-02-ciclo-trigonometrico-e-funcoes-trigonometricas-tri-02-05",
     "topicId": "tri-02-ciclo-trigonometrico-e-funcoes-trigonometricas",
-    "title": "funções seno, cosseno e tangente",
+    "title": "Funções seno, cosseno e tangente",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 5,
-    "summary": "Estrutura inicial para o item canônico TRI.02.05. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Interpretar a tangente como inclinação e relacioná-la ao seno e ao cosseno.",
     "goals": [
-      "Entender o conceito central de funções seno, cosseno e tangente",
-      "Resolver exercícios básicos de funções seno, cosseno e tangente",
-      "Aplicar funções seno, cosseno e tangente em problemas guiados"
+      "Interpretar a tangente como inclinação e relacioná-la ao seno e ao cosseno"
     ],
     "prerequisites": [],
     "tags": [
       "tri-02-05"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "TRI.02.05"
     ]
@@ -5442,22 +5604,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "tri-02-ciclo-trigonometrico-e-funcoes-trigonometricas-tri-02-06",
     "topicId": "tri-02-ciclo-trigonometrico-e-funcoes-trigonometricas",
-    "title": "domínio, imagem, período e paridade",
+    "title": "Domínio, imagem, período e paridade",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 6,
-    "summary": "Estrutura inicial para o item canônico TRI.02.06. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Determinar onde as funções trigonométricas existem e como seus valores se repetem.",
     "goals": [
-      "Entender o conceito central de domínio, imagem, período e paridade",
-      "Resolver exercícios básicos de domínio, imagem, período e paridade",
-      "Aplicar domínio, imagem, período e paridade em problemas guiados"
+      "Determinar onde as funções trigonométricas existem e como seus valores se repetem"
     ],
     "prerequisites": [],
     "tags": [
       "tri-02-06"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "TRI.02.06"
     ]
@@ -5465,22 +5625,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "tri-02-ciclo-trigonometrico-e-funcoes-trigonometricas-tri-02-07",
     "topicId": "tri-02-ciclo-trigonometrico-e-funcoes-trigonometricas",
-    "title": "gráficos trigonométricos",
+    "title": "Gráficos trigonométricos",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 7,
-    "summary": "Estrutura inicial para o item canônico TRI.02.07. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Esboçar uma onda a partir da linha média, da amplitude e do período.",
     "goals": [
-      "Entender o conceito central de gráficos trigonométricos",
-      "Resolver exercícios básicos de gráficos trigonométricos",
-      "Aplicar gráficos trigonométricos em problemas guiados"
+      "Esboçar uma onda a partir da linha média, da amplitude e do período"
     ],
     "prerequisites": [],
     "tags": [
       "tri-02-07"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "TRI.02.07"
     ]
@@ -5488,16 +5646,14 @@ export const LESSONS: Lesson[] = [
   {
     "id": "tri-02-ciclo-trigonometrico-e-funcoes-trigonometricas-tri-02-08",
     "topicId": "tri-02-ciclo-trigonometrico-e-funcoes-trigonometricas",
-    "title": "funções trigonométricas inversas",
+    "title": "Funções trigonométricas inversas",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 8,
-    "summary": "Estrutura inicial para o item canônico TRI.02.08. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Distinguir o valor principal de uma função inversa das demais soluções.",
     "goals": [
-      "Entender o conceito central de funções trigonométricas inversas",
-      "Resolver exercícios básicos de funções trigonométricas inversas",
-      "Aplicar funções trigonométricas inversas em problemas guiados"
+      "Distinguir o valor principal de uma função inversa das demais soluções"
     ],
     "prerequisites": [],
     "tags": [
@@ -5505,7 +5661,7 @@ export const LESSONS: Lesson[] = [
       "intermediario",
       "avancado"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "TRI.02.08"
     ]
@@ -5513,22 +5669,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "tri-03-identidades-transformacoes-e-equacoes-trigonometricas-tri-03-01",
     "topicId": "tri-03-identidades-transformacoes-e-equacoes-trigonometricas",
-    "title": "identidades fundamentais",
+    "title": "Identidades fundamentais",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 1,
-    "summary": "Estrutura inicial para o item canônico TRI.03.01. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Obter identidades trigonométricas sem ampliar o domínio das expressões.",
     "goals": [
-      "Entender o conceito central de identidades fundamentais",
-      "Resolver exercícios básicos de identidades fundamentais",
-      "Aplicar identidades fundamentais em problemas guiados"
+      "Obter identidades trigonométricas sem ampliar o domínio das expressões"
     ],
     "prerequisites": [],
     "tags": [
       "tri-03-01"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "TRI.03.01"
     ]
@@ -5536,22 +5690,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "tri-03-identidades-transformacoes-e-equacoes-trigonometricas-tri-03-02",
     "topicId": "tri-03-identidades-transformacoes-e-equacoes-trigonometricas",
-    "title": "fórmulas de adição e subtração de arcos",
+    "title": "Fórmulas de adição e subtração de arcos",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 2,
-    "summary": "Estrutura inicial para o item canônico TRI.03.02. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Deduzir o seno e o cosseno da soma pela rotação de dois eixos.",
     "goals": [
-      "Entender o conceito central de fórmulas de adição e subtração de arcos",
-      "Resolver exercícios básicos de fórmulas de adição e subtração de arcos",
-      "Aplicar fórmulas de adição e subtração de arcos em problemas guiados"
+      "Deduzir o seno e o cosseno da soma pela rotação de dois eixos"
     ],
     "prerequisites": [],
     "tags": [
       "tri-03-02"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "TRI.03.02"
     ]
@@ -5559,22 +5711,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "tri-03-identidades-transformacoes-e-equacoes-trigonometricas-tri-03-03",
     "topicId": "tri-03-identidades-transformacoes-e-equacoes-trigonometricas",
-    "title": "arco duplo",
+    "title": "Arco duplo",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 3,
-    "summary": "Estrutura inicial para o item canônico TRI.03.03. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Calcular razões do ângulo duplo a partir de um único ângulo.",
     "goals": [
-      "Entender o conceito central de arco duplo",
-      "Resolver exercícios básicos de arco duplo",
-      "Aplicar arco duplo em problemas guiados"
+      "Calcular razões do ângulo duplo a partir de um único ângulo"
     ],
     "prerequisites": [],
     "tags": [
       "tri-03-03"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "TRI.03.03"
     ]
@@ -5582,22 +5732,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "tri-03-identidades-transformacoes-e-equacoes-trigonometricas-tri-03-04",
     "topicId": "tri-03-identidades-transformacoes-e-equacoes-trigonometricas",
-    "title": "arco metade",
+    "title": "Arco metade",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 4,
-    "summary": "Estrutura inicial para o item canônico TRI.03.04. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Determinar o sinal correto ao calcular seno ou cosseno de meio arco.",
     "goals": [
-      "Entender o conceito central de arco metade",
-      "Resolver exercícios básicos de arco metade",
-      "Aplicar arco metade em problemas guiados"
+      "Determinar o sinal correto ao calcular seno ou cosseno de meio arco"
     ],
     "prerequisites": [],
     "tags": [
       "tri-03-04"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "TRI.03.04"
     ]
@@ -5605,22 +5753,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "tri-03-identidades-transformacoes-e-equacoes-trigonometricas-tri-03-05",
     "topicId": "tri-03-identidades-transformacoes-e-equacoes-trigonometricas",
-    "title": "transformação de soma em produto",
+    "title": "Transformação de soma em produto",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 5,
-    "summary": "Estrutura inicial para o item canônico TRI.03.05. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Fatorar somas de senos e cossenos usando a média dos ângulos.",
     "goals": [
-      "Entender o conceito central de transformação de soma em produto",
-      "Resolver exercícios básicos de transformação de soma em produto",
-      "Aplicar transformação de soma em produto em problemas guiados"
+      "Fatorar somas de senos e cossenos usando a média dos ângulos"
     ],
     "prerequisites": [],
     "tags": [
       "tri-03-05"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "TRI.03.05"
     ]
@@ -5628,22 +5774,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "tri-03-identidades-transformacoes-e-equacoes-trigonometricas-tri-03-06",
     "topicId": "tri-03-identidades-transformacoes-e-equacoes-trigonometricas",
-    "title": "equações trigonométricas",
+    "title": "Equações trigonométricas",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 6,
-    "summary": "Estrutura inicial para o item canônico TRI.03.06. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Encontrar todas as soluções de uma equação trigonométrica e filtrar por intervalo.",
     "goals": [
-      "Entender o conceito central de equações trigonométricas",
-      "Resolver exercícios básicos de equações trigonométricas",
-      "Aplicar equações trigonométricas em problemas guiados"
+      "Encontrar todas as soluções de uma equação trigonométrica e filtrar por intervalo"
     ],
     "prerequisites": [],
     "tags": [
       "tri-03-06"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "TRI.03.06"
     ]
@@ -5651,22 +5795,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "tri-03-identidades-transformacoes-e-equacoes-trigonometricas-tri-03-07",
     "topicId": "tri-03-identidades-transformacoes-e-equacoes-trigonometricas",
-    "title": "inequações trigonométricas",
+    "title": "Inequações trigonométricas",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 7,
-    "summary": "Estrutura inicial para o item canônico TRI.03.07. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Ler uma inequação trigonométrica como seleção de arcos.",
     "goals": [
-      "Entender o conceito central de inequações trigonométricas",
-      "Resolver exercícios básicos de inequações trigonométricas",
-      "Aplicar inequações trigonométricas em problemas guiados"
+      "Ler uma inequação trigonométrica como seleção de arcos"
     ],
     "prerequisites": [],
     "tags": [
       "tri-03-07"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "TRI.03.07"
     ]
@@ -5674,23 +5816,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "tri-03-identidades-transformacoes-e-equacoes-trigonometricas-tri-03-08",
     "topicId": "tri-03-identidades-transformacoes-e-equacoes-trigonometricas",
-    "title": "sistemas trigonométricos",
+    "title": "Sistemas trigonométricos",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 8,
-    "summary": "Estrutura inicial para o item canônico TRI.03.08. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Combinar restrições sobre seno e cosseno e verificar a compatibilidade.",
     "goals": [
-      "Entender o conceito central de sistemas trigonométricos",
-      "Resolver exercícios básicos de sistemas trigonométricos",
-      "Aplicar sistemas trigonométricos em problemas guiados"
+      "Combinar restrições sobre seno e cosseno e verificar a compatibilidade"
     ],
     "prerequisites": [],
     "tags": [
       "tri-03-08",
       "avancado"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "TRI.03.08"
     ]
@@ -5698,22 +5838,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "age-03-circunferencia-age-03-01",
     "topicId": "age-03-circunferencia",
-    "title": "equação reduzida",
+    "title": "Equação reduzida",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 1,
-    "summary": "Estrutura inicial para o item canônico AGE.03.01. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Escrever a equação de uma circunferência a partir do centro e do raio.",
     "goals": [
-      "Entender o conceito central de equação reduzida",
-      "Resolver exercícios básicos de equação reduzida",
-      "Aplicar equação reduzida em problemas guiados"
+      "Escrever a equação de uma circunferência a partir do centro e do raio"
     ],
     "prerequisites": [],
     "tags": [
       "age-03-01"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "AGE.03.01"
     ]
@@ -5721,22 +5859,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "age-03-circunferencia-age-03-02",
     "topicId": "age-03-circunferencia",
-    "title": "equação geral",
+    "title": "Equação geral",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 2,
-    "summary": "Estrutura inicial para o item canônico AGE.03.02. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Passar da forma reduzida à forma geral sem perder o termo constante.",
     "goals": [
-      "Entender o conceito central de equação geral",
-      "Resolver exercícios básicos de equação geral",
-      "Aplicar equação geral em problemas guiados"
+      "Passar da forma reduzida à forma geral sem perder o termo constante"
     ],
     "prerequisites": [],
     "tags": [
       "age-03-02"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "AGE.03.02"
     ]
@@ -5744,22 +5880,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "age-03-circunferencia-age-03-03",
     "topicId": "age-03-circunferencia",
-    "title": "centro e raio",
+    "title": "Centro e raio",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 3,
-    "summary": "Estrutura inicial para o item canônico AGE.03.03. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Completar quadrados para recuperar o centro e o raio.",
     "goals": [
-      "Entender o conceito central de centro e raio",
-      "Resolver exercícios básicos de centro e raio",
-      "Aplicar centro e raio em problemas guiados"
+      "Completar quadrados para recuperar o centro e o raio"
     ],
     "prerequisites": [],
     "tags": [
       "age-03-03"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "AGE.03.03"
     ]
@@ -5767,22 +5901,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "age-03-circunferencia-age-03-04",
     "topicId": "age-03-circunferencia",
-    "title": "posições relativas entre ponto e circunferência",
+    "title": "Posições relativas entre ponto e circunferência",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 4,
-    "summary": "Estrutura inicial para o item canônico AGE.03.04. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Classificar um ponto pela diferença entre dois quadrados.",
     "goals": [
-      "Entender o conceito central de posições relativas entre ponto e circunferência",
-      "Resolver exercícios básicos de posições relativas entre ponto e circunferência",
-      "Aplicar posições relativas entre ponto e circunferência em problemas guiados"
+      "Classificar um ponto pela diferença entre dois quadrados"
     ],
     "prerequisites": [],
     "tags": [
       "age-03-04"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "AGE.03.04"
     ]
@@ -5790,22 +5922,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "age-03-circunferencia-age-03-05",
     "topicId": "age-03-circunferencia",
-    "title": "reta e circunferência",
+    "title": "Reta e circunferência",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 5,
-    "summary": "Estrutura inicial para o item canônico AGE.03.05. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Calcular os pontos de encontro de uma reta com uma circunferência.",
     "goals": [
-      "Entender o conceito central de reta e circunferência",
-      "Resolver exercícios básicos de reta e circunferência",
-      "Aplicar reta e circunferência em problemas guiados"
+      "Calcular os pontos de encontro de uma reta com uma circunferência"
     ],
     "prerequisites": [],
     "tags": [
       "age-03-05"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "AGE.03.05"
     ]
@@ -5813,22 +5943,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "age-03-circunferencia-age-03-06",
     "topicId": "age-03-circunferencia",
-    "title": "duas circunferências",
+    "title": "Duas circunferências",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 6,
-    "summary": "Estrutura inicial para o item canônico AGE.03.06. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Distinguir tangência interna, tangência externa e interseção de duas circunferências.",
     "goals": [
-      "Entender o conceito central de duas circunferências",
-      "Resolver exercícios básicos de duas circunferências",
-      "Aplicar duas circunferências em problemas guiados"
+      "Distinguir tangência interna, tangência externa e interseção de duas circunferências"
     ],
     "prerequisites": [],
     "tags": [
       "age-03-06"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "AGE.03.06"
     ]
@@ -5836,22 +5964,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "age-03-circunferencia-age-03-07",
     "topicId": "age-03-circunferencia",
-    "title": "problemas de tangência",
+    "title": "Problemas de tangência",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 7,
-    "summary": "Estrutura inicial para o item canônico AGE.03.07. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Obter uma reta tangente sem dividir por um coeficiente angular.",
     "goals": [
-      "Entender o conceito central de problemas de tangência",
-      "Resolver exercícios básicos de problemas de tangência",
-      "Aplicar problemas de tangência em problemas guiados"
+      "Obter uma reta tangente sem dividir por um coeficiente angular"
     ],
     "prerequisites": [],
     "tags": [
       "age-03-07"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "AGE.03.07"
     ]
@@ -5859,16 +5985,14 @@ export const LESSONS: Lesson[] = [
   {
     "id": "age-03-circunferencia-age-03-08",
     "topicId": "age-03-circunferencia",
-    "title": "inequações quadráticas com duas variáveis",
+    "title": "Inequações quadráticas com duas variáveis",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 8,
-    "summary": "Estrutura inicial para o item canônico AGE.03.08. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Descrever regiões circulares por desigualdades e decidir quais bordas pertencem à solução.",
     "goals": [
-      "Entender o conceito central de inequações quadráticas com duas variáveis",
-      "Resolver exercícios básicos de inequações quadráticas com duas variáveis",
-      "Aplicar inequações quadráticas com duas variáveis em problemas guiados"
+      "Descrever regiões circulares por desigualdades e decidir quais bordas pertencem à solução"
     ],
     "prerequisites": [],
     "tags": [
@@ -5876,7 +6000,7 @@ export const LESSONS: Lesson[] = [
       "intermediario",
       "avancado"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "AGE.03.08"
     ]
@@ -5884,22 +6008,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "age-04-conicas-age-04-01",
     "topicId": "age-04-conicas",
-    "title": "parábola: definição e equação",
+    "title": "Parábola: definição e equação",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 1,
-    "summary": "Estrutura inicial para o item canônico AGE.04.01. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Obter a equação da parábola pela igualdade de duas distâncias.",
     "goals": [
-      "Entender o conceito central de parábola: definição e equação",
-      "Resolver exercícios básicos de parábola: definição e equação",
-      "Aplicar parábola: definição e equação em problemas guiados"
+      "Obter a equação da parábola pela igualdade de duas distâncias"
     ],
     "prerequisites": [],
     "tags": [
       "age-04-01"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "AGE.04.01"
     ]
@@ -5907,22 +6029,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "age-04-conicas-age-04-02",
     "topicId": "age-04-conicas",
-    "title": "elipse: definição e equação",
+    "title": "Elipse: definição e equação",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 2,
-    "summary": "Estrutura inicial para o item canônico AGE.04.02. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Deduzir a equação da elipse a partir da soma das distâncias focais.",
     "goals": [
-      "Entender o conceito central de elipse: definição e equação",
-      "Resolver exercícios básicos de elipse: definição e equação",
-      "Aplicar elipse: definição e equação em problemas guiados"
+      "Deduzir a equação da elipse a partir da soma das distâncias focais"
     ],
     "prerequisites": [],
     "tags": [
       "age-04-02"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "AGE.04.02"
     ]
@@ -5930,22 +6050,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "age-04-conicas-age-04-03",
     "topicId": "age-04-conicas",
-    "title": "hipérbole: definição e equação",
+    "title": "Hipérbole: definição e equação",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 3,
-    "summary": "Estrutura inicial para o item canônico AGE.04.03. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Distinguir os dois ramos de uma hipérbole pela diferença das distâncias.",
     "goals": [
-      "Entender o conceito central de hipérbole: definição e equação",
-      "Resolver exercícios básicos de hipérbole: definição e equação",
-      "Aplicar hipérbole: definição e equação em problemas guiados"
+      "Distinguir os dois ramos de uma hipérbole pela diferença das distâncias"
     ],
     "prerequisites": [],
     "tags": [
       "age-04-03"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "AGE.04.03"
     ]
@@ -5953,22 +6071,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "age-04-conicas-age-04-04",
     "topicId": "age-04-conicas",
-    "title": "elementos das cônicas",
+    "title": "Elementos das cônicas",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 4,
-    "summary": "Estrutura inicial para o item canônico AGE.04.04. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Localizar centros, vértices e focos sem confundir os semieixos.",
     "goals": [
-      "Entender o conceito central de elementos das cônicas",
-      "Resolver exercícios básicos de elementos das cônicas",
-      "Aplicar elementos das cônicas em problemas guiados"
+      "Localizar centros, vértices e focos sem confundir os semieixos"
     ],
     "prerequisites": [],
     "tags": [
       "age-04-04"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "AGE.04.04"
     ]
@@ -5976,22 +6092,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "age-04-conicas-age-04-05",
     "topicId": "age-04-conicas",
-    "title": "posições relativas entre reta e cônica",
+    "title": "Posições relativas entre reta e cônica",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 5,
-    "summary": "Estrutura inicial para o item canônico AGE.04.05. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Analisar as interseções de uma reta com uma cônica por substituição.",
     "goals": [
-      "Entender o conceito central de posições relativas entre reta e cônica",
-      "Resolver exercícios básicos de posições relativas entre reta e cônica",
-      "Aplicar posições relativas entre reta e cônica em problemas guiados"
+      "Analisar as interseções de uma reta com uma cônica por substituição"
     ],
     "prerequisites": [],
     "tags": [
       "age-04-05"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "AGE.04.05"
     ]
@@ -5999,22 +6113,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "age-04-conicas-age-04-06",
     "topicId": "age-04-conicas",
-    "title": "assíntotas da hipérbole",
+    "title": "Assíntotas da hipérbole",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 6,
-    "summary": "Estrutura inicial para o item canônico AGE.04.06. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Deduzir as assíntotas e justificar a aproximação da curva a uma reta.",
     "goals": [
-      "Entender o conceito central de assíntotas da hipérbole",
-      "Resolver exercícios básicos de assíntotas da hipérbole",
-      "Aplicar assíntotas da hipérbole em problemas guiados"
+      "Deduzir as assíntotas e justificar a aproximação da curva a uma reta"
     ],
     "prerequisites": [],
     "tags": [
       "age-04-06"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "AGE.04.06"
     ]
@@ -6022,22 +6134,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "age-04-conicas-age-04-07",
     "topicId": "age-04-conicas",
-    "title": "reconhecimento de cônica pela equação",
+    "title": "Reconhecimento de cônica pela equação",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 7,
-    "summary": "Estrutura inicial para o item canônico AGE.04.07. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Reconhecer uma cônica alinhada aos eixos e verificar se ela é degenerada.",
     "goals": [
-      "Entender o conceito central de reconhecimento de cônica pela equação",
-      "Resolver exercícios básicos de reconhecimento de cônica pela equação",
-      "Aplicar reconhecimento de cônica pela equação em problemas guiados"
+      "Reconhecer uma cônica alinhada aos eixos e verificar se ela é degenerada"
     ],
     "prerequisites": [],
     "tags": [
       "age-04-07"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "AGE.04.07"
     ]
@@ -6045,22 +6155,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "age-04-conicas-age-04-08",
     "topicId": "age-04-conicas",
-    "title": "lugares geométricos e interpretação de equações de 2º grau",
+    "title": "Lugares geométricos e interpretação de equações de 2º grau",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 8,
-    "summary": "Estrutura inicial para o item canônico AGE.04.08. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Traduzir uma condição geométrica em equação e verificar a recíproca.",
     "goals": [
-      "Entender o conceito central de lugares geométricos e interpretação de equações de 2º grau",
-      "Resolver exercícios básicos de lugares geométricos e interpretação de equações de 2º grau",
-      "Aplicar lugares geométricos e interpretação de equações de 2º grau em problemas guiados"
+      "Traduzir uma condição geométrica em equação e verificar a recíproca"
     ],
     "prerequisites": [],
     "tags": [
       "age-04-08"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "AGE.04.08"
     ]
@@ -6068,22 +6176,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "age-05-vetores-age-05-01",
     "topicId": "age-05-vetores",
-    "title": "segmento orientado",
+    "title": "Segmento orientado",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 1,
-    "summary": "Estrutura inicial para o item canônico AGE.05.01. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Distinguir o comprimento de um segmento do deslocamento orientado.",
     "goals": [
-      "Entender o conceito central de segmento orientado",
-      "Resolver exercícios básicos de segmento orientado",
-      "Aplicar segmento orientado em problemas guiados"
+      "Distinguir o comprimento de um segmento do deslocamento orientado"
     ],
     "prerequisites": [],
     "tags": [
       "age-05-01"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "AGE.05.01"
     ]
@@ -6091,22 +6197,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "age-05-vetores-age-05-02",
     "topicId": "age-05-vetores",
-    "title": "vetor livre e vetor fixo",
+    "title": "Vetor livre e vetor fixo",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 2,
-    "summary": "Estrutura inicial para o item canônico AGE.05.02. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Decidir quando a origem da seta é parte do dado.",
     "goals": [
-      "Entender o conceito central de vetor livre e vetor fixo",
-      "Resolver exercícios básicos de vetor livre e vetor fixo",
-      "Aplicar vetor livre e vetor fixo em problemas guiados"
+      "Decidir quando a origem da seta é parte do dado"
     ],
     "prerequisites": [],
     "tags": [
       "age-05-02"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "AGE.05.02"
     ]
@@ -6114,22 +6218,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "age-05-vetores-age-05-03",
     "topicId": "age-05-vetores",
-    "title": "módulo, direção e sentido",
+    "title": "Módulo, direção e sentido",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 3,
-    "summary": "Estrutura inicial para o item canônico AGE.05.03. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Comparar módulo, direção e sentido de dois vetores não nulos.",
     "goals": [
-      "Entender o conceito central de módulo, direção e sentido",
-      "Resolver exercícios básicos de módulo, direção e sentido",
-      "Aplicar módulo, direção e sentido em problemas guiados"
+      "Comparar módulo, direção e sentido de dois vetores não nulos"
     ],
     "prerequisites": [],
     "tags": [
       "age-05-03"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "AGE.05.03"
     ]
@@ -6137,22 +6239,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "age-05-vetores-age-05-04",
     "topicId": "age-05-vetores",
-    "title": "adição e subtração vetorial",
+    "title": "Adição e subtração vetorial",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 4,
-    "summary": "Estrutura inicial para o item canônico AGE.05.04. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Compor deslocamentos e interpretar a diferença como uma seta entre extremidades.",
     "goals": [
-      "Entender o conceito central de adição e subtração vetorial",
-      "Resolver exercícios básicos de adição e subtração vetorial",
-      "Aplicar adição e subtração vetorial em problemas guiados"
+      "Compor deslocamentos e interpretar a diferença como uma seta entre extremidades"
     ],
     "prerequisites": [],
     "tags": [
       "age-05-04"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "AGE.05.04"
     ]
@@ -6160,22 +6260,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "age-05-vetores-age-05-05",
     "topicId": "age-05-vetores",
-    "title": "multiplicação por escalar",
+    "title": "Multiplicação por escalar",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 5,
-    "summary": "Estrutura inicial para o item canônico AGE.05.05. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Prever o efeito de um fator real no comprimento e no sentido de uma seta.",
     "goals": [
-      "Entender o conceito central de multiplicação por escalar",
-      "Resolver exercícios básicos de multiplicação por escalar",
-      "Aplicar multiplicação por escalar em problemas guiados"
+      "Prever o efeito de um fator real no comprimento e no sentido de uma seta"
     ],
     "prerequisites": [],
     "tags": [
       "age-05-05"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "AGE.05.05"
     ]
@@ -6183,22 +6281,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "age-05-vetores-age-05-06",
     "topicId": "age-05-vetores",
-    "title": "coordenadas de vetor",
+    "title": "Coordenadas de vetor",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 12,
+    "estimatedMinutes": 15,
     "order": 6,
-    "summary": "Estrutura inicial para o item canônico AGE.05.06. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Representar deslocamentos em duas ou três dimensões numa base cartesiana.",
     "goals": [
-      "Entender o conceito central de coordenadas de vetor",
-      "Resolver exercícios básicos de coordenadas de vetor",
-      "Aplicar coordenadas de vetor em problemas guiados"
+      "Representar deslocamentos em duas ou três dimensões numa base cartesiana"
     ],
     "prerequisites": [],
     "tags": [
       "age-05-06"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "AGE.05.06"
     ]
@@ -6206,22 +6302,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "cal-01-limites-e-continuidade-cal-01-01",
     "topicId": "cal-01-limites-e-continuidade",
-    "title": "ideia intuitiva de limite",
+    "title": "Ideia intuitiva de limite",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 1,
-    "summary": "Estrutura inicial para o item canônico CAL.01.01. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Separar o comportamento perto de um ponto do valor nesse ponto.",
     "goals": [
-      "Entender o conceito central de ideia intuitiva de limite",
-      "Resolver exercícios básicos de ideia intuitiva de limite",
-      "Aplicar ideia intuitiva de limite em problemas guiados"
+      "Separar o comportamento perto de um ponto do valor nesse ponto"
     ],
     "prerequisites": [],
     "tags": [
       "cal-01-01"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "CAL.01.01"
     ]
@@ -6229,23 +6323,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "cal-01-limites-e-continuidade-cal-01-02",
     "topicId": "cal-01-limites-e-continuidade",
-    "title": "taxa média e taxa instantânea",
+    "title": "Taxa média e taxa instantânea",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 2,
-    "summary": "Estrutura inicial para o item canônico CAL.01.02. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Passar de uma velocidade média à velocidade em um instante.",
     "goals": [
-      "Entender o conceito central de taxa média e taxa instantânea",
-      "Resolver exercícios básicos de taxa média e taxa instantânea",
-      "Aplicar taxa média e taxa instantânea em problemas guiados"
+      "Passar de uma velocidade média à velocidade em um instante"
     ],
     "prerequisites": [],
     "tags": [
       "cal-01-02",
       "ponte"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "CAL.01.02"
     ]
@@ -6253,22 +6345,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "cal-01-limites-e-continuidade-cal-01-03",
     "topicId": "cal-01-limites-e-continuidade",
-    "title": "continuidade intuitiva",
+    "title": "Continuidade intuitiva",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 3,
-    "summary": "Estrutura inicial para o item canônico CAL.01.03. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Verificar as condições de continuidade em um ponto.",
     "goals": [
-      "Entender o conceito central de continuidade intuitiva",
-      "Resolver exercícios básicos de continuidade intuitiva",
-      "Aplicar continuidade intuitiva em problemas guiados"
+      "Verificar as condições de continuidade em um ponto"
     ],
     "prerequisites": [],
     "tags": [
       "cal-01-03"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "CAL.01.03"
     ]
@@ -6276,22 +6366,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "cal-02-derivadas-cal-02-01",
     "topicId": "cal-02-derivadas",
-    "title": "derivada como taxa de variação",
+    "title": "Derivada como taxa de variação",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 1,
-    "summary": "Estrutura inicial para o item canônico CAL.02.01. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Obter uma derivada pelo limite das taxas médias.",
     "goals": [
-      "Entender o conceito central de derivada como taxa de variação",
-      "Resolver exercícios básicos de derivada como taxa de variação",
-      "Aplicar derivada como taxa de variação em problemas guiados"
+      "Obter uma derivada pelo limite das taxas médias"
     ],
     "prerequisites": [],
     "tags": [
       "cal-02-01"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "CAL.02.01"
     ]
@@ -6299,22 +6387,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "cal-02-derivadas-cal-02-02",
     "topicId": "cal-02-derivadas",
-    "title": "derivada como inclinação da tangente",
+    "title": "Derivada como inclinação da tangente",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 2,
-    "summary": "Estrutura inicial para o item canônico CAL.02.02. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Escrever a reta tangente e reconhecer quando a derivada falha.",
     "goals": [
-      "Entender o conceito central de derivada como inclinação da tangente",
-      "Resolver exercícios básicos de derivada como inclinação da tangente",
-      "Aplicar derivada como inclinação da tangente em problemas guiados"
+      "Escrever a reta tangente e reconhecer quando a derivada falha"
     ],
     "prerequisites": [],
     "tags": [
       "cal-02-02"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "CAL.02.02"
     ]
@@ -6322,22 +6408,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "cal-02-derivadas-cal-02-03",
     "topicId": "cal-02-derivadas",
-    "title": "aplicações em crescimento e otimização",
+    "title": "Aplicações em crescimento e otimização",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 3,
-    "summary": "Estrutura inicial para o item canônico CAL.02.03. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Verificar um máximo comparando todos os valores admissíveis.",
     "goals": [
-      "Entender o conceito central de aplicações em crescimento e otimização",
-      "Resolver exercícios básicos de aplicações em crescimento e otimização",
-      "Aplicar aplicações em crescimento e otimização em problemas guiados"
+      "Verificar um máximo comparando todos os valores admissíveis"
     ],
     "prerequisites": [],
     "tags": [
       "cal-02-03"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "CAL.02.03"
     ]
@@ -6345,22 +6429,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "cal-03-integrais-cal-03-01",
     "topicId": "cal-03-integrais",
-    "title": "área sob curva como acumulação",
+    "title": "Área sob curva como acumulação",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 1,
-    "summary": "Estrutura inicial para o item canônico CAL.03.01. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Aproximar uma acumulação por faixas e controlar o erro.",
     "goals": [
-      "Entender o conceito central de área sob curva como acumulação",
-      "Resolver exercícios básicos de área sob curva como acumulação",
-      "Aplicar área sob curva como acumulação em problemas guiados"
+      "Aproximar uma acumulação por faixas e controlar o erro"
     ],
     "prerequisites": [],
     "tags": [
       "cal-03-01"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "CAL.03.01"
     ]
@@ -6368,22 +6450,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "cal-03-integrais-cal-03-02",
     "topicId": "cal-03-integrais",
-    "title": "integral indefinida como antiderivada",
+    "title": "Integral indefinida como antiderivada",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 2,
-    "summary": "Estrutura inicial para o item canônico CAL.03.02. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Conferir uma primitiva por derivação.",
     "goals": [
-      "Entender o conceito central de integral indefinida como antiderivada",
-      "Resolver exercícios básicos de integral indefinida como antiderivada",
-      "Aplicar integral indefinida como antiderivada em problemas guiados"
+      "Conferir uma primitiva por derivação"
     ],
     "prerequisites": [],
     "tags": [
       "cal-03-02"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "CAL.03.02"
     ]
@@ -6391,22 +6471,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "cal-03-integrais-cal-03-03",
     "topicId": "cal-03-integrais",
-    "title": "integral definida em contextos geométricos e físicos",
+    "title": "Integral definida em contextos geométricos e físicos",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 3,
-    "summary": "Estrutura inicial para o item canônico CAL.03.03. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Distinguir variação líquida e quantidade total percorrida.",
     "goals": [
-      "Entender o conceito central de integral definida em contextos geométricos e físicos",
-      "Resolver exercícios básicos de integral definida em contextos geométricos e físicos",
-      "Aplicar integral definida em contextos geométricos e físicos em problemas guiados"
+      "Distinguir variação líquida e quantidade total percorrida"
     ],
     "prerequisites": [],
     "tags": [
       "cal-03-03"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "CAL.03.03"
     ]
@@ -6414,23 +6492,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "cal-04-outros-topicos-avancados-cal-04-01",
     "topicId": "cal-04-outros-topicos-avancados",
-    "title": "equações diferenciais elementares",
+    "title": "Equações diferenciais elementares",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 1,
-    "summary": "Estrutura inicial para o item canônico CAL.04.01. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Testar uma solução de equação diferencial e usar a condição inicial.",
     "goals": [
-      "Entender o conceito central de equações diferenciais elementares",
-      "Resolver exercícios básicos de equações diferenciais elementares",
-      "Aplicar equações diferenciais elementares em problemas guiados"
+      "Testar uma solução de equação diferencial e usar a condição inicial"
     ],
     "prerequisites": [],
     "tags": [
       "cal-04-01",
       "elementar"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "CAL.04.01"
     ]
@@ -6438,22 +6514,20 @@ export const LESSONS: Lesson[] = [
   {
     "id": "cal-04-outros-topicos-avancados-cal-04-02",
     "topicId": "cal-04-outros-topicos-avancados",
-    "title": "programação linear",
+    "title": "Programação linear",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 2,
-    "summary": "Estrutura inicial para o item canônico CAL.04.02. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Otimizar uma expressão linear sob restrições.",
     "goals": [
-      "Entender o conceito central de programação linear",
-      "Resolver exercícios básicos de programação linear",
-      "Aplicar programação linear em problemas guiados"
+      "Otimizar uma expressão linear sob restrições"
     ],
     "prerequisites": [],
     "tags": [
       "cal-04-02"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "CAL.04.02"
     ]
@@ -6461,23 +6535,21 @@ export const LESSONS: Lesson[] = [
   {
     "id": "cal-04-outros-topicos-avancados-cal-04-03",
     "topicId": "cal-04-outros-topicos-avancados",
-    "title": "transformações matriciais",
+    "title": "Transformações matriciais",
     "content": "",
     "difficulty": "Médio",
     "estimatedMinutes": 12,
     "order": 3,
-    "summary": "Estrutura inicial para o item canônico CAL.04.03. Substitua este placeholder pela teoria definitiva em Markdown.",
+    "summary": "Determinar a imagem de um vetor a partir das colunas de uma matriz.",
     "goals": [
-      "Entender o conceito central de transformações matriciais",
-      "Resolver exercícios básicos de transformações matriciais",
-      "Aplicar transformações matriciais em problemas guiados"
+      "Determinar a imagem de um vetor a partir das colunas de uma matriz"
     ],
     "prerequisites": [],
     "tags": [
       "cal-04-03",
       "ponte"
     ],
-    "status": "outline",
+    "status": "ready",
     "canonicalIds": [
       "CAL.04.03"
     ]

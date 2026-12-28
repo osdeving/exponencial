@@ -25,7 +25,7 @@ export function TopicView({
   const topicContentStats = getTopicContentStats(topic.id);
 
   return (
-    <div className="mx-auto max-w-5xl px-6">
+    <div className="exp-view exp-topic mx-auto max-w-5xl px-6">
       <button onClick={onBack} className="mb-8 flex items-center gap-2 text-sm font-bold uppercase">
         ← Voltar
       </button>
@@ -80,6 +80,15 @@ export function TopicView({
           return (
             <div
               key={lesson.id}
+              role="button"
+              aria-disabled={isLocked}
+              tabIndex={isLocked ? -1 : 0}
+              onKeyDown={(event) => {
+                if (!isLocked && (event.key === 'Enter' || event.key === ' ')) {
+                  event.preventDefault();
+                  onLessonSelect(lesson);
+                }
+              }}
               onClick={() => {
                 if (!isLocked) {
                   onLessonSelect(lesson);

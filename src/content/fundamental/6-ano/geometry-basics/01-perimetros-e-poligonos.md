@@ -17,17 +17,30 @@ canonicalIds:
   - GEO.03.03
   - GEO.03.08
   - GEO.08.05
+  - GEO.08.06
 ---
-# O que é Perímetro?
+## Quanto barbante fecha o contorno?
 
-Perímetro é a medida do **contorno** de uma figura.
+Faça um quadrado com quatro palitos de 4 cm. Passe um barbante ao redor, sem sobrepor as pontas. Ao esticá-lo, você terá $4+4+4+4=16$ cm.
 
-## Exemplos
+O **perímetro** de um polígono é o comprimento de seu contorno. Escolha um vértice de partida e percorra a borda até voltar ao início. Cada lado entra uma vez na soma. Uma diagonal liga vértices não consecutivos e fica de fora dessa conta.
 
-- Quadrado de lado 4: $4 + 4 + 4 + 4 = 16$
-- Retângulo de lados 6 e 2: $6 + 2 + 6 + 2 = 16$
+Se um retângulo mede $a$ por $b$, a volta passa pelos lados na ordem $a,b,a,b$. A soma é $a+b+a+b=2(a+b)$. No quadrado, os quatro comprimentos são iguais e a expressão se reduz a $4a$.
 
-## Diferença importante
+### O mesmo barbante, duas áreas
 
-- **Área:** espaço interno
-- **Perímetro:** contorno
+Reorganize os 16 cm de barbante num retângulo de 6 cm por 2 cm. A volta continua medindo $6+2+6+2=16$ cm.
+
+Para medir a **área**, cubra a região interna com quadradinhos de 1 cm de lado. No quadrado original cabiam quatro filas de quatro, ou 16 cm². No retângulo há duas filas de seis, ou 12 cm². A diferença de 4 cm² mostra por que só o comprimento da cerca não determina o tamanho do terreno.
+
+### Uma borda recortada
+
+Recorte do canto de uma folha de 8 cm por 5 cm um quadradinho de 2 cm de lado. A área perde 4 cm². E a volta? Saem dois trechos de 2 cm da borda antiga, mas entram dois de 2 cm na nova. O perímetro permanece $2(8+5)=26$ cm. Se o recorte fosse no meio de um lado, a conta mudaria.
+
+## A unidade de área
+
+Um piso retangular mede $5$ m por $3$ m. Se cada ladrilho mede $1$ m de lado, temos três fileiras de cinco ladrilhos. A região ocupa $15$ quadrados de um metro de lado, isto é, $15\,\text{m}^2$. O contorno mede $2(5+3)=16$ m.
+
+A contagem também explica o produto para lados fracionários. Num retângulo de $2{,}5$ m por $1{,}5$ m cabem cinco colunas e três fileiras de quadrados de meio metro. Cada um ocupa a quarta parte do metro quadrado. A área é $15/4=3{,}75\,\text{m}^2$, o mesmo que $2{,}5\cdot1{,}5$.
+
+Em geral, se os lados medem $b$ e $h$ na mesma unidade, a área é $bh$. Pode-se usar uma malha tão fina quanto necessário para aproximar as medidas. No quadrado os dois lados medem $s$, portanto a área é $s^2$. Duplicar o lado duplica tanto a quantidade de fileiras como a de colunas. A área quadruplica.

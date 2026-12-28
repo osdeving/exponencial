@@ -13,6 +13,7 @@ tags:
   - solidos
 canonicalIds:
   - GEO.10
+  - GEO.08
 ---
 # Geometria Espacial
 

@@ -1,55 +1,27 @@
 ---
 id: fun-04-funcoes-modulo-racional-e-potencia-fun-04-03
 topicId: fun-04-funcoes-modulo-racional-e-potencia
-title: equações e inequações modulares
+title: Equações e inequações modulares
 difficulty: Médio
 estimatedMinutes: 12
 order: 3
-summary: Estrutura inicial para o item canônico FUN.04.03. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Equações e desigualdades que descrevem distâncias na reta.
+status: ready
 goals:
-  - Entender o conceito central de equações e inequações modulares
-  - Resolver exercícios básicos de equações e inequações modulares
-  - Aplicar equações e inequações modulares em problemas guiados
+  - Decompor uma condição de distância em desigualdades
+  - Distinguir o intervalo interior das duas regiões exteriores
 prerequisites:
 tags:
   - fun-04-03
 canonicalIds:
   - FUN.04.03
 ---
-# equações e inequações modulares
+Para $r>0$, a igualdade $|x-a|=r$ situa $x$ num dos extremos $a-r,a+r$. A desigualdade $|x-a|<r$ coloca $x$ entre ambos. Se $|x-a|>r$, fica à esquerda do primeiro ou à direita do segundo. Trocar a desigualdade estrita por uma não estrita inclui as extremidades.
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+## Entre dois extremos ou fora deles
 
-## Resumo da aula
+Resolva $|2x-6|\le4$. A distância à origem é no máximo quatro, logo $-4\le2x-6\le4$. Some seis aos três termos e divida por dois. Chegamos a $1\le x\le5$.
 
-Estrutura inicial para o item canônico FUN.04.03. Substitua este placeholder pela teoria definitiva em Markdown.
+A condição complementar $|2x-6|>4$ aceita $x<1$ ou $x>5$. Nenhum número satisfaz essas duas desigualdades exteriores ao mesmo tempo.
 
-## Objetivos de aprendizagem
-
-- Entender o conceito central de equações e inequações modulares
-- Resolver exercícios básicos de equações e inequações modulares
-- Aplicar equações e inequações modulares em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Antes de abrir os casos, olhe o segundo membro. Se for negativo, a igualdade é impossível. Para $|x-a|=0$, as duas extremidades coincidem em $a$.

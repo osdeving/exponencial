@@ -6,87 +6,13 @@ import type { Question } from '../../types';
 
 export const QUESTIONS: Question[] = [
   {
-    "id": "fractions-operations-question-14",
-    "lessonId": "fractions-operations",
-    "text": "Em um campeonato de futebol, o jogador Bromário fez 21 gols, o equivalente a $\\frac{3}{5}$ do número de gols marcado pelo jogador Bedmundo. Quantos gols marcou o segundo jogador?",
-    "type": "self-check",
-    "explanation": "`35`",
-    "hint": "Antes de operar, veja se precisa igualar denominadores ou inverter a segunda fração.",
-    "number": 14,
-    "section": "Operações e problemas",
-    "source": "TQM - Frações.pdf",
-    "answer": "`35`"
-  },
-  {
-    "id": "fractions-operations-question-15",
-    "lessonId": "fractions-operations",
-    "text": "Carlos só pode pagar $\\frac{2}{5}$ de uma dívida. Se possuísse mais R$ 10.200,00, poderia pagar 70% desta mesma dívida. Quanto Carlos devia?",
-    "type": "self-check",
-    "explanation": "R$ 34.000,00.",
-    "hint": "Antes de operar, veja se precisa igualar denominadores ou inverter a segunda fração.",
-    "number": 15,
-    "section": "Operações e problemas",
-    "source": "TQM - Frações.pdf",
-    "answer": "R$ 34.000,00."
-  },
-  {
-    "id": "fractions-operations-question-16",
-    "lessonId": "fractions-operations",
-    "text": "As despesas mensais de um funcionário são: $\\frac{3}{5}$ do ordenado com aluguel da casa; $\\frac{1}{3}$ do resto com outras obrigações. Além desses gastos, ainda tem que pagar R$ 540,00 por mês de compras feitas pela esposa. Como seu ordenado não cobria todas essas despesas, o funcionário teve que fazer um empréstimo mensal de R$ 200,00 até liquidar a dívida total da esposa. Qual o ordenado do funcionário?",
-    "type": "self-check",
-    "explanation": "R$ 1.275,00.",
-    "hint": "Antes de operar, veja se precisa igualar denominadores ou inverter a segunda fração.",
-    "number": 16,
-    "section": "Operações e problemas",
-    "source": "TQM - Frações.pdf",
-    "answer": "R$ 1.275,00."
-  },
-  {
-    "id": "fractions-operations-question-17",
-    "lessonId": "fractions-operations",
-    "text": "Que dia é hoje, se à metade dos dias transcorridos desde o início do ano adicionarmos a terça parte dos dias que ainda faltam para o seu término e encontrarmos o número de dias que já passou?",
-    "type": "self-check",
-    "explanation": "26 de maio.",
-    "hint": "Antes de operar, veja se precisa igualar denominadores ou inverter a segunda fração.",
-    "number": 17,
-    "section": "Operações e problemas",
-    "source": "TQM - Frações.pdf",
-    "answer": "26 de maio."
-  },
-  {
-    "id": "fractions-operations-question-18",
-    "lessonId": "fractions-operations",
-    "text": "Azarildo foi assaltado por um ladrão \"camarada\", o qual, ao anunciar o assalto, pediu-lhe apenas $\\frac{3}{7}$ da quantia que carregava no bolso. Se a desafortunada vítima, após tal acontecimento, ainda ficou com R$ 480,00, qual a quantia roubada?",
-    "type": "self-check",
-    "explanation": "R$ 360,00.",
-    "hint": "Antes de operar, veja se precisa igualar denominadores ou inverter a segunda fração.",
-    "number": 18,
-    "section": "Operações e problemas",
-    "source": "TQM - Frações.pdf",
-    "answer": "R$ 360,00."
-  },
-  {
-    "id": "fractions-operations-question-19",
-    "lessonId": "fractions-operations",
-    "text": "Um pedreiro levanta um muro em 12 dias e um outro executa o mesmo serviço em 4 dias. Em quantos dias, os dois juntos, levantarão um muro idêntico?",
-    "type": "self-check",
-    "explanation": "3 dias.",
-    "hint": "Antes de operar, veja se precisa igualar denominadores ou inverter a segunda fração.",
-    "number": 19,
-    "section": "Operações e problemas",
-    "source": "TQM - Frações.pdf",
-    "answer": "3 dias."
-  },
-  {
     "id": "fractions-operations-question-20",
     "lessonId": "fractions-operations",
-    "text": "Uma torneira enche um reservatório em 4 horas enquanto outra enche o mesmo reservatório em 6 horas. Estando o reservatório vazio e abrindo-se as duas simultaneamente, em quanto tempo elas encherão juntas esse reservatório?",
+    "text": "Uma torneira enche o tanque em 4 horas e outra em 6. Se mantiverem as vazões constantes, em quanto tempo encherão o tanque vazio juntas?",
     "type": "self-check",
-    "explanation": "2 h 24 min.",
-    "hint": "Antes de operar, veja se precisa igualar denominadores ou inverter a segunda fração.",
+    "explanation": "Em uma hora entra $1/4+1/6=5/12$ do tanque. Para completar o tanque precisamos de $12/5$ horas. Os $2/5$ de hora restantes correspondem a 24 minutos.",
     "number": 20,
-    "section": "Operações e problemas",
-    "source": "TQM - Frações.pdf",
+    "source": "Exponencial · Exercícios de aplicação",
     "misconceptionTags": [
       "soma de frações com denominadores diferentes",
       "taxa de trabalho"
@@ -98,168 +24,246 @@ export const QUESTIONS: Question[] = [
     "recoveryLessonIds": [
       "fractions-intro"
     ],
-    "solution": {
-      "mode": "step-by-step",
-      "summary": "Transforme cada torneira em taxa de enchimento por hora, some as frações usando MMC e depois inverta a taxa conjunta para obter o tempo.",
-      "steps": [
-        {
-          "type": "markdown",
-          "title": "Escreva a taxa de cada torneira",
-          "content": "Em 1 hora, a primeira torneira enche `1/4` do reservatório e a segunda enche `1/6`."
-        },
-        {
-          "type": "algorithm",
-          "layout": "mmc",
-          "title": "Encontre o MMC de 4 e 6",
-          "lines": [
-            "2 | 4  6",
-            "2 | 2  3",
-            "3 | 1  3",
-            "| 1  1"
-          ],
-          "result": "MMC(4, 6) = 12",
-          "annotations": []
-        },
-        {
-          "type": "equation",
-          "title": "Some as frações equivalentes",
-          "content": "$$\\frac{1}{4} + \\frac{1}{6} = \\frac{3}{12} + \\frac{2}{12} = \\frac{5}{12}$$"
-        },
-        {
-          "type": "scratchpad",
-          "title": "Interprete a taxa conjunta",
-          "lines": [
-            "Em 1 hora as duas juntas enchem 5/12 do reservatório.",
-            "Então o tempo total é 1 ÷ (5/12)."
-          ]
-        },
-        {
-          "type": "equation",
-          "title": "Calcule o tempo final",
-          "content": "$$1 \\div \\frac{5}{12} = \\frac{12}{5}\\text{ h} = 2\\text{ h }24\\text{ min}$$"
-        }
-      ]
-    },
-    "answer": "2 h 24 min."
+    "answer": "2 horas e 24 minutos."
   },
   {
-    "id": "fractions-operations-question-21",
+    "id": "fractions-operations-question-501",
     "lessonId": "fractions-operations",
-    "text": "Uma torneira pode encher um reservatório em 6 horas e o ralo pode esvaziá-lo em 9 horas. Estando o reservatório vazio, abre-se simultaneamente a torneira e o ralo. Se esse reservatório é um paralelepípedo de altura 12 m, após 3 horas, a que altura se encontra o nível d'água em seu interior?",
+    "text": "Some $1/2+1/3$.",
     "type": "self-check",
-    "explanation": "2 m.",
-    "hint": "Antes de operar, veja se precisa igualar denominadores ou inverter a segunda fração.",
-    "number": 21,
-    "section": "Operações e problemas",
-    "source": "TQM - Frações.pdf",
-    "answer": "2 m."
+    "explanation": "Em partes de tamanho $1/6$, a primeira possui 3 partes e a segunda 2.",
+    "number": 501,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "$5/6$."
   },
   {
-    "id": "fractions-operations-question-22",
+    "id": "fractions-operations-question-502",
     "lessonId": "fractions-operations",
-    "text": "Uma torneira enche um tanque em 6 horas, outra torneira enche o mesmo tanque em 4 horas e um ralo pode esvaziá-lo totalmente em 3 horas. Estando o tanque vazio e abrindo-se, ao mesmo tempo, as duas torneiras e o ralo, em quanto tempo o tanque encherá?",
+    "text": "Quanto é $2/3$ de $3/4$?",
     "type": "self-check",
-    "explanation": "12 h.",
-    "hint": "Antes de operar, veja se precisa igualar denominadores ou inverter a segunda fração.",
-    "number": 22,
-    "section": "Operações e problemas",
-    "source": "TQM - Frações.pdf",
-    "answer": "12 h."
+    "explanation": "Na multiplicação, o fator 3 do numerador cancela com o do denominador, deixando $2/4$ antes da redução final.",
+    "number": 502,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "$1/2$."
   },
   {
-    "id": "fractions-operations-question-23",
+    "id": "fractions-operations-question-503",
     "lessonId": "fractions-operations",
-    "text": "Uma torneira enche um reservatório em 24 horas, outra em 36 horas e uma terceira o faz em $x$ horas. Estando o reservatório vazio e abertas as três torneiras simultaneamente, ele enche totalmente após 8 horas. Determine o valor de $x$.",
+    "text": "Calcule $(2/3)\\div(2/4)$.",
     "type": "self-check",
-    "explanation": "18 h.",
-    "hint": "Antes de operar, veja se precisa igualar denominadores ou inverter a segunda fração.",
-    "number": 23,
-    "section": "Operações e problemas",
-    "source": "TQM - Frações.pdf",
-    "answer": "18 h."
+    "explanation": "Multiplique por $4/2$. O produto das frações cancela o fator 2.",
+    "number": 503,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "$4/3$."
   },
   {
-    "id": "fractions-operations-question-24",
+    "id": "fractions-operations-question-504",
     "lessonId": "fractions-operations",
-    "text": "Após a morte de Aguiar, aberto o seu testamento, esta era a sua vontade: \"Deixo $\\frac{2}{5}$ de meu patrimônio, mais R$ 3.000.000,00 para meu filho Edgar; deixo $\\frac{2}{3}$ do resto, mais R$ 6.000.000,00 para minha sogra Cascavélia; e os R$ 5.000.000,00 restantes deixo para o meu gato Mimi\". Qual era o patrimônio de Aguiar?",
+    "text": "Ache $1-(1/2+1/3)$.",
     "type": "self-check",
-    "explanation": "R$ 60.000.000,00.",
-    "hint": "Antes de operar, veja se precisa igualar denominadores ou inverter a segunda fração.",
-    "number": 24,
-    "section": "Operações e problemas",
-    "source": "TQM - Frações.pdf",
-    "answer": "R$ 60.000.000,00."
+    "explanation": "Na unidade de denominador 6 subtraímos 5 partes de 6.",
+    "number": 504,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "$1/6$."
   },
   {
-    "id": "fractions-operations-question-25",
+    "id": "fractions-operations-question-505",
     "lessonId": "fractions-operations",
-    "text": "Um sargento aplicou $\\frac{1}{3}$ de suas economias na caderneta de poupança, $\\frac{2}{5}$ em ações e os R$ 1.200,00 restantes deixou em sua conta corrente. Quanto ele aplicou em ações?",
+    "text": "Some $1/3+1/4$.",
     "type": "self-check",
-    "explanation": "R$ 1.800,00.",
-    "hint": "Antes de operar, veja se precisa igualar denominadores ou inverter a segunda fração.",
-    "number": 25,
-    "section": "Operações e problemas",
-    "source": "TQM - Frações.pdf",
-    "answer": "R$ 1.800,00."
+    "explanation": "Em partes de tamanho $1/12$, a primeira possui 4 partes e a segunda 3.",
+    "number": 505,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "$7/12$."
   },
   {
-    "id": "fractions-operations-question-26",
+    "id": "fractions-operations-question-506",
     "lessonId": "fractions-operations",
-    "text": "Para prestar uma prova de português tive que ler um certo livro em três dias: no primeiro dia li a metade do livro; no segundo dia li mais 32 páginas; e no terceiro li o que faltava, ou seja, a quarta parte do livro. Quantas páginas tinha esse livro?",
+    "text": "Quanto é $3/4$ de $4/5$?",
     "type": "self-check",
-    "explanation": "`128`",
-    "hint": "Antes de operar, veja se precisa igualar denominadores ou inverter a segunda fração.",
-    "number": 26,
-    "section": "Operações e problemas",
-    "source": "TQM - Frações.pdf",
-    "answer": "`128`"
+    "explanation": "Na multiplicação, o fator 4 do numerador cancela com o do denominador, deixando $3/5$ antes da redução final.",
+    "number": 506,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "$3/5$."
   },
   {
-    "id": "fractions-operations-question-27",
+    "id": "fractions-operations-question-507",
     "lessonId": "fractions-operations",
-    "text": "Dona Benta comprou certo número de ovos na feira. Na volta para casa escorregou e um terço dos ovos se quebrou. Ao chegar a casa usou $\\frac{1}{5}$ dos ovos restantes para fazer um bolo e observou que sobraram ainda 20 ovos. Quantos ovos ela havia comprado?",
+    "text": "Calcule $(3/4)\\div(3/5)$.",
     "type": "self-check",
-    "explanation": "`48`",
-    "hint": "Antes de operar, veja se precisa igualar denominadores ou inverter a segunda fração.",
-    "number": 27,
-    "section": "Operações e problemas",
-    "source": "TQM - Frações.pdf",
-    "answer": "`48`"
+    "explanation": "Multiplique por $5/3$. O produto das frações cancela o fator 3.",
+    "number": 507,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "$5/4$."
   },
   {
-    "id": "fractions-operations-question-28",
+    "id": "fractions-operations-question-508",
     "lessonId": "fractions-operations",
-    "text": "Dona Maricota, eficiente secretária de dois advogados, comprou certa quantidade de clips. Com os processos do Dr. Tancredo ela gastou $\\frac{1}{5}$ dos clips e com os do Dr. Pascácio $\\frac{17}{35}$ do restante. Se ainda sobrou uma grosa de clips, quantos clips ela comprou?",
+    "text": "Ache $1-(1/3+1/4)$.",
     "type": "self-check",
-    "explanation": "`360`",
-    "hint": "Antes de operar, veja se precisa igualar denominadores ou inverter a segunda fração.",
-    "number": 28,
-    "section": "Operações e problemas",
-    "source": "TQM - Frações.pdf",
-    "answer": "`360`"
+    "explanation": "Na unidade de denominador 12 subtraímos 7 partes de 12.",
+    "number": 508,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "$5/12$."
   },
   {
-    "id": "fractions-operations-question-29",
+    "id": "fractions-operations-question-509",
     "lessonId": "fractions-operations",
-    "text": "Adquiri uma bateria para meu celular da marca \"Troquia\", cuja economia era de 15 horas com o telefone ligado em \"stand by\" ou de duas horas e meia de conversação. Às 13 horas liguei o aparelho com a bateria totalmente carregada e às 19 horas ela descarregou completamente. Durante quanto tempo eu falei nesse celular durante o período citado?",
+    "text": "Some $1/4+1/5$.",
     "type": "self-check",
-    "explanation": "1 h 48 min.",
-    "hint": "Antes de operar, veja se precisa igualar denominadores ou inverter a segunda fração.",
-    "number": 29,
-    "section": "Operações e problemas",
-    "source": "TQM - Frações.pdf",
-    "answer": "1 h 48 min."
+    "explanation": "Em partes de tamanho $1/20$, a primeira possui 5 partes e a segunda 4.",
+    "number": 509,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "$9/20$."
   },
   {
-    "id": "fractions-operations-question-30",
+    "id": "fractions-operations-question-510",
     "lessonId": "fractions-operations",
-    "text": "Um tonel está cheio de vinho. Tiram-se $\\frac{2}{5}$ de sua capacidade, que são substituídos por água. Em seguida retiram-se os $\\frac{3}{5}$ da mistura, substituindo-os por água. Sabe-se que a quantidade de vinho restante no tonel é inferior à metade de sua capacidade em 140 litros. Qual a capacidade desse tonel?",
+    "text": "Quanto é $4/5$ de $5/6$?",
     "type": "self-check",
-    "explanation": "1.000 litros.",
-    "hint": "Antes de operar, veja se precisa igualar denominadores ou inverter a segunda fração.",
-    "number": 30,
-    "section": "Operações e problemas",
-    "source": "TQM - Frações.pdf",
-    "answer": "1.000 litros."
+    "explanation": "Na multiplicação, o fator 5 do numerador cancela com o do denominador, deixando $4/6$ antes da redução final.",
+    "number": 510,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "$2/3$."
+  },
+  {
+    "id": "fractions-operations-question-511",
+    "lessonId": "fractions-operations",
+    "text": "Calcule $(4/5)\\div(4/6)$.",
+    "type": "self-check",
+    "explanation": "Multiplique por $6/4$. O produto das frações cancela o fator 4.",
+    "number": 511,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "$6/5$."
+  },
+  {
+    "id": "fractions-operations-question-512",
+    "lessonId": "fractions-operations",
+    "text": "Ache $1-(1/4+1/5)$.",
+    "type": "self-check",
+    "explanation": "Na unidade de denominador 20 subtraímos 9 partes de 20.",
+    "number": 512,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "$11/20$."
+  },
+  {
+    "id": "fractions-operations-question-513",
+    "lessonId": "fractions-operations",
+    "text": "Some $1/5+1/6$.",
+    "type": "self-check",
+    "explanation": "Em partes de tamanho $1/30$, a primeira possui 6 partes e a segunda 5.",
+    "number": 513,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "$11/30$."
+  },
+  {
+    "id": "fractions-operations-question-514",
+    "lessonId": "fractions-operations",
+    "text": "Quanto é $5/6$ de $6/7$?",
+    "type": "self-check",
+    "explanation": "Na multiplicação, o fator 6 do numerador cancela com o do denominador, deixando $5/7$ antes da redução final.",
+    "number": 514,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "$5/7$."
+  },
+  {
+    "id": "fractions-operations-question-515",
+    "lessonId": "fractions-operations",
+    "text": "Calcule $(5/6)\\div(5/7)$.",
+    "type": "self-check",
+    "explanation": "Multiplique por $7/5$. O produto das frações cancela o fator 5.",
+    "number": 515,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "$7/6$."
+  },
+  {
+    "id": "fractions-operations-question-516",
+    "lessonId": "fractions-operations",
+    "text": "Ache $1-(1/5+1/6)$.",
+    "type": "self-check",
+    "explanation": "Na unidade de denominador 30 subtraímos 11 partes de 30.",
+    "number": 516,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "$19/30$."
+  },
+  {
+    "id": "fractions-operations-question-517",
+    "lessonId": "fractions-operations",
+    "text": "Some $1/6+1/7$.",
+    "type": "self-check",
+    "explanation": "Em partes de tamanho $1/42$, a primeira possui 7 partes e a segunda 6.",
+    "number": 517,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "$13/42$."
+  },
+  {
+    "id": "fractions-operations-question-518",
+    "lessonId": "fractions-operations",
+    "text": "Quanto é $6/7$ de $7/8$?",
+    "type": "self-check",
+    "explanation": "Na multiplicação, o fator 7 do numerador cancela com o do denominador, deixando $6/8$ antes da redução final.",
+    "number": 518,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "$3/4$."
+  },
+  {
+    "id": "fractions-operations-question-519",
+    "lessonId": "fractions-operations",
+    "text": "Calcule $(6/7)\\div(6/8)$.",
+    "type": "self-check",
+    "explanation": "Multiplique por $8/6$. O produto das frações cancela o fator 6.",
+    "number": 519,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "$8/7$."
+  },
+  {
+    "id": "fractions-operations-question-520",
+    "lessonId": "fractions-operations",
+    "text": "Ache $1-(1/6+1/7)$.",
+    "type": "self-check",
+    "explanation": "Na unidade de denominador 42 subtraímos 13 partes de 42.",
+    "number": 520,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "$29/42$."
+  },
+  {
+    "id": "fractions-operations-question-521",
+    "lessonId": "fractions-operations",
+    "text": "Some $1/7+1/8$.",
+    "type": "self-check",
+    "explanation": "Em partes de tamanho $1/56$, a primeira possui 8 partes e a segunda 7.",
+    "number": 521,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "$15/56$."
+  },
+  {
+    "id": "fractions-operations-question-522",
+    "lessonId": "fractions-operations",
+    "text": "Quanto é $7/8$ de $8/9$?",
+    "type": "self-check",
+    "explanation": "Na multiplicação, o fator 8 do numerador cancela com o do denominador, deixando $7/9$ antes da redução final.",
+    "number": 522,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "$7/9$."
+  },
+  {
+    "id": "fractions-operations-question-523",
+    "lessonId": "fractions-operations",
+    "text": "Calcule $(7/8)\\div(7/9)$.",
+    "type": "self-check",
+    "explanation": "Multiplique por $9/7$. O produto das frações cancela o fator 7.",
+    "number": 523,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "$9/8$."
+  },
+  {
+    "id": "fractions-operations-question-524",
+    "lessonId": "fractions-operations",
+    "text": "Ache $1-(1/7+1/8)$.",
+    "type": "self-check",
+    "explanation": "Na unidade de denominador 56 subtraímos 15 partes de 56.",
+    "number": 524,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "$41/56$."
   }
 ];

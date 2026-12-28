@@ -5,8 +5,8 @@ title: Plano Cartesiano e Pares Ordenados
 difficulty: Médio
 estimatedMinutes: 17
 order: 3
-summary: Conecta localização no plano a leitura de gráficos e tabelas.
-status: outline
+summary: Ordem das coordenadas, eixos e leitura de um gráfico.
+status: ready
 goals:
   - Localizar pontos
   - Ler eixos
@@ -16,39 +16,12 @@ tags:
 canonicalIds:
   - FUN.01.04
 ---
-# Plano Cartesiano e Pares Ordenados
+No plano cartesiano, a origem é o encontro de dois eixos perpendiculares. O primeiro número de $(x,y)$ indica a posição horizontal, o segundo a vertical. Assim, para marcar $(-2,3)$, parta da origem, siga duas unidades à esquerda e três para cima. O ponto $(3,-2)$ fica em outro quadrante.
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Dois pares são iguais precisamente quando coincidem nas duas coordenadas. Fixar só a primeira, por exemplo $x=2$, deixa livres todos os pontos de uma reta vertical.
 
-## Resumo da aula
+## Da tabela aos pontos
 
-Conecta localização no plano a leitura de gráficos e tabelas.
+O gráfico de uma função $f$ contém os pares $(x,f(x))$ para cada $x$ de seu domínio. Tomando $f(x)=2x-1$ para $x\in\{-1,0,2\}$, as saídas são $-3,-1,3$. Marque $(-1,-3)$, $(0,-1)$ e $(2,3)$.
 
-## Objetivos de aprendizagem
-
-- Localizar pontos
-- Ler eixos
-- Relacionar tabela e gráfico
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Ligar esses três pontos acrescentaria entradas proibidas, como $x=1$. Se o domínio fosse todo o conjunto dos reais, a mesma fórmula descreveria a reta inteira.

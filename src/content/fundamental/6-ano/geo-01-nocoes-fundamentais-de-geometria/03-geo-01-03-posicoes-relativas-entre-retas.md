@@ -1,55 +1,28 @@
 ---
 id: geo-01-nocoes-fundamentais-de-geometria-geo-01-03
 topicId: geo-01-nocoes-fundamentais-de-geometria
-title: posições relativas entre retas
+title: Posições relativas entre retas
 difficulty: Médio
 estimatedMinutes: 12
 order: 3
-summary: Estrutura inicial para o item canônico GEO.01.03. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Classificar retas pela direção e pelos pontos em comum.
+status: ready
 goals:
-  - Entender o conceito central de posições relativas entre retas
-  - Resolver exercícios básicos de posições relativas entre retas
-  - Aplicar posições relativas entre retas em problemas guiados
+  - Classificar retas pela direção e pelos pontos em comum
 prerequisites:
 tags:
   - geo-01-03
 canonicalIds:
   - GEO.01.03
 ---
-# posições relativas entre retas
+## Posições relativas entre retas
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+No plano, duas retas distintas se cruzam em um ponto ou são paralelas. Se tivessem dois pontos em comum seriam a mesma reta, pois dois pontos distintos determinam uma só reta.
 
-## Resumo da aula
+Retas que se encontram são **concorrentes**. Se um dos ângulos do encontro mede $90^\circ$, todos medem o mesmo e as retas são perpendiculares.
 
-Estrutura inicial para o item canônico GEO.01.03. Substitua este placeholder pela teoria definitiva em Markdown.
+### Duas ruas no mapa
 
-## Objetivos de aprendizagem
+A rua $y=1$ contém todos os pontos de ordenada $1$. A rua $x=4$ exige abscissa $4$. As duas condições valem juntas apenas em $(4,1)$. Já $y=3$ nunca encontra $y=1$.
 
-- Entender o conceito central de posições relativas entre retas
-- Resolver exercícios básicos de posições relativas entre retas
-- Aplicar posições relativas entre retas em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+A hipótese de estarem no mesmo plano importa. Uma ponte e a rua que passa por baixo podem ter direções diferentes sem que suas linhas se encontrem no espaço.

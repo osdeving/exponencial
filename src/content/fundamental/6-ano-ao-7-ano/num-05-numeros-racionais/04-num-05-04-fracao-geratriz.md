@@ -1,16 +1,14 @@
 ---
 id: num-05-numeros-racionais-num-05-04
 topicId: num-05-numeros-racionais
-title: fração geratriz
+title: Fração geratriz
 difficulty: Médio
 estimatedMinutes: 12
 order: 4
-summary: Estrutura inicial para o item canônico NUM.05.04. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Eliminar uma cauda periódica por subtração.
+status: ready
 goals:
-  - Entender o conceito central de fração geratriz
-  - Resolver exercícios básicos de fração geratriz
-  - Aplicar fração geratriz em problemas guiados
+  - Eliminar uma cauda periódica por subtração
 prerequisites:
 tags:
   - num-05-04
@@ -18,39 +16,14 @@ tags:
 canonicalIds:
   - NUM.05.04
 ---
-# fração geratriz
+# Fração geratriz
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Se duas expansões têm a mesma parte decimal, a diferença entre elas é inteira. Para uma dízima periódica, deslocamos a vírgula até o início do período e depois por mais um período inteiro. Assim, as caudas coincidem.
 
-## Resumo da aula
+A igualdade é exata. Se interrompermos ambas depois do mesmo número de casas, as partes descartadas serão idênticas e se cancelarão na diferença.
 
-Estrutura inicial para o item canônico NUM.05.04. Substitua este placeholder pela teoria definitiva em Markdown.
+## Exemplo resolvido
 
-## Objetivos de aprendizagem
+Seja $x=0{,}2\overline{13}$. Temos $10x=2{,}\overline{13}$ e $1000x=213{,}\overline{13}$. Subtraindo, $990x=211$, de modo que $x=211/990$.
 
-- Entender o conceito central de fração geratriz
-- Resolver exercícios básicos de fração geratriz
-- Aplicar fração geratriz em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Em $0{,}\overline9$ a mesma conta dá $10x-x=9$ e $x=1$. Há duas escritas para o mesmo valor.

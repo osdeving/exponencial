@@ -5,8 +5,8 @@ title: Equações e Aplicações com Complexos
 difficulty: Difícil
 estimatedMinutes: 21
 order: 3
-summary: Relaciona complexos a equações sem solução real.
-status: outline
+summary: Potências, raízes complexas e redução de uma equação trinomial.
+status: ready
 goals:
   - Resolver exemplos simples
   - Interpretar raízes complexas
@@ -20,39 +20,24 @@ canonicalIds:
   - NUM.12.09
   - NUM.12.10
 ---
-# Equações e Aplicações com Complexos
+Um complexo não nulo $z=a+bi$ determina a distância $r=|z|$ e um ângulo $\theta$ com o eixo real positivo. As coordenadas dão $z=r(\cos\theta+i\sin\theta)$. O argumento $\theta$ admite acréscimos de voltas inteiras. Escrevamos $C(\theta)=\cos\theta+i\sin\theta$.
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Distribuindo e usando $i^2=-1$, as fórmulas da adição de arcos dão $C(u)C(v)=C(u+v)$. Repetir o produto prova a fórmula de Moivre, $(rC(\theta))^n=r^nC(n\theta)$ para $n$ inteiro positivo.
 
-## Resumo da aula
-
-Relaciona complexos a equações sem solução real.
-
-## Objetivos de aprendizagem
-
-- Resolver exemplos simples
-- Interpretar raízes complexas
-- Conectar com polinômios
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
+Para resolver $w^n=rC(\theta)$ com $r>0$, precisamos que o módulo de $w$ elevado a $n$ seja $r$ e que seu argumento, multiplicado por $n$, coincida com $\theta$ a menos de voltas inteiras. Daí
 
 $$
-\frac{x+3}{2} = 5
+
+w_k=\sqrt[n]r\,C\left(\frac{\theta+2k\pi}{n}\right),\qquad 0\le k<n,
+
 $$
 
-## Exercícios sugeridos
+com $k$ inteiro. Os ângulos diferem por frações de volta e os demais inteiros apenas repetem essas raízes.
 
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+## As raízes cúbicas da unidade
+
+Em $w^3=1$, tome $r=1$ e $\theta=0$. Os ângulos $0,2\pi/3,4\pi/3$ dão $1$, $-1/2+i\sqrt3/2$ e $-1/2-i\sqrt3/2$.
+
+Uma equação trinomial como $w^4+3w^2+2=0$ se reduz por $t=w^2$ a $(t+1)(t+2)=0$. Voltando às duas equações binomiais $w^2=-1$ e $w^2=-2$, obtemos $\pm i$ e $\pm i\sqrt2$.
+
+Para $z=0$, o ângulo não está definido. A equação $w^n=0$ tem apenas a solução zero, pois $|w|^n=0$ obriga $|w|=0$.

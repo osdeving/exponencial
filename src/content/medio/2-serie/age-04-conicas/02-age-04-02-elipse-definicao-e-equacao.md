@@ -1,55 +1,30 @@
 ---
 id: age-04-conicas-age-04-02
 topicId: age-04-conicas
-title: elipse: definição e equação
+title: Elipse: definição e equação
 difficulty: Médio
-estimatedMinutes: 12
+estimatedMinutes: 15
 order: 2
-summary: Estrutura inicial para o item canônico AGE.04.02. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Deduzir a equação da elipse a partir da soma das distâncias focais.
+status: ready
 goals:
-  - Entender o conceito central de elipse: definição e equação
-  - Resolver exercícios básicos de elipse: definição e equação
-  - Aplicar elipse: definição e equação em problemas guiados
+  - Deduzir a equação da elipse a partir da soma das distâncias focais
 prerequisites:
 tags:
   - age-04-02
 canonicalIds:
   - AGE.04.02
 ---
-# elipse: definição e equação
+## Elipse: definição e equação
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Prenda as extremidades de um barbante de comprimento $2a$ aos focos $(-c,0)$ e $(c,0)$, com $0<c<a$. Mantendo o fio esticado com um lápis, a ponta descreve a **elipse**. As distâncias $d_1,d_2$ aos focos somam $2a$.
 
-## Resumo da aula
+Como $d_1^2-d_2^2=(x+c)^2-(x-c)^2=4cx$, dividir por $d_1+d_2=2a$ dá $d_1-d_2=2cx/a$. Somando as relações, segue $d_1=a+cx/a$.
 
-Estrutura inicial para o item canônico AGE.04.02. Substitua este placeholder pela teoria definitiva em Markdown.
+Substitua em $d_1^2=(x+c)^2+y^2$. Os termos $2cx$ se cancelam. Reorganizando, obtemos $(a^2-c^2)x^2/a^2+y^2=a^2-c^2$. Escrevendo $b^2=a^2-c^2$, chegamos a $x^2/a^2+y^2/b^2=1$. O caminho inverso é válido porque $\lvert x\rvert\le a$ garante $a\pm cx/a>0$.
 
-## Objetivos de aprendizagem
+### O ponto mais alto
 
-- Entender o conceito central de elipse: definição e equação
-- Resolver exercícios básicos de elipse: definição e equação
-- Aplicar elipse: definição e equação em problemas guiados
+Se $a=5$ e $c=3$, então $b=\sqrt{25-9}=4$. A maior ordenada ocorre em $x=0$, pois o termo $x^2/25$ nada consome da soma. Em $(0,4)$, cada foco dista $5$ e a soma é $10$.
 
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Com fio exatamente igual à separação dos focos, restaria o segmento entre eles. Por isso se exige $a>c$.

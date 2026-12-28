@@ -1,55 +1,30 @@
 ---
 id: age-04-conicas-age-04-01
 topicId: age-04-conicas
-title: parábola: definição e equação
+title: Parábola: definição e equação
 difficulty: Médio
-estimatedMinutes: 12
+estimatedMinutes: 15
 order: 1
-summary: Estrutura inicial para o item canônico AGE.04.01. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Obter a equação da parábola pela igualdade de duas distâncias.
+status: ready
 goals:
-  - Entender o conceito central de parábola: definição e equação
-  - Resolver exercícios básicos de parábola: definição e equação
-  - Aplicar parábola: definição e equação em problemas guiados
+  - Obter a equação da parábola pela igualdade de duas distâncias
 prerequisites:
 tags:
   - age-04-01
 canonicalIds:
   - AGE.04.01
 ---
-# parábola: definição e equação
+## Parábola: definição e equação
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Fixe um ponto $F$ fora de uma reta $r$. A **parábola** reúne os pontos cuja distância ao foco $F$ coincide com a distância à diretriz $r$. Coloque $F=(0,p)$ e $r$ em $y=-p$, com $p>0$.
 
-## Resumo da aula
+Para $P=(x,y)$, a condição é $\sqrt{x^2+(y-p)^2}=\lvert y+p\rvert$. Como os membros são não negativos, podemos elevar ao quadrado sem alterar as soluções. Cancelando $y^2$ e $p^2$, resta $x^2=4py$.
 
-Estrutura inicial para o item canônico AGE.04.01. Substitua este placeholder pela teoria definitiva em Markdown.
+O menor valor possível de $y$ é zero e ocorre em $x=0$. A origem é o vértice, a meio caminho entre foco e diretriz. Para um vértice em $(h,k)$, substitua $x,y$ por $x-h,y-k$.
 
-## Objetivos de aprendizagem
+### A distância medida de dois modos
 
-- Entender o conceito central de parábola: definição e equação
-- Resolver exercícios básicos de parábola: definição e equação
-- Aplicar parábola: definição e equação em problemas guiados
+Tome $p=2$. A curva é $x^2=8y$. Para $x=4$, obtemos $y=2$. O ponto $(4,2)$ fica a $4$ unidades do foco $(0,2)$ e a $4$ da reta $y=-2$.
 
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Trocar o sinal do coeficiente de $y$ inverte a abertura. A equação $x^2=-8y$ só admite $y\le0$.

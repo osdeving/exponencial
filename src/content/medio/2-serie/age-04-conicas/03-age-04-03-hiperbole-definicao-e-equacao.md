@@ -1,55 +1,30 @@
 ---
 id: age-04-conicas-age-04-03
 topicId: age-04-conicas
-title: hipérbole: definição e equação
+title: Hipérbole: definição e equação
 difficulty: Médio
-estimatedMinutes: 12
+estimatedMinutes: 15
 order: 3
-summary: Estrutura inicial para o item canônico AGE.04.03. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Distinguir os dois ramos de uma hipérbole pela diferença das distâncias.
+status: ready
 goals:
-  - Entender o conceito central de hipérbole: definição e equação
-  - Resolver exercícios básicos de hipérbole: definição e equação
-  - Aplicar hipérbole: definição e equação em problemas guiados
+  - Distinguir os dois ramos de uma hipérbole pela diferença das distâncias
 prerequisites:
 tags:
   - age-04-03
 canonicalIds:
   - AGE.04.03
 ---
-# hipérbole: definição e equação
+## Hipérbole: definição e equação
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Sejam $F_1=(-c,0)$ e $F_2=(c,0)$, com $0<a<c$. A **hipérbole** é definida por $\lvert d_1-d_2\rvert=2a$, onde $d_i$ mede a distância a $F_i$. O módulo inclui os dois ramos.
 
-## Resumo da aula
+À direita, $d_1-d_2=2a$. A diferença dos quadrados é $4cx$, logo $d_1+d_2=2cx/a$ e $d_2=cx/a-a$. Elevando ao quadrado e usando $d_2^2=(x-c)^2+y^2$, eliminamos $-2cx$ de ambos os lados. Fica $(c^2-a^2)x^2/a^2-y^2=c^2-a^2$.
 
-Estrutura inicial para o item canônico AGE.04.03. Substitua este placeholder pela teoria definitiva em Markdown.
+Com $b^2=c^2-a^2$, a equação é $x^2/a^2-y^2/b^2=1$. Por reflexão ela vale no ramo esquerdo. A equação impõe $\lvert x\rvert\ge a$, de modo que a distância menor $c\lvert x\rvert/a-a$ é positiva e o cálculo se inverte.
 
-## Objetivos de aprendizagem
+### O espaço entre os ramos
 
-- Entender o conceito central de hipérbole: definição e equação
-- Resolver exercícios básicos de hipérbole: definição e equação
-- Aplicar hipérbole: definição e equação em problemas guiados
+Para $c=5$ e $a=3$, temos $b^2=25-9=16$. Em $y=0$ surgem $x=\pm3$. No vértice $(3,0)$ as distâncias são $8$ e $2$, com diferença $6$.
 
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+O segmento entre os vértices, salvo as extremidades, está fora da curva. Em $x=0$, por exemplo, as distâncias focais são iguais.

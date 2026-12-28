@@ -1,55 +1,28 @@
 ---
 id: geo-09-geometria-espacial-de-posicao-geo-09-01
 topicId: geo-09-geometria-espacial-de-posicao
-title: retas reversas
+title: Retas reversas
 difficulty: Médio
-estimatedMinutes: 12
+estimatedMinutes: 15
 order: 1
-summary: Estrutura inicial para o item canônico GEO.09.01. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Distinguir retas reversas de paralelas no espaço.
+status: ready
 goals:
-  - Entender o conceito central de retas reversas
-  - Resolver exercícios básicos de retas reversas
-  - Aplicar retas reversas em problemas guiados
+  - Distinguir retas reversas de paralelas no espaço
 prerequisites:
 tags:
   - geo-09-01
 canonicalIds:
   - GEO.09.01
 ---
-# retas reversas
+## Retas reversas
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+No espaço, duas retas são **reversas** quando nenhum plano contém ambas. Se fossem paralelas estariam num mesmo plano. Se tivessem um encontro, também definiriam um plano. Assim basta verificar que têm direções diferentes e não se encontram.
 
-## Resumo da aula
+Considere uma aresta horizontal no piso de um cubo e uma aresta do teto orientada da frente para o fundo. Elas passam por alturas distintas e suas direções não são paralelas.
 
-Estrutura inicial para o item canônico GEO.09.01. Substitua este placeholder pela teoria definitiva em Markdown.
+### Teste por coordenadas
 
-## Objetivos de aprendizagem
+Tome $r=(t,0,0)$ e $s=(1,u,2)$, com $t,u$ reais. A primeira linha varia em $x$ e a outra em $y$. Para um encontro seria preciso $t=1$, $u=0$ e $0=2$. A última igualdade é impossível. As retas são reversas.
 
-- Entender o conceito central de retas reversas
-- Resolver exercícios básicos de retas reversas
-- Aplicar retas reversas em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Vistas de cima, essas linhas parecem se cruzar no ponto $(1,0)$. A projeção descartou justamente a altura que as separa.

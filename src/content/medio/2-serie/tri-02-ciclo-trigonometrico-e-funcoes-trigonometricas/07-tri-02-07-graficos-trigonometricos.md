@@ -1,55 +1,28 @@
 ---
 id: tri-02-ciclo-trigonometrico-e-funcoes-trigonometricas-tri-02-07
 topicId: tri-02-ciclo-trigonometrico-e-funcoes-trigonometricas
-title: gráficos trigonométricos
+title: Gráficos trigonométricos
 difficulty: Médio
-estimatedMinutes: 12
+estimatedMinutes: 15
 order: 7
-summary: Estrutura inicial para o item canônico TRI.02.07. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Esboçar uma onda a partir da linha média, da amplitude e do período.
+status: ready
 goals:
-  - Entender o conceito central de gráficos trigonométricos
-  - Resolver exercícios básicos de gráficos trigonométricos
-  - Aplicar gráficos trigonométricos em problemas guiados
+  - Esboçar uma onda a partir da linha média, da amplitude e do período
 prerequisites:
 tags:
   - tri-02-07
 canonicalIds:
   - TRI.02.07
 ---
-# gráficos trigonométricos
+## Gráficos trigonométricos
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Em $f(x)=d+a\sin(b(x-h))$, com $a,b\ne0$, o seno varia de $-1$ a $1$. Após multiplicar por $a$ e somar $d$, o gráfico oscila entre $d-\lvert a\rvert$ e $d+\lvert a\rvert$. A linha média é $y=d$ e a amplitude é $\lvert a\rvert$.
 
-## Resumo da aula
+Para percorrer uma volta, o argumento precisa variar $2\pi$ em módulo. Assim $T=2\pi/\lvert b\rvert$. Marque os pontos a cada quarto de período. Para o cosseno, parta do valor $1$ no argumento zero.
 
-Estrutura inicial para o item canônico TRI.02.07. Substitua este placeholder pela teoria definitiva em Markdown.
+### Cinco pontos de uma onda
 
-## Objetivos de aprendizagem
+Em $f(x)=2+3\sin(2x)$, a linha média é $2$, a amplitude é $3$ e $T=\pi$. Os valores para $x=0,\pi/4,\pi/2,3\pi/4,\pi$ são respectivamente $2,5,2,-1,2$. Ligue os pontos suavemente e repita o trecho.
 
-- Entender o conceito central de gráficos trigonométricos
-- Resolver exercícios básicos de gráficos trigonométricos
-- Aplicar gráficos trigonométricos em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+A tangente não tem amplitude finita. Ao esboçá-la, deixe os ramos separados pelas verticais onde o cosseno é zero.

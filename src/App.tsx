@@ -1,4 +1,4 @@
-import { lazy, Suspense } from 'react';
+import { lazy, Suspense, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { isLessonUnlockBypassEnabled } from './config/featureFlags';
 import { LESSON_PASS_THRESHOLD, getLatestLessonPercentage, getTopicById } from './lib/learning';
@@ -11,6 +11,7 @@ import { PathsView } from './app/views/PathsView';
 import { TopicRoadmapSection } from './app/views/TopicRoadmapSection';
 
 // Telas pesadas ficam em chunks separados e so carregam quando a view pede.
+const Studio = lazy(() => import('./components/studio/Studio'));
 const Dashboard = lazy(() => import('./components/Dashboard').then((module) => ({ default: module.Dashboard })));
 const ExerciseView = lazy(() => import('./components/ExerciseView').then((module) => ({ default: module.ExerciseView })));
 const LessonView = lazy(() => import('./components/LessonView').then((module) => ({ default: module.LessonView })));
@@ -36,6 +37,20 @@ export default function App() {
   // Controller central: junta estado, dados derivados, refs e acoes para o shell renderizar.
   const { refs, state, derived, actions } = useAppController();
   const lessonUnlockBypassEnabled = isLessonUnlockBypassEnabled();
+  const [studio,setStudio]=useState(()=>{
+    const query=new URLSearchParams(location.search);
+    return query.has('treino')?{topic:query.get('treino')||'soma',lesson:'',scroll:0}:null;
+  });
+  const study = (topic='',lesson='')=>{
+    setStudio({topic,lesson,scroll:window.scrollY});window.scrollTo(0,0);
+  };
+  if(studio)return <Suspense fallback={<AppViewFallback/>}>
+    <Studio initial={studio} onExit={()=>{
+      const address=new URL(location.href);
+      address.searchParams.delete('treino');history.replaceState(history.state,'',address);
+      setStudio(null);requestAnimationFrame(()=>window.scrollTo(0,studio.scroll));
+    }}/>
+  </Suspense>;
 
   return (
     <div className="min-h-screen bg-paper">
@@ -70,6 +85,7 @@ export default function App() {
           {state.view === 'home' && (
             <motion.div key="home" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -20 }}>
               <HomeView
+                onStudy={()=>study()}
                 communitySectionRef={refs.communitySectionRef}
                 nextRecommendedLesson={derived.nextRecommendedLesson}
                 nextRecommendedTopic={derived.nextRecommendedTopic}
@@ -182,6 +198,7 @@ export default function App() {
             <motion.div key="lesson" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
               <Suspense fallback={<AppViewFallback />}>
                 <LessonView
+                  onStudy={()=>study(state.selectedLesson.topicId,state.selectedLesson.id)}
                   lesson={state.selectedLesson}
                   topic={getTopicById(state.selectedLesson.topicId)}
                   questionCount={derived.selectedLessonQuestionCount}

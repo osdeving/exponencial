@@ -1,55 +1,28 @@
 ---
 id: tri-03-identidades-transformacoes-e-equacoes-trigonometricas-tri-03-07
 topicId: tri-03-identidades-transformacoes-e-equacoes-trigonometricas
-title: inequações trigonométricas
+title: Inequações trigonométricas
 difficulty: Médio
-estimatedMinutes: 12
+estimatedMinutes: 15
 order: 7
-summary: Estrutura inicial para o item canônico TRI.03.07. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Ler uma inequação trigonométrica como seleção de arcos.
+status: ready
 goals:
-  - Entender o conceito central de inequações trigonométricas
-  - Resolver exercícios básicos de inequações trigonométricas
-  - Aplicar inequações trigonométricas em problemas guiados
+  - Ler uma inequação trigonométrica como seleção de arcos
 prerequisites:
 tags:
   - tri-03-07
 canonicalIds:
   - TRI.03.07
 ---
-# inequações trigonométricas
+## Inequações trigonométricas
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Para resolver $\sin x>c$, pinte a parte do círculo unitário acima da reta $y=c$. Para $\cos x\le c$, use a parte à esquerda de $x=c$ no plano de coordenadas, incluindo a reta. Em cada caso, converta os pontos de corte em ângulos.
 
-## Resumo da aula
+Na tangente há uma precaução adicional. Os pontos $\pi/2+k\pi$ separam os ramos e estão sempre excluídos. Em cada ramo a inclinação cresce, o que permite comparar os ângulos dentro dele.
 
-Estrutura inicial para o item canônico TRI.03.07. Substitua este placeholder pela teoria definitiva em Markdown.
+### Um arco no semicírculo superior
 
-## Objetivos de aprendizagem
+Em $[0,2\pi)$, os pontos de altura $1/2$ correspondem a $\pi/6$ e $5\pi/6$. O arco entre eles passa por $\pi/2$, cuja altura é $1$. Portanto $\sin x>1/2$ quando $\pi/6<x<5\pi/6$. Para a solução real completa, some $2k\pi$ a ambos os extremos, com $k$ inteiro.
 
-- Entender o conceito central de inequações trigonométricas
-- Resolver exercícios básicos de inequações trigonométricas
-- Aplicar inequações trigonométricas em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Ao multiplicar uma inequação com $\tan x$ por $\cos x$, determine antes o sinal do cosseno. No segundo quadrante o sentido da desigualdade se inverte.

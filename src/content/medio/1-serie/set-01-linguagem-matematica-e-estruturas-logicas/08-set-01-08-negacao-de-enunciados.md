@@ -1,16 +1,14 @@
 ---
 id: set-01-linguagem-matematica-e-estruturas-logicas-set-01-08
 topicId: set-01-linguagem-matematica-e-estruturas-logicas
-title: negação de enunciados
+title: Negação de enunciados
 difficulty: Médio
 estimatedMinutes: 12
 order: 8
-summary: Estrutura inicial para o item canônico SET.01.08. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Negar uma afirmação preservando as fronteiras do domínio.
+status: ready
 goals:
-  - Entender o conceito central de negação de enunciados
-  - Resolver exercícios básicos de negação de enunciados
-  - Aplicar negação de enunciados em problemas guiados
+  - Negar uma afirmação preservando as fronteiras do domínio
 prerequisites:
 tags:
   - set-01-08
@@ -19,39 +17,14 @@ tags:
 canonicalIds:
   - SET.01.08
 ---
-# negação de enunciados
+# Negação de enunciados
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Dizer que nem todos passaram significa que pelo menos um não passou. Por isso $\neg\forall x\,P(x)$ equivale a $\exists x\,\neg P(x)$. Dizer que nenhum passou significa que todos falharam, de modo que $\neg\exists x\,P(x)$ equivale a $\forall x\,\neg P(x)$.
 
-## Resumo da aula
+Para negar uma conjunção, basta uma falha. Para negar uma disjunção, ambas as alternativas precisam falhar.
 
-Estrutura inicial para o item canônico SET.01.08. Substitua este placeholder pela teoria definitiva em Markdown.
+## Exemplo resolvido
 
-## Objetivos de aprendizagem
+A frase “todo valor registrado está entre 2 e 8, inclusive” falha se existe um registro $x$ com $x<2$ ou $x>8$. Os valores 2 e 8 satisfazem a frase original, por isso ficam de fora da negação.
 
-- Entender o conceito central de negação de enunciados
-- Resolver exercícios básicos de negação de enunciados
-- Aplicar negação de enunciados em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Trocar “todo” por “nenhum” é excessivo. A lista $(2,10)$ já invalida a frase, embora contenha um dado no intervalo.

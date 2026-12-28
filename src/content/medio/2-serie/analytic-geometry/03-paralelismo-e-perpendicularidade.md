@@ -3,14 +3,12 @@ id: analytic-parallelism
 topicId: analytic-geometry
 title: Paralelismo e Perpendicularidade
 difficulty: Difícil
-estimatedMinutes: 20
+estimatedMinutes: 15
 order: 3
-summary: Usa coeficientes angulares para comparar retas.
-status: outline
+summary: Comparar direções de retas e calcular a distância perpendicular.
+status: ready
 goals:
-  - Comparar inclinações
-  - Reconhecer paralelismo
-  - Resolver problemas analíticos
+  - Comparar direções de retas e calcular a distância perpendicular
 prerequisites:
 tags:
 canonicalIds:
@@ -18,40 +16,38 @@ canonicalIds:
   - AGE.02.05
   - AGE.02.06
   - AGE.02.07
+  - AGE.02.08
 ---
-# Paralelismo e Perpendicularidade
+## Paralelismo e Perpendicularidade
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+A reta $Ax+By+C=0$, com $(A,B)\ne(0,0)$, tem direção $(B,-A)$. Somar esse deslocamento a qualquer ponto da reta altera o primeiro membro em $AB-BA=0$. Um quarto de volta fornece a direção normal $(A,B)$.
 
-## Resumo da aula
+Retas de direções proporcionais são paralelas ou coincidentes. Para direções $(1,m)$ e $(1,n)$, a perpendicularidade exige $1+mn=0$. De fato, girar $(1,m)$ dá $(-m,1)$, de inclinação $-1/m$ se $m\ne0$. No caso horizontal, a perpendicular é vertical.
 
-Usa coeficientes angulares para comparar retas.
+A projeção de um deslocamento $(u,v)$ sobre uma direção não nula $(a,b)$ mede $\lvert au+bv\rvert/\sqrt{a^2+b^2}$. Isso se obtém pela lei dos cossenos, expandindo $(u-a)^2+(v-b)^2$ para escrever o cosseno do ângulo entre as direções. Para o menor ângulo entre duas retas, use o módulo desse cosseno.
 
-## Objetivos de aprendizagem
+A distância de $P=(x,y)$ à reta é a projeção de $P-Q$ na normal, com $Q$ qualquer da reta. Como $Ax_Q+By_Q=-C$, resulta $d=\lvert Ax+By+C\rvert/\sqrt{A^2+B^2}$.
 
-- Comparar inclinações
-- Reconhecer paralelismo
-- Resolver problemas analíticos
+### Separação de duas paralelas
 
-## Pré-requisitos
+Compare $3x+4y=10$ e $3x+4y=25$. A normal comum é $(3,4)$, de comprimento $5$. Em qualquer ponto da primeira, o primeiro membro da segunda, escrito com zero à direita, vale $10-25=-15$. A distância é $15/5=3$.
 
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
+Iguale os coeficientes de $x$ e $y$ antes de comparar as constantes. As equações $x+y=1$ e $2x+2y=2$ descrevem a mesma reta.
 
-## Desenvolvimento
+## Duas bissetrizes para duas retas concorrentes
 
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
+Fixe duas retas concorrentes. Um ponto de qualquer bissetriz fica à mesma distância das duas retas. Para demonstrar isso, trace do ponto as perpendiculares às retas. Os dois triângulos retângulos têm a mesma hipotenusa e ângulos iguais junto à interseção. Reciprocamente, distâncias iguais tornam congruentes esses triângulos e determinam ângulos iguais. O próprio ponto de interseção pertence às duas bissetrizes.
 
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
+Se as retas têm equações $a_ix+b_iy+c_i=0$ para $i=1,2$, a igualdade das distâncias é
 
 $$
-\frac{x+3}{2} = 5
+\frac{|a_1x+b_1y+c_1|}{\sqrt{a_1^2+b_1^2}}
+=
+\frac{|a_2x+b_2y+c_2|}{\sqrt{a_2^2+b_2^2}}.
 $$
 
-## Exercícios sugeridos
+Ao retirar os módulos, as expressões normalizadas podem ser iguais ou opostas. Cada sinal produz uma das duas retas bissetrizes. Elas são perpendiculares, pois as metades de dois ângulos suplementares somam $90^\circ$.
 
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Por exemplo, para $2x-4=0$ e $3y+3=0$, as distâncias são $|x-2|$ e $|y+1|$. Igualando, obtemos $x-2=y+1$ ou $x-2=-y-1$. As bissetrizes são $y=x-3$ e $y=1-x$. Ambas passam por $(2,-1)$.
+
+Igualar diretamente $|2x-4|$ e $|3y+3|$ produziria outra figura. Multiplicar a equação de uma reta por uma constante não nula não deve alterar a distância. O denominador é o que garante essa invariância.

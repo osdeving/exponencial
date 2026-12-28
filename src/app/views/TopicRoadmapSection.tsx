@@ -35,7 +35,7 @@ function getNextTopicLabel(entry: TopicRoadmapEntry) {
 
 export function TopicRoadmapSection({ entries, onTopicSelect }: TopicRoadmapSectionProps) {
   return (
-    <div className="mx-auto max-w-7xl px-6">
+    <div className="exp-view exp-roadmap mx-auto max-w-7xl px-6">
       <div className="mb-8 flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
         <div>
           <div className="mb-3 inline-flex items-center gap-2 bg-brand px-3 py-1 brutal-border">

@@ -1,55 +1,28 @@
 ---
 id: tri-03-identidades-transformacoes-e-equacoes-trigonometricas-tri-03-04
 topicId: tri-03-identidades-transformacoes-e-equacoes-trigonometricas
-title: arco metade
+title: Arco metade
 difficulty: Médio
-estimatedMinutes: 12
+estimatedMinutes: 15
 order: 4
-summary: Estrutura inicial para o item canônico TRI.03.04. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Determinar o sinal correto ao calcular seno ou cosseno de meio arco.
+status: ready
 goals:
-  - Entender o conceito central de arco metade
-  - Resolver exercícios básicos de arco metade
-  - Aplicar arco metade em problemas guiados
+  - Determinar o sinal correto ao calcular seno ou cosseno de meio arco
 prerequisites:
 tags:
   - tri-03-04
 canonicalIds:
   - TRI.03.04
 ---
-# arco metade
+## Arco metade
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Na identidade $\cos(2t)=1-2\sin^2t$, faça $t=a/2$. Isolando o quadrado, $\sin^2(a/2)=(1-\cos a)/2$. Pela versão $\cos(2t)=2\cos^2t-1$, temos $\cos^2(a/2)=(1+\cos a)/2$.
 
-## Resumo da aula
+A raiz quadrada dá o módulo da razão. Para recuperar o sinal, localize a extremidade de $a/2$ no círculo. É o meio arco que interessa.
 
-Estrutura inicial para o item canônico TRI.03.04. Substitua este placeholder pela teoria definitiva em Markdown.
+### O cosseno de 135 graus
 
-## Objetivos de aprendizagem
+Tome $a=270^\circ$. Como $\cos a=0$, o quadrado do cosseno de $135^\circ$ vale $1/2$. O ponto está no segundo quadrante, à esquerda. Logo $\cos135^\circ=-\sqrt2/2$.
 
-- Entender o conceito central de arco metade
-- Resolver exercícios básicos de arco metade
-- Aplicar arco metade em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Somar uma volta antes de dividir por dois pode mudar o sinal. Os ângulos $0^\circ$ e $360^\circ$ terminam juntos, mas suas metades são $0^\circ$ e $180^\circ$.

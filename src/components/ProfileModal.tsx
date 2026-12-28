@@ -59,7 +59,10 @@ export const ProfileModal: React.FC<ProfileModalProps> = ({
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
-          className="fixed inset-0 z-[120] bg-dark/60 p-4 md:p-8"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Perfil"
+          className="exp-profile fixed inset-0 z-[120] overflow-y-auto overscroll-contain bg-dark/60 p-4 md:p-8"
         >
           <motion.div
             initial={{ opacity: 0, y: 24, scale: 0.98 }}
@@ -72,7 +75,7 @@ export const ProfileModal: React.FC<ProfileModalProps> = ({
                 <p className="text-[10px] font-bold uppercase tracking-[0.3em] opacity-70">Perfil</p>
                 <h2 className="font-display text-4xl uppercase leading-none">Entrar na Plataforma</h2>
               </div>
-              <button onClick={onClose} className="brutal-border bg-white p-2">
+              <button aria-label="Fechar perfil" onClick={onClose} className="brutal-border bg-white p-2">
                 <X size={18} />
               </button>
             </div>

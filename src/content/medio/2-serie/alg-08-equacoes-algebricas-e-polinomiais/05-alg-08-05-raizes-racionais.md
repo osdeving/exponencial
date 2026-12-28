@@ -1,55 +1,27 @@
 ---
 id: alg-08-equacoes-algebricas-e-polinomiais-alg-08-05
 topicId: alg-08-equacoes-algebricas-e-polinomiais
-title: raízes racionais
+title: Raízes racionais
 difficulty: Médio
 estimatedMinutes: 12
 order: 5
-summary: Estrutura inicial para o item canônico ALG.08.05. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Como restringir a busca de raízes racionais a uma lista de candidatos.
+status: ready
 goals:
-  - Entender o conceito central de raízes racionais
-  - Resolver exercícios básicos de raízes racionais
-  - Aplicar raízes racionais em problemas guiados
+  - Deduzir as condições de divisibilidade de uma raiz racional
+  - Listar e verificar candidatos na forma reduzida
 prerequisites:
 tags:
   - alg-08-05
 canonicalIds:
   - ALG.08.05
 ---
-# raízes racionais
+Seja $P(x)=a_nx^n+\cdots+a_1x+a_0$, de grau $n\ge1$, com coeficientes inteiros e $a_0\ne0$. Se $p/q$ é raiz, escrito em termos primos entre si e com $q>0$, então $p$ divide $a_0$ e $q$ divide $a_n$.
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Multiplique $P(p/q)=0$ por $q^n$. Exceto $a_0q^n$, todos os termos contêm $p$. Assim $p$ divide $a_0q^n$. Como nenhum fator primo de $p$ aparece em $q$, todas as suas potências primas devem vir de $a_0$. Olhando a outra ponta, $q$ divide $a_np^n$ e portanto divide $a_n$.
 
-## Resumo da aula
+## Um candidato não inteiro
 
-Estrutura inicial para o item canônico ALG.08.05. Substitua este placeholder pela teoria definitiva em Markdown.
+Para $2x^2+x-1$, o numerador deve ser $\pm1$ e o denominador $1$ ou $2$. Testando $1/2$, obtemos $1/2+1/2-1=0$. A fatoração $(2x-1)(x+1)$ fornece ainda a raiz $-1$.
 
-## Objetivos de aprendizagem
-
-- Entender o conceito central de raízes racionais
-- Resolver exercícios básicos de raízes racionais
-- Aplicar raízes racionais em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+A lista contém candidatos, não garantias. Em $x^2-2$, nenhum dentre $\pm1,\pm2$ funciona. Se $a_0=0$, extraia primeiro o fator $x$ e registre a raiz zero.

@@ -1,0 +1,65 @@
+.studio{margin:auto;max-width:1060px;min-height:100vh;padding:20px clamp(12px,3vw,32px) 130px;line-height:1.5;--accent:#00f330;--ink:#111;color:var(--ink);width:100%}
+.studio>header,.st-top{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.studio>header strong{font:24px var(--font-display);letter-spacing:-.02em}
+.studio button,.studio select{cursor:pointer;touch-action:manipulation}
+.studio :focus-visible{outline:3px solid #2558db;outline-offset:2px}
+.studio>nav{display:grid;grid-template-columns:repeat(4,1fr);margin:18px 0 25px;border:2px solid #111;box-shadow:3px 3px 0 #111;background:white}
+.studio>nav button,.st-main,.st-back,.st-top button{display:flex;align-items:center;gap:8px;min-height:45px;font-weight:700;justify-content:center}
+.studio>nav button+button{border-left:1px solid}
+.studio>nav button[aria-pressed=true]{background:var(--accent)}
+.st-select{display:grid;grid-template-columns:1fr minmax(116px,22%);gap:16px;margin-bottom:22px}
+.st-select label,.st-top strong{min-width:0;font-weight:750;font-size:12px;text-transform:uppercase;letter-spacing:.07em}
+.st-select select{display:block;border-bottom:2px solid;width:100%;font-size:16px;min-height:46px;text-overflow:ellipsis;white-space:nowrap;padding-right:12px;text-transform:none;letter-spacing:0;background:white}
+.st-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(200px,28%);gap:30px;align-items:start}
+.st-box{border:2px solid #111;background:#fff;box-shadow:4px 4px 0 #111;padding:clamp(14px,3vw,30px);scroll-margin-top:12px}
+.st-box h1,.st-side h2{font:clamp(24px,4vw,32px)/1.15 var(--font-display);text-transform:uppercase;margin-bottom:12px}
+.st-top button,.st-back{font-size:14px}
+.st-task .prose p,.st-work .prose p,.st-task .prose{font-family:var(--font-sans);margin:0;font-size:inherit;line-height:1.5;max-width:100%}
+.st-task .prose .katex-display{overflow:auto;max-width:100%}
+.st-task .prose .katex .base{white-space:nowrap}
+.st-task .prose.st-prompt{font-size:clamp(19px,3vw,24px);font-weight:560;margin:16px 0 22px}
+.st-task .prose.st-ask{font-size:17px;margin:12px 0;padding:12px;background:#f2f4f7;border-left:4px solid #193fbe}
+.st-task .st-back{margin-top:8px}
+.st-track{display:flex;gap:4px;margin:5px 0 19px}.st-track span{height:6px;background:#e6e9eb;flex:1}.st-track span[data-reached=true]{background:#039538}
+.st-options{display:grid;gap:12px}
+.st-options button{border:1.5px solid #232323;display:flex;align-items:center;gap:12px;padding:13px;text-align:left;line-height:1.45;font-size:16px}
+.st-options button b{flex-shrink:0;padding:5px 9px;line-height:1.3;background:#f0f1f4}
+@media(hover:hover){.st-options button:hover{background:#effff1;border-color:#14894e}.st-back:hover,.st-top button:hover{text-decoration:underline}}
+.st-options button[data-miss=true],.st-error{background:#fff2d7}
+.st-error{margin-bottom:14px}
+.st-main{width:100%;background:var(--accent);border:2px solid;box-shadow:3px 3px 0 #111;padding:10px 15px;margin:17px 0}
+.st-row{display:grid;text-align:left;padding:16px 0;border-top:1px solid #bebebe;width:100%;gap:4px}
+.st-row span,.st-note,.st-side,.st-small{font-size:14px;color:#38414a}
+.st-row b{font-size:13px;color:#076330}
+.st-side{border-top:4px solid #111;padding:18px 0 0}.st-side p,.st-note,.st-small{margin:0 0 13px}
+.st-side h2{color:black;font-size:23px}.st-side button{color:black}
+.st-proof{margin:12px 0;font-size:15px}.st-proof summary{font-weight:640;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.st-proof summary svg{display:inline;color:#00742a}.st-proof[open] summary{margin-bottom:8px}
+.st-work{display:grid;margin:10px 0 18px}.st-work>div{display:grid;grid-template-columns:16px 1fr auto;align-items:center;gap:8px;border-bottom:1px solid #dedede;padding:8px 0;font-size:14px}
+.st-work strong{font:600 16px var(--font-mono);max-width:11ch}
+.st-work svg{color:#00742a}.st-done,.st-error,.st-hint{font-size:15px;padding:14px;margin-top:14px;border-left:4px solid #ac6003}
+.st-done{display:flex;align-items:center;gap:12px;background:#e1ffeb;border-color:#028644}.st-done svg{flex-shrink:0}
+.st-hint{border-color:#183fba;background:#eef2ff;white-space:pre-wrap}
+.studio .study-inline textarea{min-height:52px}
+body:has(.studio) .study-dock{width:min(445px,calc(100vw - 26px));left:50%;transform:translateX(-50%)}
+@media(max-width:740px){
+ .st-grid{grid-template-columns:minmax(0,1fr);gap:24px}.st-select{gap:10px;margin-bottom:14px;grid-template-columns:minmax(0,1fr) 103px}
+ .st-select select{font-size:16px;padding:0}.studio{padding-top:8px}
+ .studio>nav{margin:8px 0 15px}.studio>nav button{font-size:12px;flex-direction:column;gap:3px;min-height:58px}
+ .st-top strong{font-size:10px}.st-top button{font-size:12px;gap:5px}.st-box{padding-top:6px}
+ .st-options button{padding:11px 9px;font-size:15px;gap:9px}.st-row{font-size:15px}
+ .studio>header strong{font-size:20px}.st-task .prose.st-prompt{font-size:19px}
+ .st-work .prose{min-width:0}.st-work strong{font-size:14px}
+}
+/* Com as ferramentas em paisagem, a metade esquerda é a tela inteira do treino. */
+@media(max-height:600px) and (orientation:landscape) and (min-width:580px) {
+  html.has-study-panel main.studio {margin-inline:0;padding-inline:12px;max-width:50vw}
+  html.has-study-panel .studio .st-grid {grid-template-columns:minmax(0,1fr);gap:18px}
+  html.has-study-panel .studio .st-box {padding:8px 14px}
+  html.has-study-panel .studio .st-task .prose.st-prompt {font-size:19px}
+  html.has-study-panel .studio .st-top strong {font-size:10px}
+  html.has-study-panel .studio .st-top button {font-size:12px}
+  html.has-study-panel .studio>nav button {font-size:12px;flex-direction:column;gap:3px;min-height:58px}
+  html.has-study-panel .studio .st-select {grid-template-columns:minmax(0,1fr) 103px}
+}
+body:has(.study-panel[data-numeric=true]) .studio .st-task>.st-main {display:none}

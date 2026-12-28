@@ -1,3 +1,4 @@
+import { advanceBlock,cursorOf,sessionBlock } from '../../lib/practiceSet';
 import confetti from 'canvas-confetti';
 import { Dispatch, SetStateAction, useMemo } from 'react';
 import { getQuestionCountByLessonId } from '../../content/queries';
@@ -49,6 +50,7 @@ export function useLearningFlow({
 }: UseLearningFlowOptions) {
   // Questoes sao carregadas sob demanda para a licao selecionada.
   const selectedLessonQuestions = useLessonQuestions(selectedLesson?.id);
+  const activeBlock = useMemo(()=>sessionBlock(selectedLessonQuestions.questions, cursorOf(selectedLesson?.id??'')),[selectedLessonQuestions.questions,selectedLesson?.id,progress.attempts]);
   const selectedLessonRecoveryAssignment = useMemo(
     () => (selectedLesson ? getActiveRecoveryAssignment(selectedLesson.id, progress) : undefined),
     [progress, selectedLesson],
@@ -149,6 +151,7 @@ export function useLearningFlow({
     }
 
     // Esta e a transacao principal do app local-first: tentativa -> progresso -> recuperacao/recomendacao.
+    advanceBlock(selectedLesson.id,selectedLessonQuestions.questions.length);
     const completedAt = new Date().toISOString();
     const currentPercentage = total === 0 ? 0 : Math.round((score / total) * 100);
     const passedCurrentAttempt = currentPercentage >= LESSON_PASS_THRESHOLD;
@@ -254,7 +257,7 @@ export function useLearningFlow({
       selectedLessonRecoveryAssignment,
       selectedLessonRecoveryReason,
       selectedLessonRecoveryTarget,
-      selectedLessonQuestions: selectedLessonQuestions.questions,
+      selectedLessonQuestions: activeBlock,
       selectedLessonQuestionsLoading: selectedLessonQuestions.isLoading,
       suggestedPath,
     },

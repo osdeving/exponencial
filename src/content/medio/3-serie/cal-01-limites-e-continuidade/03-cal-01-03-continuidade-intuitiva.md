@@ -1,55 +1,26 @@
 ---
 id: cal-01-limites-e-continuidade-cal-01-03
 topicId: cal-01-limites-e-continuidade
-title: continuidade intuitiva
+title: Continuidade intuitiva
 difficulty: Médio
 estimatedMinutes: 12
 order: 3
-summary: Estrutura inicial para o item canônico CAL.01.03. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Verificar as condições de continuidade em um ponto.
+status: ready
 goals:
-  - Entender o conceito central de continuidade intuitiva
-  - Resolver exercícios básicos de continuidade intuitiva
-  - Aplicar continuidade intuitiva em problemas guiados
+  - Verificar as condições de continuidade em um ponto
 prerequisites:
 tags:
   - cal-01-03
 canonicalIds:
   - CAL.01.03
 ---
-# continuidade intuitiva
+# Continuidade intuitiva
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Para que $f$ seja contínua em um ponto interior $a$, é preciso que $f(a)$ esteja definida e que $\lim_{x\to a} f(x)=f(a)$. Isso exige que o limite exista. Nos extremos de um intervalo consideram-se os lados pertencentes ao domínio.
 
-## Resumo da aula
+## Exemplo resolvido
 
-Estrutura inicial para o item canônico CAL.01.03. Substitua este placeholder pela teoria definitiva em Markdown.
+Uma função vale $2x+1$ para $x\ne2$ e $k$ em 2. As saídas vizinhas distam de 5 exatamente $2\lvert x-2\rvert$. Logo o limite é 5 e há uma única escolha contínua, $k=5$.
 
-## Objetivos de aprendizagem
-
-- Entender o conceito central de continuidade intuitiva
-- Resolver exercícios básicos de continuidade intuitiva
-- Aplicar continuidade intuitiva em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Se a função vale 0 para $x<2$ e 1 para $x>2$, os limites laterais são distintos. Mudar apenas o valor em 2 não corrige o salto.
