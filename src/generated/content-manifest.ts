@@ -932,7 +932,7 @@ export const LESSONS: Lesson[] = [
     "title": "Sistema Numérico Posicional",
     "content": "",
     "difficulty": "Fácil",
-    "estimatedMinutes": 35,
+    "estimatedMinutes": 47,
     "order": 0,
     "summary": "Explica como algarismos, posições, ordens, classes e bases formam números no sistema posicional.",
     "goals": [
@@ -1219,7 +1219,7 @@ export const LESSONS: Lesson[] = [
     "title": "Relação entre Frações e Decimais",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 17,
+    "estimatedMinutes": 22,
     "order": 3,
     "summary": "Converte frações em decimais, decimais em frações e prepara a leitura de porcentagens.",
     "goals": [
@@ -1267,7 +1267,7 @@ export const LESSONS: Lesson[] = [
     "title": "Triângulos e Áreas",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 26,
+    "estimatedMinutes": 42,
     "order": 2,
     "summary": "Apresenta a fórmula da área do triângulo e a ideia de base e altura.",
     "goals": [
@@ -1349,7 +1349,7 @@ export const LESSONS: Lesson[] = [
     "title": "Operações com Números Inteiros",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 17,
+    "estimatedMinutes": 22,
     "order": 2,
     "summary": "Trabalha adição, subtração, multiplicação, divisão e potenciação com números inteiros.",
     "goals": [
@@ -1372,7 +1372,7 @@ export const LESSONS: Lesson[] = [
     "title": "Problemas com Inteiros",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 18,
+    "estimatedMinutes": 23,
     "order": 3,
     "summary": "Modela problemas de temperatura, saldo, altitude e variações positivas ou negativas.",
     "goals": [
@@ -1452,7 +1452,7 @@ export const LESSONS: Lesson[] = [
     "title": "Porcentagem no Cotidiano",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 18,
+    "estimatedMinutes": 25,
     "order": 3,
     "summary": "Conecta porcentagem a descontos, acréscimos e interpretações rápidas.",
     "goals": [
@@ -1600,7 +1600,7 @@ export const LESSONS: Lesson[] = [
     "title": "Soma dos Ângulos e Triângulos",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 49,
+    "estimatedMinutes": 69,
     "order": 3,
     "summary": "Relaciona soma dos ângulos internos, ângulos externos e classificação de triângulos.",
     "goals": [
@@ -2193,7 +2193,7 @@ export const LESSONS: Lesson[] = [
     "title": "Teorema de Pitágoras",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 21,
+    "estimatedMinutes": 52,
     "order": 2,
     "summary": "Demonstrar a relação entre os quadrados dos catetos e o da hipotenusa.",
     "goals": [
@@ -2234,7 +2234,7 @@ export const LESSONS: Lesson[] = [
     "title": "Sólidos Geométricos e Planificações",
     "content": "",
     "difficulty": "Fácil",
-    "estimatedMinutes": 28,
+    "estimatedMinutes": 55,
     "order": 1,
     "summary": "Relacionar a forma de um sólido às peças de sua planificação.",
     "goals": [
@@ -2283,7 +2283,7 @@ export const LESSONS: Lesson[] = [
     "title": "Área Total dos Sólidos",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 28,
+    "estimatedMinutes": 59,
     "order": 3,
     "summary": "Calcular áreas de superfícies pela decomposição em figuras planas.",
     "goals": [
@@ -2305,7 +2305,7 @@ export const LESSONS: Lesson[] = [
     "title": "Naturais, sucessor e indução",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 25,
+    "estimatedMinutes": 34,
     "order": 1,
     "summary": "Os números naturais e a definição de adição",
     "goals": [
@@ -2331,7 +2331,7 @@ export const LESSONS: Lesson[] = [
     "title": "As leis da soma e da multiplicação",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 30,
+    "estimatedMinutes": 32,
     "order": 2,
     "summary": "Propriedades das operações em ℕ",
     "goals": [
@@ -2389,7 +2389,7 @@ export const LESSONS: Lesson[] = [
     "title": "Divisão, resto e divisibilidade",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 25,
+    "estimatedMinutes": 28,
     "order": 4,
     "summary": "Divisão e divisibilidade",
     "goals": [
@@ -2417,7 +2417,7 @@ export const LESSONS: Lesson[] = [
     "title": "MDC, MMC e cancelamento",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 30,
+    "estimatedMinutes": 44,
     "order": 5,
     "summary": "Divisores e múltiplos comuns",
     "goals": [
@@ -2475,7 +2475,7 @@ export const LESSONS: Lesson[] = [
     "title": "Operações com frações e inversos",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 30,
+    "estimatedMinutes": 33,
     "order": 7,
     "summary": "Por que a segunda fração vira de cabeça para baixo?",
     "goals": [
@@ -2535,7 +2535,7 @@ export const LESSONS: Lesson[] = [
     "title": "Raízes, irracionais e completude",
     "content": "",
     "difficulty": "Difícil",
-    "estimatedMinutes": 35,
+    "estimatedMinutes": 55,
     "order": 9,
     "summary": "Uma medida que nenhuma fração alcança",
     "goals": [
@@ -2564,7 +2564,7 @@ export const LESSONS: Lesson[] = [
     "title": "Expoentes negativos e fracionários",
     "content": "",
     "difficulty": "Difícil",
-    "estimatedMinutes": 35,
+    "estimatedMinutes": 41,
     "order": 10,
     "summary": "Até onde podemos estender os expoentes?",
     "goals": [
@@ -2993,7 +2993,7 @@ export const LESSONS: Lesson[] = [
     "title": "Progressão Geométrica",
     "content": "",
     "difficulty": "Difícil",
-    "estimatedMinutes": 20,
+    "estimatedMinutes": 53,
     "order": 3,
     "summary": "Fator constante, somas finitas e condição de convergência de uma PG.",
     "goals": [
@@ -3017,7 +3017,7 @@ export const LESSONS: Lesson[] = [
     "title": "Distância entre Pontos e Ponto Médio",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 24,
+    "estimatedMinutes": 38,
     "order": 1,
     "summary": "Calcular distância, ponto médio e área com diferenças de coordenadas.",
     "goals": [
@@ -3613,7 +3613,7 @@ export const LESSONS: Lesson[] = [
     "title": "Contraexemplos e verificação de validade",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 16,
+    "estimatedMinutes": 25,
     "order": 9,
     "summary": "Verificar se um exemplo atende à hipótese e contraria a conclusão.",
     "goals": [
@@ -3865,7 +3865,7 @@ export const LESSONS: Lesson[] = [
     "title": "Cardinalidade finita",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 16,
+    "estimatedMinutes": 29,
     "order": 12,
     "summary": "Contar uma união finita sem duplicatas.",
     "goals": [
@@ -3993,7 +3993,7 @@ export const LESSONS: Lesson[] = [
     "title": "Representações por conjunto, tabela, diagrama e gráfico",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 15,
+    "estimatedMinutes": 27,
     "order": 4,
     "summary": "Traduzir uma relação entre tabela, setas e gráfico.",
     "goals": [
@@ -4077,7 +4077,7 @@ export const LESSONS: Lesson[] = [
     "title": "Fração geratriz",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 28,
+    "estimatedMinutes": 37,
     "order": 4,
     "summary": "Reconhecer o período, deduzir a regra dos noves e dos zeros e conferir a fração pelos restos da divisão.",
     "goals": [
@@ -4785,7 +4785,7 @@ export const LESSONS: Lesson[] = [
     "title": "Ponto, reta, plano e espaço",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 15,
+    "estimatedMinutes": 26,
     "order": 1,
     "summary": "Identificar os dados que determinam uma reta ou um plano.",
     "goals": [
@@ -4827,7 +4827,7 @@ export const LESSONS: Lesson[] = [
     "title": "Posições relativas entre retas",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 14,
+    "estimatedMinutes": 23,
     "order": 3,
     "summary": "Classificar retas pela direção e pelos pontos em comum.",
     "goals": [
@@ -4997,7 +4997,7 @@ export const LESSONS: Lesson[] = [
     "title": "Propriedades de diagonais e ângulos",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 15,
+    "estimatedMinutes": 29,
     "order": 6,
     "summary": "Reconhecer um paralelogramo pelo ponto médio de suas diagonais.",
     "goals": [
@@ -5060,7 +5060,7 @@ export const LESSONS: Lesson[] = [
     "title": "Ângulo central e ângulo inscrito",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 17,
+    "estimatedMinutes": 29,
     "order": 3,
     "summary": "Identificar o arco que determina um ângulo inscrito.",
     "goals": [
@@ -5249,7 +5249,7 @@ export const LESSONS: Lesson[] = [
     "title": "Rotação",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 18,
+    "estimatedMinutes": 58,
     "order": 2,
     "summary": "Girar um ponto em torno de um centro escolhido.",
     "goals": [
@@ -5423,7 +5423,7 @@ export const LESSONS: Lesson[] = [
     "title": "Retas reversas",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 15,
+    "estimatedMinutes": 31,
     "order": 1,
     "summary": "Distinguir retas reversas de paralelas no espaço.",
     "goals": [
@@ -5951,7 +5951,7 @@ export const LESSONS: Lesson[] = [
     "title": "Duas circunferências",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 17,
+    "estimatedMinutes": 33,
     "order": 6,
     "summary": "Distinguir tangência interna, tangência externa e interseção de duas circunferências.",
     "goals": [
@@ -6142,7 +6142,7 @@ export const LESSONS: Lesson[] = [
     "title": "Reconhecimento de cônica pela equação",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 24,
+    "estimatedMinutes": 49,
     "order": 7,
     "summary": "Reconhecer uma cônica alinhada aos eixos e verificar se ela é degenerada.",
     "goals": [
@@ -6289,7 +6289,7 @@ export const LESSONS: Lesson[] = [
     "title": "Coordenadas de vetor",
     "content": "",
     "difficulty": "Médio",
-    "estimatedMinutes": 16,
+    "estimatedMinutes": 48,
     "order": 6,
     "summary": "Representar deslocamentos em duas ou três dimensões numa base cartesiana.",
     "goals": [

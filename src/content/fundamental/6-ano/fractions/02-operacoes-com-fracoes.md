@@ -43,6 +43,14 @@ $$
 \frac34+\frac23-\frac45=\frac{45+40-48}{60}=\frac{37}{60}.
 $$
 
+### Duas medidas na mesma escala
+
+O modelo começa em $1/2+1/3$. As divisões finas mostram os sextos que cabem em cada parte. Experimente $3/4+2/3$. A terceira faixa já não basta para acomodar toda a soma. Antes de mudar os controles, calcule quanto vai sobrar para a faixa seguinte.
+
+:::modelo soma
+
+Cada quarto corresponde a três doze avos e cada terço, a quatro. Assim, juntamos $9+8=17$ doze avos. A primeira unidade fica completa com 12 e sobram cinco doze avos.
+
 ## Quando falta uma parte na subtração
 
 Para subtrair $1\frac34$ de $3\frac12$, escreva a metade em quartos. Só há dois quartos na parte fracionária inicial. Podemos trocar um dos três inteiros por quatro quartos.
@@ -73,6 +81,18 @@ $$
 
 É a contagem de linhas e colunas que explica o produto dos denominadores. Um fator inteiro pode ser escrito com denominador um. Assim, três porções de $4/5$ totalizam $(3/1)(4/5)=12/5$.
 
+### A área comum de duas marcações
+
+No desenho a seguir, a faixa vertical indica uma fração da largura e a horizontal, uma fração da altura. A região comum indica o produto. Compare $1/2$ de $2/3$ com $2/3$ de $1/2$. O retângulo comum muda de orientação e conserva a área.
+
+:::modelo multiplicacao
+
+:::tente
+Na malha de cinco colunas e quatro linhas, marque três colunas e duas linhas. Que fração da folha ficou marcada nas duas direções? E em pelo menos uma?
+:::resposta
+Das 20 células, seis estão nas duas faixas, o que dá $6/20=3/10$. As três colunas ocupam 12 e as duas linhas ocupam 10. Somamos 12 e 10 e retiramos uma cópia das seis comuns. Ficam $16/20=4/5$. A região comum entra duas vezes na soma das áreas individuais.
+:::
+
 ## Divisão de frações
 
 Em $(3/4)\div(2/5)$ procuramos quantas porções de $2/5$ correspondem a $3/4$. Para medir as duas quantidades em vigésimos, convertemos $3/4$ em $15/20$ e $2/5$ em $8/20$. Agora contamos grupos de oito em quinze. Cabe um grupo e sobram sete das oito partes de outro. O resultado é $15/8$.
@@ -91,6 +111,18 @@ Apenas o divisor é invertido. Multiplicar o resultado por $c/d$ deve recuperar 
 Quantos copos de $3/8$ de litro se enchem completamente com dois litros? E quanto sobra?
 :::resposta
 O quociente é $2\cdot8/3=16/3=5+1/3$. Enchem-se cinco copos. Sobra um terço **de copo**, equivalente a $(1/3)(3/8)=1/8$ de litro. Também podemos subtrair $15/8$ de $16/8$.
+:::
+
+### O que significa a parte fracionária do quociente
+
+No modelo, o trecho de $3/4$ de metro é medido com uma peça de $1/2$ metro. Repare em quantas peças inteiras cabem e em que fração da peça seguinte o trecho acaba.
+
+:::modelo divisao
+
+:::tente
+Troque a medida para $2/3$ de metro sem mudar o trecho de $3/4$. A sobra é de $1/12$ de metro. Isso significa que a resposta da divisão é $1+1/12$?
+:::resposta
+O inteiro do quociente conta peças. A sobra também precisa ser expressa em peças. A peça inteira mede $8/12$ de metro, então $1/12$ de metro representa $1/8$ de peça. O quociente é $1+1/8=9/8$. Multiplicar $9/8$ por $2/3$ recupera $3/4$.
 :::
 
 ## Multiplicar e dividir números mistos

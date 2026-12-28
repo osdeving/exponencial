@@ -3,7 +3,7 @@ id: num-05-numeros-racionais-num-05-04
 topicId: num-05-numeros-racionais
 title: Fração geratriz
 difficulty: Médio
-estimatedMinutes: 28
+estimatedMinutes: 37
 order: 4
 summary: Reconhecer o período, deduzir a regra dos noves e dos zeros e conferir a fração pelos restos da divisão.
 status: ready
@@ -180,3 +180,31 @@ $$
 Cada escrita interrompida fica aquém de 1. A dízima inteira está acima de cada uma delas. Se sobrasse uma diferença positiva fixa, bastaria tomar casas suficientes para que $1/10^k$ fosse menor que essa diferença. Já o trecho de $k$ noves estaria mais perto de 1 que a própria dízima, o que é impossível. E a dízima não ultrapassa 1, como se vê também da equação $9x=9$.
 
 Isso explica por que, ao conferir $0{,}24\overline9$ por divisão, aparece $0{,}25$. De fato, $(249-24)/900=225/900=1/4$. Uma mesma medida pode ter uma escrita decimal finita e outra com uma sucessão de noves.
+
+## A dízima como soma de parcelas cada vez menores
+
+Volte a $0{,}2\overline{13}$. Em vez de subtrair duas cópias, separe os blocos pelo valor que cada um ocupa. O primeiro 13 vale treze milésimos. O segundo foi deslocado duas casas para a direita e vale a centésima parte do primeiro. Com três blocos completos temos
+
+$$
+0{,}2131313=\frac2{10}+\frac{13}{1000}
++\frac{13}{100000}+\frac{13}{10000000}.
+$$
+
+Para entender o que significa acrescentar blocos indefinidamente, comece com um número finito $N$ deles. Chame de $S_N$ a soma dos blocos, sem o $2/10$ inicial. Se dividirmos $S_N$ por 100, cada parcela passa a ocupar a posição da seguinte. Subtraindo as somas finitas, as parcelas comuns desaparecem,
+
+$$
+S_N-\frac{S_N}{100}
+=\frac{13}{1000}\left(1-\frac{1}{100^N}\right).
+$$
+
+A divisão por $99/100$ dá $S_N=(13/990)(1-1/100^N)$. O número proposto para a soma infinita dos blocos é $13/990$. Quanto falta para atingi-lo? A diferença exata é $13/(990\cdot100^N)$. Podemos torná-la menor que qualquer tolerância positiva tomando $N$ grande o suficiente. É nesse sentido que a soma infinita vale $13/990$. Com o anteperíodo, recuperamos $2/10+13/990=211/990$.
+
+Este cálculo explica também a existência do número que representamos por uma escrita decimal sem fim. Trabalhe primeiro com o valor absoluto e recoloque o sinal no fim. Cortando a escrita depois de $k$ casas, todos os cortes posteriores ficam entre esse valor e esse valor acrescido de $1/10^k$. O maior aumento possível corresponde a completar as casas restantes com noves. Para cada corte finito vale a desigualdade, pois nove décimos mais nove centésimos e assim por diante até a posição $m$ somam $1-1/10^m$. Esses intervalos fechados ficam encaixados e sua largura tende a zero. A [construção dos reais e o teorema dos intervalos encaixados](?leitura=fundamentos-aritmetica-09&secao=intervalos-encaixados-e-sequencias-reais) garantem a existência de um único ponto comum.
+
+:::tente
+Para $0{,}\overline{09}$, qual é a diferença exata entre a dízima e o corte $0{,}0909$? Seria suficiente ler quatro casas se o erro permitido fosse menor que um milésimo?
+:::resposta
+O primeiro bloco vale $9/100$ e a razão é $1/100$. A mesma subtração dá a soma $(9/100)/(1-1/100)=1/11$. Após dois blocos falta $1/(11\cdot100^2)=1/110000$. É um erro menor que $1/1000$. A precisão pedida permite quatro casas, embora a igualdade exata exija distinguir o corte da dízima inteira.
+:::
+
+O capítulo de [séries infinitas](?leitura=geometric-progression&secao=series-infinitas-e-somas-parciais) mostra por que nem toda sequência de parcelas cada vez menores pode ser somada dessa maneira.

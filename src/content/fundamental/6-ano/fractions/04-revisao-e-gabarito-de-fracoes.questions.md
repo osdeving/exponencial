@@ -366,3 +366,25 @@ Não.
 
 ### Explicação
 $1/4+1/3=7/12<1$. O sinal positivo garante que a soma ultrapasse cada parcela, mas não fixa seu tamanho em relação a 1.
+
+## Questão 951
+
+### Enunciado
+Resolva $(x+3)/2=(x+5)/3$ no conjunto dos números racionais.
+
+### Resposta
+$x=1$.
+
+### Explicação
+Multiplicando por 6, $3x+9=2x+10$. Subtraia $2x+9$ dos dois membros. Em $x=1$ ambos os lados valem 2.
+
+## Questão 952
+
+### Enunciado
+A equação $(x+2)/4=x/4+1$ tem alguma solução racional?
+
+### Resposta
+Não.
+
+### Explicação
+Multiplique cada lado por 4 e obtenha $x+2=x+4$. Subtrair $x$ produz a falsidade $2=4$.

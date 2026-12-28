@@ -9,7 +9,7 @@
 .lesson-guide{border-block:1px solid #bbc3c8;padding:10px 0;margin-bottom:22px}
 .lesson-guide summary,.read-try summary{cursor:pointer;color:#132737;font-size:15px;font-weight:700;padding:4px 0}
 .lesson-guide ol {list-style:decimal;padding-inline-start:24px}
-.lesson-guide button,.lesson-guide a{cursor:pointer;text-align:left;text-decoration:underline;text-underline-offset:3px;font-size:15px}
+.lesson-guide a{cursor:pointer;text-align:left;text-decoration:underline;text-underline-offset:3px;font-size:15px}
 .lesson-guide .prose p{margin:0;font-size:15px;line-height:1.5}
 .lesson-guide li{margin-top:8px}
 .lesson-guide.sources{margin-top:40px;margin-bottom:0;border-bottom:none}
@@ -22,8 +22,22 @@
 .lesson-reading .prose pre code{padding:0;background:transparent}
 .lesson-reading .prose table{display:block;width:fit-content;max-width:100%;overflow-x:auto}
 .lesson-reading .prose img{margin-inline:auto}
-.lesson-reading :is(h2,h3,h4),.lesson-guide button,.expo-lesson h1{overflow-wrap:anywhere}
-.lesson-guide button .prose{max-width:100%}
+.lesson-reading :is(h2,h3,h4),.lesson-guide a,.expo-lesson h1{overflow-wrap:anywhere}
+.lesson-index-link{font-size:15px;margin-bottom:12px;font-weight:650}
+.lesson-index-link a{text-decoration:underline;text-underline-offset:3px}
+.lesson-guide ol a{display:block;padding:5px 0}
+.lesson-guide ol .prose{max-width:100%}
+.lesson-reading h2:focus,.lesson-reading h3:focus{outline:none;text-decoration:underline;text-decoration-color:#18b866;text-underline-offset:5px}
 .lesson-guide.sources ul{padding-inline-start:1rem;list-style:disc}
 .lesson-guide.sources a{overflow-wrap:anywhere}
 .lesson-reading .read-try details summary,.lesson-guide summary{min-height:40px;line-height:1.55}
+
+.inline-model{border:2px solid #111;padding:clamp(8px,2vw,18px);margin:24px 0;box-shadow:3px 3px #111}
+.counter-model{font-size:16px}
+.counter-model p{margin:8px 0;min-height:3em}
+.counter-actions{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;margin-bottom:8px}
+.counter-model button{border:1px solid #1e2630;min-height:44px;padding:6px;font-size:14px;font-weight:600}
+.counter-model button:disabled{opacity:.45;cursor:default}
+.counter-pieces{display:flex;flex-wrap:wrap;gap:6px;padding:12px 0;align-items:center}
+.counter-pieces span[data-positive]{font:bold 1.3rem/1 system-ui;display:grid;place-items:center;height:32px;width:32px;border:2px solid #9f3913;color:#9f3913;background:#ffeadf;border-radius:50%}
+.counter-pieces span[data-positive=true]{color:#053787;background:#e3ecff;border-color:#053787}

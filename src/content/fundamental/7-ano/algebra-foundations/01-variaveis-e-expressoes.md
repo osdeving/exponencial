@@ -67,3 +67,19 @@ Juntos, os ingressos custam $12q+3$ reais. Separados, custam $q(12+3)=15q$ reais
 3. Calcule $3x-2$ para $x=6$.
 4. Calcule $a^2+1$ para $a=4$ e para $a=-4$.
 5. Cada camiseta custa $30$ reais. Escreva uma expressão para o preço de $q$ camisetas.
+
+## De que conjunto vem o valor da letra?
+
+Calcular o dobro de $x$ e tirar um é possível para $x=3$, $x=-3$ e $x=1/3$. Já a frase “dois grupos de $x$ pessoas, menos uma pessoa” só faz sentido para certas entradas. Uma das primeiras decisões em álgebra é especificar a que conjunto a incógnita pertence.
+
+Começamos pelos naturais $\mathbb N=\{0,1,2,\ldots\}$. A conta $3-5$ não tem resultado nesse conjunto. Ao incluir os opostos dos naturais, chegamos aos inteiros $\mathbb Z$ e a conta passa a ter como resultado $-2$. A divisão $3\div5$, por sua vez, não produz um inteiro. Chamamos de racionais, $\mathbb Q$, os números da forma $a/b$, com $a,b$ inteiros e $b\ne0$. Cada inteiro $m$ é também racional porque $m=m/1$.
+
+Ainda faltam pontos na reta. A diagonal de um quadrado de lado um tem comprimento $\sqrt2$, pois o quadrado da hipotenusa vale $1^2+1^2=2$. Esse comprimento não é racional. Se fosse $p/q$ em forma irredutível, com $q>0$, teríamos $p^2=2q^2$. O quadrado de um ímpar $2k+1$ é $4k^2+4k+1$, também ímpar. Logo $p$ precisa ser par. Escreva $p=2k$. Da igualdade $4k^2=2q^2$ vem $q^2=2k^2$. Pelo mesmo argumento, $q$ seria par. A fração teria o fator dois nos dois termos, contrariando a escolha.
+
+Os números da reta formam os **reais**, $\mathbb R$. Os reais que não são racionais chamam-se **irracionais**. Assim $\mathbb N\subset\mathbb Z\subset\mathbb Q\subset\mathbb R$. Cada inclusão diz que todos os elementos de um conjunto pertencem também ao seguinte. Uma raiz escrita com radical pode pertencer ao primeiro conjunto, como $\sqrt{49}=7$. Um decimal infinito pode ser racional, como $0{,}\overline3=1/3$. Quem precisar justificar a existência dos demais pontos da reta pode seguir a [construção dos números reais](?leitura=fundamentos-aritmetica-09).
+
+:::tente
+Entre os conjuntos acima, indique o menor que contém cada valor de $-12/3$, $0{,}125$, $\sqrt{81}$ e $\sqrt8$.
+:::resposta
+Temos $-12/3=-4$, inteiro que não é natural. Temos $0{,}125=125/1000=1/8$, racional não inteiro. A raiz de $81$ é o natural $9$. Já $\sqrt8=2\sqrt2$ é irracional, pois, se fosse racional, dividi-lo por dois tornaria $\sqrt2$ racional. Entre os quatro conjuntos apresentados, só $\mathbb R$ contém esse último valor.
+:::

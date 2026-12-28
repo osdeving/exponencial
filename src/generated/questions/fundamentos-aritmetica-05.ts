@@ -67,5 +67,25 @@ export const QUESTIONS: Question[] = [
       ]
     },
     "answer": "As fronteiras são os múltiplos positivos de 756 bytes. O corte pedido é impossível."
+  },
+  {
+    "id": "fundamentos-aritmetica-05-question-951",
+    "lessonId": "fundamentos-aritmetica-05",
+    "text": "Encontre todos os pares de inteiros $(x,y)$ que satisfazem $12x+18y=30$.",
+    "type": "self-check",
+    "explanation": "Dividir por 6 dá $2x+3y=5$. Subtraia a solução $(1,1)$. De $2(x-1)=-3(y-1)$ vem $3\\mid x-1$ e a substituição dá a segunda coordenada.",
+    "number": 951,
+    "source": "Exponencial · Fundamentos de aritmética 05",
+    "answer": "$(1+3t,1-2t)$, com $t\\in\\mathbb Z$."
+  },
+  {
+    "id": "fundamentos-aritmetica-05-question-952",
+    "lessonId": "fundamentos-aritmetica-05",
+    "text": "Quantos divisores positivos de 180 são quadrados perfeitos?",
+    "type": "self-check",
+    "explanation": "Em $180=2^2\\cdot3^2\\cdot5$, um quadrado precisa de expoentes pares. Restam dois expoentes possíveis para cada um dos primos 2 e 3, e apenas zero para 5. Os quadrados são 1, 4, 9 e 36.",
+    "number": 952,
+    "source": "Exponencial · Fundamentos de aritmética 05",
+    "answer": "Quatro."
   }
 ];

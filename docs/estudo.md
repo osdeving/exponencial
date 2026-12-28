@@ -1,5 +1,11 @@
 # Como estudar no Exponencial
 
+## Encontrar uma explicação
+
+No [índice da teoria](https://osdeving.github.io/exponencial/?indice), escreva o assunto ou abra um dos tópicos. A busca considera os títulos, os objetivos, os subtítulos e os termos em negrito. Ela aceita palavras sem acento. Toque no subtítulo para chegar ao trecho desejado. O botão de voltar do navegador recupera a busca.
+
+Por exemplo, abra [a prova da fatoração única](https://osdeving.github.io/exponencial/?leitura=fundamentos-aritmetica-05&secao=existencia-e-unicidade-da-fatoracao-em-primos). Em **Seções da aula**, passe para as equações diofantinas. A barra de endereço passa a mostrar o link dessa seção. Guarde-o nos favoritos para retomar o argumento em outro dia. Essa forma de consulta não altera o progresso.
+
 ## Consulta e avaliação
 
 A leitura segue a ordem das aulas de cada tópico. Para consultar uma aula isolada durante uma revisão, ative **Consulta livre** na página inicial. Abrir uma aula não concede pontos. A opção **Retomar ordem das aulas** restaura a sequência anterior.

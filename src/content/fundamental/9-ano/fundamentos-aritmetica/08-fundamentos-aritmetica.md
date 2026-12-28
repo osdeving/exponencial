@@ -73,6 +73,20 @@ Um programador inicia $v=a$ e $k=0$. Enquanto $k<n$, multiplica $v$ por $a$ e so
 A igualdade inicial é $v=a^{k+1}$. Cada passagem preserva essa igualdade, pois o expoente e o contador avançam uma unidade. Ao final teremos $a^{n+1}$. Podemos iniciar $v=1$ e manter $k=0$, ou conservar $v=a$ e começar em $k=1$. No segundo caso, se $n=1$, nenhuma multiplicação adicional será feita.
 :::
 
+## Notação científica e tamanho de um número
+
+Um programa precisa comparar $48\cdot10^5$ bytes e $7\cdot10^6$ bytes. Olhar só os expoentes seria arriscado. Por exemplo, $80\cdot10^5$ ultrapassaria a segunda medida, embora mantivesse o expoente 5. A solução é combinar uma regra para a posição da vírgula com uma regra para a potência.
+
+Para $x>0$, procuramos $x=c\cdot10^k$ com $1\le c<10$ e $k$ inteiro. Para expoentes negativos, use provisoriamente $10^{-m}=1/10^m$, a definição justificada em [Expoentes negativos e fracionários](?leitura=fundamentos-aritmetica-10). Ao dividir $c$ por 10 e multiplicar a potência por 10, conservamos o valor. Assim $48\cdot10^5=4{,}8\cdot10^6$. Agora os dois números têm o mesmo expoente e $4{,}8<7$ resolve a comparação.
+
+A normalização exige exatamente $10^k\le x<10^{k+1}$. Uma potência positiva de dez supera qualquer racional positivo fixado, pois $10^n\ge n+1$ por indução e os naturais superam qualquer fração positiva. Aplicando a mesma ideia a $1/x$, encontramos uma potência de dez abaixo de $x$. Entre esses limites inteiros há apenas um número finito de expoentes a testar. Escolha o maior que satisfaça $10^k\le x$. O próximo necessariamente passa de $x$. A escolha também prova unicidade, pois esses intervalos não se sobrepõem. Um valor negativo recebe o sinal após normalizar o módulo. Zero fica fora da regra.
+
+:::tente
+Um campo tem comprimento $3\cdot10^3$ metros e largura $4\cdot10^2$ metros. Calcule a área em notação científica e explique por que o expoente final não é 5.
+:::resposta
+Multiplicando, obtemos $12\cdot10^{3+2}$ metros quadrados. O coeficiente 12 está fora do intervalo permitido. Como $12=1{,}2\cdot10$, a área normalizada é $1{,}2\cdot10^6$ metros quadrados. A potência extra veio da normalização do coeficiente.
+:::
+
 **Leitura de apoio**
 
 Hygino H. Domingues. Fundamentos de aritmética. São Paulo, Atual, 1991. Cap. IV, pp. 181–202, e cap. V, pp. 224–238.

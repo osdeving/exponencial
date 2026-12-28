@@ -3,7 +3,7 @@ id: fundamentos-aritmetica-05
 topicId: fundamentos-aritmetica
 title: MDC, MMC e cancelamento
 difficulty: Médio
-estimatedMinutes: 30
+estimatedMinutes: 44
 order: 5
 summary: Divisores e múltiplos comuns
 status: ready
@@ -132,6 +132,54 @@ A primeira passagem cancela $g$ na igualdade $gux=gvk$. Na segunda, usamos o lem
 Determine todos os inteiros $x$ para os quais $18\mid12x$. Seria correto concluir que $18\mid x$?
 :::resposta
 Como $\operatorname{mdc}(18,12)=6$, a condição equivale a $3\mid2x$. Os números 3 e 2 são primos entre si, logo $3\mid x$. Reciprocamente, $x=3k$ dá $12x=36k=18(2k)$. Portanto as soluções são exatamente os múltiplos de 3. O próprio $x=3$ mostra que exigir $18\mid x$ excluiria soluções.
+:::
+
+## Existência e unicidade da fatoração em primos
+
+Comece por $60=6\cdot10$. Decompondo 6 e 10 obtemos $2\cdot3\cdot2\cdot5$. Começar por $60=4\cdot15$ dá $2\cdot2\cdot3\cdot5$. O que impede uma terceira escolha inicial de produzir uma lista genuinamente diferente?
+
+Primeiro provemos a existência. Para $n\ge2$, afirmamos que todos os inteiros de 2 até $n$ admitem fatoração em primos. O caso $n=2$ está resolvido. Suponha a afirmação válida até $n$. Se $n+1$ for primo, ele próprio é a lista, de comprimento um. Caso contrário, $n+1=ab$ com $2\le a,b\le n$. A hipótese fornece as fatorações de ambos. Junte as duas listas. Esta é uma aplicação da indução a uma afirmação que guarda todos os casos anteriores.
+
+Para a unicidade, precisamos de uma consequência do lema dos coprimos. Se um primo $p$ divide $uv$ e não divide $u$, o único divisor comum positivo de $p$ e $u$ é 1. Pelo lema, $p$ divide $v$. Repetindo o argumento, um primo que divide um produto finito de inteiros positivos divide pelo menos um fator.
+
+Suponha que $p_1\cdots p_s=q_1\cdots q_t$ sejam duas fatorações em primos do mesmo número. O primo $p_1$ divide algum $q_j$. Os únicos divisores positivos deste são 1 e o próprio $q_j$. Portanto $p_1=q_j$. Coloque esse fator na frente do segundo produto e cancele-o. Podemos continuar enquanto houver fatores nas duas listas. Se só uma acabasse, teríamos de um lado 1, o produto sem fatores, e do outro um produto de inteiros pelo menos iguais a 2. Impossível. As listas coincidem até a ordem. Esse é o **teorema fundamental da aritmética**.
+
+No caso de $60=2^2\cdot3\cdot5$, todo divisor $d$ aparece em $60=dk$. Ao fatorar $d$ e $k$, cada expoente de $d$ precisa caber no correspondente expoente de 60. Reciprocamente, escolhidos expoentes dentro desses limites, os fatores que sobram formam $k$. Há três escolhas para o expoente de 2 e duas para cada um dos outros. A unicidade assegura que as $3\cdot2\cdot2=12$ escolhas dão doze divisores distintos.
+
+:::tente
+Um natural tem exatamente três divisores positivos. Determine a forma que ele precisa ter e verifique a volta.
+:::resposta
+O número 1 tem um só divisor. Para qualquer outro natural positivo, o número de divisores é o produto dos fatores $a_i+1$, onde $a_i$ são os expoentes positivos da fatoração. Cada fator é pelo menos 2. Como o produto é o primo 3, só pode haver um fator, com $a_1+1=3$. O número é $p^2$, com $p$ primo. Seus divisores são $1,p,p^2$. Zero tem infinitos divisores positivos e tampouco serve.
+:::
+
+## Equações diofantinas lineares
+
+Um pedido de 96 peças pode ser entregue em caixas de 18 e de 30 peças, todas cheias. Procuramos $18x+30y=96$ com $x,y$ inteiros não negativos. A restrição sobre os inteiros faz diferença. Uma resposta como $x=96/18$ e $y=0$ exigiria abrir uma caixa.
+
+Se o pedido fosse de 95, nenhuma combinação serviria, pois o lado esquerdo é múltiplo de 6. Para 96, dividir por 6 dá $3x+5y=16$. Encontramos $x=2,y=2$. Trocar três caixas de 30 por cinco de 18 não altera a quantidade. Isso sugere examinar
+
+$$
+x=2+5t,\qquad y=2-3t,\qquad t\in\mathbb Z.
+$$
+
+De fato, subtraindo $3\cdot2+5\cdot2=16$ da equação reduzida, obtemos $3(x-2)=-5(y-2)$. O 5 divide $3(x-2)$ e é primo com 3. Logo $x-2=5t$. Substituindo, vem $y-2=-3t$. Assim encontramos todas as soluções inteiras. A condição $x\ge0$ obriga $t\ge0$ para $t$ inteiro, e $y\ge0$ obriga $t\le0$. Há uma única embalagem possível.
+
+### Um critério que já produz a primeira solução
+
+Sejam $a,b$ inteiros não nulos e $g=\operatorname{mdc}(|a|,|b|)$. Para a equação $ax+by=c$ admitir solução inteira, $g$ precisa dividir $c$. A condição basta. Por Bézout, ajustando os sinais dos coeficientes se necessário, há inteiros $u,v$ com $au+bv=g$. Se $c=kg$, tome $x_0=ku,\ y_0=kv$.
+
+Escreva $A=a/g$ e $B=b/g$. Subtraindo a solução conhecida de qualquer outra, $A(x-x_0)=-B(y-y_0)$. Como $|A|,|B|$ são coprimos, $B$ divide $x-x_0$. Portanto todas as soluções, sem exceção, são
+
+$$
+(x,y)=(x_0+Bt,\ y_0-At),\quad t\in\mathbb Z.
+$$
+
+A substituição cancela os termos em $t$, provando também que todas servem. Se apenas $a$ se anula, basta resolver $by=c$, deixando $x$ livre. O caso em que só $b$ se anula é análogo. Se ambos se anulam, todo par serve para $c=0$ e nenhum para $c\ne0$.
+
+:::tente
+Uma loja forma pacotes de 8 e de 14 unidades. Encontre todas as maneiras de separar 100 unidades em pacotes completos. Por que o critério do MDC sozinho não resolveria um pedido de 10 unidades?
+:::resposta
+Reduzindo $8x+14y=100$, vem $4x+7y=50$. O par $(9,2)$ serve. As soluções são $(9+7t,2-4t)$. A não negatividade obriga $-1\le t\le0$ nos inteiros. Restam $(2,6)$ e $(9,2)$. Já 10 é múltiplo de 2 e admite, por exemplo, $8\cdot3+14(-1)=10$. Para pacotes reais o de 14 não cabe e 10 não é múltiplo de 8. O critério decide a existência de soluções inteiras, sem impor o sinal.
 :::
 
 **Leitura de apoio**

@@ -1,0 +1,26 @@
+.theory-index{max-width:900px;margin:auto;padding:32px 24px 100px;color:#101910;line-height:1.6}
+.ti-back,.theory-index h2 a{display:inline-flex;align-items:center;gap:8px;color:#111;font-weight:750}
+.ti-back{font-size:.85rem;text-transform:uppercase}
+.theory-index h1{font:clamp(2.2rem,7vw,4rem)/1.1 var(--font-display);text-transform:uppercase;margin:24px 0 12px}
+.theory-index header p{max-width:65ch}
+.ti-tools{position:sticky;top:0;padding:20px 0 12px;background:var(--color-paper,#fff);border-bottom:3px solid #111;z-index:2}
+.ti-query{display:flex;align-items:center;gap:12px;background:white;padding:0 14px;border:2px solid #111;box-shadow:3px 3px #111}
+.ti-query input{padding:12px 0;min-width:0;flex:1;outline:none;font-size:1rem}
+.ti-query input::-webkit-search-cancel-button{display:none}
+.ti-query:focus-within{box-shadow:3px 3px #00c659}
+.ti-query button{cursor:pointer;padding:10px}
+.ti-tools [role=status]{font-size:.875rem;margin-top:14px}
+.ti-chapter{overflow-wrap:anywhere;border-bottom:1px solid #a5b5af}
+.ti-chapter summary{cursor:pointer;font-weight:750;padding:16px 4px;line-height:1.45;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center}
+.ti-chapter summary::-webkit-details-marker{display:none}
+.ti-chapter summary::before{content:'+';font-size:1.35rem;line-height:1}
+.ti-chapter[open] summary::before{content:'−'}
+.ti-chapter[open] summary{background:#e6f8eb}
+.ti-chapter small{font-weight:500;font-size:.82rem;white-space:nowrap}
+.ti-chapter section{margin:12px 0 18px 24px}
+.ti-chapter h2 a{font-size:1.02rem;padding:7px 0}
+.ti-chapter ul{padding-left:15px;border-left:2px solid #a2c2b4}
+.ti-chapter li a{display:block;font-size:.965rem;padding:7px 0}
+.ti-chapter a:hover,.ti-back:hover,.ti-empty button{text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.ti-empty{margin-top:26px}
+@media(max-width:550px){.theory-index{padding:18px 14px 60px}.ti-tools{padding-top:12px}.ti-chapter section{margin-left:11px}.ti-chapter li a{padding-block:10px}.ti-query{gap:8px;padding-inline:10px}}

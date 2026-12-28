@@ -74,3 +74,48 @@ Que problema surgiria ao calcular $(-8)^{1/3}$ e $(-8)^{2/6}$ pela regra de elev
 :::resposta
 A primeira escrita daria $\sqrt[3]{-8}=-2$ e a segunda, $\sqrt[6]{64}=2$. O expoente é o mesmo. Essa ambiguidade explica a restrição a bases positivas na definição geral usada aqui. A raiz cúbica real de $-8$ continua perfeitamente definida.
 :::
+
+## O que sai da raiz quando há várias letras
+
+Considere $\sqrt{72x^4y^6}$. Se $x=1$ e $y=-1$, o valor é $\sqrt{72}=6\sqrt2$. A resposta $6x^2y^3\sqrt2$ daria $-6\sqrt2$. O erro fica mais visível quando reunimos todos os quadrados antes de extrair a raiz.
+
+$$
+72x^4y^6=2(6x^2y^3)^2.
+$$
+
+A raiz principal de um quadrado real é o módulo da base. Como $6x^2\ge0$, podemos tirar essa parte do módulo. A conta correta, para todos os reais $x,y$, é
+
+$$
+\sqrt{72x^4y^6}=6x^2|y|^3\sqrt2.
+$$
+
+Se soubermos que $y\le0$, então $|y|=-y$. Nesse domínio, a expressão pode ser escrita como $-6x^2y^3\sqrt2$. Apesar do sinal inicial, o resultado é não negativo.
+
+Numa raiz de índice ímpar, conservar ou trocar o sinal faz diferença até depois de elevar de volta. Em $\sqrt[3]{-54x^7y^3}$, separe $(-3x^2y)^3$ e o fator restante $2x$. O resultado é $-3x^2y\sqrt[3]{2x}$, sem módulo e sem restrição a $x,y$ reais.
+
+:::tente
+Simplifique $\sqrt{48a^6b^2}/\sqrt{3a^2}$. Em quais entradas o resultado coincide com $4a^2b$?
+:::resposta
+O denominador exige $a\ne0$. Podemos reunir as raízes e obter $\sqrt{16a^4b^2}=4a^2|b|$. Como $4a^2>0$ no domínio, a igualdade pedida equivale a $|b|=b$, ou seja, $b\ge0$. Em $a=0$ a expressão original não tem valor, mesmo que a simplificada dê zero.
+:::
+
+## Um fator nulo pode ampliar o domínio
+
+Ao reduzir $\sqrt{x^2y}$, o passo $\sqrt{x^2}\sqrt y$ exige $y\ge0$. O radicando inicial impunha apenas $x^2y\ge0$. Se $x=0$, ele vale zero até para $y=-5$. Separar os fatores sem examinar essa possibilidade eliminaria soluções.
+
+Para $x\ne0$ podemos dividir $x^2y\ge0$ por $x^2>0$ e concluir que $y\ge0$. Juntando os casos, temos
+
+$$
+\sqrt{x^2y}=\begin{cases}
+0,&x=0,\ y\in\mathbb R,\\
+|x|\sqrt y,&x\ne0,\ y\ge0.
+\end{cases}
+$$
+
+A mesma cautela se aplica à ordem de uma raiz e de uma divisão. Em $\sqrt{u/v}$, basta $v\ne0$ e $u/v\ge0$. Para $u=-8$ e $v=-2$, a raiz é 2. A tentativa de escrever $\sqrt u/\sqrt v$ pediria duas raízes reais inexistentes.
+
+:::tente
+Determine o domínio de $\sqrt{a^2(b-1)}/(a-2)$ e simplifique sem perder entradas.
+:::resposta
+O denominador exclui $a=2$. Para $a=0$, qualquer $b$ serve e o valor é zero. Se $a\ne0$, precisamos de $b\ge1$. Nesse caso a expressão é $|a|\sqrt{b-1}/(a-2)$, com $a\ne2$. A entrada $(0,-3)$ confere a necessidade do caso separado.
+:::

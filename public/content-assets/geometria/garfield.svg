@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 516 300" role="img" aria-labelledby="t" font-family="system-ui,sans-serif" font-size="19" text-anchor="middle" font-weight="600" fill="#172e42">
+<title id="t">A prova de Garfield em um trapézio de bases verticais</title>
+<rect width="516" height="300" rx="6" fill="#fcfcfa"/>
+<path d="M48 266 V26 L468 86 V266 Z" fill="#dbf2e9"/>
+<path d="M48 26 L228 266 468 86" fill="#ffdfb1"/>
+<g stroke="#18334a" fill="none" stroke-linejoin="round" stroke-width="3">
+<path d="M48 266 V26 L468 86 V266 Z M48 26 L228 266 468 86"/>
+<path d="M48 250 h16 v16 M468 250 h-16 v16 M216 250 l16 -12 12 16" stroke-width="2"/>
+</g>
+<text x="30" y="25">U</text>
+<text x="486" y="85">V</text>
+<text x="32" y="278">P</text>
+<text x="228" y="290">Q</text>
+<text x="486" y="278">R</text>
+<text x="23" y="150">b</text>
+<text x="492" y="187">a</text>
+<text x="130" y="290">a</text>
+<text x="360" y="290">b</text>
+<text x="119" y="153">c</text>
+<text x="369" y="184">c</text>
+</svg>

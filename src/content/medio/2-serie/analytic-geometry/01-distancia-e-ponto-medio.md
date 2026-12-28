@@ -3,7 +3,7 @@ id: analytic-points
 topicId: analytic-geometry
 title: Distância entre Pontos e Ponto Médio
 difficulty: Médio
-estimatedMinutes: 24
+estimatedMinutes: 38
 order: 1
 summary: Calcular distância, ponto médio e área com diferenças de coordenadas.
 status: ready
@@ -60,4 +60,41 @@ Para o retângulo de vértices $(-2,-1),(2,-1),(2,1),(-2,1)$, cada diferença de
 Qual posição divide o mesmo trecho na razão $AP/PB=1/4$?
 :::resposta
 Uma parte antes do posto e quatro depois dão cinco partes ao todo. Em $t=1/5$, temos $P=(1+3/5,2+4/5)=(8/5,14/5)$.
+:::
+
+## Área orientada de um polígono côncavo
+
+Um terreno em L tem vértices $A=(1,1)$, $B=(6,1)$, $C=(6,3)$, $D=(3,3)$, $E=(3,5)$ e $F=(1,5)$, nessa ordem. O retângulo que o envolve mede $5$ por $4$. O recorte mede $3$ por $2$. Portanto a área é $20-6=14$. Podemos recuperar esse valor usando apenas a lista de coordenadas, mesmo com a origem fora do terreno.
+
+![O terreno em L ocupa uma área de 14 unidades quadradas. A origem está fora dele e o retângulo do canto superior direito foi retirado.](/content-assets/geometria/area-orientada.svg)
+
+Para dois pontos $P=(x,y)$ e $Q=(u,v)$, use a abreviação $[P,Q]=xv-yu$. A ordem importa. Por exemplo, $[A,B]=1\cdot1-1\cdot6=-5$, enquanto $[B,A]=5$. Metade do módulo dessa conta é a área do triângulo com vértices na origem, em $P$ e em $Q$. Conservar o sinal permite distinguir o sentido do percurso.
+
+| Trecho | Diferença de produtos |
+| --- | --- |
+| $AB$ | $1\cdot1-1\cdot6=-5$ |
+| $BC$ | $6\cdot3-1\cdot6=12$ |
+| $CD$ | $6\cdot3-3\cdot3=9$ |
+| $DE$ | $3\cdot5-3\cdot3=6$ |
+| $EF$ | $3\cdot5-5\cdot1=10$ |
+| $FA$ | $1\cdot1-5\cdot1=-4$ |
+
+A soma vale $28$. Dividindo por dois, encontramos $14$. Tomar cada termo em módulo antes da soma daria $46/2=23$, mais do que a área do retângulo inteiro.
+
+### O cancelamento das diagonais
+
+Para três vértices $P,Q,R$, o dobro da área com sinal é $[Q-P,R-P]$. Basta medir os deslocamentos a partir de $P$. O sinal é positivo quando o terceiro vértice fica à esquerda de quem percorre $PQ$. Para verificar, note que $[Q-P,R-P]$ é o produto escalar de $R-P$ pelo vetor obtido ao girar $Q-P$ um quarto de volta à esquerda. O produto mede a base vezes a altura tomada com sinal.
+
+Abra os parênteses separando as multiplicações das coordenadas. Como $[P,P]=0$ e $[Q,P]=-[P,Q]$, resulta
+
+$[Q-P,R-P]=[P,Q]+[Q,R]+[R,P]$.
+
+Divida um polígono simples em triângulos por diagonais internas. Percorra cada triângulo em sentido anti-horário, deixando seu interior à esquerda. Os dois triângulos vizinhos percorrem a diagonal comum em sentidos opostos. Assim $[P,Q]$ de um cancela $[Q,P]$ do outro. Restam apenas as parcelas da borda externa, na ordem dos vértices. Isso prova a regra mesmo para reentrâncias e origens externas.
+
+Ao inverter o percurso externo, cada termo troca de sinal. Para obter a área comum, tome o módulo da soma final e divida por dois. Num terreno com buraco, percorra a borda externa no sentido anti-horário e a interna no sentido horário. A segunda contribuição subtrai a área do buraco. Um contorno que se cruza pode produzir cancelamentos entre lóbulos. Nesse caso a conta dá área orientada e exige separar as regiões se a intenção for medir cada uma positivamente.
+
+:::tente
+Na mesma figura, uma abertura quadrada de lado $1$ foi recortada inteiramente dentro do terreno. Que soma de produtos se obteria percorrendo a borda de fora no sentido horário e a da abertura no anti-horário?
+:::resposta
+Na borda de fora a soma passa a $-28$. Na abertura é $+2$, o dobro da área do quadrado. O total é $-26$. O módulo dividido por dois dá $13$, como na subtração $14-1$. Percorrer as duas bordas no mesmo sentido levaria a somar, indevidamente, a área da abertura.
 :::

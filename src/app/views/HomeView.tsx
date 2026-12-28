@@ -86,13 +86,14 @@ export function HomeView({
             <button onClick={onOpenCatalog} className="exp-explore brutal-btn bg-white px-8 py-4 text-xl">
               Explorar aulas
             </button>
+            <button onClick={()=>location.assign('?indice')} className="brutal-btn bg-white px-8 py-4 text-xl">Índice da teoria</button>
             <button onClick={onOpenRoadmap} className="exp-map brutal-btn bg-white px-8 py-4 text-xl">
               Ver Roadmap
             </button>
           </div>
           <div className="mt-7 text-sm">
             <button aria-pressed={freeReading} onClick={()=>{
-              const url=new URL(location.href);url.searchParams.set('unlockLessons',freeReading?'0':'1');url.searchParams.delete('aula');url.searchParams.delete('topico');location.assign(url.href);
+              const url=new URL(location.href);url.searchParams.set('unlockLessons',freeReading?'0':'1');url.searchParams.delete('leitura');url.searchParams.delete('secao');url.searchParams.delete('aula');url.searchParams.delete('topico');location.assign(url.href);
             }} className="underline font-bold py-2 underline-offset-4">{freeReading?'Retomar ordem das aulas':'Ativar consulta livre'}</button>
             <p>{freeReading?'Todas as aulas estão disponíveis para revisão.':'Consulte qualquer aula sem alterar seu progresso.'}</p>
           </div>

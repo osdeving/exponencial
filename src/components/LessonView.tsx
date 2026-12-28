@@ -108,7 +108,7 @@ export const LessonView: React.FC<LessonViewProps> = ({
               </div>
             ) : (
               // Fallback para summary garante tela util mesmo se a licao ainda nao tiver corpo gerado.
-              <LessonReading key={lesson.id} topic={lesson.topicId} title={lesson.title} content={content || lesson.summary} />
+              <LessonReading key={lesson.id} lessonId={lesson.id} topic={lesson.topicId} title={lesson.title} content={content || lesson.summary} />
             )}
           </div>
         </div>

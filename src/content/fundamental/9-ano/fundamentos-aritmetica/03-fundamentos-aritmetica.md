@@ -147,6 +147,26 @@ Calcule $[2,5][4,1]$ usando diretamente os pares. Depois substitua ambos pelos p
 O primeiro cálculo dá $[2\cdot4+5\cdot1,2\cdot1+5\cdot4]=[13,22]$. Reduzindo antes, temos $[0,3][3,0]=[0,9]$. Os resultados coincidem porque $13+9=0+22$. O produto representa $-9$, como se esperava de $(-3)\cdot3$.
 :::
 
+## O que muda se a contagem começar em um
+
+O saldo $-3$ pode ser representado por um crédito de 0 e débito de 3, ou por crédito de 1 e débito de 4. Se alguém só admite pares de inteiros positivos, o segundo registro está disponível e o primeiro não. Ainda assim, os dois modelos descrevem exatamente os mesmos saldos.
+
+Escreva $[a,b]$ para a classe dos pares equivalentes a $(a,b)$. A igualdade $[a,b]=[c,d]$ significa $a+d=b+c$. Para passar do modelo com zero ao de coordenadas positivas, escolha
+
+$$
+F([a,b])=[a+1,b+1].
+$$
+
+Se $a+d=b+c$, somar 2 dá $(a+1)+(d+1)=(b+1)+(c+1)$. Podemos também cancelar esse 2. Assim a regra independe do representante e não funde saldos distintos. A volta retira uma unidade de cada coordenada, o que sempre é possível no modelo positivo. Por exemplo, $[1,1]$ representa o saldo zero, embora não use a coordenada zero.
+
+A soma de duas classes já convertidas dá $[a+c+2,b+d+2]$. Converter a soma dá $[a+c+1,b+d+1]$. A diferença nos registros é a adição de um mesmo crédito e de um mesmo débito, logo as duas classes coincidem. No produto, desenvolver $(a+1)(c+1)+(b+1)(d+1)$ acrescenta $a+b+c+d+2$ a $ac+bd$. Na outra coordenada, $(a+1)(d+1)+(b+1)(c+1)$ acrescenta o mesmo valor a $ad+bc$. O produto também é preservado.
+
+:::tente
+Se só forem admitidas coordenadas positivas, como escolher um único representante para o saldo registrado por $(7,12)$? Por que não podem aparecer dois pares distintos com a menor coordenada igual a 1?
+:::resposta
+Retire 6 de ambos os registros. Obtemos $(1,6)$. Subtrair 1 das duas coordenadas de qualquer representante com mínimo 1 produz um par de mínimo zero no modelo anterior. Como esse par reduzido é único, ao acrescentar 1 de volta também obtemos um único par.
+:::
+
 **Leitura de apoio**
 
 Hygino H. Domingues. Fundamentos de aritmética. São Paulo, Atual, 1991. Cap. III, pp. 88–101, e apêndice II, pp. 162–169.

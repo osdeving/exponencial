@@ -3,7 +3,7 @@ id: percentage-intro
 topicId: ratio-proportion-percentage
 title: Porcentagem no Cotidiano
 difficulty: Médio
-estimatedMinutes: 18
+estimatedMinutes: 25
 order: 3
 summary: Conecta porcentagem a descontos, acréscimos e interpretações rápidas.
 status: ready
@@ -83,3 +83,27 @@ Se o preço inicial é $P$, o aumento dá $1{,}2P$. O desconto deixa $0{,}8\cdot
 4. Uma mensalidade de $200$ reais aumentou $15\%$. Qual é o novo valor?
 5. Um valor passou de $80$ para $100$. Qual foi a variação percentual?
 6. Explique por que $10\%$ de $1\,000$ é maior que $50\%$ de $100$.
+
+## Imposto, desconto e comissão sobre bases diferentes
+
+Uma loja anuncia um equipamento por 800 reais. No fechamento da venda concede 15% de desconto. Para este exemplo, o imposto é de 8% sobre o valor com desconto e será acrescentado ao que o cliente paga. O vendedor recebe da loja uma comissão de 5% sobre o valor da mercadoria depois do desconto, sem incluir o imposto. São condições inventadas para o problema.
+
+O desconto de $0{,}15\cdot800=120$ reais deixa $680$ reais. A partir desse ponto, o cálculo se divide. O imposto é $0{,}08\cdot680=54{,}40$ reais e o cliente paga $734{,}40$ reais. A comissão vale $0{,}05\cdot680=34$ reais. Ela sai da receita da loja, por isso não entra na conta do comprador.
+
+Se aplicássemos a comissão sobre $734{,}40$, o resultado seria $36{,}72$. A diferença de $2{,}72$ é precisamente 5% dos $54{,}40$ de imposto. Essa diferença permite identificar a base que foi usada por engano, mesmo quando as multiplicações estão corretas.
+
+### Recuperar a base a partir do total
+
+Imagine que no recibo conste apenas o total $734{,}40$, já com o acréscimo. O valor da mercadoria corresponde a 100 partes de um total de 108. Uma parte vale $734{,}40/108=6{,}80$. Portanto a mercadoria custou $680$ reais. De modo equivalente, basta dividir $734{,}40$ por $1{,}08$.
+
+Há uma armadilha em subtrair 8% do total. O desconto estaria incidindo também sobre o imposto. Em geral, se um acréscimo de taxa $i$ transforma $P$ em $P(1+i)$, aplicar uma redução de mesma taxa produz $P(1+i)(1-i)=P(1-i^2)$. Para $P>0$ e $0<i<1$, fica abaixo do valor original. No caso da loja, o preço de etiqueta pode ser recuperado com mais uma divisão, $680/0{,}85=800$.
+
+### Quando a taxa só incide sobre o excedente
+
+Outro contrato paga 3% sobre os primeiros 2.000 reais de vendas e 5% sobre a parte que ultrapassa essa marca. Com 2.600 reais de vendas, os primeiros 2.000 rendem 60 e os 600 seguintes rendem 30. A comissão é de 90 reais. Aplicar a última taxa a tudo daria 130. Esse erro equivale a pagar dois pontos percentuais extras sobre a primeira faixa inteira.
+
+:::tente
+Nessa tabela por faixas, qual volume de vendas gera comissão de 110 reais? Confira a resposta sem usar uma taxa média.
+:::resposta
+A primeira faixa rende no máximo 60 reais, logo há vendas acima de 2.000. Precisamos de mais $110-60=50$ reais. Na segunda faixa, cada 100 reais de vendas rendem 5. Para obter 50 são necessários 1.000 reais adicionais. Com 3.000 reais, a conferência dá $2000\cdot0{,}03+1000\cdot0{,}05=110$.
+:::

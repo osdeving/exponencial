@@ -3,7 +3,7 @@ id: fundamentos-aritmetica-07
 topicId: fundamentos-aritmetica
 title: Operações com frações e inversos
 difficulty: Médio
-estimatedMinutes: 30
+estimatedMinutes: 33
 order: 7
 summary: Por que a segunda fração vira de cabeça para baixo?
 status: ready
@@ -124,6 +124,30 @@ Agora confira na direção oposta. Ao multiplicar $21/170$ por $17/6$, obtemos $
 Um programa recebe a operação $(3/5-1/4)\div(7/3+1/2)$. Antes de fazer a divisão, como verificar se as duas somas de frações foram reduzidas à escala correta? Calcule o resultado exato.
 :::resposta
 Na primeira expressão, um quinto contém quatro vigésimos e um quarto contém cinco. Portanto $3/5-1/4=12/20-5/20=7/20$. Na segunda, cada terço contém dois sextos e cada meio contém três. Logo $7/3+1/2=14/6+3/6=17/6$. Essas são as duas frações do exemplo anterior. Multiplicando $7/20$ pelo inverso $6/17$, chegamos a $21/170$.
+:::
+
+## O que faz dos racionais um corpo
+
+O cálculo $3x=2$ até tem sentido nos inteiros, mas não tem solução inteira. Nos racionais basta multiplicar por $1/3$. O que tornou a conta possível é uma propriedade da multiplicação. Cada racional diferente de zero tem outro racional que, multiplicado por ele, dá 1.
+
+Quando precisamos repetir argumentos em muitos conjuntos, convém reunir as hipóteses exatas. Um **corpo** é um conjunto $K$ com duas operações internas, soma e produto, e elementos distintos $0,1$, com as seguintes leis para quaisquer $x,y,z\in K$.
+
+- A soma é associativa e comutativa, $x+0=x$ e cada $x$ possui oposto $-x$ com $x+(-x)=0$.
+- O produto é associativo e comutativo, $x\cdot1=x$ e cada $x\ne0$ possui inverso $x^{-1}$ com $xx^{-1}=1$.
+- O produto se distribui sobre a soma, $x(y+z)=xy+xz$.
+
+“Interna” exige uma única resposta no próprio conjunto para cada par de entradas. A divisão é definida depois, para divisor não nulo. Nos racionais, a fórmula da soma se lê especialmente bem pondo três frações numa mesma escala. Se seus numeradores são $a,b,c$ e o denominador é $L$, os dois agrupamentos da soma dão $(a+b+c)/L$ pela associatividade dos inteiros. Trocar duas parcelas também preserva a contagem. Para o produto, os dois agrupamentos resultam em $abc/L^3$, e a ordem dos fatores não importa. Os neutros são $0/1$ e $1/1$, o oposto de $a/L$ é $-a/L$, e para $a\ne0$ o inverso é $L/a$. Com a distributividade verificada acima, ficam conferidas todas as leis.
+
+### Regras que não precisam entrar na definição
+
+Pela distributividade, $x\cdot0=x(0+0)=x\cdot0+x\cdot0$. Somar o oposto de $x\cdot0$ aos dois lados dá $x\cdot0=0$. Se $xy=0$ e $x\ne0$, multiplique pelo inverso de $x$. A associatividade reduz o primeiro lado a $y$ e o resultado anterior reduz o outro a zero. Acabamos de provar a regra do produto nulo para qualquer corpo.
+
+O inverso, quando existe, é único. Se $xu=xv=1$, então $u=u(xv)=(ux)v=v$. O mesmo argumento, com a soma no lugar do produto e o zero no lugar de 1, prova a unicidade do oposto.
+
+:::tente
+O conjunto das frações da forma $m/2^n$, com $m$ inteiro e $n$ natural, contém 0 e 1 e é fechado para soma e produto. Verifique essas afirmações. Ele é um corpo com as operações usuais?
+:::resposta
+Use $n=0$ para obter os inteiros, incluindo 0 e 1. O produto dos denominadores $2^n$ e $2^k$ é $2^{n+k}$ e pode ser usado também na soma. Porém, 3 pertence ao conjunto e seu inverso não. Se $1/3=m/2^n$, teríamos $2^n=3m$, incompatível com a fatoração em primos. Falta o inverso de pelo menos um elemento não nulo.
 :::
 
 **Leitura de apoio**

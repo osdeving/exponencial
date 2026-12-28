@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 390" role="img" aria-labelledby="title description">
+<title id="title">Tempos de realização da atividade por turma</title>
+<desc id="description">Porcentagens nas quatro classes de dez minutos, centradas em 15, 25, 35 e 45. A turma A tem 10, 40, 30 e 20 por cento. A turma B tem 20, 20, 30 e 30 por cento.</desc>
+<rect width="700" height="390" fill="#fff"/>
+<g font-family="Arial, sans-serif" fill="#172131" font-size="18">
+<text x="25" y="32" font-weight="bold">Alunos por faixa de tempo</text>
+<path d="M374 25h42" stroke="#184995" stroke-width="4"/><circle cx="395" cy="25" r="5" fill="#184995"/><text x="425" y="31">Turma A</text>
+<path d="M535 25h42" stroke="#a33b00" stroke-width="4" stroke-dasharray="8 3"/><rect x="550" y="20" width="10" height="10" fill="#a33b00"/><text x="586" y="31">Turma B</text>
+<g text-anchor="end">
+<path d="M70 312H670" stroke="#c6cfd8"/><text x="58" y="318">0%</text><path d="M70 252H670" stroke="#c6cfd8"/><text x="58" y="258">10%</text><path d="M70 192H670" stroke="#c6cfd8"/><text x="58" y="198">20%</text><path d="M70 132H670" stroke="#c6cfd8"/><text x="58" y="138">30%</text><path d="M70 72H670" stroke="#c6cfd8"/><text x="58" y="78">40%</text>
+</g>
+<path d="M70 55V312H670" fill="none" stroke="#172131" stroke-width="2"/>
+<g text-anchor="middle">
+<path d="M120 312v6" stroke="#172131"/><text x="120" y="340">5</text><path d="M220 312v6" stroke="#172131"/><text x="220" y="340">15</text><path d="M320 312v6" stroke="#172131"/><text x="320" y="340">25</text><path d="M420 312v6" stroke="#172131"/><text x="420" y="340">35</text><path d="M520 312v6" stroke="#172131"/><text x="520" y="340">45</text><path d="M620 312v6" stroke="#172131"/><text x="620" y="340">55</text>
+<text x="370" y="375">Centro da faixa de tempo (minutos)</text></g>
+<g stroke="#184995" fill="#184995">
+<path d="M120 312L220 252L320 72L420 132L520 192L620 312" fill="none" stroke-width="4"/>
+<circle cx="120" cy="312" r="7"/><circle cx="220" cy="252" r="7"/><circle cx="320" cy="72" r="7"/><circle cx="420" cy="132" r="7"/><circle cx="520" cy="192" r="7"/><circle cx="620" cy="312" r="7"/></g>
+<g stroke="#a33b00" fill="#a33b00">
+<path d="M120 312L220 192L320 192L420 132L520 132L620 312" fill="none" stroke-width="4" stroke-dasharray="11 6"/>
+<rect x="115" y="307" width="10" height="10" stroke="white"/><rect x="215" y="187" width="10" height="10" stroke="white"/><rect x="315" y="187" width="10" height="10" stroke="white"/><rect x="415" y="127" width="10" height="10" stroke="white"/><rect x="515" y="127" width="10" height="10" stroke="white"/><rect x="615" y="307" width="10" height="10" stroke="white"/></g>
+</g></svg>

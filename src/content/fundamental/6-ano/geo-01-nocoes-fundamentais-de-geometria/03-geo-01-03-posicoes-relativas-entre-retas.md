@@ -3,7 +3,7 @@ id: geo-01-nocoes-fundamentais-de-geometria-geo-01-03
 topicId: geo-01-nocoes-fundamentais-de-geometria
 title: Posições relativas entre retas
 difficulty: Médio
-estimatedMinutes: 14
+estimatedMinutes: 23
 order: 3
 summary: Classificar retas pela direção e pelos pontos em comum.
 status: ready
@@ -41,4 +41,18 @@ Quando duas retas se cruzam, dois ângulos consecutivos compõem uma meia-volta.
 Dois ângulos consecutivos no encontro de duas retas têm a mesma medida. As retas são perpendiculares?
 :::resposta
 Sim. Dividimos os $180^\circ$ da meia-volta em duas partes iguais. Cada uma mede $90^\circ$. A igualdade entre ângulos **opostos** não bastaria para essa conclusão.
+:::
+
+## Retas que se encontram duas a duas
+
+As três arestas que partem de um canto de uma caixa encontram-se num só ponto e não cabem num único plano. Já os prolongamentos dos lados de um triângulo se encontram dois a dois, mas nenhum ponto pertence às três retas. São as duas possibilidades para uma família de retas distintas no espaço em que **cada par se encontra**. Elas podem até ocorrer juntas, como num feixe de retas desenhadas com a mesma origem numa folha.
+
+Para demonstrar a afirmação, escolha duas retas $r,s$ da família. Elas se encontram em $O$ e determinam um plano $\alpha$. Se todas as outras passam por $O$, já obtivemos uma das possibilidades. Caso contrário, escolha uma reta $t$ que não passe por $O$. Seus encontros com $r$ e $s$ são distintos, pois o único ponto comum a $r$ e $s$ é $O$. Como esses dois encontros pertencem a $\alpha$, a reta $t$ inteira pertence a $\alpha$.
+
+Agora vem a parte que permite tratar quantas retas houver. Toda reta da família que evita $O$ está em $\alpha$ pelo mesmo argumento. Se uma quarta reta passa por $O$, também tem de encontrar $t$. O encontro é outro ponto de $\alpha$, pois $O$ não pertence a $t$. A quarta reta, tendo dois pontos no plano, está contida nele. Não ficou nenhum caso de fora.
+
+:::tente
+Quatro retas distintas encontram-se duas a duas. Em três delas já foram marcados três pontos de encontro diferentes. A quarta pode sair do plano das três? E se víssemos apenas um ponto de encontro entre as três primeiras?
+:::resposta
+Com três encontros, as primeiras formam um triângulo. A quarta deve estar no mesmo plano, pois precisa encontrar os três lados prolongados e um único ponto não pertence a todos. Se as três primeiras passam pelo mesmo ponto e estão num plano, uma quarta reta que atravesse o plano apenas nesse ponto encontra todas. Os dados do segundo caso permitem essa saída.
 :::

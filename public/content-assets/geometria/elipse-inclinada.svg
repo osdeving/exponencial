@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 527 409" role="img" aria-labelledby="t" font-family="system-ui,sans-serif" font-size="19" text-anchor="middle" font-weight="600" fill="#172e42">
+<title id="t">Rotação seguida de translação em uma elipse</title>
+<rect width="527" height="409" rx="6" fill="#fcfcfa"/>
+<defs><pattern x="130" y="196" id="grid" width="70" height="70" patternUnits="userSpaceOnUse"><path d="M0 70 V0 H70" fill="none" stroke="#b8c8d1" stroke-width="1.6"/></pattern></defs>
+<rect x="61" y="30" width="411" height="354" fill="url(#grid)"/>
+<path d="M130 380 V28 l-5 10 M130 28 l5 10 M63 196 H482 l-10 -5 M482 196 l-10 5" stroke="#183548" stroke-width="2" fill="none"/>
+<ellipse cx="284" cy="224" rx="140" ry="70" transform="rotate(-53.130102 284 224)" stroke="#07594d" fill="#a7e8d175" stroke-width="3"/>
+<path d="M179 364 L389 84" stroke="#065845" stroke-width="3"/>
+<path d="M204 164 L364 284" stroke="#984516" stroke-width="2.5" stroke-dasharray="7 4"/>
+<circle cx="200" cy="336" r="4.5"/><circle cx="368" cy="112" r="4.5"/><circle cx="284" cy="224" r="4.5"/>
+<text x="92" y="340">(1, −2)</text>
+<text x="419" y="69">(17/5, 6/5)</text>
+<text x="265" y="244">C</text>
+<text x="111" y="28">y</text>
+<text x="496" y="202">x</text>
+<text x="114" y="218">0</text>
+<text x="197" y="216">1</text>
+</svg>

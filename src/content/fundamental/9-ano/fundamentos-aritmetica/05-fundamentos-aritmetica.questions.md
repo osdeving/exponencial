@@ -77,3 +77,25 @@ Se fosse possível a divisão proposta, 1 000 seria a soma de dois múltiplos 
 
 - Determinei o primeiro múltiplo comum positivo e caracterizei os demais.
 - Justifiquei a impossibilidade da divisão em duas partes.
+
+## Questão 951
+
+### Enunciado
+Encontre todos os pares de inteiros $(x,y)$ que satisfazem $12x+18y=30$.
+
+### Resposta
+$(1+3t,1-2t)$, com $t\in\mathbb Z$.
+
+### Explicação
+Dividir por 6 dá $2x+3y=5$. Subtraia a solução $(1,1)$. De $2(x-1)=-3(y-1)$ vem $3\mid x-1$ e a substituição dá a segunda coordenada.
+
+## Questão 952
+
+### Enunciado
+Quantos divisores positivos de 180 são quadrados perfeitos?
+
+### Resposta
+Quatro.
+
+### Explicação
+Em $180=2^2\cdot3^2\cdot5$, um quadrado precisa de expoentes pares. Restam dois expoentes possíveis para cada um dos primos 2 e 3, e apenas zero para 5. Os quadrados são 1, 4, 9 e 36.

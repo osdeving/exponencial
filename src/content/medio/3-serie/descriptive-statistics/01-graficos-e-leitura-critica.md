@@ -56,3 +56,34 @@ Quantos alunos levam menos de 30 minutos? É possível ler a resposta exata ness
 :::resposta
 Os 25 das duas primeiras faixas certamente entram na conta. Dos 15 restantes, podem entrar de zero a 15. A densidade da última faixa descreve a faixa toda. A tabela não informa como os tempos se distribuem dentro dela.
 :::
+
+## Construir e comparar polígonos de frequência
+
+Dois grupos mediram o tempo necessário para concluir a mesma atividade. A turma A tem 20 alunos e a turma B, 40. Agrupamos os tempos em intervalos de dez minutos. Para comparar as distribuições das duas turmas no mesmo desenho, cada contagem deve ser dividida pelo tamanho da respectiva turma.
+
+| Tempo (min) | Centro | Alunos de A | Alunos de B | Fração em A | Fração em B |
+| --- | --- | --- | --- | --- | --- |
+| $[10,20)$ | 15 | 2 | 8 | 10% | 20% |
+| $[20,30)$ | 25 | 8 | 8 | 40% | 20% |
+| $[30,40)$ | 35 | 6 | 12 | 30% | 30% |
+| $[40,50)$ | 45 | 4 | 12 | 20% | 30% |
+
+O **polígono de frequência** usa como abscissa o ponto médio de cada classe e como ordenada sua frequência. Na turma A, o segundo ponto é $(25,40\%)$. A posição $25=(20+30)/2$ representa toda a classe. Não sabemos quantos desses oito alunos gastaram exatamente 25 minutos.
+
+Ligue os pontos de classes vizinhas por segmentos. Para fechar o desenho, podemos imaginar duas classes vazias de mesma largura, uma de cada lado. Seus pontos médios ficam em 5 e 55 minutos. Como se usaram frequências relativas, a comparação é entre parcelas de cada turma.
+
+![Polígonos de frequência das turmas A e B. O pico de A está entre 20 e 30 minutos. Em B, as duas últimas classes empatam.](/content-assets/dados/poligonos-frequencia.svg)
+
+Na classe centrada em 25, as turmas empatam em número de alunos. A porcentagem em A é o dobro da de B. Na classe seguinte ocorre o inverso quanto à conclusão da comparação. A turma B tem o dobro de alunos, mas a mesma proporção. Os segmentos ligam resumos de classes, de modo que não se pode ler a altura do segmento em 28 como a frequência de um tempo exato.
+
+### A ligação com o histograma
+
+Se um histograma tiver classes de mesma largura $h$, marque o meio da borda superior de cada barra. Unindo os pontos e fechando nas duas classes vazias, obtemos o polígono. A área sob cada segmento é a de um trapézio, de largura $h$ e altura média igual à média das duas ordenadas vizinhas. Ao somar as áreas, cada ordenada interior entra duas vezes com peso $h/2$. O resultado é a soma das áreas dos retângulos.
+
+Esse argumento usou larguras iguais. Para as faixas desiguais do percurso até a escola, o histograma anterior, com a frequência representada pela área, preserva melhor a informação sobre as contagens.
+
+:::tente
+Reúna as turmas numa única distribuição. Qual deve ser a ordenada relativa sobre 25 minutos? E sobre 35? Por que a média simples das ordenadas falha em uma delas?
+:::resposta
+São 60 pessoas ao todo. Sobre 25 minutos a frequência é $(8+8)/60=4/15$, cerca de 26,7%. A média simples de 40% e 20% daria 30%, atribuindo às turmas o mesmo tamanho. Sobre 35 minutos obtemos $(6+12)/60=30\%$. Como os dois grupos já tinham 30%, qualquer ponderação pelos tamanhos produziria a mesma porcentagem.
+:::

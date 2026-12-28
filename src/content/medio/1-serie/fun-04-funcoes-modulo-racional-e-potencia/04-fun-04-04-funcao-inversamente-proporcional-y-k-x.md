@@ -59,3 +59,49 @@ A velocidade de um percurso fixo aumenta $25\%$. De quantos por cento diminui o 
 :::resposta
 A velocidade é multiplicada por $5/4$. Para que o produto se mantenha, o tempo é multiplicado por $4/5$. A redução é de $1/5$, ou $20\%$.
 :::
+
+## Assíntotas verticais e fatores repetidos
+
+Um programa que só procure zeros do denominador confundiria uma assíntota vertical com um ponto removido do gráfico. Considere
+
+$$
+f(x)=\frac{(x-1)^2(x+2)}{(x-1)(x+2)^3}.
+$$
+
+O domínio exclui $1$ e $-2$. No restante, $f(x)=(x-1)/(x+2)^2$. Perto de $1$, a altura se aproxima de zero, mas o ponto $(1,0)$ foi removido. Perto de $-2$, o numerador se aproxima de $-3$ e o denominador se aproxima de zero por valores positivos dos dois lados. As alturas tornam-se negativas com módulo arbitrariamente grande. A reta $x=-2$ é uma assíntota vertical.
+
+Em geral, para uma raiz real $r$ do denominador de um quociente de polinômios, escreva o numerador como $(x-r)^pA(x)$ e o denominador como $(x-r)^qB(x)$, com $A(r)B(r)\ne0$. Admitimos $p=0$ se o numerador não se anula. Ao redor de $r$, a razão $A/B$ fica próxima do número não nulo $A(r)/B(r)$ pela continuidade. Portanto a potência que sobra decide o comportamento.
+
+| Comparação | Comportamento perto de $r$ |
+| --- | --- |
+| $p>q$ | O limite é zero e o ponto está excluído. |
+| $p=q$ | O limite é $A(r)/B(r)$ e o ponto está excluído. |
+| $p<q$ | Resta no denominador a potência de ordem $q-p$. Há assíntota vertical. |
+
+No último caso, um expoente par dá o mesmo sinal dos dois lados. Um expoente ímpar dá sinais opostos. Se o numerador for o polinômio nulo, a função vale zero em todo o seu domínio e os pontos excluídos são todos removíveis.
+
+:::tente
+Para $g(x)=(x^2-4)/(x-2)^2$, o que ocorre ao chegar a $2$ pela esquerda e pela direita?
+:::resposta
+Para $x\ne2$, temos $g(x)=(x+2)/(x-2)$. O numerador se aproxima de quatro. À esquerda o denominador é negativo e muito pequeno em módulo, de modo que $g(x)\to-\infty$. À direita o sinal se inverte e $g(x)\to+\infty$. Há uma assíntota vertical em $x=2$.
+:::
+
+## Assíntotas no infinito por divisão de polinômios
+
+Divida o numerador pelo denominador como na [divisão de polinômios](?leitura=polynomials-division). Escrevendo $P=DQ+R$, obtemos
+
+$$
+\frac{P(x)}{D(x)}=Q(x)+\frac{R(x)}{D(x)}.
+$$
+
+O resto é zero ou tem grau menor que o de $D$. No segundo caso, divida numerador e denominador da parte restante por $x^d$, onde $d$ é o grau de $D$. Em cada parcela do numerador haverá uma potência de $x$ no denominador, que a faz tender a zero quando $|x|$ cresce. No denominador da fração inteira restará como limite o coeficiente líder de $D$, diferente de zero. Assim a diferença entre as alturas de $P/D$ e $Q$ tende a zero nos dois extremos.
+
+Quando o grau de $P$ é menor, $Q=0$ e a assíntota horizontal é $y=0$. Se os graus são iguais, $Q$ é a razão dos coeficientes líderes. Se o grau de $P$ supera o de $D$ em uma unidade, $Q$ é uma reta inclinada, a **assíntota oblíqua**. Uma diferença de dois ou mais graus produz uma curva polinomial de referência, em vez de uma reta.
+
+Por exemplo, $x^3+2x^2+1=(x^2-1)(x+2)+(x+3)$. Assim a função $(x^3+2x^2+1)/(x^2-1)$ tem assíntota oblíqua $y=x+2$ e verticais $x=\pm1$. Em $x=-3$, o resto se anula e o gráfico cruza a oblíqua. A aproximação nos extremos não proíbe cruzamentos em posições finitas.
+
+:::tente
+Descreva o comportamento de $(2x^4+x+1)/(x^2+1)$ para $|x|$ grande. Há assíntotas verticais?
+:::resposta
+A divisão dá $2x^2-2+(x+3)/(x^2+1)$. A última fração tende a zero nos dois extremos. A curva aproxima-se da parábola $y=2x^2-2$, sem assíntota horizontal ou oblíqua. Como $x^2+1>0$ nos reais, também não há assíntota vertical.
+:::

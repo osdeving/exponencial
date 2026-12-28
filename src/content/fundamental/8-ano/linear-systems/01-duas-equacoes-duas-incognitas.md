@@ -46,3 +46,19 @@ Se conservarmos $x+y=7$ e trocarmos a segunda equação por $x-y=2$, qual será 
 :::resposta
 A soma dá $2x=9$, isto é, $x=9/2$. Então $y=7-9/2=5/2$. O único par real tem coordenadas fracionárias. Uma tabela de entradas inteiras não o encontraria.
 :::
+
+## Ler as soluções no desenho
+
+Para desenhar $y=x+1$, podemos marcar $(0,1)$ e $(2,3)$. Já para $y=3-x$ servem $(0,3)$ e $(2,1)$. Em cada desenho abaixo, os quadradinhos têm lado de uma unidade. As linhas do primeiro quadro se encontram onde a entrada vale um e a altura vale dois.
+
+![À esquerda, as retas y igual a x mais um e y igual a três menos x cruzam-se em (1, 2). À direita, as retas y igual a x mais um e y igual a x menos um são paralelas.](/content-assets/fundamental/familias-sistemas.svg)
+
+No primeiro caso podemos confirmar a leitura resolvendo $x+1=3-x$. A conta dá $2x=2$, portanto $x=1$ e $y=2$. Uma substituição em cada equação confirma que o par funciona, mesmo que as linhas traçadas à mão fiquem um pouco imprecisas.
+
+No segundo quadro, para cada abscissa, a reta $y=x+1$ está duas unidades acima de $y=x-1$. A afirmação é válida também fora da janela desenhada, pois $(x+1)-(x-1)=2$ para todo real $x$. Por isso não existe par comum. Se substituíssemos a segunda equação por $2y=2x+2$, ela descreveria a mesma reta que a primeira. Todo par $(t,t+1)$ resolveria o sistema.
+
+:::tente
+No primeiro quadro, troque a reta descendente por $y=2-x$. Onde está o encontro com $y=x+1$? Como marcá-lo entre as linhas da malha?
+:::resposta
+Igualamos as alturas, $2-x=x+1$. Logo $x=1/2$ e $y=3/2$. O encontro fica no meio do intervalo horizontal de zero a um e no meio do vertical de um a dois. A malha orienta a posição sem restringir as soluções a coordenadas inteiras.
+:::

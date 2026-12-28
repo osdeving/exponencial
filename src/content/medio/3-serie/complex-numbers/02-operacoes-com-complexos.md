@@ -52,3 +52,27 @@ Para quais complexos vale $z=\bar z$? E quando vale $z=-\bar z$?
 :::resposta
 Na primeira igualdade, $b=-b$ obriga $b=0$, de modo que $z$ é real. Na segunda, $a=-a$ obriga $a=0$, de modo que $z$ está no eixo imaginário. O zero satisfaz as duas.
 :::
+
+## O comprimento de uma soma complexa
+
+Os números $3$ e $4i$ representam passos de comprimentos três e quatro em direções perpendiculares. O resultado $3+4i$ mede cinco. Se os dois passos tivessem o mesmo sentido, como em $3+4$, a distância final seria sete. Em geral, a distância entre os extremos de dois passos não supera a soma dos seus comprimentos.
+
+A conta ajuda a entender por que a afirmação vale para quaisquer direções. Para $z=a+bi$ e $w=c+di$, expandir o quadrado do módulo dá
+
+$$
+|z+w|^2=|z|^2+2(ac+bd)+|w|^2.
+$$
+Compare a parcela mista com o produto dos módulos. Distribuindo os produtos e cancelando os termos comuns, obtemos
+$$
+(a^2+b^2)(c^2+d^2)-(ac+bd)^2=(ad-bc)^2\ge0.
+$$
+
+Logo $ac+bd\le|z||w|$. A primeira igualdade fornece $|z+w|^2\le(|z|+|w|)^2$. As duas grandezas comparadas antes de elevar ao quadrado são não negativas. Portanto $|z+w|\le|z|+|w|$, a desigualdade triangular.
+
+Há também um limite inferior. Escreva $z=(z+w)-w$ e aplique o resultado anterior. Temos $|z|\le|z+w|+|w|$, ou $|z+w|\ge|z|-|w|$. Trocar os papéis de $z$ e $w$ dá a outra desigualdade. Reunindo ambas, $|z+w|\ge\big||z|-|w|\big|$.
+
+:::tente
+Sabemos somente que $|z|=5$ e $|w|=2$. Qual é o menor valor possível de $|z+w|$? E o maior? Dê exemplos nos dois extremos.
+:::resposta
+A desigualdade inferior dá $|z+w|\ge5-2=3$ e a superior dá $|z+w|\le5+2=7$. Com $z=5$ e $w=-2$ atingimos três. Com $z=5$ e $w=2$ atingimos sete. Assim os limites são realizáveis.
+:::

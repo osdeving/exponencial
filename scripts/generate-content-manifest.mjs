@@ -12,6 +12,7 @@ import {
   parseFrontmatter,
 } from './content-utils.mjs';
 import { parseQuestionFile } from './question-utils.mjs';
+import { readingOutline } from '../src/lib/readingOutline.mjs';
 
 const validLessonStatuses = new Set(['outline', 'in-progress', 'ready']);
 const topicFiles = [];
@@ -352,6 +353,13 @@ export const QUESTIONS: Question[] = ${JSON.stringify(questionsByLessonId.get(le
   await fs.writeFile(path.join(generatedQuestionsRoot, `${lessonId}.ts`), questionModuleOutput, 'utf8');
 }
 
+const outlines = lessons.filter(l => l.status === 'ready').map(l =>
+  '  ' + JSON.stringify(l.id) + ': ' + JSON.stringify(readingOutline(l.content, l.title))
+);
+const outlineOutput = '// Gerado a partir dos subtítulos e termos das aulas.\n' +
+  'import type { Outline } from "../lib/reading";\n' +
+  'export const OUTLINES: Record<string, Outline> = {\n' + outlines.join(',\n') + '\n};\n';
+await fs.writeFile(path.join(generatedRoot, 'reading-outlines.ts'), outlineOutput, 'utf8');
 await fs.writeFile(path.join(generatedRoot, 'content-manifest.ts'), output, 'utf8');
 await fs.writeFile(path.join(generatedRoot, 'lesson-content-index.ts'), lessonContentIndexOutput, 'utf8');
 await fs.writeFile(path.join(generatedRoot, 'canonical-taxonomy.ts'), canonicalTaxonomyOutput, 'utf8');

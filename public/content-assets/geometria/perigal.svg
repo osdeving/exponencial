@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 290" role="img" aria-labelledby="t" font-family="system-ui,sans-serif" font-size="19" text-anchor="middle" font-weight="600" fill="#172e42">
+<title id="t">O quebra-cabeça de Perigal</title>
+<rect width="612" height="290" rx="6" fill="#fcfcfa"/>
+<g transform="translate(100 142) rotate(0)"><path d="M0 0 L80 40 80 80 -40 80 Z" transform="translate(0 0)" fill="#a2dbcd" stroke="#142d41" stroke-width="2.4" stroke-linejoin="round"/></g>
+<g transform="translate(100 142) rotate(90)"><path d="M0 0 L80 40 80 80 -40 80 Z" transform="translate(0 0)" fill="#b6dcf6" stroke="#142d41" stroke-width="2.4" stroke-linejoin="round"/></g>
+<g transform="translate(100 142) rotate(180)"><path d="M0 0 L80 40 80 80 -40 80 Z" transform="translate(0 0)" fill="#ffcfac" stroke="#142d41" stroke-width="2.4" stroke-linejoin="round"/></g>
+<g transform="translate(100 142) rotate(270)"><path d="M0 0 L80 40 80 80 -40 80 Z" transform="translate(0 0)" fill="#e9d3f5" stroke="#142d41" stroke-width="2.4" stroke-linejoin="round"/></g><g transform="translate(470 142) rotate(0)"><path d="M0 0 L80 40 80 80 -40 80 Z" transform="translate(-40 -120)" fill="#a2dbcd" stroke="#142d41" stroke-width="2.4" stroke-linejoin="round"/></g>
+<g transform="translate(470 142) rotate(90)"><path d="M0 0 L80 40 80 80 -40 80 Z" transform="translate(-40 -120)" fill="#b6dcf6" stroke="#142d41" stroke-width="2.4" stroke-linejoin="round"/></g>
+<g transform="translate(470 142) rotate(180)"><path d="M0 0 L80 40 80 80 -40 80 Z" transform="translate(-40 -120)" fill="#ffcfac" stroke="#142d41" stroke-width="2.4" stroke-linejoin="round"/></g>
+<g transform="translate(470 142) rotate(270)"><path d="M0 0 L80 40 80 80 -40 80 Z" transform="translate(-40 -120)" fill="#e9d3f5" stroke="#142d41" stroke-width="2.4" stroke-linejoin="round"/></g><path d="M222 102 h80 v80 h-80Z M430 102h80v80h-80Z" stroke="#142d41" stroke-width="2.4" fill="#fff3bc"/>
+<text x="100" y="248">b</text>
+<text x="201" y="151">+</text>
+<text x="262" y="207">a</text>
+<text x="325" y="151">=</text>
+<text x="470" y="149">a</text>
+<text x="565" y="75">c</text>
+</svg>

@@ -16,7 +16,11 @@ Cada metro tem duas metades. Os dois metros rendem quatro pedaços. A conta é $
 :::
 ```
 
-Use `##` ou `###` nos subtítulos. O sumário é montado a partir deles. O marcador `:::geratriz` insere o laboratório de dízimas na aula de fração geratriz. Uma aula em elaboração mantém o estado `outline` ou `in-progress` até que o texto, os exercícios e as soluções possam ser estudados.
+Use `##` ou `###` nos subtítulos. O sumário e o índice de teoria nascem desses títulos. O comando `npm run content:generate` gera `src/generated/reading-outlines.ts`. O índice reúne também os termos em negrito e ignora blocos de código e atividades com suas respostas. Um link no formato `?leitura=ID&secao=SUBTITULO` leva à seção em consulta livre. Copie o link do sumário. Ao renomear uma seção, atualize os links nos textos e nos relatórios.
+
+Para incluir uma atividade de manipulação, escreva em uma linha isolada `:::modelo inteiros`, `:::modelo equivalencia`, `:::modelo soma`, `:::modelo multiplicacao` ou `:::modelo divisao`. As fichas representam inteiros. As outras quatro opções trabalham com frações.
+
+O marcador `:::geratriz` insere o laboratório de dízimas na aula de fração geratriz. Uma aula em elaboração mantém o estado `outline` ou `in-progress` até que o texto, os exercícios e as soluções possam ser estudados.
 
 Hoje o projeto usa **Markdown como fonte principal** para tópico, teoria, exercícios e gabaritos.
 

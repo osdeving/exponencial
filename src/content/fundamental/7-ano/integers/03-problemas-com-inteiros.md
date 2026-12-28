@@ -3,7 +3,7 @@ id: integers-problems
 topicId: integers
 title: Problemas com Inteiros
 difficulty: Médio
-estimatedMinutes: 18
+estimatedMinutes: 23
 order: 3
 summary: Modela problemas de temperatura, saldo, altitude e variações positivas ou negativas.
 status: ready
@@ -71,3 +71,23 @@ Na subida foram $4-(-3)=7$ níveis. Na descida foram cinco. O percurso somou doz
 3. Um elevador estava no andar $-2$ e subiu 6 andares. Em que andar chegou?
 4. Um time perdeu 3 pontos e depois ganhou 8. Qual foi a variação total?
 5. Um mergulhador saiu de $-30$ m e chegou a $-12$ m. Ele subiu ou desceu? Quantos metros?
+
+## Desigualdades e os inteiros que uma conta permite
+
+Um processo começa com saldo de 11 unidades e perde 3 por minuto. Uma proteção entra em ação quando o saldo fica estritamente abaixo de $-4$. Se o contador só marca minutos completos, a primeira ativação ocorre no sexto minuto. No quinto, o saldo é exatamente $-4$.
+
+Podemos obter o instante sem calcular uma linha por minuto. Seja $n$ o número de minutos completos, com $n\ge0$ inteiro. Queremos
+
+$$
+11-3n<-4.
+$$
+
+Somar $3n$ aos dois lados conserva a ordem, pois os dois pontos da reta andam a mesma distância no mesmo sentido. Assim $11<-4+3n$. Somando 4, vem $15<3n$. Dividir por 3 mantém a ordem porque três passos de igual tamanho cobrem uma distância positiva se e somente se cada passo tem tamanho positivo. Obtemos $5<n$, portanto $n\ge6$ nos inteiros.
+
+Existe outro caminho. Subtrair 11 dá $-3n<-15$. Multiplicar por $-1$ transforma cada ponto da reta no seu simétrico em relação à origem. O que estava à esquerda passa para a direita. De fato, para $a<b$, a diferença $(-a)-(-b)=b-a$ é positiva. Logo $-a>-b$. Aplicando isso à conta, $3n>15$. Dividir por um negativo reúne essa inversão com uma mudança de escala positiva.
+
+:::tente
+A proteção foi reprogramada para disparar com saldo menor ou igual a $-4$. Quais minutos deixam o sistema ainda sem disparo? E se a perda passasse a 4 unidades por minuto?
+:::resposta
+Com perda 3, exigir $11-3n>-4$ dá $n<5$. Os minutos possíveis são $0,1,2,3,4$. Com perda 4, temos $4n<15$. O maior inteiro admissível é 3. Em $n=4$ já restam $-5$ unidades.
+:::

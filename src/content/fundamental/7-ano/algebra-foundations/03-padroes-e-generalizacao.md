@@ -74,3 +74,31 @@ Retirado o centro, o restante precisa ser dividido em duas partes iguais, com um
 3. Qual é o vigésimo termo de $a_n=5n-2$?
 4. Uma figura usa $3n$ palitos na posição $n$. Quantos usa na posição oito?
 5. Descreva como construir figuras cujas quantidades sejam dadas por $2n+4$.
+
+## Uma regra que usa o termo anterior
+
+As fileiras da arquibancada podem ser definidas sem escrever a fórmula $4n+1$. Basta fixar $a_1=5$ e, sempre que soubermos o termo de índice $n$, fazer $a_{n+1}=a_n+4$. Esse tipo de regra se chama **recorrência**. Retirar a primeira informação deixaria várias respostas possíveis, pois começar em um ou em cinco produz sequências diferentes com o mesmo passo.
+
+Podemos provar a equivalência das duas descrições. A fórmula dá $4\cdot1+1=5$ na primeira posição. Se ela dá o valor correto em certa posição $n$, o termo seguinte da recorrência é $4n+1+4=4(n+1)+1$. Assim o acerto na primeira posição se transmite a todas as seguintes. Esse raciocínio é desenvolvido em [Naturais, sucessor e indução](?leitura=fundamentos-aritmetica-01).
+
+Uma recorrência pode exigir mais de um valor inicial. Com $b_1=1$, $b_2=1$ e $b_{n+2}=b_{n+1}+b_n$, obtemos $1,1,2,3,5,8,\ldots$. Para calcular $b_3$ precisamos conhecer os dois primeiros, o que explica a quantidade de dados iniciais.
+
+:::tente
+Dê uma recorrência para a sequência de termo $a_n=3n-2$, começando em $n=1$. Verifique o passo por subtração.
+:::resposta
+A primeira posição dá $3-2=1$. A diferença $[3(n+1)-2]-(3n-2)=3$ vale para todo $n$. Portanto $a_1=1$ e $a_{n+1}=a_n+3$. A sequência começa em $1,4,7,10$.
+:::
+
+## O fatorial como regra de contagem
+
+Com três livros diferentes, há três escolhas para o primeiro lugar de uma prateleira. Fixado o primeiro, restam duas para o segundo. A última posição fica determinada. Por isso as ordens possíveis são $3\cdot2\cdot1=6$. Para inserir um quarto livro em cada uma dessas ordens, há quatro lugares possíveis, antes de todos, entre dois livros ou depois de todos. Assim obtemos $4\cdot6=24$ ordens.
+
+Escrevemos $n!$, lido “fatorial de $n$”, para o número de ordens de $n$ elementos distintos. Defina $0!=1$. Há uma única lista vazia. Ao inserir um elemento novo nas ordens de $n$ objetos, temos $n+1$ posições e cada ordem final se reconstrói unicamente, pois retirar o elemento novo devolve a ordem anterior. Daí $(n+1)!=(n+1)n!$.
+
+Essa recorrência dá $1!=1$, $2!=2$ e, em geral, $n!=n(n-1)\cdots2\cdot1$ para $n\ge1$. O símbolo de exclamação pertence à operação. Em $(n+1)!$, o que recebe a operação é a soma inteira.
+
+:::tente
+Calcule $8!/6!$ sem escrever os valores completos dos fatoriais. Que escolhas essa conta pode representar?
+:::resposta
+Como $8!=8\cdot7\cdot6!$, o quociente vale $8\cdot7=56$. É o número de maneiras de escolher, entre oito livros diferentes, o primeiro e o segundo de uma fila. As possíveis ordens dos outros seis não interessam e foram canceladas.
+:::

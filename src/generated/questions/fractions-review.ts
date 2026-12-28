@@ -334,5 +334,25 @@ export const QUESTIONS: Question[] = [
     "number": 533,
     "source": "Exponencial · Exercícios de aplicação",
     "answer": "Não."
+  },
+  {
+    "id": "fractions-review-question-951",
+    "lessonId": "fractions-review",
+    "text": "Resolva $(x+3)/2=(x+5)/3$ no conjunto dos números racionais.",
+    "type": "self-check",
+    "explanation": "Multiplicando por 6, $3x+9=2x+10$. Subtraia $2x+9$ dos dois membros. Em $x=1$ ambos os lados valem 2.",
+    "number": 951,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "$x=1$."
+  },
+  {
+    "id": "fractions-review-question-952",
+    "lessonId": "fractions-review",
+    "text": "A equação $(x+2)/4=x/4+1$ tem alguma solução racional?",
+    "type": "self-check",
+    "explanation": "Multiplique cada lado por 4 e obtenha $x+2=x+4$. Subtrair $x$ produz a falsidade $2=4$.",
+    "number": 952,
+    "source": "Exponencial · Exercícios de aplicação",
+    "answer": "Não."
   }
 ];

@@ -85,6 +85,36 @@ Uma rotina guarda as chaves $(-18,-27)$, $(14,21)$ e $(-10,15)$. Quantos número
 As duas primeiras chaves se reduzem a $(2,3)$ e a terceira a $(-2,3)$. São dois números. Se admitíssemos $(0,0)$, o teste de produtos cruzados diria que esse par equivale a qualquer outro, pois $0\cdot b=0\cdot a$. A transitividade exigiria então que $(1,1)$ e $(2,1)$ fossem equivalentes, embora $1\ne2$.
 :::
 
+## Distância entre racionais
+
+As frações $2/3$ e $5/8$ parecem próximas. Para dizer quanto, conte vinte e quatro avos. A primeira corresponde a dezesseis passos e a segunda a quinze. A distância é um passo, $1/24$, quer se meça da primeira marca para a segunda, quer se faça o caminho inverso.
+
+Para $x=a/b$ e $y=c/d$, escolhemos $b,d>0$ e medimos em passos de $1/(bd)$. O valor absoluto de um inteiro $m$, escrito $|m|$, é $m$ se $m\ge0$ e $-m$ no caso contrário. A distância é o racional
+
+$$
+D(x,y)=\frac{|ad-bc|}{bd}.
+$$
+
+O número de passos pode mudar com a escala. Troque, por exemplo, $a/b$ por $ka/(kb)$, com $k$ inteiro positivo. O numerador novo será $|k(ad-bc)|=k|ad-bc|$ e o denominador também ficará multiplicado por $k$. Isso resolve a questão para quaisquer representações, pois ambas são ampliações de uma mesma fração irredutível. O argumento vale também na segunda entrada.
+
+### Três condições para uma métrica
+
+Uma distância deve ser não negativa e anular-se exatamente quando os dois pontos coincidem. Isso decorre de $|ad-bc|=0$ equivaler a $ad=bc$. Deve também ser simétrica. Ao trocar os pontos, o inteiro dentro do módulo muda de sinal e o módulo permanece o mesmo.
+
+Por fim, uma passagem por um terceiro ponto não deve encurtar o caminho direto. Escreva três racionais $x,y,z$ na escala comum de denominador $L>0$, com numeradores $p,q,r$. Para inteiros $u,v$, de $-|u|\le u\le |u|$ e da desigualdade análoga para $v$, segue por adição que $|u+v|\le |u|+|v|$. Aplicando ao percurso,
+
+$$
+|p-r|=|(p-q)+(q-r)|\le |p-q|+|q-r|.
+$$
+
+Dividindo por $L$, vem a **desigualdade triangular**, $D(x,z)\le D(x,y)+D(y,z)$. Uma função de dois pontos com essas propriedades se chama métrica. Na reta a igualdade ocorre quando $y$ está entre $x$ e $z$, incluindo as extremidades. Nesse caso os dois deslocamentos têm o mesmo sentido ou um é zero. Se tiverem sinais opostos e nenhum for nulo, uma parte do percurso é desfeita.
+
+:::tente
+Duas medições estão a no máximo $1/20$ e $1/30$ de uma mesma referência. Qual a maior distância possível entre elas? Construa um exemplo que a atinja.
+:::resposta
+Passar pela referência dá o limite $1/20+1/30=3/60+2/60=1/12$. Escolha a referência zero e as posições $-3/60$ e $2/60$. A referência fica entre elas e a distância é exatamente $5/60$.
+:::
+
 **Leitura de apoio**
 
 Hygino H. Domingues. Fundamentos de aritmética. São Paulo, Atual, 1991. Cap. IV, pp. 179–202.

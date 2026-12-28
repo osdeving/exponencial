@@ -1,8 +1,8 @@
 # O que o Exponencial cobre
 
-A revisão percorreu as **244 aulas dos 51 tópicos publicados**. A comparação é por objetivo de estudo. Em cada grupo, as tabelas indicam quais seções abertas serviram de referência, o que o estudante consegue praticar com as aulas e quais partes desses materiais exigem outra leitura.
+O [índice da teoria](https://osdeving.github.io/exponencial/?indice) reúne as **244 aulas dos 51 tópicos publicados**. Pesquise uma expressão como [completude](https://osdeving.github.io/exponencial/?indice=completude) ou [séries alternadas](https://osdeving.github.io/exponencial/?indice=séries%20alternadas) para abrir o trecho exato da aula.
 
-**A cobertura é parcial em relação ao conjunto das obras.** As referências incluem livros universitários de disciplinas inteiras, como cálculo e estatística. Há temas que o Exponencial trata em uma sequência de poucas aulas. As tabelas também distinguem um conteúdo retomado em outra parte do curso de uma lacuna sem cobertura local.
+A primeira comparação com as referências identificou objetivos que o curso ainda não ensinava, desde a conversão de frações para outras bases até a justificativa de métodos de cálculo. Para atendê-los, ampliamos 80 aulas, distribuídas pelos 51 tópicos, com 152 novas atividades de leitura. As seis tabelas indicam o que é possível resolver ou demonstrar e levam às aulas em que o argumento foi desenvolvido.
 
 | Comparação | Tópicos | Aulas | Um exemplo da revisão |
 | --- | ---: | ---: | --- |
@@ -18,7 +18,7 @@ A revisão percorreu as **244 aulas dos 51 tópicos publicados**. A comparação
 
 Escolha um tópico e tente justificar uma das afirmações da coluna de competências. Por exemplo, em [Fração geratriz](https://osdeving.github.io/exponencial/?leitura=num-05-numeros-racionais-num-05-04), antes de abrir o cálculo de uma dízima composta, escreva as duas linhas que terão a mesma parte decimal. Se só souber escolher noves e zeros, volte à dedução por subtração. Se a regra estiver clara, use o [treino por etapas](https://osdeving.github.io/exponencial/?treino=geratriz) para testar outra escrita. O caso em que uma cauda de noves resulta numa representação finita é uma boa conferência independente.
 
-Depois, leia a última coluna da tabela. Para estudar mais, siga o link da seção correspondente. O Portal da OBMEP fornece exposições em português. As seções da OpenStax e o livro aberto de Oscar Levin estão em inglês.
+Na coluna que indica onde estudar, os links abrem o próprio Exponencial. Os links da coluna de referências levam aos materiais que orientaram a comparação. É possível, por exemplo, passar de [uma dízima escrita como soma](https://osdeving.github.io/exponencial/?leitura=num-05-numeros-racionais-num-05-04&secao=a-dizima-como-soma-de-parcelas-cada-vez-menores) ao [estudo das séries](https://osdeving.github.io/exponencial/?leitura=geometric-progression&secao=series-infinitas-e-somas-parciais) e voltar à [prova da completude](https://osdeving.github.io/exponencial/?leitura=fundamentos-aritmetica-09&secao=a-prova-da-completude) sem sair do curso.
 
 ## Alcance da verificação
 

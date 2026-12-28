@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 156" role="img" aria-labelledby="t" font-family="system-ui,sans-serif" font-size="19" text-anchor="middle" font-weight="600" fill="#172e42">
+<title id="t">As quatro pontas de um retângulo ligadas em duas ordens</title>
+<rect width="540" height="156" rx="6" fill="#fcfcfa"/>
+<path d="M35 40 H233 V110 H35 Z" fill="#d2f1e5" stroke="#074f43" stroke-width="3"/>
+<path d="M308 110 L506 40 H308 L506 110 Z" fill="#f4dec2" stroke="#8a3616" stroke-linejoin="round" stroke-width="3"/>
+<text x="35" y="135">A</text>
+<text x="233" y="31">B</text>
+<text x="35" y="31">C</text>
+<text x="233" y="135">D</text>
+<text x="308" y="135">A</text>
+<text x="506" y="31">B</text>
+<text x="308" y="31">C</text>
+<text x="506" y="135">D</text>
+<text x="407" y="66">P</text>
+</svg>
