@@ -3,7 +3,7 @@ id: geometry-triangles
 topicId: geometry-basics
 title: Triângulos e Áreas
 difficulty: Médio
-estimatedMinutes: 26
+estimatedMinutes: 42
 order: 2
 summary: Apresenta a fórmula da área do triângulo e a ideia de base e altura.
 status: ready
@@ -70,4 +70,34 @@ Podemos justificar a fórmula pelo recorte. O triângulo $AHC$ tem área $6\cdot
 Desloque $C$ para $(-2,3)$ sem mover a base. Qual é a nova área?
 :::resposta
 A perpendicular passa agora pela esquerda de $A$. A distância à reta da base ainda é 3 e a base ainda mede 4. A área permanece em 6 unidades quadradas.
+:::
+
+## Do triângulo ao polígono regular
+
+Um piso tem a forma de um hexágono regular de lado $4$ m. O instalador quer a medida da borda para o rodapé e a medida da região interna para o revestimento. A primeira conta é $6\cdot4=24$ m. Para aproveitar esse mesmo dado na segunda, ligue o centro aos seis vértices.
+
+Os seis triângulos se sobrepõem por rotações de um sexto de volta. Cada um tem dois raios iguais e um ângulo central de $360^\circ/6=60^\circ$. Os dois ângulos restantes medem $60^\circ$ cada um, portanto os triângulos são equiláteros. Do centro ao meio de um lado, trace uma perpendicular. Ela divide o triângulo em duas metades, cada uma com hipotenusa $4$ e um cateto $2$. Pelo teorema de Pitágoras, o outro cateto mede $\sqrt{16-4}=2\sqrt3$ m.
+
+Essa última distância chama-se **apótema**. Como ela é a altura comum aos seis triângulos, a soma das áreas vale $6\cdot4\cdot2\sqrt3/2=24\sqrt3$ m². O mesmo raciocínio serve para qualquer polígono regular convexo. Somamos todas as bases para obter o perímetro $P$ e multiplicamos pela metade da altura comum $a$. Logo $A=Pa/2$.
+
+:::tente
+Uma praça tem a forma de um octógono regular de lado $5$ m. Do centro ao meio de um lado mediram aproximadamente $6{,}04$ m. Estime a área e explique o que mudaria se a medida fosse do centro a um vértice.
+:::resposta
+O perímetro é $8\cdot5=40$ m. A altura de cada triângulo mede aproximadamente $6{,}04$ m, de modo que a área é cerca de $40\cdot6{,}04/2=120{,}8$ m². Se a medida até um vértice fosse $R$, essa seria a hipotenusa. A altura seria $\sqrt{R^2-2{,}5^2}$, pois a metade do lado mede $2{,}5$ m.
+:::
+
+## Uma fatia circular com a mesma borda curva
+
+Imagine agora um canteiro circular de raio $6$ m. Dois raios delimitam uma fatia de $120^\circ$, chamada **setor circular**. Três cópias dessa fatia, giradas em torno do centro, reconstituem o disco. A área do setor é um terço da área do círculo. Seu arco também ocupa um terço da circunferência.
+
+Para ver a ligação com a conta dos triângulos, imagine um polígono regular inscrito no círculo. Ao dobrar repetidamente o número de lados, seu perímetro se aproxima do comprimento da circunferência, $2\pi r$, e seu apótema se aproxima de $r$. De fato, a metade de um lado se torna cada vez menor e o quadrado do apótema é $r^2$ menos o quadrado dessa metade. A área $Pa/2$ aproxima então $\pi r^2$. Os polígonos regulares traçados com os lados tangentes ao círculo dão a mesma aproximação pelo lado de fora.
+
+O setor ocupa assim $36\pi/3=12\pi$ m² e seu arco mede $12\pi/3=4\pi$ m. Para cercar o canteiro em forma de fatia, faltam ainda os dois trechos retos de $6$ m. A cerca inteira mede $4\pi+12$ m.
+
+Com uma abertura de $\alpha$ graus, os dois fatores de proporção são $\alpha/360$. Para uma abertura inteira basta repartir a volta em $360$ partes iguais. Para frações de grau, subdividimos essas partes. Aberturas entre duas dessas marcações ficam entre as medidas correspondentes e podemos refinar a divisão quanto quisermos. Se $L$ representa o comprimento do arco, obtemos $L=(\alpha/360)2\pi r$ e $A=(\alpha/360)\pi r^2$. Eliminando a fração da volta, resulta $A=Lr/2$.
+
+:::tente
+Mantendo os mesmos $4\pi$ m de arco, faça um setor de raio $8$ m. Qual a nova abertura e a nova área?
+:::resposta
+A volta inteira mede $16\pi$ m. O arco ocupa $4\pi/(16\pi)=1/4$ da volta, portanto a abertura é $90^\circ$. A área vale $4\pi\cdot8/2=16\pi$ m². Manter o arco e aumentar o raio fez a área crescer.
 :::

@@ -55,3 +55,29 @@ Para essa equação, alguém obteve $-3$ e $1/2$. O produto confere. E a soma?
 :::resposta
 A soma encontrada é $-5/2$. Deveria ser $-b/a=5/2$. Os dois sinais trocados sugerem que se usou $b$ no numerador em vez de $-b$.
 :::
+
+## Quando o discriminante é negativo
+
+Em $x^2-6x+13=0$, temos $\Delta=36-52=-16$. Completando o quadrado, a equação pede $(x-3)^2=-4$. Não existe tal quadrado entre os reais. Para dar sentido a esse pedido podemos trabalhar com números da forma $u+vi$, onde $u,v$ são reais e a nova unidade satisfaz $i^2=-1$.
+
+Com a distributividade, $(2i)^2=4i^2=-4$ e $(-2i)^2=-4$. Portanto encontramos $x=3+2i$ ou $x=3-2i$. Para conferir, a soma das raízes é seis e o produto $(3+2i)(3-2i)=9-(2i)^2=13$. Esses números com partes imaginárias opostas e a mesma parte real formam um par de conjugados. A [construção dos complexos por pares de reais](?leitura=complex-unit) justifica as operações usadas aqui.
+
+Em geral, partindo de $(2ax+b)^2=\Delta$ com coeficientes reais, $a\ne0$ e $\Delta<0$, tome $s=\sqrt{-\Delta}>0$. O número $is$ tem quadrado $-s^2=\Delta$. A diferença de quadrados dá
+
+$$
+(2ax+b-is)(2ax+b+is)=0.
+$$
+
+Em $\mathbb C$ um produto só pode ser zero quando algum fator é zero. De fato, se o primeiro for diferente de zero, podemos multiplicar por seu [inverso](?leitura=complex-operations). Obtemos assim exatamente as duas raízes
+
+$$
+x=\frac{-b\pm i\sqrt{-\Delta}}{2a}.
+$$
+
+O gráfico da função quadrática de variável real continua sem tocar o eixo horizontal. As novas soluções pertencem a um conjunto mais amplo que o das abscissas desse desenho.
+
+:::tente
+Resolva $2x^2+4x+5=0$ nos reais e nos complexos. Confirme o produto das duas raízes.
+:::resposta
+O discriminante é $16-40=-24$. Não há solução real. Nos complexos, $x=(-4\pm i\sqrt{24})/4=-1\pm i\sqrt6/2$. O produto dos conjugados é $1+6/4=5/2$, igual a $c/a$.
+:::

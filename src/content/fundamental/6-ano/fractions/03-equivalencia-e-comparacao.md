@@ -36,6 +36,20 @@ $$
 
 A igualdade também vale para $k$ inteiro negativo, pois $k/k=1$ sempre que $k\ne0$. Com $k=0$ a nova fração seria indefinida.
 
+### Mudar a graduação sem mudar a medida
+
+Na primeira barra do modelo, marque $3/4$. A segunda barra divide cada quarto em três. Antes de tocar no controle de subdivisão, preveja onde terminará a tinta se cada quarto for dividido em cinco.
+
+:::modelo equivalencia
+
+A extremidade pintada deve continuar na marca de três quartos. Com cinco subdivisões, há vinte partes no total e quinze pintadas. Se mudássemos somente o denominador de 4 para 20 e mantivéssemos o numerador 3, o trecho colorido encolheria para um quinto do original.
+
+:::tente
+Tente obter $10/15$ na segunda barra começando por uma fração irredutível na primeira. Que fator deve ser escolhido e como encontrá-lo sem testar um de cada vez?
+:::resposta
+Queremos o maior número pelo qual seja possível dividir simultaneamente 10 e 15. É 5, pois os divisores de 10 são 1, 2, 5 e 10, e o maior que também divide 15 é 5. Escolha $2/3$ e cinco subdivisões.
+:::
+
 ## Como saber que a simplificação terminou
 
 Na direção inversa, agrupamos quadradinhos. Em $12/18$, agrupar de dois em dois dá $6/9$. Agrupar de três em três dá então $2/3$. Nenhum inteiro maior que um divide simultaneamente 2 e 3. Chegamos à forma **irredutível**.

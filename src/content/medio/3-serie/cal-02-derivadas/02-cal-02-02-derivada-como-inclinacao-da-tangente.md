@@ -112,3 +112,35 @@ $$
 $$
 
 O denominador tende a $2y(x)>0$. O limite existe e confirma a inclinação. Esse procedimento de derivar a relação que liga $x$ a $y$ chama-se **derivação implícita**. Em $(5,0)$, a divisão por $y$ seria inválida. Ali o raio é horizontal e a tangente é vertical.
+
+## Taxas relacionadas por uma medida comum
+
+Uma escada rígida de 5 metros escorrega ao longo de uma parede. O pé se afasta a $0{,}6$ m/s. No instante em que está a 3 m da parede, a que velocidade desce a ponta superior?
+
+Escreva $x(t)$ para a distância do pé à parede e $y(t)$ para a altura da ponta. Pela rigidez da escada, $x(t)^2+y(t)^2=25$ em todo o movimento. A relação vale num intervalo de tempo. Já $x(t)=3$ vale no instante escolhido. Se substituíssemos o 3 antes de derivar, trataríamos uma medida em movimento como constante.
+
+Derivando em relação ao tempo pela regra da cadeia,
+
+$$
+2x(t)x'(t)+2y(t)y'(t)=0.
+$$
+
+Quando $x=3$, temos $y=\sqrt{25-9}=4$. Agora sim substituímos os valores. A igualdade dá $y'=-(3/4)\cdot0{,}6=-0{,}45$ m/s. O sinal negativo acompanha a diminuição de altura. A inclinação $-3/4$ mede metros verticais por metro horizontal. Multiplicá-la pela velocidade horizontal deu metros verticais por segundo.
+
+:::tente
+Quando o pé estiver a 4 m da parede, mantendo a mesma velocidade horizontal, a ponta descerá mais ou menos depressa? O cálculo permite estender o modelo até $y=0$?
+:::resposta
+Agora $y=3$ e $y'=-(4/3)\cdot0{,}6=-0{,}8$ m/s. A descida é mais rápida. Ao chegar a $y=0$, a expressão $-xx'/y$ deixa de fazer sentido. Uma velocidade horizontal positiva até o extremo não permitiria uma velocidade vertical finita ali.
+:::
+
+## Uma taxa de volume convertida em taxa de altura
+
+Um tanque cônico com vértice embaixo mede 6 m de altura e tem raio de 3 m na boca. Entram 2 m³ de água por minuto. Para obter a velocidade de subida do nível, chame de $h$ a altura da água e de $r$ o raio da superfície. Os dois variam. Os triângulos semelhantes de uma seção pelo eixo dão $r/h=3/6$ quando $h>0$.
+
+O volume é $V=\pi r^2h/3$. Substituindo $r=h/2$, temos $V=\pi h^3/12$. Agora a derivada em relação ao tempo é $V'=(\pi h^2/4)h'$. Quando $h=2$, a taxa de subida é $2/\pi$ m/min. Quando $h=4$, cai para $1/(2\pi)$ m/min. A seção horizontal quadruplicou de área, por isso a mesma vazão produz um quarto da subida.
+
+:::tente
+No tanque cônico, à altura de 2 m, qual é a taxa de crescimento do raio da superfície? Por que não se pode tomar $r=3$ desde o começo?
+:::resposta
+A semelhança dá $r=h/2$ durante todo o enchimento, logo $r'=h'/2=1/\pi$ m/min no instante pedido. O raio de 3 m corresponde apenas à boca do tanque. Usá-lo em todas as alturas deixaria a área superficial constante, como se a água estivesse num recipiente cilíndrico.
+:::

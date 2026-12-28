@@ -47,3 +47,31 @@ Se trocarmos somente o segundo membro da segunda equação por 2, que pares sobr
 :::resposta
 A substituição produzirá $-2=2$. Essa afirmação é sempre falsa. Nenhum par da primeira reta está na segunda.
 :::
+
+## Eliminar uma incógnita de cada vez
+
+O sistema abaixo permite encontrar três números quando se conhecem a soma total e duas somas com repetições.
+
+$$
+\begin{aligned}
+x+y+z&=6,\\
+2x+y+3z&=13,\\
+x+3y+2z&=13.
+\end{aligned}
+$$
+Conserve a primeira equação. Retire da segunda o dobro da primeira e retire da terceira a primeira. As duas condições novas ficam
+$$
+-y+z=1,\qquad 2y+z=7.
+$$
+
+Essas operações não perderam informações. Somar novamente o dobro da primeira à segunda e uma cópia da primeira à terceira recupera o sistema de partida. O que ganhamos foi um sistema menor com apenas $y$ e $z$.
+
+Subtraindo da última condição a anterior, temos $3y=6$ e $y=2$. Então $z=1+y=3$. Voltando à primeira equação, $x=6-2-3=1$. As somas originais ficam $1+2+3=6$, $2+2+9=13$ e $1+6+6=13$.
+
+Numa representação geométrica, cada equação linear com três incógnitas e algum coeficiente não nulo representa um plano. Aqui o encontro dos três planos é um único ponto. A aula [Sistemas por matrizes](?leitura=matrices-systems-solving) mostra como registrar as mesmas operações apenas com os coeficientes e como reconhecer variáveis livres.
+
+:::tente
+Se trocarmos a terceira condição original por $3x+2y+4z=19$, permanece a unicidade? Descreva todos os trios reais.
+:::resposta
+A nova condição é a soma das duas primeiras, portanto não restringe mais o sistema. Temos $-y+z=1$. Ponha $y=t$, então $z=1+t$ e $x=6-t-(1+t)=5-2t$. Todo trio $(5-2t,t,1+t)$, com $t$ real, satisfaz as três igualdades.
+:::

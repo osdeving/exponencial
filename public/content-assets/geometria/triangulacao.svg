@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 240" role="img" aria-labelledby="t" font-family="system-ui,sans-serif" font-size="19" text-anchor="middle" font-weight="600" fill="#172e42">
+<title id="t">Uma diagonal interna divide a chapa em dois quadriláteros</title>
+<rect width="550" height="240" rx="6" fill="#fcfcfa"/>
+<g transform="translate(0 0)">
+<path d="M24 208 L132 28 240 208 204 172 132 136 60 172Z" stroke="#152f47" fill="#d2f1e5" stroke-width="3" stroke-linejoin="round"/>
+<path d="M24 208H240 M48 136H216" fill="none" stroke="#ae401d" stroke-width="2.7" stroke-dasharray="7 4"/>
+<path d="M132 28V136" stroke="#056344" stroke-width="4"/>
+<text x="14" y="228">A</text>
+<text x="132" y="20">B</text>
+<text x="250" y="228">C</text>
+<text x="204" y="199">D</text>
+<text x="132" y="163">E</text>
+<text x="60" y="199">F</text>
+</g><g transform="translate(282 0)">
+<path d="M24 208 L132 28 240 208 204 172 132 136 60 172Z" stroke="#152f47" fill="#d2f1e5" stroke-width="3" stroke-linejoin="round"/>
+<path d="M60 172 L132 28 204 172 132 136Z" fill="#b3def6"/><path d="M60 172 L132 28 204 172" fill="none" stroke="#116393" stroke-width="3"/>
+<path d="M132 28V136" stroke="#056344" stroke-width="4"/>
+<text x="14" y="228">A</text>
+<text x="132" y="20">B</text>
+<text x="250" y="228">C</text>
+<text x="204" y="199">D</text>
+<text x="132" y="163">E</text>
+<text x="60" y="199">F</text>
+</g>
+</svg>

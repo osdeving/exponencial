@@ -36,3 +36,25 @@ Não. O resultado fica 1% menor.
 
 ### Explicação
 $1{,}1\cdot0{,}9=0{,}99$. A queda incidiu sobre uma base maior.
+
+## Questão 951
+
+### Enunciado
+Num exemplo em que 12% de imposto são acrescentados à base e o preço final é 336 reais, qual o imposto?
+
+### Resposta
+36 reais.
+
+### Explicação
+O total representa 112 partes. Divida 336 por 112 e tome 12 partes de 3 reais cada.
+
+## Questão 952
+
+### Enunciado
+Uma comissão de 4% incide sobre o preço após desconto de 25%. A etiqueta marcava 600 reais. Quanto rende a venda?
+
+### Resposta
+18 reais.
+
+### Explicação
+O preço efetivo é $600(1-0{,}25)=450$. Tome $4/100$ dessa quantia, e não da etiqueta.

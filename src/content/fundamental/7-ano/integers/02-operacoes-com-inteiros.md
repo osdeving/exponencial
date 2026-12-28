@@ -3,7 +3,7 @@ id: integers-operations
 topicId: integers
 title: Operações com Números Inteiros
 difficulty: Médio
-estimatedMinutes: 17
+estimatedMinutes: 22
 order: 2
 summary: Trabalha adição, subtração, multiplicação, divisão e potenciação com números inteiros.
 status: ready
@@ -73,3 +73,21 @@ Nos dois casos $2x=-6$. Na primeira expressão tomamos o oposto do quadrado, $-9
 3. Calcule $(-6)\cdot(-4)$.
 4. Calcule $(-36)\div 9$.
 5. Resolva $12 - 4\cdot(-3) + (-10)$.
+
+## Somar e retirar fichas com sinal
+
+Uma ficha positiva vale uma unidade e uma negativa vale o oposto de uma unidade. Um par com uma ficha de cada sinal vale zero. Podemos acrescentar esse par ou retirá-lo sem alterar o valor do tabuleiro.
+
+Comece com duas positivas. Para calcular $2-(-3)$ retirando fichas, precisaríamos tirar três negativas. Não há nenhuma à vista. Adicione três pares nulos. Agora há cinco positivas e três negativas, e o saldo continua sendo 2. Retire as três negativas. Restam as cinco positivas. É por isso que subtrair $-3$ aumentou o valor em três.
+
+:::modelo inteiros
+
+Refaça a experiência juntando quatro pares nulos em vez de três. Depois de retirar as três negativas, ficam seis positivas e uma negativa. O resultado continua sendo cinco. A possibilidade de usar quantidades diferentes de pares nulos não torna a subtração ambígua.
+
+Se houver $p$ positivas e $n$ negativas, juntar $k$ pares altera as contagens para $p+k$ e $n+k$. Na diferença $(p+k)-(n+k)$ as parcelas extras se anulam. Retirar $b$ negativas, depois de garantir que haja quantidade suficiente, transforma o saldo em $p-(n-b)=(p-n)+b$. A representação por [pares de naturais](?leitura=fundamentos-aritmetica-03) dá uma construção formal dessa mesma ideia.
+
+:::tente
+Partindo de duas positivas, represente a conta $2-5$ apenas juntando pares nulos e retirando positivas. Qual é a quantidade mínima de pares a acrescentar? E se, em vez de subtrair 5, você somar $-5$?
+:::resposta
+Faltam três positivas para podermos tirar cinco, então juntamos três pares. Depois da retirada ficam três negativas. Para somar $-5$, junte cinco negativas às duas positivas iniciais e retire dois pares nulos. Os caminhos diferem, mas os saldos coincidem em $-3$.
+:::

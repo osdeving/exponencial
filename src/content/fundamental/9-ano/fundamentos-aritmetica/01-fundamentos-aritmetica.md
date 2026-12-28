@@ -3,7 +3,7 @@ id: fundamentos-aritmetica-01
 topicId: fundamentos-aritmetica
 title: Naturais, sucessor e indução
 difficulty: Médio
-estimatedMinutes: 25
+estimatedMinutes: 34
 order: 1
 summary: Os números naturais e a definição de adição
 status: ready
@@ -56,6 +56,47 @@ Na segunda parte de uma demonstração por indução, admite-se $P(n)$ para dedu
 
 Considere a afirmação “$n$ é sucessor de algum natural”. A passagem de $n$ a $S(n)$ funciona sem dificuldade, pois $S(n)$ é sucessor do próprio $n$. No entanto, a afirmação é falsa em zero, pelo terceiro axioma. O passo de indução sozinho não basta. Se a propriedade só se pretende válida a partir de 1, podemos aplicar a indução usual à afirmação sobre $S(n)$. A proposição 1 garante que assim se percorrem todos os naturais positivos.
 
+## Por que uma definição por recursão determina uma função
+
+Imagine uma lâmpada inicialmente apagada, com um botão que troca o estado a cada toque. O estado depois de dois toques é conhecido. Podemos também obter o estado depois de qualquer quantidade de toques que nos seja dada. Há, porém, duas questões matemáticas. As instruções podem entrar em conflito em alguma etapa? Há uma função única que reúna as respostas para todos os naturais?
+
+Fixe um conjunto $E$ de estados, um estado inicial $e\in E$ e uma transição $T:E\to E$. Queremos uma função $f:\mathbb N\to E$ com
+
+$$
+f(0)=e,\qquad f(S(n))=T(f(n)).
+$$
+
+Um par $(n,x)$ registra a afirmação de que o estado em $n$ é $x$. Uma coleção de pares é uma relação. Se cada $n$ tiver um único $x$ associado, a relação é o gráfico de uma função. Para construir o gráfico, começaremos aceitando até coleções que dão várias respostas no mesmo índice.
+
+### A menor relação que obedece às instruções
+
+Considere todas as relações $R\subseteq\mathbb N\times E$ com duas propriedades.
+
+1. O par $(0,e)$ pertence a $R$.
+2. Se $(n,x)$ pertence a $R$, também $(S(n),T(x))$ pertence a $R$.
+
+Há pelo menos uma, o produto inteiro $\mathbb N\times E$. Chame $G$ à interseção dessas relações, isto é, guarde só os pares que aparecem em todas. Cada relação contém o par inicial, logo $G$ também o contém. Se um par aparece em todas, a regra assegura que seu sucessor aparece em todas. Portanto $G$ satisfaz as duas exigências e está contida em qualquer relação que as satisfaça.
+
+A propriedade decisiva é que cada par de $G$ ou é o inicial ou surgiu de um passo aplicado a outro par de $G$. Para prová-la, forme
+
+$$
+H=\{(0,e)\}\cup\{(S(n),T(x)):(n,x)\in G\}.
+$$
+
+Já vimos que $H\subseteq G$. Ora, $H$ contém o par inicial. Qualquer par de $H$ também está em $G$, de modo que seu sucessor pertence a $H$ pela própria definição de $H$. Então $H$ satisfaz as duas exigências. Pela minimalidade de $G$, segue $G\subseteq H$. Provamos $G=H$.
+
+### Uma resposta para cada índice
+
+Em zero, o único par possível é $(0,e)$, pois zero não é sucessor. Suponha que em $n$ exista exatamente o par $(n,x)$. Em $S(n)$ há o par $(S(n),T(x))$. Se também houver $(S(n),y)$, pela descrição de $H$ ele veio de algum $(m,z)\in G$ com $S(m)=S(n)$ e $T(z)=y$. A injetividade do sucessor dá $m=n$. A hipótese de indução dá $z=x$. Logo $y=T(x)$.
+
+Pela indução, $G$ é o gráfico da função procurada. Se outra função obedecesse às mesmas instruções, seu gráfico conteria $G$ e já teria uma resposta em cada índice. Nenhum par adicional seria possível. Isso estabelece o **teorema da recursão**. A possibilidade de definir uma função para qualquer escolha de $E,e,T$, com essa unicidade, é a propriedade universal dos naturais com zero e sucessor.
+
+:::tente
+No exemplo da lâmpada, alguém propõe substituir os índices naturais por três marcas num disco. Depois da terceira marca o ponteiro volta à primeira. Pode existir uma função que atribua à primeira marca a lâmpada apagada e troque o estado a cada avanço?
+:::resposta
+Não. Nas três marcas teríamos apagada, acesa, apagada. A passagem seguinte obrigaria a primeira marca a ter a lâmpada acesa. No disco, a marca inicial é sucessora de outra, justamente o que um dos axiomas proíbe nos naturais. O problema ocorre ao tentar atribuir o estado a cada marca, pois a mesma marca reaparece em instantes diferentes.
+:::
+
 ## Definição da adição e lei do cancelamento
 
 Somar 2 a 3 equivale a tomar o sucessor do sucessor de 3. De modo análogo, uma vez conhecida a soma de $a$ com $b$, a soma de $a$ com o sucessor de $b$ será o sucessor da soma já conhecida.
@@ -66,7 +107,7 @@ $$
 a+0=a,\qquad a+S(b)=S(a+b).
 $$
 
-Trata-se de uma definição por **recursão**. Admitimos aqui o princípio de recursão nos naturais, segundo o qual um valor inicial e uma regra que, a cada valor, faz corresponder um único valor seguinte determinam uma única sequência. No caso presente, o valor inicial é $a$ e a regra consiste em tomar o sucessor.
+Trata-se de uma definição por **recursão**. Acabamos de provar o princípio de recursão nos naturais, segundo o qual um valor inicial e uma regra que, a cada valor, faz corresponder um único valor seguinte determinam uma única sequência. No caso presente, o valor inicial é $a$ e a regra consiste em tomar o sucessor.
 
 Em particular, $a+1=a+S(0)=S(a+0)=S(a)$. A afirmação com que iniciamos o estudo dos naturais aparece agora como consequência da definição. Para a soma proposta acima, obtemos
 

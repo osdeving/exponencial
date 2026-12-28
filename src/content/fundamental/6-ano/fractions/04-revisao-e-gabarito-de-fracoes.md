@@ -67,3 +67,33 @@ Mude só o segundo andar para $1/2+1/6$. Calcule o quociente correto e compare c
 :::resposta
 Temos $(5/6)/(4/6)=5/4$. Com a regra errada sairia $(2/5)/(2/8)=8/5$. A mudança de um único dado deixou o erro visível.
 :::
+
+## Equações com a incógnita em mais de uma fração
+
+Uma equipe leu um terço de um relatório e depois mais oito páginas. Outra leu metade do mesmo relatório e depois mais duas páginas. Se chegaram à mesma página, quantas páginas há no relatório? Suponha que ambas começaram na primeira página e leram na ordem.
+
+A segunda equipe começou com uma vantagem de $1/2-1/3=1/6$ do relatório. A primeira compensou essa diferença ao ler $8-2=6$ páginas a mais na segunda etapa. Se seis páginas são um sexto, o total é 36.
+
+Chamando o total de $x$ e igualando as páginas lidas, obtemos
+
+$$
+\frac{x}{3}+8=\frac{x}{2}+2.
+$$
+
+Multiplique **cada membro inteiro** por 6. Pela distributividade, são quatro produtos. Os denominadores 3 e 2 se cancelam, enquanto 8 e 2 viram 48 e 12.
+
+$$
+2x+48=3x+12.
+$$
+
+Retire $2x$ de ambos os lados e depois retire 12. Sobra $36=x$. Voltando ao enunciado, a primeira equipe leu $12+8$ páginas e a segunda $18+2$. As duas leituras acabam na página 20. O resultado é inteiro e nenhuma equipe precisaria ler além do fim.
+
+### Quando a barra agrupa uma soma
+
+Compare $(x+8)/3$ com $x/3+8$. Na primeira expressão, o oito também é dividido. Multiplicando por 6, o resultado é $2(x+8)=2x+16$. Na segunda expressão o resultado é $2x+48$. Ao eliminar as barras, preserve os parênteses até saber quais parcelas o numerador contém.
+
+:::tente
+Resolva $(x+2)/3-1=(x-1)/2$ e confira. Depois troque o denominador do lado direito por 3 e examine o que acontece.
+:::resposta
+Multiplicando por 6, $2(x+2)-6=3(x-1)$, ou $2x-2=3x-3$. Logo $x=1$ e os dois membros originais valem zero. Após a troca do denominador, multiplicar por 3 dá $x+2-3=x-1$. As duas expressões são idênticas, logo qualquer racional serve no domínio dos racionais. A eliminação da letra desta vez indica que a igualdade já valia para todos os valores.
+:::

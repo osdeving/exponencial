@@ -55,3 +55,47 @@ Se $x=3$ e $y=-3$, é possível calcular $F=(1/x+1/y)/(1/x-1/y)$? O que muda qua
 :::resposta
 O numerador é zero e o denominador é $2/3$. Assim $F=0$. A fração recíproca ficaria com denominador zero e não estaria definida.
 :::
+
+## Tempo de trabalho e taxa de produção
+
+Uma impressora executa certo lote em $x$ horas e outra, mais lenta, executa o mesmo lote em $x+3$ horas. Juntas terminam em duas horas. As páginas podem ser repartidas e o ritmo de cada máquina é constante. Para uma mesma quantidade de páginas, a máquina que leva mais tempo tem menor taxa. Por isso somamos os recíprocos dos tempos.
+
+$$
+\frac1x+\frac1{x+3}=\frac12,\qquad x>0.
+$$
+
+Multiplique todos os termos por $2x(x+3)$. Esse fator é positivo no domínio, de modo que a volta é possível. A primeira fração produz $2(x+3)$ e a segunda produz $2x$. O outro membro se reduz a $x(x+3)$.
+
+$$
+\begin{aligned}
+2(x+3)+2x&=x(x+3),\\
+4x+6&=x^2+3x,\\
+0&=x^2-x-6=(x-3)(x+2).
+\end{aligned}
+$$
+
+O produto é zero quando um fator é zero. O valor $-2$ resolve a igualdade algébrica original, mas tempo negativo é incompatível com o problema. Obtemos $x=3$ horas para a máquina rápida e seis para a lenta. Em duas horas elas fazem $2/3$ e $2/6$ do lote, que somam um.
+
+Para verificar a conta em unidades concretas, suponha que o lote tenha $600$ páginas. As taxas são $200$ e $100$ páginas por hora. Juntas produzem $300$ páginas por hora. A quantidade de páginas desapareceu da equação porque em cada termo usávamos o mesmo lote como unidade.
+
+:::tente
+Se uma máquina trabalha duas vezes mais depressa que a outra e juntas terminam um lote em quatro horas, quais são os tempos individuais?
+:::resposta
+Se a taxa da lenta é $v$ lote por hora, a da rápida é $2v$. Temos $3v=1/4$ e $v=1/12$. A lenta leva doze horas e a rápida, seis. A verificação é $4/12+4/6=1$.
+:::
+
+## Quando uma máquina só entra depois
+
+Suponha que a impressora rápida do primeiro exemplo trabalhe uma hora sozinha. Ela completa $1/3$ do lote, sobrando $2/3$. A partir daí, as duas juntas completam meio lote por hora. O tempo adicional é
+
+$$
+\frac{2/3}{1/3+1/6}=\frac{2/3}{1/2}=\frac43\ \text{hora}.
+$$
+
+Somando a primeira hora, o serviço dura $7/3$ horas, isto é, duas horas e vinte minutos. A barra principal agora divide a quantidade restante pela taxa conjunta. No denominador só entram as máquinas que trabalham no mesmo intervalo.
+
+:::tente
+Se a impressora lenta começar sozinha por duas horas e só então entrar a rápida, quanto tempo dura o trabalho desde o início?
+:::resposta
+A lenta produz $2/6=1/3$. Sobra o mesmo $2/3$ do exemplo. O trecho conjunto leva $4/3$ horas, mas o trecho inicial durou duas. O tempo total é $2+4/3=10/3$ horas, ou três horas e vinte minutos.
+:::

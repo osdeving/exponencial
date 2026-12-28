@@ -3,7 +3,7 @@ id: spatial-area
 topicId: spatial-geometry
 title: Área Total dos Sólidos
 difficulty: Médio
-estimatedMinutes: 28
+estimatedMinutes: 59
 order: 3
 summary: Calcular áreas de superfícies pela decomposição em figuras planas.
 status: ready
@@ -76,4 +76,66 @@ Os termos que contêm $t$ tendem a zero. O valor limite, $4\pi R^2$, equivale à
 O que ocorreria se cortássemos as faces com altura $12$ cm e base $10$ cm?
 :::resposta
 Montaríamos uma pirâmide mais baixa. Como $VM=12$ e $OM=5$, sua altura seria $\sqrt{12^2-5^2}=\sqrt{119}$ cm.
+:::
+
+## A área de uma faixa da esfera por troncos de cone
+
+A camada de espessura pequena deu $4\pi R^2$ para a área esférica. Podemos conferir a resposta medindo diretamente a superfície por faixas. O resultado resolve ainda um problema de pintura. Numa esfera de raio $10$ cm, uma faixa em torno do equador de altura $2$ cm ocupa a mesma área que a calota formada pelos últimos $2$ cm junto ao polo?
+
+Corte a esfera por um plano que contenha seu eixo. No semicírculo do corte, marque dois pontos próximos $P,Q$ e substitua o pequeno arco pela corda $PQ$ de comprimento $g$. Ao girá-la em torno do eixo, obtemos a lateral de um tronco de cone. Se as distâncias das pontas ao eixo são $r_1,r_2$, a área lateral vale $\pi(r_1+r_2)g$.
+
+Para justificar essa fórmula, prolongue a lateral até o vértice. Se os dois cones assim obtidos têm geratrizes $G_1>G_2$ e raios $r_1>r_2$, a área que procuramos é $\pi(r_1G_1-r_2G_2)$. Pela semelhança, $r_1G_2=r_2G_1$. Podemos, portanto, escrever a diferença como $\pi(r_1+r_2)(G_1-G_2)$. A diferença das geratrizes é $g$. Quando os raios são iguais, obtemos um cilindro e a expressão ainda vale. Se um raio é zero, recuperamos um cone.
+
+### O ponto médio da corda
+
+Seja $M$ o meio de $PQ$ e seja $d$ a distância do centro da esfera a $M$. A distância de $M$ ao eixo é $(r_1+r_2)/2$. O segmento do centro a $M$ é perpendicular à corda. Se a corda faz ângulo $\theta$ com a vertical, esse segmento faz o mesmo ângulo com a horizontal. A distância de $M$ ao eixo é, portanto, $d\cos\theta$. A altura vertical da faixa é $h=g\cos\theta$. Substituindo na fórmula do tronco, obtemos
+
+$\pi(r_1+r_2)g=2\pi d\,g\cos\theta=2\pi d h$.
+
+Divida agora o arco inteiro da faixa em muitas cordas. Chamando a maior delas de $\ell$, todas as distâncias $d$ ficam entre $\sqrt{R^2-\ell^2/4}$ e $R$, pois $d^2+(g/2)^2=R^2$. Se a faixa toda tem altura $H$, as alturas pequenas somam $H$. Logo a soma das áreas laterais fica entre
+
+$2\pi H\sqrt{R^2-\ell^2/4}$ e $2\pi HR$.
+
+Quando as cordas se tornam arbitrariamente pequenas, os dois limites coincidem. A área da faixa é $2\pi RH$, mesmo quando uma de suas extremidades chega ao polo. Para a esfera inteira, $H=2R$ devolve $4\pi R^2$. Tanto a faixa equatorial como a calota do exemplo ocupam $2\pi\cdot10\cdot2=40\pi$ cm². Perto do polo a volta é menor, porém a superfície se inclina mais em relação à vertical.
+
+:::tente
+Num globo de raio $R$, que fração da superfície fica entre as latitudes $30^\circ$ sul e $30^\circ$ norte? E qual fração fica ao norte de $30^\circ$ norte?
+:::resposta
+As alturas dos dois paralelos são $-R\sin30^\circ=-R/2$ e $R/2$. A faixa central tem altura $R$, logo área $2\pi R^2$, metade da esfera. A calota norte tem altura $R-R/2=R/2$ e área $\pi R^2$, um quarto da superfície.
+:::
+
+## Da malha de coordenadas à definição de área de superfície
+
+Ao medir um pedaço de superfície lisa, a malha que desenhamos no papel pode se deformar ao ser transportada para a superfície. Considere uma posição $X(u,v)$ no espaço, descrita por dois parâmetros. Mantendo $v$ fixo e variando $u$ de uma quantidade pequena $\Delta u$, o deslocamento dividido por $\Delta u$ aproxima a direção tangente com sua escala. Chamamos o vetor limite de derivada parcial $X_u$. A variação do outro parâmetro fornece $X_v$.
+
+Uma célula pequena tem como aproximação no plano tangente o paralelogramo de lados $X_u\Delta u$ e $X_v\Delta v$. A área desse paralelogramo vale
+
+$\lVert X_u\times X_v\rVert\Delta u\Delta v$.
+
+Aqui o produto vetorial tem módulo igual ao produto dos comprimentos pelo seno do ângulo entre as direções, isto é, base vezes altura. Se as direções são perpendiculares, basta multiplicar seus comprimentos. Definimos a área de uma superfície regular parametrizada pelo limite das somas dessas áreas tangentes quando a maior dimensão das células tende a zero. Essa soma limite é uma **integral de superfície**.
+
+Exigimos nesta construção que as derivadas sejam contínuas e que os dois vetores tangentes sejam independentes no interior da malha. Assim o fator de área é contínuo e, em cada retângulo fechado regular, a diferença entre usar seu maior e seu menor valor em cada célula tende a zero com o refinamento. A parametrização deve percorrer cada parte uma só vez, salvo fronteiras de área nula. Se a mesma superfície for varrida duas vezes, a soma contará sua área em dobro.
+
+### A esfera medida pela altura e pela longitude
+
+Use como parâmetros a longitude $\lambda$ em radianos e a altura $z$ acima ou abaixo do equador. O raio do paralelo é $\rho=\sqrt{R^2-z^2}$. A posição na esfera é
+
+$X(\lambda,z)=(\rho\cos\lambda,\rho\sin\lambda,z)$.
+
+Um aumento pequeno de longitude percorre o paralelo à razão de $\rho$ unidades de comprimento por radiano. O vetor tangente correspondente tem módulo $\rho$. Para variar $z$ com a longitude fixa, andamos pelo meridiano, direção perpendicular à primeira. Precisamos calcular a razão entre o avanço no meridiano e a subida vertical.
+
+Em duas alturas $z$ e $z+\Delta z$, escreva $\rho$ e $\rho'$ para os respectivos raios. A diferença dos quadrados fornece
+
+$(\rho'-\rho)(\rho'+\rho)=-2z\Delta z-(\Delta z)^2$.
+
+Divida por $\Delta z(\rho'+\rho)$ e deixe $\Delta z$ tender a zero. Para $\lvert z\rvert<R$, o quociente $(\rho'-\rho)/\Delta z$ tende a $-z/\rho$. A cada unidade de subida, a variação horizontal instantânea tem, em módulo, essa razão absoluta. Pelo teorema de Pitágoras, o vetor tangente do meridiano tem módulo $\sqrt{1+z^2/\rho^2}=R/\rho$.
+
+O fator de área é, portanto, $\rho(R/\rho)=R$, constante. Uma região com largura angular $\Delta\lambda$ e altura $H$ ocupa exatamente $R\Delta\lambda H$. Para a volta inteira, recuperamos $2\pi RH$. Podemos aproximar os polos pelas alturas internas, pois a área que falta, de altura total $\varepsilon$, é $2\pi R\varepsilon$ pelo cálculo independente dos troncos. Ela desaparece no limite.
+
+Na esfera, a soma das áreas tangentes, a aproximação por troncos e a razão entre volume da camada e espessura concordam. O cálculo explica também por que projetar os paralelos sobre um cilindro de raio $R$, mantendo a altura e a longitude, conserva áreas. No cilindro a largura correspondente é $R\Delta\lambda$ e a altura é $H$. Os comprimentos em cada direção, separadamente, podem mudar.
+
+:::tente
+Um globo de raio $12$ cm será pintado entre duas longitudes que diferem em $45^\circ$ e entre as alturas $-3$ e $5$ cm. Que área receberá tinta?
+:::resposta
+A abertura é um oitavo de volta, ou $\pi/4$ radianos. A altura total é $5-(-3)=8$ cm. A área vale $12\cdot(\pi/4)\cdot8=24\pi$ cm². Também podemos calcular a faixa inteira, $2\pi\cdot12\cdot8=192\pi$ cm², e tomar a oitava parte.
 :::

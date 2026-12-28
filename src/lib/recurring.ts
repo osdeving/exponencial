@@ -1,6 +1,6 @@
 // O comprimento das cadeias é parte do dado. "03" e "3" dão períodos distintos.
 export function recurring(whole:string,prefix:string,period:string){
-  if(!/^\d{1,5}$/.test(whole)||!/^\d{0,5}$/.test(prefix)||!/^\d{1,6}$/.test(period))return null;
+  if(!/^\d{1,24}$/.test(whole)||!/^\d{0,24}$/.test(prefix)||!/^\d{1,32}$/.test(period))return null;
   const base=10n**BigInt(prefix.length);
   const shift=base*10n**BigInt(period.length);
   const left=BigInt(whole+prefix),right=BigInt(whole+prefix+period);

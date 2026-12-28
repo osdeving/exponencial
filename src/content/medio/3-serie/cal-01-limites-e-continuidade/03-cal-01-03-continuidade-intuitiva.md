@@ -57,3 +57,29 @@ Uma função vale $x^2$ para $x\le3$ e $2x+k$ para $x>3$. Qual valor de $k$ torn
 :::resposta
 Pela esquerda e no ponto, obtemos 9. Pela direita, o limite é $6+k$. Igualando $6+k=9$ vem $k=3$. As duas expressões se encontram à mesma altura, embora tenham inclinações diferentes.
 :::
+
+## O limite de uma composição e o valor que ficou de fora
+
+Considere $g(x)=x^2+1$ perto de 2. A saída se aproxima de 5. Se a segunda etapa for $f(u)=1/u$, esperamos $f(g(x))\to1/5$. Para provar, comece pela última etapa. Ela determina quão perto de 5 deve ficar a saída da primeira.
+
+Para $\varepsilon>0$, a continuidade de $f$ em 5 fornece $\eta>0$ tal que $|u-5|<\eta$ implica $|f(u)-1/5|<\varepsilon$ para entradas do domínio. Como $g(x)\to5$, existe $\delta>0$ tal que $0<|x-2|<\delta$ implica $|g(x)-5|<\eta$. Substituir $u=g(x)$ completa o argumento. A tolerância de entrada da segunda etapa tornou-se a tolerância de saída da primeira.
+
+Em geral, se $g(x)\to b$ quando $x\to a$ e $f$ é contínua em $b$, então
+
+$$
+\lim_{x\to a}f(g(x))=f(b).
+$$
+
+Consideramos as entradas nas quais a composição tem sentido e supomos que elas se aproximem arbitrariamente de $a$. A prova anterior não depende das fórmulas das duas funções. Substituir 2 por $a$, 5 por $b$ e $1/5$ por $f(b)$ dá a demonstração geral. Se $g$ é contínua em $a$, então $b=g(a)$ e a composição é contínua em $a$.
+
+### Quando só conhecemos o limite da função externa
+
+Suponha apenas $\lim_{u\to b}f(u)=L$. A margem obtida de $f$ agora exige $0<|u-b|<\eta$. A etapa inicial pode, porém, produzir $u=b$ exatamente. Se $g(x)\ne b$ em alguma vizinhança perfurada de $a$, podemos restringir $\delta$ a essa vizinhança e a mesma prova dá limite $L$. Também não há dificuldade se $f(b)=L$.
+
+Para ver o risco, faça $f(0)=7$ e $f(u)=1$ para todo $u\ne0$. O limite de $f$ em zero é 1. A função constante $g(x)=0$ tende a zero, mas $f(g(x))$ vale 7 em todas as entradas. A hipótese sobre o ponto omitido decide a resposta.
+
+:::tente
+Com essa mesma $f$, compare as composições em $x\to0$ quando $g(x)=x^2$ e quando $g(x)=\max\{x,0\}$.
+:::resposta
+Para $g(x)=x^2$, toda entrada não nula produz uma saída não nula, logo a composição vale 1 na vizinhança perfurada e tende a 1. Na segunda função, as entradas negativas vão a zero e dão 7 na composição. As positivas dão 1. Os limites laterais são diferentes, mesmo com $g(x)\to0$ nos dois lados.
+:::

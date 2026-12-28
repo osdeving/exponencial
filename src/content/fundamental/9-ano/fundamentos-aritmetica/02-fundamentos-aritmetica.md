@@ -3,7 +3,7 @@ id: fundamentos-aritmetica-02
 topicId: fundamentos-aritmetica
 title: As leis da soma e da multiplicação
 difficulty: Médio
-estimatedMinutes: 30
+estimatedMinutes: 32
 order: 2
 summary: Propriedades das operações em ℕ
 status: ready
@@ -161,6 +161,30 @@ Segue a igualdade para todo natural $c$.
 Sem recorrer à subtração, prove que $a<b$ equivale a $S(a)\le b$. Pode haver algum natural estritamente entre $a$ e $S(a)$?
 :::resposta
 Se $a<b$, escreva $b=a+t$ com $t\ne0$. Como $t=S(u)$, vem $b=a+S(u)=S(a)+u$. Logo $S(a)\le b$. No sentido contrário, de $b=S(a)+u$ obtemos $b=a+S(u)$, e $S(u)\ne0$. Um natural $c$ entre $a$ e $S(a)$ satisfaria ao mesmo tempo $S(a)\le c$ e $c<S(a)$, o que é impossível pela antissimetria.
+:::
+
+## Por que a ordem da contagem não altera o total
+
+Distribua quatro fichas sobre a mesa e associe a cada uma um dos números $1,2,3,4$, sem reusar número nem deixar ficha de fora. Ao numerá-las de outra maneira, a mesma ficha pode receber outro número. Para sabermos que o total continuará sendo quatro, precisamos excluir a possibilidade de uma segunda numeração completa com, digamos, cinco números.
+
+Escreva $I_n=\{k\in\mathbb N:1\le k\le n\}$. Em particular $I_0=\varnothing$. Um conjunto $A$ tem **cardinalidade finita** $n$ se há uma bijeção entre $I_n$ e $A$. Bijeção significa que cada índice aponta para um elemento e cada elemento recebe exatamente um índice. Duas numerações completas, uma com $m$ índices e outra com $n$, permitiriam emparelhar $I_m$ e $I_n$. Bastaria associar os índices dados à mesma ficha.
+
+### Não há duas numerações de comprimentos diferentes
+
+Provemos por indução sobre $n$ que, para todo $m$, uma bijeção $I_m\to I_n$ obriga $m=n$. Para $n=0$ nenhum elemento teria onde chegar, portanto $m=0$.
+
+Suponha o resultado para $n$. Dada uma bijeção de $I_m$ em $I_{n+1}$, sabemos que $m>0$, pois o último índice da chegada tem uma origem. Caso o último índice $m$ não aponte para $n+1$, troque a imagem de $m$ com a do índice que aponta para $n+1$. A troca só permuta dois destinos e mantém a bijeção. Agora remova o último par. Sobra uma bijeção entre $I_{m-1}$ e $I_n$. A hipótese dá $m-1=n$, de onde $m=n+1$. Isso também prova que uma contagem correta não depende do percurso escolhido.
+
+### Quando somar e quando multiplicar
+
+Se duas caixas sem fichas em comum contêm $m$ e $n$ fichas, conserve os índices da primeira e substitua cada índice $j$ da segunda por $m+j$. Os dois intervalos não se cruzam e, juntos, cobrem $I_{m+n}$. É essa bijeção que justifica a soma. Se uma mesma ficha aparecesse nas duas listas, ela receberia dois índices.
+
+Ao formar pares com uma ficha de cada caixa, fixe a primeira. Ela produz $n$ pares. Primeiras fichas diferentes geram grupos disjuntos. A soma de $m$ parcelas iguais a $n$ é $mn$. A interpretação inclui a caixa vazia, que produz zero pares.
+
+:::tente
+Mostre que, ao retirar uma ficha de uma caixa com $n+1$ fichas, ficam exatamente $n$, mesmo que a ficha retirada não tivesse o último número.
+:::resposta
+Se a ficha tem índice $j$, troque sua etiqueta com a de índice $n+1$. A correspondência entre fichas e índices continua biunívoca. Remova a ficha agora etiquetada com $n+1$. Os índices restantes são exatamente os de $I_n$. A unicidade demonstrada acima impede qualquer outro total.
 :::
 
 **Leitura de apoio**

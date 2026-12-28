@@ -3,7 +3,7 @@ id: fundamentos-aritmetica-04
 topicId: fundamentos-aritmetica
 title: Divisão, resto e divisibilidade
 difficulty: Médio
-estimatedMinutes: 25
+estimatedMinutes: 28
 order: 4
 summary: Divisão e divisibilidade
 status: ready
@@ -99,6 +99,26 @@ Chamamos $sa+tb$ de *combinação inteira* de $a$ e $b$. Em particular, $d$ divi
 Um vetor circular tem oito posições. A partir da posição 2, um programa retrocede 21 casas. Que posição alcança? Como corrigir um resto negativo sem alterar a posição final?
 :::resposta
 O deslocamento leva ao índice bruto $2-21=-19$. A divisão truncada dá $-19=8(-2)-3$. Para tornar o resto não negativo, acrescente 8 a ele e diminua o quociente em uma unidade. Segue $-19=8(-3)+5$. O índice é 5. Para divisor positivo $d$, o resto truncado negativo está entre $-d$ e zero, de modo que somar $d$ uma vez já produz um resto em $[0,d)$.
+:::
+
+## Divisor negativo e convenções de resto
+
+A igualdade $-19=(-8)\cdot2-3$ é exata. O problema de usá-la para numerar oito posições é que $-3$ fica fora de $0,\ldots,7$. Queremos que o intervalo permitido para o resto dependa do tamanho do divisor, e não do seu sinal. A convenção euclidiana para qualquer $d\ne0$ é
+
+$$
+n=dq+r,\qquad 0\le r<|d|.
+$$
+
+Se $d<0$, faça primeiro a divisão por $|d|$. De $n=|d|Q+r$ e $|d|=-d$ vem $n=d(-Q)+r$. Portanto, trocamos o sinal do quociente e conservamos o resto. Se houvesse outra solução, a troca inversa produziria duas soluções para o divisor positivo. A unicidade já demonstrada descarta essa possibilidade.
+
+Para $-19$ e $-8$, de $-19=8(-3)+5$ obtemos $-19=(-8)3+5$. Observe a correção se partirmos da conta truncada. O resto aumentou de $-3$ para $5$ e o quociente passou de 2 para 3. A parcela $dq$ diminuiu em oito, compensando o aumento do resto.
+
+A divisibilidade $d\mid n$ exige somente que exista inteiro $k$ com $n=dk$. Para $d\ne0$ isso equivale a obter resto zero. Na definição por existência, $0\mid0$ é verdadeira, pois $0=0k$. Ainda assim, uma divisão por zero nunca satisfaria $0\le r<|0|$. Confundir esses dois enunciados atribuiria um quociente a uma condição que trata apenas da existência de um múltiplo.
+
+:::tente
+Um programa devolveu $q=-2$ e $r=-1$ para certo dividendo e divisor $d=-5$, preservando a igualdade $n=dq+r$. Identifique o dividendo e corrija o resultado para a convenção euclidiana. Poderia ser a divisão usual com truncamento em direção a zero?
+:::resposta
+O dividendo é $(-5)(-2)-1=9$. Aumente o resto em 5 e o quociente em uma unidade. Obtemos $9=(-5)(-1)+4$. Truncar $9/(-5)=-1{,}8$ daria $-1$, por isso o par inicial não era o do truncamento em direção a zero.
 :::
 
 **Leitura de apoio**

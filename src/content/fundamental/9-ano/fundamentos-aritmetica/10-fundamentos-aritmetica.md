@@ -3,7 +3,7 @@ id: fundamentos-aritmetica-10
 topicId: fundamentos-aritmetica
 title: Expoentes negativos e fracionários
 difficulty: Difícil
-estimatedMinutes: 35
+estimatedMinutes: 41
 order: 10
 summary: Até onde podemos estender os expoentes?
 status: ready
@@ -84,6 +84,56 @@ A hipótese sobre a base impede uma ambiguidade. Com base $-8$, aplicar a regra 
 Calcule $(16/81)^{-3/4}$. Justifique por que extrair a raiz quarta antes de aplicar o expoente $-3$ dá o mesmo resultado que usar diretamente a definição.
 :::resposta
 A raiz quarta positiva de $16/81$ é $2/3$. Como a base é positiva, a regra da potência de potência dá $[(16/81)^{1/4}]^{-3}=(16/81)^{-3/4}$. Inverter e elevar ao cubo produz $(3/2)^3=27/8$. De fato, a quarta potência desse resultado é $(3/2)^{12}=(81/16)^3$, a quantidade cuja raiz se procurava.
+:::
+
+## O que significa elevar dois a um expoente irracional
+
+Se pudéssemos fazer um deslocamento de tamanho $\sqrt2$ no controle de escala, que fator deveria aparecer no visor? A desigualdade $1{,}41^2<2<1{,}42^2$ situa esse fator entre $2^{141/100}$ e $2^{142/100}$, desde que a escala continue crescente. Melhorar a aproximação do expoente estreita o intervalo das entradas. Precisamos provar que o intervalo das **saídas** também encolhe o suficiente para determinar um único número.
+
+Fixe $a>1$. Para um racional positivo $h=p/q$, temos $a^p>1$ e, portanto, a raiz positiva $a^h$ supera 1. Se $r<s$ são racionais, $a^s=a^r a^{s-r}>a^r$. Isso justifica o crescimento usado acima para os expoentes que já conhecemos.
+
+### Uma estimativa para passos pequenos
+
+Escreva $a^{1/n}=1+t$, com $t>0$. A desigualdade $(1+t)^n\ge1+nt$ segue por indução. Para $n=1$ há igualdade. Ao multiplicar a estimativa por $1+t$, obtemos $1+(n+1)t+nt^2$, pelo menos $1+(n+1)t$. Logo
+
+$$
+0<a^{1/n}-1\le\frac{a-1}{n}.
+$$
+
+Assim, para um passo positivo racional de no máximo $1/n$, o aumento relativo é no máximo $(a-1)/n$. Isso dá um controle sobre o erro que depende do tamanho do passo, sem pedir uma fórmula decimal para a raiz.
+
+### A definição por supremo
+
+Para qualquer real $x$, ponha
+
+$$
+a^x=\sup\{a^r:r\in\mathbb Q,\ r\le x\}.
+$$
+
+Há inteiros $L<x<U$. O conjunto contém $a^L$ e é limitado por $a^U$. O supremo existe pela [construção dos reais](?leitura=fundamentos-aritmetica-09). Se $x$ for racional, $a^x$ no sentido antigo já pertence ao conjunto e o limita. A nova definição devolve o valor anterior.
+
+Sejam $r_n\le x<s_n$ os múltiplos consecutivos de $1/n$ que cercam $x$. Podemos tomá-los entre $L$ e $U$. O próprio significado de supremo garante
+
+$$
+a^{r_n}\le a^x\le a^{s_n}.
+$$
+
+A diferença entre as pontas é $a^{r_n}(a^{1/n}-1)$, no máximo $a^U(a-1)/n$. Para qualquer tolerância positiva $\varepsilon$, um índice $n>a^U(a-1)/\varepsilon$ torna a diferença menor que ela. A escolha de um real no lugar do expoente não deixa margem para dois resultados distintos que preservem a ordem.
+
+Por exemplo, em $2^{\sqrt2}$ podemos tomar $U=2$. Os extremos com expoentes $141/100$ e $142/100$ distam no máximo $4/100$. Com três casas de aproximação no expoente a mesma garantia passa a $4/1000$.
+
+### As leis continuam valendo?
+
+Para $x<y$, escolha dois racionais $u,v$ com $x<u<v<y$. Pela definição e pelo crescimento nas frações, $a^x\le a^u<a^v\le a^y$. Para provar a lei do produto, cerque também $y$ por racionais $p_n\le y<q_n$ de distância $1/n$. Tanto $a^{x+y}$ quanto $a^x a^y$ ficam entre $a^{r_n+p_n}$ e $a^{s_n+q_n}$. Para o produto, multiplicamos as duas desigualdades de termos positivos e usamos a lei já demonstrada nos racionais.
+
+A largura desse último intervalo é no máximo $a^M((1+(a-1)/n)^2-1)$, onde $M$ é um inteiro acima de $x+y$. De fato, a razão entre as pontas é $a^{2/n}$. Expandindo o quadrado, restam parcelas proporcionais a $1/n$ e $1/n^2$. A largura tende a zero. Os dois números contidos em todos os intervalos precisam coincidir.
+
+Para $a=1$, o valor constante 1 satisfaz a lei. Para $0<a<1$, definimos $a^x=(1/a)^{-x}$. O sinal trocado faz a escala decrescer. A [aula de função exponencial](?leitura=exponential-function) usa essa estimativa para discutir continuidade e potências de potências.
+
+:::tente
+Se $x$ e $y$ são dois expoentes reais com $0\le y-x\le1/100$, por qual percentual no máximo a quantidade $3^x$ aumenta ao passar para $3^y$? A garantia depende de $x$ ser pequeno?
+:::resposta
+O aumento relativo é $(3^y-3^x)/3^x=3^{y-x}-1$. Pelo crescimento, é no máximo $3^{1/100}-1$, que a estimativa limita por $(3-1)/100=0{,}02$. A garantia é 2% para qualquer $x$. O aumento em unidades, por outro lado, multiplica esse percentual pelo valor de partida.
 :::
 
 **Leitura de apoio**

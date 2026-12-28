@@ -29,6 +29,40 @@ Um retângulo de perímetro 20 tem lados $x$ e $10-x$, com $0<x<10$. A área é 
 
 A condição $f'(a)=0$ sozinha não garante extremo. Para $x^3$ na origem, o quociente $h^3/h=h^2$ tende a zero, mas a função assume sinais opostos de cada lado.
 
+## Por que o valor extremo é atingido
+
+No terreno limitado a $2\le x\le4$, a área máxima ocorre na borda direita. Se essa borda fosse excluída, poderíamos nos aproximar dos 24 m² sem alcançá-los. Até a função $f(x)=x$ em $(0,1)$ tem essa dificuldade. O número 1 é a menor cota superior das saídas, mas nenhuma entrada permitida o produz.
+
+Para uma função real **contínua em um intervalo fechado e limitado** $[a,b]$, com $a\le b$, existem entradas que atingem o máximo e o mínimo. A demonstração usa duas vezes a divisão do intervalo ao meio. Se $a=b$, há uma única saída e o resultado é imediato.
+
+### O que a completude garante
+
+Escolha uma metade fechada de $[a,b]$, depois uma metade fechada da escolhida e prossiga. Denote por $[a_n,b_n]$ o intervalo após $n$ escolhas. Cada extremo direito limita por cima todos os extremos esquerdos, porque os intervalos estão encaixados. Pela completude dos reais, o conjunto dos extremos esquerdos tem supremo $c$. Para todo $n$,
+
+$$
+a_n\le c\le b_n,\qquad b_n-a_n=(b-a)/2^n.
+$$
+
+Como a largura pode ser tornada menor que qualquer distância positiva, nenhum outro ponto pertence a todos esses intervalos. Dada uma margem $\delta>0$ em torno de $c$, os intervalos de largura menor que $\delta$ ficam inteiros dentro dessa vizinhança.
+
+### Primeiro, provar que há uma cota
+
+Suponha que $f$ não tenha cota superior. Em pelo menos uma metade do intervalo também não há cota superior. Se ambas tivessem cotas, a maior delas serviria para o intervalo inteiro. Repita o argumento conservando sempre uma metade onde as saídas continuam ilimitadas por cima.
+
+No ponto comum $c$, a continuidade permite exigir $|f(x)-f(c)|<1$ para todas as entradas suficientemente próximas. Um dos intervalos escolhidos cabe inteiro nessa vizinhança. Nele, $f(c)+1$ é uma cota superior, em contradição com a escolha. Assim, as saídas são limitadas por cima. Aplicando o argumento a $-f$, são limitadas por baixo também.
+
+### Em seguida, alcançar a menor cota superior
+
+Considere $M=\sup\{f(x):a\le x\le b\}$, que agora sabemos existir. Ao dividir o intervalo ao meio, ao menos uma metade tem o mesmo supremo $M$. Se os dois supremos fossem menores, o maior deles seria uma cota superior das saídas de todo o intervalo, estritamente menor que $M$. Repita escolhendo sempre uma metade com supremo $M$.
+
+Se no novo ponto comum $c$ tivéssemos $f(c)<M$, tome $\varepsilon=(M-f(c))/2$. Perto de $c$, a continuidade daria $f(x)<f(c)+\varepsilon<M$. Um intervalo escolhido caberia nessa vizinhança e teria supremo no máximo $f(c)+\varepsilon$, o que é impossível. Portanto $f(c)=M$. O máximo de $-f$ fornece o mínimo de $f$.
+
+:::tente
+Em $[0,1]$, faça $f(x)=x$ para $x<1$ e $f(1)=0$. A função é limitada. Em qual passo da prova de existência do máximo o argumento quebra?
+:::resposta
+O supremo das saídas é 1. Ao conservar as metades com esse supremo, obtemos intervalos que terminam em 1 e têm esse ponto em comum. Mas $f(1)=0$ e não existe vizinhança relativa em que todas as saídas fiquem a menos de $1/2$ de zero. Falta continuidade no extremo. Ter cotas e ter domínio fechado e limitado, sem continuidade, não basta.
+:::
+
 ## Por que o sinal da derivada decide o crescimento?
 
 Sejam $u<v$ e $m=[f(v)-f(u)]/(v-u)$. Subtraia da função a reta secante, formando

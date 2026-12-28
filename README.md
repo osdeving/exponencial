@@ -6,11 +6,13 @@ Consulte o [guia de estudo e manutenção](docs/estudo.md) para instalar o aplic
 
 ## Aulas e referências
 
+O [índice da teoria](https://osdeving.github.io/exponencial/?indice) permite buscar um conceito e abrir uma seção de qualquer uma das 244 aulas em modo de consulta. O link de cada seção pode ser salvo ou compartilhado. Veja [como estudar](docs/estudo.md).
+
 A [comparação com livros abertos](docs/cobertura.md) descreve o conteúdo dos 51 tópicos, as seções usadas como referência e os limites de cada comparação. Veja [Fração geratriz](https://osdeving.github.io/exponencial/?leitura=num-05-numeros-racionais-num-05-04) para um exemplo com exercício de leitura e laboratório.
 
 ## Estudo de aritmética no celular
 
-[Abrir Fundamentos de aritmética](https://osdeving.github.io/exponencial/?topico=fundamentos-aritmetica). A trilha tem dez lições e trinta problemas de argumentação, do sucessor dos naturais à definição de expoente racional. A fonte editorial fica em `src/content/fundamental/9-ano/fundamentos-aritmetica`. Edite a teoria e as questões diretamente no Exponencial.
+[Abrir Fundamentos de aritmética](https://osdeving.github.io/exponencial/?topico=fundamentos-aritmetica). A trilha tem dez lições e trinta problemas de argumentação, do sucessor dos naturais à definição de expoente real para bases positivas. A fonte editorial fica em `src/content/fundamental/9-ano/fundamentos-aritmetica`. Edite a teoria e as questões diretamente no Exponencial.
 
 Nas páginas de teoria e de exercícios, a barra inferior reúne as ferramentas de estudo.
 

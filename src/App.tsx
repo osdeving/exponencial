@@ -11,6 +11,7 @@ import { PathsView } from './app/views/PathsView';
 import { TopicRoadmapSection } from './app/views/TopicRoadmapSection';
 
 // Telas pesadas ficam em chunks separados e so carregam quando a view pede.
+const TheoryIndex = lazy(() => import('./app/views/TheoryIndex'));
 const Studio = lazy(() => import('./components/studio/Studio'));
 const Dashboard = lazy(() => import('./components/Dashboard').then((module) => ({ default: module.Dashboard })));
 const ExerciseView = lazy(() => import('./components/ExerciseView').then((module) => ({ default: module.ExerciseView })));
@@ -44,6 +45,9 @@ export default function App() {
   const study = (topic='',lesson='')=>{
     setStudio({topic,lesson,scroll:window.scrollY});window.scrollTo(0,0);
   };
+  if(!studio && new URLSearchParams(location.search).has('indice')){
+    return <Suspense fallback={<AppViewFallback/>}><TheoryIndex/></Suspense>;
+  }
   if(studio)return <Suspense fallback={<AppViewFallback/>}>
     <Studio initial={studio} onExit={()=>{
       const address=new URL(location.href);

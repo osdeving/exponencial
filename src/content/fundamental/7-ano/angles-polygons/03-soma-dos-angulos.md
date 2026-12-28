@@ -3,7 +3,7 @@ id: triangles-angles
 topicId: angles-polygons
 title: Soma dos Ângulos e Triângulos
 difficulty: Médio
-estimatedMinutes: 49
+estimatedMinutes: 69
 order: 3
 summary: Relaciona soma dos ângulos internos, ângulos externos e classificação de triângulos.
 status: ready
@@ -207,4 +207,36 @@ Se $AC=BC$, os ângulos em $A$ e $B$ têm a mesma medida. Portanto um ângulo ex
 E se o ângulo externo em $C$ medisse $80^\circ$ e ainda tivéssemos $AC=BC$? Classifique o triângulo pelas medidas dos ângulos.
 :::resposta
 Os ângulos da base mediriam $40^\circ$ cada um e o ângulo em $C$ mediria $100^\circ$. O triângulo seria obtusângulo.
+:::
+
+## Como triangular um polígono com reentrâncias
+
+Considere uma peça recortada de uma chapa. A borda passa pelos vértices $A,B,C,D,E,F$ nessa ordem e volta a $A$. A ponta $B$ é a mais alta. Se ligássemos seus vizinhos $A$ e $C$ para destacar o triângulo $ABC$, levaríamos junto uma região que nem pertence à chapa.
+
+![Na esquerda, o segmento AC cai fora da peça e a paralela por E determina uma diagonal interna BE. Na direita, BF e BD completam os quatro triângulos.](/content-assets/geometria/triangulacao.svg)
+
+A ideia é achar uma diagonal que permaneça por dentro e repetir a tarefa em duas peças menores. Chamaremos de **diagonal interna** o segmento entre vértices não vizinhos que, exceto pelas pontas, fica inteiramente no interior. Trabalhamos com um polígono simples, de borda sem cruzamentos, sem buracos e com pelo menos quatro vértices.
+
+### Escolher um canto convexo
+
+Se houver empate na altura máxima, gire um pouco o papel até que as alturas dos vértices sejam distintas. Há apenas um número finito de direções para as quais dois vértices ficam na mesma horizontal. No ponto mais alto $B$, os dois lados descem. O ângulo interno é o menor ângulo entre eles, pois a região acima de $B$ está fora da peça. Esse canto é convexo.
+
+Chame seus vizinhos de $A$ e $C$. Examine o triângulo fechado $ABC$. Se não houver nele nenhum outro vértice do polígono, use $AC$. Por que funciona? Nenhum outro lado pode atravessar $AB$ ou $BC$, pois a borda é simples. Para entrar no triângulo e sair dele sem deixar um vértice ali, um lado reto teria de cruzar $AC$ duas vezes. Isso é impossível. Também não pode correr ao longo de $AC$ sem tocar um dos vértices ou deixar uma ponta no segmento. O interior do triângulo está, portanto, livre de borda e fica do lado de dentro, como se vê perto de $B$. O trecho aberto de $AC$ também está livre de borda. Conseguimos nossa diagonal.
+
+### Quando o triângulo contém outro vértice
+
+Inclua entre os candidatos até os vértices situados sobre $AC$. Escolha, dentre eles, um $E$ cuja distância à reta $AC$ seja máxima. No desenho, uma paralela a $AC$ deslocada a partir de $B$ encontra $E$ primeiro. Se houver empate, escolha qualquer dos empatados.
+
+Entre essa paralela e $B$ fica um triângulo menor, sem outro vértice do polígono no interior. Um lado que atravessasse seu interior teria de cruzar uma das bordas originais $AB,BC$, terminar dentro do triângulo ou entrar e sair pela base paralela. As três possibilidades estão excluídas. Isso vale também quando há vários vértices sobre a base, pois o trecho aberto de $BE$ fica estritamente acima dela, no lado de $B$. Assim $BE$ é uma diagonal interna. No caso em que todos os candidatos estão sobre $AC$, a base paralela coincide com $AC$ e o mesmo argumento se aplica.
+
+### Por que a repetição termina
+
+Corte pela diagonal encontrada e aplique a mesma decisão a cada parte que ainda tiver mais de três lados. Como a diagonal une vértices não consecutivos, cada parte tem menos vértices do que a peça anterior. Logo o processo termina em triângulos. Se uma parte apresentar três marcas consecutivas alinhadas, podemos omitir a marca intermediária durante o recorte. Ao final, devolvemos essa marca e a ligamos ao vértice oposto do triângulo que usa o trecho. Assim não perdemos nenhum vértice inicial.
+
+Na chapa do desenho, $BE$ separou os quadriláteros $ABEF$ e $BCDE$. As diagonais $BF$ e $BD$ completaram a divisão. Encontramos três diagonais e quatro triângulos. A soma dos ângulos internos da chapa é $4\cdot180^\circ=720^\circ$, contando também os ângulos maiores que meia-volta nas reentrâncias.
+
+:::tente
+Uma diagonal interna divide um polígono de nove lados em um pentágono e outra peça. Quantos lados tem a segunda peça? Quantos triângulos e quantas diagonais haverá no total, contando o primeiro corte?
+:::resposta
+Os nove lados externos pertencem a uma peça cada um e o corte aparece nas duas. Portanto as contagens de lados somam $9+2=11$. A segunda peça tem $11-5=6$ lados. O pentágono rende $5-2=3$ triângulos e o hexágono rende $6-2=4$. Para isso usaremos mais $5-3=2$ e $6-3=3$ diagonais. Com o primeiro corte, são seis diagonais e sete triângulos.
 :::

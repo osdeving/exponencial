@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 453 313" role="img" aria-labelledby="t" font-family="system-ui,sans-serif" font-size="19" text-anchor="middle" font-weight="600" fill="#172e42">
+<title id="t">Hachura em L em um plano de coordenadas</title>
+<rect width="453" height="313" rx="6" fill="#fcfcfa"/>
+<defs><pattern width="50" height="50" id="g" x="64" y="280" patternUnits="userSpaceOnUse"><path d="M0 50V0H50" stroke="#a6b9c3" stroke-width="2" fill="none"/></pattern></defs>
+<rect width="370" height="277" x="64" y="4" fill="url(#g)"/>
+<path d="M64 18 V280 H426" stroke="#183548" stroke-width="2" fill="none"/>
+<path d="M214 30H364V130" stroke-width="2.6" stroke="#ac4b17" fill="none" stroke-dasharray="9 3"/>
+<path d="M114 230 H364 V130 H214 V30 H114Z" stroke-width="3" stroke="#126953" fill="#7ddfc886"/>
+<text x="49" y="299">O</text>
+<text x="102" y="249">A</text>
+<text x="377" y="249">B</text>
+<text x="382" y="134">C</text>
+<text x="230" y="121">D</text>
+<text x="225" y="23">E</text>
+<text x="103" y="23">F</text>
+<text x="289" y="87">3 × 2</text>
+<text x="230" y="188">14</text>
+<text x="114" y="301">1</text>
+<text x="214" y="301">3</text>
+<text x="364" y="301">6</text>
+<text x="44" y="236">1</text>
+<text x="44" y="136">3</text>
+<text x="44" y="36">5</text>
+</svg>

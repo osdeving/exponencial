@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 640 352" width="640" height="352" font-family="Arial, Segoe UI Symbol, sans-serif" text-anchor="middle">
+<title id="title">Exponencial e logaritmo</title>
+<desc id="desc">A exponencial passa pelo ponto de coordenadas (0, 1). O logaritmo inverte as coordenadas e passa por (1, 0).</desc>
+<rect x="1" y="1" width="638" height="350" stroke="#172633" stroke-width="2" fill="#fff"/>
+<path d="M320 12L320 340" stroke="#CCD6DF" stroke-width="1"/>
+<g transform="translate(0 0)">
+<text x="166" y="32" font-size="26" font-weight="700" fill="#005D61">y = 2ˣ</text>
+<path d="M38 56L38 312" stroke="#CCD6DF" stroke-width="1"/>
+<path d="M38 312L294 312" stroke="#CCD6DF" stroke-width="1"/>
+<text x="38" y="336" font-size="19" font-weight="600" fill="#172633">−4</text>
+<text x="18" y="318" font-size="19" font-weight="600" fill="#172633">−4</text>
+<path d="M70 56L70 312" stroke="#CCD6DF" stroke-width="1"/>
+<path d="M38 280L294 280" stroke="#CCD6DF" stroke-width="1"/>
+<path d="M102 56L102 312" stroke="#CCD6DF" stroke-width="1"/>
+<path d="M38 248L294 248" stroke="#CCD6DF" stroke-width="1"/>
+<text x="102" y="336" font-size="19" font-weight="600" fill="#172633">−2</text>
+<text x="18" y="254" font-size="19" font-weight="600" fill="#172633">−2</text>
+<path d="M134 56L134 312" stroke="#CCD6DF" stroke-width="1"/>
+<path d="M38 216L294 216" stroke="#CCD6DF" stroke-width="1"/>
+<path d="M198 56L198 312" stroke="#CCD6DF" stroke-width="1"/>
+<path d="M38 152L294 152" stroke="#CCD6DF" stroke-width="1"/>
+<path d="M230 56L230 312" stroke="#CCD6DF" stroke-width="1"/>
+<path d="M38 120L294 120" stroke="#CCD6DF" stroke-width="1"/>
+<text x="230" y="336" font-size="19" font-weight="600" fill="#172633">2</text>
+<text x="18" y="126" font-size="19" font-weight="600" fill="#172633">2</text>
+<path d="M262 56L262 312" stroke="#CCD6DF" stroke-width="1"/>
+<path d="M38 88L294 88" stroke="#CCD6DF" stroke-width="1"/>
+<path d="M294 56L294 312" stroke="#CCD6DF" stroke-width="1"/>
+<path d="M38 56L294 56" stroke="#CCD6DF" stroke-width="1"/>
+<text x="294" y="336" font-size="19" font-weight="600" fill="#172633">4</text>
+<text x="18" y="62" font-size="19" font-weight="600" fill="#172633">4</text>
+<text x="166" y="336" font-size="19" font-weight="600" fill="#172633">0</text>
+<text x="18" y="190" font-size="19" font-weight="600" fill="#172633">0</text>
+<path d="M33 184L301 184" stroke="#172633" stroke-width="2"/>
+<path d="M166 317L166 47" stroke="#172633" stroke-width="2"/>
+<path d="M304 184l-11 -5v10z M166 44l-5 11h10z" fill="#172633"/>
+<text x="307" y="171" font-size="20" font-weight="600" fill="#172633">x</text>
+<text x="184" y="51" font-size="20" font-weight="600" fill="#172633">y</text>
+<path d="M38 182L40.74 181.88L43.49 181.75L46.23 181.61L48.97 181.46L51.71 181.31L54.46 181.14L57.2 180.97L59.94 180.78L62.69 180.59L65.43 180.38L68.17 180.16L70.91 179.92L73.66 179.67L76.4 179.41L79.14 179.12L81.89 178.83L84.63 178.51L87.37 178.17L90.11 177.82L92.86 177.44L95.6 177.04L98.34 176.61L101.09 176.16L103.83 175.68L106.57 175.17L109.31 174.63L112.06 174.05L114.8 173.44L117.54 172.8L120.29 172.11L123.03 171.38L125.77 170.61L128.51 169.79L131.26 168.92L134 168L136.74 167.02L139.49 165.98L142.23 164.88L144.97 163.71L147.71 162.47L150.46 161.15L153.2 159.75L155.94 158.26L158.69 156.69L161.43 155.02L164.17 153.24L166.91 151.36L169.66 149.36L172.4 147.24L175.14 144.99L177.89 142.6L180.63 140.07L183.37 137.38L186.11 134.53L188.86 131.5L191.6 128.28L194.34 124.87L197.09 121.26L199.83 117.41L202.57 113.34L205.31 109.01L208.06 104.42L210.8 99.55L213.54 94.38L216.29 88.9L219.03 83.07L221.77 76.9L224.51 70.34L227.26 63.38L230 56" fill="none" stroke="#005D61" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="134" cy="168" r="6" fill="#005D61" stroke="#fff" stroke-width="2"/>
+<circle cx="166" cy="152" r="6" fill="#005D61" stroke="#fff" stroke-width="2"/>
+<circle cx="198" cy="120" r="6" fill="#005D61" stroke="#fff" stroke-width="2"/>
+<circle cx="230" cy="56" r="6" fill="#005D61" stroke="#fff" stroke-width="2"/>
+</g>
+<g transform="translate(320 0)">
+<text x="166" y="32" font-size="26" font-weight="700" fill="#9B245B">y = log₂ x</text>
+<path d="M38 56L38 312" stroke="#CCD6DF" stroke-width="1"/>
+<path d="M38 312L294 312" stroke="#CCD6DF" stroke-width="1"/>
+<text x="38" y="336" font-size="19" font-weight="600" fill="#172633">−4</text>
+<text x="18" y="318" font-size="19" font-weight="600" fill="#172633">−4</text>
+<path d="M70 56L70 312" stroke="#CCD6DF" stroke-width="1"/>
+<path d="M38 280L294 280" stroke="#CCD6DF" stroke-width="1"/>
+<path d="M102 56L102 312" stroke="#CCD6DF" stroke-width="1"/>
+<path d="M38 248L294 248" stroke="#CCD6DF" stroke-width="1"/>
+<text x="102" y="336" font-size="19" font-weight="600" fill="#172633">−2</text>
+<text x="18" y="254" font-size="19" font-weight="600" fill="#172633">−2</text>
+<path d="M134 56L134 312" stroke="#CCD6DF" stroke-width="1"/>
+<path d="M38 216L294 216" stroke="#CCD6DF" stroke-width="1"/>
+<path d="M198 56L198 312" stroke="#CCD6DF" stroke-width="1"/>
+<path d="M38 152L294 152" stroke="#CCD6DF" stroke-width="1"/>
+<path d="M230 56L230 312" stroke="#CCD6DF" stroke-width="1"/>
+<path d="M38 120L294 120" stroke="#CCD6DF" stroke-width="1"/>
+<text x="230" y="336" font-size="19" font-weight="600" fill="#172633">2</text>
+<text x="18" y="126" font-size="19" font-weight="600" fill="#172633">2</text>
+<path d="M262 56L262 312" stroke="#CCD6DF" stroke-width="1"/>
+<path d="M38 88L294 88" stroke="#CCD6DF" stroke-width="1"/>
+<path d="M294 56L294 312" stroke="#CCD6DF" stroke-width="1"/>
+<path d="M38 56L294 56" stroke="#CCD6DF" stroke-width="1"/>
+<text x="294" y="336" font-size="19" font-weight="600" fill="#172633">4</text>
+<text x="18" y="62" font-size="19" font-weight="600" fill="#172633">4</text>
+<text x="166" y="336" font-size="19" font-weight="600" fill="#172633">0</text>
+<text x="18" y="190" font-size="19" font-weight="600" fill="#172633">0</text>
+<path d="M33 184L301 184" stroke="#172633" stroke-width="2"/>
+<path d="M166 317L166 47" stroke="#172633" stroke-width="2"/>
+<path d="M304 184l-11 -5v10z M166 44l-5 11h10z" fill="#172633"/>
+<text x="307" y="171" font-size="20" font-weight="600" fill="#172633">x</text>
+<text x="184" y="51" font-size="20" font-weight="600" fill="#172633">y</text>
+<path d="M168 312L168.12 309.26L168.25 306.51L168.39 303.77L168.54 301.03L168.69 298.29L168.86 295.54L169.03 292.8L169.22 290.06L169.41 287.31L169.62 284.57L169.84 281.83L170.08 279.09L170.33 276.34L170.59 273.6L170.88 270.86L171.17 268.11L171.49 265.37L171.83 262.63L172.18 259.89L172.56 257.14L172.96 254.4L173.39 251.66L173.84 248.91L174.32 246.17L174.83 243.43L175.37 240.69L175.95 237.94L176.56 235.2L177.2 232.46L177.89 229.71L178.62 226.97L179.39 224.23L180.21 221.49L181.08 218.74L182 216L182.98 213.26L184.02 210.51L185.12 207.77L186.29 205.03L187.53 202.29L188.85 199.54L190.25 196.8L191.74 194.06L193.31 191.31L194.98 188.57L196.76 185.83L198.64 183.09L200.64 180.34L202.76 177.6L205.01 174.86L207.4 172.11L209.93 169.37L212.62 166.63L215.47 163.89L218.5 161.14L221.72 158.4L225.13 155.66L228.74 152.91L232.59 150.17L236.66 147.43L240.99 144.69L245.58 141.94L250.45 139.2L255.62 136.46L261.1 133.71L266.93 130.97L273.1 128.23L279.66 125.49L286.62 122.74L294 120" fill="none" stroke="#9B245B" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="182" cy="216" r="6" fill="#9B245B" stroke="#fff" stroke-width="2"/>
+<circle cx="198" cy="184" r="6" fill="#9B245B" stroke="#fff" stroke-width="2"/>
+<circle cx="230" cy="152" r="6" fill="#9B245B" stroke="#fff" stroke-width="2"/>
+<circle cx="294" cy="120" r="6" fill="#9B245B" stroke="#fff" stroke-width="2"/>
+</g>
+</svg>

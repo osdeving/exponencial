@@ -1,10 +1,12 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import {existsSync} from 'node:fs';
+import {existsSync,readFileSync,readdirSync} from 'node:fs';
 import {LESSONS} from '../src/content/index.ts';
 import {loadLessonContentById} from '../src/content/queries.ts';
 import {coverageLink,readingSources} from '../src/content/readingSources.ts';
-import {splitReading} from '../src/lib/reading.ts';
+import {OUTLINES} from '../src/generated/reading-outlines.ts';
+import {readingOutline,searchText} from '../src/lib/readingOutline.mjs';
+import {sectionUrl,splitReading} from '../src/lib/reading.ts';
 import {recurring} from '../src/lib/recurring.ts';
 import {decimalSkills} from '../src/content/fluency/decimals.ts';
 import {generate} from '../src/lib/fluency.ts';
@@ -67,7 +69,12 @@ test('A fração mínima e a divisão de volta preservam o valor, inclusive em e
       assert.equal(BigInt(row.value),BigInt(row.digit)*BigInt(r.d)+rest);
     }
   }
-  for(const item of [['0','',''],['','','7'],['0','x','3'],['0','123456','5'],['123456','','1'],['0','','1234567']]){
+  const long=recurring('9'.repeat(24),'0'.repeat(24),'0'.repeat(31)+'1')!;
+  assert.equal(long.quotient,'9'.repeat(24));
+  assert.equal(long.period,'0'.repeat(31)+'1');
+  assert.equal(long.prefix,'0'.repeat(24));
+  assert.equal(long.rows.length,56);
+  for(const item of [['0','',''],['','','7'],['0','x','3'],['0','1'.repeat(25),'5'],['1'.repeat(25),'','1'],['0','','1'.repeat(33)]]){
     assert.equal(recurring(item[0],item[1],item[2]),null);
   }
 });
@@ -98,4 +105,55 @@ test('Dízimas geradas têm período e anteperíodo mínimos e gabarito confirma
     const v=10*a, r=v%b;
     assert.deepEqual(cycle.steps.map(step=>Number(calculate(step.expression))),[(v-r)/b,r,10*r,(10*r-(10*r)%b)/b]);
   }
+});
+
+test('O índice ignora respostas e código e distingue subtítulos repetidos',()=>{
+  const content='# Aula\n**Sinal**\n## Relação\n:::tente\n**Questão**\n:::resposta\n## Resposta\n**Segredo**\n:::\n```ts\n## Código\n```\n### Relação\n**Função**\n:::modelo inteiros';
+  assert.deepEqual(readingOutline(content),{terms:['sinal'],sections:[
+    {id:'relacao',name:'Relação',terms:[]},{id:'relacao-2',name:'Relação',terms:['funcao']}
+  ]});
+  assert.equal(searchText('π, ε e δ'),'pi epsilon e delta');
+  const url=new URL(sectionUrl('a+b','ordem-em-ℕ'),'https://example.org/exponencial/');
+  assert.equal(url.searchParams.get('leitura'),'a+b');
+  assert.equal(url.searchParams.get('secao'),'ordem-em-ℕ');
+  assert.deepEqual(splitReading(content).at(-1),{kind:'model',mode:'inteiros'});
+});
+
+test('Os links do índice apontam para seções existentes e os modelos podem ser abertos na aula',async()=>{
+  const ready=LESSONS.filter(l=>l.status==='ready');
+  assert.deepEqual(Object.keys(OUTLINES).sort(),ready.map(l=>l.id).sort());
+  const modes=new Set<string>();
+  for(const lesson of ready){
+    const source=await loadLessonContentById(lesson.id);
+    const outline=OUTLINES[lesson.id];
+    assert.deepEqual(outline,readingOutline(source,lesson.title),lesson.id);
+    const ids=outline.sections.map(s=>s.id);
+    assert.equal(new Set(ids).size,ids.length,lesson.id);
+    for(const match of source.matchAll(/\]\(\?leitura=([^)]+)\)/g)){
+      const params=new URLSearchParams('leitura='+match[1]);
+      const dest=OUTLINES[params.get('leitura')!];
+      assert.ok(dest,lesson.id+' '+match[0]);
+      if(params.has('secao'))assert.ok(dest.sections.some(x=>x.id===params.get('secao')),match[0]);
+    }
+    for(const part of splitReading(source,lesson.title)){
+      if(part.kind==='model')modes.add(part.mode);
+    }
+  }
+  assert.deepEqual([...modes].sort(),['divisao','equivalencia','inteiros','multiplicacao','soma']);
+});
+
+test('Os relatórios de cobertura conduzem às aulas e seções indicadas',()=>{
+  const visited=new Set<string>();
+  for(const file of readdirSync('docs').filter(s=>s.startsWith('cobertura')&&s.endsWith('.md'))){
+    const body=readFileSync('docs/'+file,'utf8');
+    for(const link of body.matchAll(/\]\((https:\/\/osdeving\.github\.io\/exponencial\/\?leitura=[^)]+)\)/g)){
+      const params=new URL(link[1]).searchParams;
+      const id=params.get('leitura')!;
+      const lesson=LESSONS.find(l=>l.id===id);
+      assert.ok(lesson&&OUTLINES[id],file+' '+link[1]);
+      if(params.has('secao'))assert.ok(OUTLINES[id].sections.some(s=>s.id===params.get('secao')),file+' '+link[1]);
+      visited.add(lesson.topicId);
+    }
+  }
+  for(const lesson of LESSONS.filter(l=>l.status==='ready'))assert.ok(visited.has(lesson.topicId),lesson.topicId);
 });

@@ -1,7 +1,7 @@
 type Reference = [label:string, href:string];
 const book = (title:string,slug:string) => (page:string):Reference => {
   const section=page.match(/^(\d+)-(\d+)/);
-  const label=section ? '` '+section[1]+'.'+section[2] : 'cap. '+page.split('-')[0];
+  const label=section ? 'seção '+section[1]+'.'+section[2] : 'cap. '+page.split('-')[0];
   return ['OpenStax · '+title+', '+label,'https://openstax.org/books/'+slug+'/pages/'+page];
 };
 const pre=book('Prealgebra 2e','prealgebra-2e');
@@ -9,6 +9,7 @@ const math=book('Contemporary Mathematics','contemporary-mathematics');
 const at=book('Algebra and Trigonometry 2e','algebra-and-trigonometry-2e');
 const precalc=book('Precalculus 2e','precalculus-2e');
 const calc=book('Calculus Volume 1','calculus-volume-1');
+const calc2=book('Calculus Volume 2','calculus-volume-2');
 const stats=book('Introductory Statistics 2e','introductory-statistics-2e');
 const obmep=(title:string,slug:string):Reference=>['OBMEP · '+title,'https://portaldaobmep.impa.br/uploads/material_teorico/'+slug+'.pdf'];
 const portal=(id:number):Reference=>['Portal da OBMEP · Módulo '+id,'https://portaldaobmep.impa.br/index.php/modulo/ver?modulo='+id];
@@ -27,11 +28,13 @@ const sources:Record<string,Reference[]>={
   'fundamentos-aritmetica':[
     ['Abramo Hefez · Iniciação à aritmética','https://server11.obmep.org.br/docs/apostila1.pdf'],
     ['N. Mohan Kumar · Construction of Number Systems','https://www.math.wustl.edu/~kumar/courses/310-2017/peano.pdf'],
-    ['Dan Sloughter · A Primer of Real Analysis, ` 1.3','https://math.libretexts.org/Bookshelves/Analysis/A_Primer_of_Real_Analysis_%28Sloughter%29/01%3A_Fundamentals/1.03%3A_Rational_Numbers'],
+    ['UC San Diego · Construção dos reais','https://math.ucsd.edu/~tkemp/140A/Construction.of.R.pdf'],
+    ['Gonzaga University · Raízes e expoentes reais','https://connect.gonzaga.edu/asset/file/1499/ch01_supplement_roots_v02.html'],
+    ['Dan Sloughter · A Primer of Real Analysis, seção 1.3','https://math.libretexts.org/Bookshelves/Analysis/A_Primer_of_Real_Analysis_%28Sloughter%29/01%3A_Fundamentals/1.03%3A_Rational_Numbers'],
     at('1-3-radicals-and-rational-exponents')
   ],
   'set-01':[math('2-key-concepts'),levin('Mathematical Statements','logic-statements'),levin('Implications','logic-implications'),levin('Rules of Logic','logic-rules')],
-  'set-02':[math('1-1-basic-set-concepts'),math('1-2-subsets'),math('1-3-understanding-venn-diagrams'),math('1-5-set-operations-with-three-sets'),levin('Discrete Structures','intro-structures')],
+  'set-02':[math('1-1-basic-set-concepts'),math('1-2-subsets'),math('1-3-understanding-venn-diagrams'),math('1-5-set-operations-with-three-sets'),levin('Discrete Structures','intro-structures'),['Emory University · Argumento diagonal de Cantor','https://math.oxford.emory.edu/site/math125/cantorsDiagonalArgument/']],
   'set-03':[levin('Discrete Structures','intro-structures'),...functions],
   'algebra-foundations':[at('1-1-real-numbers-algebra-essentials'),at('13-1-sequences-and-their-notations')],
   'alg-02':[at('1-4-polynomials'),at('1-5-factoring-polynomials')],
@@ -49,7 +52,8 @@ const sources:Record<string,Reference[]>={
   'function-affine':[at('4-1-linear-functions'),at('4-2-modeling-with-linear-functions')],
   'function-quadratic':[at('5-1-quadratic-functions')],
   'exponential-logarithmic':[at('6-1-exponential-functions'),at('6-5-logarithmic-properties'),at('6-6-exponential-and-logarithmic-equations')],
-  'progressions':[at('13-2-arithmetic-sequences'),at('13-3-geometric-sequences'),at('13-4-series-and-their-notations')],
+  'progressions':[at('13-2-arithmetic-sequences'),at('13-3-geometric-sequences'),at('13-4-series-and-their-notations'),
+    calc2('5-2-infinite-series'),calc2('5-3-the-divergence-and-integral-tests'),calc2('5-4-comparison-tests'),calc2('5-5-alternating-series'),calc2('5-6-ratio-and-root-tests')],
   'tri-02':[precalc('5-2-unit-circle-sine-and-cosine-functions'),precalc('6-1-graphs-of-the-sine-and-cosine-functions'),precalc('6-3-inverse-trigonometric-functions')],
   'tri-03':[precalc('7-2-sum-and-difference-identities'),precalc('7-3-double-angle-half-angle-and-reduction-formulas'),precalc('7-4-sum-to-product-and-product-to-sum-formulas'),precalc('7-5-solving-trigonometric-equations')],
   'trigonometry':[precalc('5-4-right-triangle-trigonometry'),precalc('8-1-non-right-triangles-law-of-sines'),precalc('8-2-non-right-triangles-law-of-cosines')],

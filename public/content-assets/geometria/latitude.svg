@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 403" role="img" aria-labelledby="t" font-family="system-ui,sans-serif" font-size="19" text-anchor="middle" font-weight="600" fill="#172e42">
+<title id="t">O raio de um paralelo no corte pelo meridiano</title>
+<rect width="500" height="403" rx="6" fill="#fcfcfa"/>
+<circle cx="240" cy="200" r="162" stroke="#1f4254" stroke-width="3" fill="#e4f1fa"/>
+<path d="M240 26V375 M78 200H402" stroke="#1c4154" stroke-width="2"/>
+<path d="M99.7 119H380.3" stroke="#956318" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M240 119H380.3L240 200Z" fill="#fae1b7" stroke="#734306" stroke-width="3" stroke-linejoin="round"/>
+<path d="M240 133h14v-14 M288 200 A48 48 0 0 0 281.57 176" fill="none" stroke="#123451" stroke-width="2"/>
+<circle r="5" cx="380.3" cy="119" fill="#713f0b"/>
+<text x="240" y="20">N</text>
+<text x="240" y="397">S</text>
+<text x="218" y="219">O</text>
+<text x="445" y="220">Equador</text>
+<text x="405" y="117">P</text>
+<text x="221" y="157">h</text>
+<text x="308" y="108">ρ</text>
+<text x="321" y="176">R</text>
+<text x="302" y="191">φ</text>
+</svg>

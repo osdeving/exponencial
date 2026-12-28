@@ -3,7 +3,7 @@ id: sistema-numerico-posicional
 topicId: natural-numbers
 title: Sistema Numérico Posicional
 difficulty: Fácil
-estimatedMinutes: 35
+estimatedMinutes: 47
 order: 0
 summary: Explica como algarismos, posições, ordens, classes e bases formam números no sistema posicional.
 status: ready
@@ -654,3 +654,40 @@ A divisão de $25$ por três deixa resto $1$. Logo o último algarismo precisa s
 Um real corresponde a cem centavos. Para pagar 13 reais e 78 centavos com uma nota de 20, escreva o pagamento e o preço na mesma unidade. São $2000-1378=622$ centavos. O quociente da divisão por 100 conta os reais e o resto conta os centavos. Portanto o troco é de 6 reais e 22 centavos.
 
 Uma segunda conta serve de verificação. Acrescente 22 centavos ao preço para chegar a 14 reais e mais 6 reais para chegar a 20. A soma dessas duas parcelas coincide com o troco. Em um programa, guardar centavos inteiros também evita arredondar uma quantia com duas casas ao fazer uma subtração.
+
+## Frações em outras bases
+
+A escrita $101{,}011$ pode representar dois números muito diferentes. Na base dez, as três casas finais valem onze milésimos. Na base dois, os lugares à direita da vírgula valem metade, um quarto e um oitavo. Para ver por quê, tome uma unidade e troque-a por duas partes iguais. Ao repetir a troca, cada posição passa a valer metade da anterior. Logo
+
+$$
+(101{,}011)_2=4+1+0\cdot\frac12+\frac14+\frac18
+=5+\frac38.
+$$
+
+De modo geral, na base inteira $b\ge2$ a primeira casa fracionária pesa $1/b$, a segunda $1/b^2$ e a de ordem $k$ pesa $1/b^k$. O algarismo permitido varia de zero a $b-1$.
+
+### O algoritmo das multiplicações sucessivas
+
+Para converter $3/8$ em binário, procuramos primeiro quantas metades inteiras cabem ali. Multiplicar por 2 transforma cada metade numa unidade. Separe a parte inteira e continue apenas com o que sobrar.
+
+| Fração de entrada | Dobro | Algarismo | Sobra |
+| --- | --- | --- | --- |
+| $3/8$ | $3/4$ | 0 | $3/4$ |
+| $3/4$ | $3/2$ | 1 | $1/2$ |
+| $1/2$ | $1$ | 1 | $0$ |
+
+Lemos os algarismos de cima para baixo. O primeiro é zero porque a quantidade inicial era menor que meia unidade. A conversão da parte inteira por divisões sucessivas gera primeiro o algarismo das unidades. Aqui multiplicar faz sair primeiro o algarismo mais perto da vírgula.
+
+Na base $b$, se $0\le r<1$, podemos escrever $br=d+r'$, com $d$ inteiro e $0\le r'<1$. Assim $r=d/b+r'/b$. Após $k$ passos, a parte ainda não escrita vale $r_k/b^k$, estritamente menor que $1/b^k$. Para verificar a passagem de uma etapa para a seguinte, substitua $r_k=(d_{k+1}+r_{k+1})/b$. O novo algarismo aparece exatamente com o peso da casa seguinte.
+
+### Por que um décimo se repete em binário
+
+Uma escrita com $k$ casas na base $b$ equivale a uma fração de denominador $b^k$. Se $p/q$ é irredutível e igual a $m/b^k$, então $q$ divide $pb^k$. Como $p,q$ são coprimos, $q$ divide $b^k$. Na volta, se $q$ divide essa potência, basta multiplicar os termos de $p/q$ por $b^k/q$. Isso prova o critério de terminação.
+
+O denominador 10 contém um fator 5. Nenhuma potência de dois tem esse fator. Na prática, dobrando sucessivamente $1/10$, as sobras são $1/5,2/5,4/5,3/5,1/5$ e o primeiro bloco volta. Obtemos $(0{,}0\overline{0011})_2$. Um armazenamento binário com número finito de casas precisa aproximar esse valor. É uma razão para guardar dinheiro em centavos inteiros quando se trabalha só com quantias inteiras de centavo.
+
+:::tente
+Converta $5/12$ para as bases 6 e 2. Indique em qual a representação termina e confirme o resultado finito voltando à fração.
+:::resposta
+Em base 6, $6(5/12)=2+1/2$ e $6(1/2)=3$. A escrita é $(0{,}23)_6$, cujo valor é $2/6+3/36=15/36=5/12$. Em base 2, dobrar produz sucessivamente os algarismos $0,1,1,0$ com sobras $5/6,2/3,1/3,2/3$. O resultado é $(0{,}01\overline{10})_2$. O fator 3 de 12 impede a terminação em base dois.
+:::

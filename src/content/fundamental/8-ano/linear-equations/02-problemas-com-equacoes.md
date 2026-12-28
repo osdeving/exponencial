@@ -51,3 +51,23 @@ E se primeiro tivesse gasto 12 reais e depois um quarto do que sobrou, terminand
 :::resposta
 Nesse caso, $3(x-12)/4=33$. Antes de gastar o quarto havia $33\cdot4/3=44$ reais. Antes do primeiro gasto havia 56. A diferença entre os resultados nasce da quantidade que serviu de base à fração.
 :::
+
+## Uma equação com dados de uma medição
+
+Uma balança digital mostra $37$ gramas quando colocamos sobre ela uma bandeja de massa conhecida de $7$ gramas e três peças de mesma massa $x$. Se a leitura fosse exata, $7+3x=37$ daria $x=10$ gramas. A balança, porém, arredonda ao grama mais próximo. Em caso de empate, admitamos que indique o inteiro maior.
+
+O visor mostra $37$ quando o total é pelo menos $36{,}5$ e menor que $37{,}5$. Subtraindo a massa da bandeja, obtemos
+
+$$
+29{,}5\le3x<30{,}5.
+$$
+
+Dividindo os três termos pelo mesmo número positivo, temos $59/6\le x<61/6$. O valor de dez gramas fica no centro desse intervalo e o erro de arredondamento na estimativa de cada peça é de no máximo $1/6$ de grama.
+
+Esse limite depende de três hipóteses. A bandeja tem massa conhecida, as peças têm a mesma massa e o único erro considerado vem do arredondamento. Se as peças tiverem massas diferentes, a conta ainda estima sua média. Para comparar várias leituras que não satisfazem uma única equação exata, veja o [ajuste de uma reta a medições](?leitura=affine-problems).
+
+:::tente
+Com a mesma bandeja, agora são pesadas cinco peças idênticas. O visor indica $57$ gramas. Determine o intervalo de massas possíveis por peça sem arredondar durante a conta.
+:::resposta
+A massa total satisfaz $56{,}5\le7+5x<57{,}5$. Retirando sete e dividindo por cinco, encontramos $9{,}9\le x<10{,}1$ gramas. O intervalo ficou mais estreito porque o mesmo limite de meio grama sobre o total foi repartido por cinco peças.
+:::

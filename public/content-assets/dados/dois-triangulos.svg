@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 424" role="img" aria-labelledby="title desc">
+<title id="title">Duas posições para o terceiro vértice</title>
+<desc id="desc">O raio mede seis, a altura mede cinco, e a base pode terminar em B um ou B dois.</desc>
+<rect width="700" height="424" fill="white"/>
+<g fill="none" stroke-width="2">
+<circle cx="390" cy="230" r="168" stroke="#985025" stroke-dasharray="6 5"/>
+<path d="M147.513 370 L390 230 L297.135 370Z" stroke="#154da5" fill="#eaf3ff" stroke-width="3"/>
+<path d="M390 230 L482.865 370 H297.135 Z" stroke="#154da5" fill="#d8e8ff" stroke-width="3"/>
+<path d="M390 230 V370 M378 370 V358 H390" stroke="#2a493f" stroke-dasharray="6 2"/>
+<path d="M63 370 H628 l-14 -6m14 6l-14 6 M200 370 A52.487 52.487 0 0 0 192.968 343.757" stroke="#12283f"/>
+</g>
+<g fill="#12283f" font-family="Arial,sans-serif" font-size="21">
+<text x="140" y="399">A</text><text x="285" y="399">B₁</text><text x="382" y="399">H</text><text x="471" y="399">B₂</text>
+<text x="382" y="218">C</text><text x="220" y="359">30°</text><text x="254" y="282">10</text>
+<text x="320" y="303">6</text><text x="448" y="303">6</text><text x="399" y="323">5</text>
+<circle cx="147.513" cy="370" r="4.8"/><circle cx="390" cy="230" r="4.8"/><circle cx="297.135" cy="370" r="4.8"/><circle cx="482.865" cy="370" r="4.8"/><circle cx="390" cy="370" r="4.8"/>
+</g></svg>

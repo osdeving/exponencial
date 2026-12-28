@@ -3,7 +3,7 @@ id: decimal-fractions
 topicId: decimal-numbers
 title: Relação entre Frações e Decimais
 difficulty: Médio
-estimatedMinutes: 17
+estimatedMinutes: 22
 order: 3
 summary: Converte frações em decimais, decimais em frações e prepara a leitura de porcentagens.
 status: ready
@@ -84,3 +84,23 @@ O critério exige a fração reduzida. Dividindo os dois termos por três, obtem
 3. Transforme $\frac{2}{5}$ em decimal.
 4. Escreva $40\%$ em decimal e em fração simplificada.
 5. Qual é maior: $\frac{3}{4}$ ou $0{,}7$?
+
+## Medidas decimais na circunferência e no círculo
+
+Um disco tem diâmetro de $2{,}4$ metros. Queremos uma fita para a borda e uma folha para cobrir a face. A fita é medida em metros. A folha é medida em metros quadrados. A diferença entre as unidades já indica por que os dois cálculos não podem seguir a mesma regra.
+
+O comprimento da circunferência dividido pelo diâmetro tem o mesmo valor em todos os círculos. Uma ampliação multiplica as duas medidas pelo mesmo fator. Denotamos essa razão por $\pi$. A borda do disco mede, portanto, $2{,}4\pi$ metros. Para a face, imagine muitos setores iguais dispostos alternadamente com a ponta para cima e para baixo. Metade da borda compõe cada lado comprido. À medida que os setores se estreitam, a altura se aproxima do raio e a base, de meio comprimento da borda. O cálculo detalhado por aproximações está na [dedução da área do círculo](?leitura=geo-06-circunferencia-e-circulo-geo-06-09).
+
+Como o raio é $1{,}2$ m, a área vale $(1{,}2\pi)\cdot1{,}2=1{,}44\pi$ m². Até aqui os dois resultados são exatos. Com $\pi\approx3{,}14159$, as medidas são aproximadamente $7{,}54$ m de fita e $4{,}52$ m² de folha, arredondadas a duas casas. Usar $3{,}14$ como se fosse o valor exato eliminaria uma distinção importante entre a medida e o cálculo aproximado.
+
+### Arredondar no início pode mudar a compra
+
+Para uma fita vendida em centímetros inteiros, a largura do intervalo de erro pode importar. Tomando os limites $3{,}1415<\pi<3{,}1416$, o comprimento em centímetros fica entre $240\cdot3{,}1415=753{,}96$ e $240\cdot3{,}1416=753{,}984$. Tanto o limite inferior como o superior ficam entre 753 e 754. Sem prever emendas nem perdas, 754 cm bastam e 753 cm não bastam.
+
+:::tente
+Se o diâmetro do disco passar de $2{,}4$ m para $3{,}6$ m, por quais fatores mudam a fita e a área? Calcule sem substituir $\pi$.
+:::resposta
+A razão dos diâmetros é $3{,}6/2{,}4=3/2$. O comprimento acompanha o diâmetro e cresce por esse fator. O raio também cresce por $3/2$ e aparece duas vezes na área. A razão das áreas é $9/4$. Conferindo, $1{,}8^2/1{,}2^2=3{,}24/1{,}44=2{,}25$.
+:::
+
+Quando a escrita decimal não termina, é preciso saber se os dígitos se repetem. Na aula de [fração geratriz](?leitura=num-05-numeros-racionais-num-05-04), a subtração de duas cópias com as mesmas casas decimais permite recuperar a fração exata de uma dízima periódica.
