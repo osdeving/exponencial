@@ -5,12 +5,12 @@ title: Potências e Propriedades
 difficulty: Médio
 estimatedMinutes: 16
 order: 1
-summary: Apresenta base, expoente e regras iniciais.
+summary: Justificar as leis dos expoentes inteiros e aplicá-las com sinais, frações e decimais.
 status: ready
 goals:
-  - Ler potências
-  - Aplicar propriedades simples
-  - Comparar ordens de grandeza
+  - Interpretar os parênteses e o sinal
+  - Deduzir as leis dos expoentes inteiros
+  - Elevar frações e decimais a potências
 prerequisites:
   - Multiplicação e divisão de números inteiros e racionais
   - Leitura de frações e decimais
@@ -29,127 +29,46 @@ canonicalIds:
   - NUM.10.08
   - NUM.10.09
 ---
-# Potências e Propriedades
+## O que o expoente conta
 
-Potência é uma forma compacta de representar uma multiplicação de fatores iguais. Em $a^n$, o número $a$ é a **base** e o número $n$ é o **expoente**.
+O produto $3\cdot3\cdot3\cdot3$ tem quatro fatores iguais a $3$. Escrevemos $3^4$ e lemos “três elevado à quarta potência”. A **base** é o fator repetido. O **expoente** indica quantas vezes o fator aparece. Calcule aos poucos. Temos $3^2=9$, $3^3=9\cdot3=27$ e $3^4=27\cdot3=81$.
 
-$$
-a^n = \underbrace{a \cdot a \cdot a \cdots a}_{n\ \text{fatores}}
-$$
+Essa definição vale para expoente inteiro positivo. Começa com $a^1=a$ e acrescenta um fator a cada passo, ou seja, $a^{n+1}=a^n\cdot a$.
 
-Exemplos rápidos:
+### Uma diferença de parênteses
 
-- $2^3 = 2 \cdot 2 \cdot 2 = 8$
-- $3^4 = 81$
-- $10^5 = 100000$
+Em $(-3)^4$ a base é $-3$. Faça os pares $(-3)(-3)$ e $(-3)(-3)$. Cada par dá $9$, logo o produto vale $81$. Em $-3^4$, a base é $3$ e o sinal de menos se aplica depois da potência. Obtemos $-81$.
 
-## Leitura e interpretação
+Quando a base é negativa, um número par de fatores permite agrupá-los aos pares. Com número ímpar sobra um fator negativo. Assim $(-3)^3=-27$. Aqui os parênteses não mudam o resultado de $-3^3$, mas mudam a leitura.
 
-Ao ler uma potência, observe primeiro **quem está sendo elevado**. Os parênteses mudam completamente o resultado:
+### Produtos, blocos e cancelamentos
 
-- $(-2)^4 = 16$
-- $-2^4 = -16$
-
-No primeiro caso, o sinal faz parte da base. No segundo, apenas o número $2$ está elevado à quarta potência.
-
-## Sinal da potência
-
-Quando a base é negativa, o sinal do resultado depende do expoente:
-
-- expoente **par**: o resultado fica positivo
-- expoente **ímpar**: o resultado fica negativo
-
-Exemplos:
-
-- $(-3)^2 = 9$
-- $(-3)^3 = -27$
-- $(+4)^5 = 1024$
-
-## Produto e quociente de potências de mesma base
-
-Se a base é a mesma, operamos os **expoentes**:
+Para expoentes inteiros positivos $m$ e $n$, o produto $a^m a^n$ reúne $m+n$ fatores iguais. Por exemplo, $2^3\cdot2^4=2^7$. Já $(2^3)^4$ reúne quatro blocos de três fatores, isto é, doze fatores. Em geral,
 
 $$
-a^m \cdot a^n = a^{m+n}
+a^m a^n=a^{m+n},\qquad (a^m)^n=a^{mn}.
 $$
 
-$$
-\frac{a^m}{a^n} = a^{m-n}, \quad a \neq 0
-$$
+Dividir potências da mesma base exige $a\ne0$. Em $a^5/a^3$, três fatores de cima cancelam com os três de baixo. Restam dois, ou seja, $a^2$. Se os expoentes são iguais, o quociente vale $1$. Se há mais fatores embaixo, eles ficam no denominador.
 
-Exemplos:
+### O passo que leva a zero e aos inteiros negativos
 
-- $2^3 \cdot 2^5 = 2^8$
-- $3^7 \div 3^4 = 3^3$
-- $x^6 \cdot x^{-3} = x^3$
-
-## Potência de potência
-
-Quando uma potência está elevada a outro expoente, multiplicamos os expoentes:
+Descendo um expoente de cada vez em $5^3,5^2,5^1$, dividimos por $5$. Se mantivermos a operação, o próximo termo será $5/5=1$ e o seguinte $1/5$. Daí as definições, para $a\ne0$ e $n$ inteiro positivo,
 
 $$
-(a^m)^n = a^{m \cdot n}
+a^0=1,\qquad a^{-n}=\frac{1}{a^n}.
 $$
 
-Exemplos:
+Essas escolhas permitem escrever $a^m/a^n=a^{m-n}$ nos três casos. Por exemplo, $7^2/7^5=1/7^3=7^{-3}$. Para expoentes inteiros quaisquer, basta substituir cada potência negativa por um recíproco. Ao multiplicar, fatores de cima e de baixo se cancelam, e a diferença entre as contagens é a soma dos expoentes com seus sinais. Na potência de potência, um expoente externo negativo inverte o bloco inteiro. Com isso as duas leis anteriores continuam válidas para base não nula.
 
-- $(2^3)^4 = 2^{12}$
-- $\left(\frac{4}{5}\right)^{-3} = \left(\frac{5}{4}\right)^3$
+Para $n>0$, $0^n=0$. O passo de descida exigiria dividir por zero. Por isso não definimos $0^0$ nesta aula nem admitimos expoente negativo na base zero.
 
-## Potência de produto e potência de quociente
+### Quando podemos separar a base
 
-Também podemos distribuir o expoente:
+Em $(2\cdot5)^3$, escreva $(2\cdot5)(2\cdot5)(2\cdot5)$. Pela associatividade e pela comutatividade da multiplicação, podemos juntar os três fatores $2$ e os três fatores $5$. Logo $(2\cdot5)^3=2^3\cdot5^3$.
 
-$$
-(ab)^n = a^n \cdot b^n
-$$
+O mesmo argumento em cima e embaixo de uma fração dá $(a/b)^n=a^n/b^n$ para $b\ne0$ e $n$ inteiro positivo. Para expoente zero ou negativo, é preciso também $a\ne0$. No produto com expoente não positivo, ambos os fatores devem ser não nulos. As regras seguem tomando o recíproco do produto ou da fração.
 
-$$
-\left(\frac{a}{b}\right)^n = \frac{a^n}{b^n}, \quad b \neq 0
-$$
+Por exemplo, $(2/3)^{-2}=(3/2)^2=9/4$. Uma base decimal também é uma fração. Temos $(0{,}2)^3=(2/10)^3=8/10^3=0{,}008$.
 
-Exemplos:
-
-- $(2 \cdot 5)^3 = 2^3 \cdot 5^3$
-- $\left(\frac{3}{4}\right)^2 = \frac{3^2}{4^2}$
-
-## Expoente zero e expoente negativo
-
-Duas propriedades aparecem o tempo todo em simplificações:
-
-$$
-a^0 = 1, \quad a \neq 0
-$$
-
-$$
-a^{-n} = \frac{1}{a^n}, \quad a \neq 0
-$$
-
-Exemplos:
-
-- $5^0 = 1$
-- $(-1)^{50} = 1$
-- $3^{-2} = \frac{1}{3^2} = \frac{1}{9}$
-- $\left(\frac{2}{5}\right)^{-1} = \frac{5}{2}$
-
-## Estratégia de resolução
-
-Em exercícios com muitas potências:
-
-1. identifique se há parênteses;
-2. veja se a base se repete;
-3. aplique a propriedade correta;
-4. só então calcule o valor numérico final.
-
-Essa ordem evita erros comuns, principalmente com sinais e expoentes negativos.
-
-## Erros mais comuns
-
-- confundir $-2^2$ com $(-2)^2$;
-- somar bases em vez de somar expoentes;
-- esquecer de inverter a base no expoente negativo;
-- ignorar que $a^0 = 1$ para $a \neq 0$.
-
-## Prática no site
-
-Esta lição agora tem uma lista extensa de treino com desenvolvimento de potências, propriedades operatórias e simplificações algébricas. Use o gabarito quando quiser conferir o resultado oficial do material-base.
+O cuidado está na operação entre as parcelas. Em $(2+5)^2$, a distributiva dá $2^2+2\cdot2\cdot5+5^2=49$. Somar apenas os quadrados daria $29$, pois faltariam os dois produtos cruzados.

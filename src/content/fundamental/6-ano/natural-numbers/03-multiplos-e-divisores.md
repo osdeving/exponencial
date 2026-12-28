@@ -16,6 +16,7 @@ prerequisites:
   - Tabuada
 tags:
 canonicalIds:
+  - NUM.03.07
   - NUM.03.01
   - NUM.03.02
   - NUM.03.03
@@ -167,3 +168,9 @@ Você não precisa demonstrar isso sempre. Mas entender a origem evita decorar c
 4. Diga se $1\,248$ é divisível por $2$, por $3$ e por $5$.
 5. Separe em primos e compostos: $11$, $15$, $17$, $21$, $29$.
 6. Explique com suas palavras a diferença entre "ser múltiplo" e "ser divisor".
+
+## Contagem de divisores positivos
+
+Em $12=2^2\cdot3$, um divisor positivo pode ter zero, um ou dois fatores 2. Também pode ter zero ou um fator 3. As seis combinações produzem $1,2,4,3,6,12$.
+
+Em geral, suponha a decomposição em primos distintos $n=p_1^{a_1}\cdots p_s^{a_s}$. Cada divisor positivo usa, para cada primo, um expoente de zero até $a_i$. Um expoente maior, ou um primo extra, impediria a divisão exata. A unicidade da fatoração garante que duas escolhas diferentes não dão o mesmo divisor. Assim, o número de divisores positivos é $(a_1+1)\cdots(a_s+1)$. Para $n=1$ só existe o divisor 1. A justificativa da unicidade da fatoração aparece em Fundamentos de aritmética.

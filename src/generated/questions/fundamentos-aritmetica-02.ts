@@ -14,7 +14,7 @@ export const QUESTIONS: Question[] = [
     "hint": "Mude o agrupamento até que b+c se torne uma subexpressão.",
     "number": 1,
     "section": "Propriedades da adição",
-    "source": "Matemática do zero à criptografia · Caderno 02",
+    "source": "Exponencial · Fundamentos de aritmética 02",
     "solution": {
       "mode": "static",
       "steps": [
@@ -35,7 +35,7 @@ export const QUESTIONS: Question[] = [
     "hint": "Se houvesse dois passos estritamente positivos, escreva o primeiro como um sucessor. Use a+1=S(a).",
     "number": 2,
     "section": "Relação de ordem em ℕ",
-    "source": "Matemática do zero à criptografia · Caderno 02",
+    "source": "Exponencial · Fundamentos de aritmética 02",
     "solution": {
       "mode": "static",
       "steps": [
@@ -56,7 +56,7 @@ export const QUESTIONS: Question[] = [
     "hint": "Se u<v, escreva v=u+S(t). Examine o termo extra no produto por k.",
     "number": 3,
     "section": "Multiplicação e distributividade",
-    "source": "Matemática do zero à criptografia · Caderno 02",
+    "source": "Exponencial · Fundamentos de aritmética 02",
     "solution": {
       "mode": "static",
       "steps": [

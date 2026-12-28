@@ -14,7 +14,7 @@ export const QUESTIONS: Question[] = [
     "hint": "Admitindo q'>q, compare dq'+r' com d(q+1) e este último com dq+r.",
     "number": 1,
     "section": "A divisão euclidiana",
-    "source": "Matemática do zero à criptografia · Caderno 04",
+    "source": "Exponencial · Fundamentos de aritmética 04",
     "solution": {
       "mode": "static",
       "steps": [
@@ -35,7 +35,7 @@ export const QUESTIONS: Question[] = [
     "hint": "Se n<-d, que sinal tem n+d? Examine agora o valor de n % d antes de somar d.",
     "number": 2,
     "section": "A divisão com dividendo negativo",
-    "source": "Matemática do zero à criptografia · Caderno 04",
+    "source": "Exponencial · Fundamentos de aritmética 04",
     "solution": {
       "mode": "static",
       "steps": [
@@ -56,7 +56,7 @@ export const QUESTIONS: Question[] = [
     "hint": "Para provar a necessidade, subtraia as duas igualdades que exprimem as divisões. Para provar a suficiência, substitua b em a=b+dk por dv+r.",
     "number": 3,
     "section": "Divisibilidade em ℤ",
-    "source": "Matemática do zero à criptografia · Caderno 04",
+    "source": "Exponencial · Fundamentos de aritmética 04",
     "solution": {
       "mode": "static",
       "steps": [

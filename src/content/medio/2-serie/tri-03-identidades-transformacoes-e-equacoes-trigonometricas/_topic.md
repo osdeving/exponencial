@@ -1,7 +1,7 @@
 ---
 id: tri-03-identidades-transformacoes-e-equacoes-trigonometricas
 title: Identidades, transformações e equações trigonométricas
-description: Estrutura canônica de identidades, transformações e equações trigonométricas, pronta para receber teoria, exercícios e gabaritos em Markdown.
+description: Identidades deduzidas de rotações, métodos de resolução e restrições de domínio.
 level: Médio
 stage: 2ª série
 category: Trigonometria
@@ -15,4 +15,4 @@ canonicalIds:
 ---
 # Identidades, transformações e equações trigonométricas
 
-Este módulo foi scaffoldado a partir da taxonomia canônica (TRI.03). O conteúdo ainda pode ser expandido e refinado, mas a estrutura inicial já existe para filtro, agrupamento e edição posterior em Markdown.
+Identidades deduzidas de rotações, métodos de resolução e restrições de domínio.

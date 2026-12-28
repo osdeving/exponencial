@@ -1,55 +1,26 @@
 ---
 id: set-02-teoria-elementar-dos-conjuntos-set-02-02
 topicId: set-02-teoria-elementar-dos-conjuntos
-title: representação de conjuntos
+title: Representação de conjuntos
 difficulty: Médio
 estimatedMinutes: 12
 order: 2
-summary: Estrutura inicial para o item canônico SET.02.02. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Passar de uma condição para uma enumeração.
+status: ready
 goals:
-  - Entender o conceito central de representação de conjuntos
-  - Resolver exercícios básicos de representação de conjuntos
-  - Aplicar representação de conjuntos em problemas guiados
+  - Passar de uma condição para uma enumeração
 prerequisites:
 tags:
   - set-02-02
 canonicalIds:
   - SET.02.02
 ---
-# representação de conjuntos
+# Representação de conjuntos
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+$\{x\in U:P(x)\}$ reúne os elementos do universo $U$ para os quais vale a condição $P$. O sinal de dois pontos na fórmula lê-se “tais que”. Na enumeração, escrevemos os elementos entre chaves.
 
-## Resumo da aula
+## Exemplo resolvido
 
-Estrutura inicial para o item canônico SET.02.02. Substitua este placeholder pela teoria definitiva em Markdown.
+Para $U=\{0,1,2,3,4\}$ e $P(x)$ dada por $x^2<10$, os quadrados são $0,1,4,9,16$. Só o último falha, logo obtemos $\{0,1,2,3\}$.
 
-## Objetivos de aprendizagem
-
-- Entender o conceito central de representação de conjuntos
-- Resolver exercícios básicos de representação de conjuntos
-- Aplicar representação de conjuntos em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+A mesma condição sobre os inteiros admite também $-1,-2,-3$. A fórmula sozinha, sem universo, foi insuficiente.

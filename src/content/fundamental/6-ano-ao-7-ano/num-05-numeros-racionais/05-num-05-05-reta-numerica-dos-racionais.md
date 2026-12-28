@@ -1,55 +1,26 @@
 ---
 id: num-05-numeros-racionais-num-05-05
 topicId: num-05-numeros-racionais
-title: reta numérica dos racionais
+title: Reta numérica dos racionais
 difficulty: Médio
 estimatedMinutes: 12
 order: 5
-summary: Estrutura inicial para o item canônico NUM.05.05. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Localizar racionais negativos e calcular pontos médios.
+status: ready
 goals:
-  - Entender o conceito central de reta numérica dos racionais
-  - Resolver exercícios básicos de reta numérica dos racionais
-  - Aplicar reta numérica dos racionais em problemas guiados
+  - Localizar racionais negativos e calcular pontos médios
 prerequisites:
 tags:
   - num-05-05
 canonicalIds:
   - NUM.05.05
 ---
-# reta numérica dos racionais
+# Reta numérica dos racionais
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Escolha uma origem, uma direção positiva e uma unidade. Para localizar $a/b$ com $b>0$, divida a unidade em $b$ passos iguais e dê tantos passos quanto indica o módulo de $a$, para a esquerda se $a<0$.
 
-## Resumo da aula
+## Exemplo resolvido
 
-Estrutura inicial para o item canônico NUM.05.05. Substitua este placeholder pela teoria definitiva em Markdown.
+Para $-7/4$ partimos de $-2=-8/4$ e andamos um quarto à direita. O ponto fica entre $-2$ e $-1$. O ponto médio entre $-2$ e $-1$ seria $-3/2$, que está mais à direita.
 
-## Objetivos de aprendizagem
-
-- Entender o conceito central de reta numérica dos racionais
-- Resolver exercícios básicos de reta numérica dos racionais
-- Aplicar reta numérica dos racionais em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Entre racionais $u<v$ sempre há outro racional. Somar a $u$ metade de $v-u$ dá $(u+v)/2$, que dista igualmente dos dois extremos. Não existe um racional imediatamente seguinte.

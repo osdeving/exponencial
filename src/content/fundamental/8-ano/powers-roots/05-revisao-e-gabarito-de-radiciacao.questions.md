@@ -1,858 +1,786 @@
 ---
-lessonId: "roots-chapter-review"
-source: "TQM - Radiciação Exercícios.pdf"
-defaultType: "self-check"
-defaultSection: "Questões de concursos"
-defaultHint: "Leia o item com calma e use o gabarito oficial como conferência final, não como atalho."
+lessonId: roots-chapter-review
+source: Exponencial · Exercícios de aplicação
+defaultType: self-check
 ---
-## Questão 141
+
+## Questão 501
+
 ### Enunciado
-(CN) Analise as afirmativas sobre simplificação de radicais e assinale a alternativa correta.
+A parte inteira de uma raiz quadrada é 2. Qual o maior radicando natural possível?
 
 ### Resposta
-Gabarito oficial do material-base: o item **141** está no bloco **itens 109 a 168**.
+8.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+O primeiro número que já daria parte inteira 3 é $3^2=9$. Tome seu antecessor.
+
+## Questão 502
 
-## Questão 142
 ### Enunciado
-(CPR) Calcule o valor de $\sqrt{13}+\sqrt{7}+\sqrt{2}-\sqrt{4}$ conforme o item 142.
+Qual o maior resto para uma raiz cúbica inteira por falta igual a 2?
 
 ### Resposta
-Gabarito oficial do material-base: o item **142** está no bloco **itens 109 a 168**.
+18.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Entre os cubos 8 e 27, a maior diferença admissível para o primeiro é $27-1-8$.
+
+## Questão 503
 
-## Questão 143
 ### Enunciado
-(PUC) Calcule o valor de $\dfrac{\sqrt{1,777\ldots}}{\sqrt{0,111\ldots}}$.
+Racionalize $1/(\sqrt{5}-2)$.
 
 ### Resposta
-Gabarito oficial do material-base: o item **143** está no bloco **itens 109 a 168**.
+$\sqrt{5}+2$.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Multiplique pelo conjugado em cima e embaixo. A diferença de quadrados no denominador é $5-4=1$.
+
+## Questão 504
 
-## Questão 144
 ### Enunciado
-(EPCAR) Calcule a diferença indicada no item 144 entre duas potências com expoentes fracionários.
+Resolva $\sqrt{x+2}=x$ nos reais.
 
 ### Resposta
-Gabarito oficial do material-base: o item **144** está no bloco **itens 109 a 168**.
+$x=2$.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Exija $x\ge0$. Ao quadrado, a equação equivale a $(x-2)(x+1)=0$. A raiz negativa é estranha à equação original e 2 satisfaz a condição.
+
+## Questão 505
 
-## Questão 145
 ### Enunciado
-(CM) Assinale a sentença verdadeira do item 145.
+Ache $\sqrt{11+6\sqrt{2}}$.
 
 ### Resposta
-Gabarito oficial do material-base: o item **145** está no bloco **itens 109 a 168**.
+$3+\sqrt{2}$.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Desenvolva $(3+\sqrt{2})^2$. Os quadrados somam 11 e o termo cruzado é $6\sqrt{2}$. A soma é positiva.
+
+## Questão 506
 
-## Questão 146
 ### Enunciado
-(CN) Analise as afirmativas do item 146, em que $A$ e $B$ são números reais, e assinale a alternativa correta.
+Qual a parte inteira de $\sqrt{8}$? E o resto?
 
 ### Resposta
-Gabarito oficial do material-base: o item **146** está no bloco **itens 109 a 168**.
+2 e 4.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+$4\le8<9$. O resto é o radicando menos $2^2$.
+
+## Questão 507
 
-## Questão 147
 ### Enunciado
-(CN) Analise as afirmativas do item 147 sobre potências e radicais e assinale a opção correta.
+Resolva $\sqrt{(x-2)^2}=3$.
 
 ### Resposta
-Gabarito oficial do material-base: o item **147** está no bloco **itens 109 a 168**.
+$-1$ e $5$.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+$x-2$ pode valer $3$ ou $-3$. Some 2 em cada caso.
 
-## Questão 148
+## Questão 508
+
 ### Enunciado
-(CN) Analise as afirmativas do item 148 sobre comparações numéricas e assinale a opção correta.
+A parte inteira de uma raiz quadrada é 3. Qual o maior radicando natural possível?
 
 ### Resposta
-Gabarito oficial do material-base: o item **148** está no bloco **itens 109 a 168**.
-
-O gabarito segue a organização original do material impresso por faixas de questões.
+15.
 
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+O primeiro número que já daria parte inteira 4 é $4^2=16$. Tome seu antecessor.
 
-## Questão 149
+## Questão 509
+
 ### Enunciado
-(CEFET) Determine o valor da expressão racional do item 149.
+Qual o maior resto para uma raiz cúbica inteira por falta igual a 3?
 
 ### Resposta
-Gabarito oficial do material-base: o item **149** está no bloco **itens 109 a 168**.
-
-O gabarito segue a organização original do material impresso por faixas de questões.
+36.
 
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Entre os cubos 27 e 64, a maior diferença admissível para o primeiro é $64-1-27$.
 
-## Questão 150
+## Questão 510
+
 ### Enunciado
-(CM) Calcule o valor da expressão do item 150, envolvendo raízes e a dízima $0,444\ldots$.
+Racionalize $1/(\sqrt{10}-3)$.
 
 ### Resposta
-Gabarito oficial do material-base: o item **150** está no bloco **itens 109 a 168**.
-
-O gabarito segue a organização original do material impresso por faixas de questões.
+$\sqrt{10}+3$.
 
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Multiplique pelo conjugado em cima e embaixo. A diferença de quadrados no denominador é $10-9=1$.
 
-## Questão 151
+## Questão 511
+
 ### Enunciado
-(CEFET) Calcule o valor da expressão $16^{-1}\cdot(-8)^{-2/3}$.
+Resolva $\sqrt{x+6}=x$ nos reais.
 
 ### Resposta
-Gabarito oficial do material-base: o item **151** está no bloco **itens 109 a 168**.
-
-O gabarito segue a organização original do material impresso por faixas de questões.
+$x=3$.
 
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Exija $x\ge0$. Ao quadrado, a equação equivale a $(x-3)(x+2)=0$. A raiz negativa é estranha à equação original e 3 satisfaz a condição.
 
-## Questão 152
+## Questão 512
+
 ### Enunciado
-(CEFET) Racionalize o denominador de $\dfrac{\sqrt{3}-\sqrt{2}}{\sqrt{3}+\sqrt{2}}$.
+Ache $\sqrt{19+8\sqrt{3}}$.
 
 ### Resposta
-Gabarito oficial do material-base: o item **152** está no bloco **itens 109 a 168**.
+$4+\sqrt{3}$.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Desenvolva $(4+\sqrt{3})^2$. Os quadrados somam 19 e o termo cruzado é $8\sqrt{3}$. A soma é positiva.
+
+## Questão 513
 
-## Questão 153
 ### Enunciado
-(CN) Determine o valor indicado no item 153.
+Qual a parte inteira de $\sqrt{15}$? E o resto?
 
 ### Resposta
-Gabarito oficial do material-base: o item **153** está no bloco **itens 109 a 168**.
+3 e 6.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+$9\le15<16$. O resto é o radicando menos $3^2$.
+
+## Questão 514
 
-## Questão 154
 ### Enunciado
-(CM) Resolva a expressão decimal do item 154.
+Resolva $\sqrt{(x-3)^2}=4$.
 
 ### Resposta
-Gabarito oficial do material-base: o item **154** está no bloco **itens 109 a 168**.
+$-1$ e $7$.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+$x-3$ pode valer $4$ ou $-4$. Some 3 em cada caso.
+
+## Questão 515
 
-## Questão 155
 ### Enunciado
-(CEFET) Calcule a expressão do item 155, com potências fracionárias e decimais.
+A parte inteira de uma raiz quadrada é 4. Qual o maior radicando natural possível?
 
 ### Resposta
-Gabarito oficial do material-base: o item **155** está no bloco **itens 109 a 168**.
+24.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+O primeiro número que já daria parte inteira 5 é $5^2=25$. Tome seu antecessor.
+
+## Questão 516
 
-## Questão 156
 ### Enunciado
-(CAP-UFRJ) Determine o valor da fração complexa do item 156.
+Qual o maior resto para uma raiz cúbica inteira por falta igual a 4?
 
 ### Resposta
-Gabarito oficial do material-base: o item **156** está no bloco **itens 109 a 168**.
+60.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Entre os cubos 64 e 125, a maior diferença admissível para o primeiro é $125-1-64$.
 
-## Questão 157
+## Questão 517
+
 ### Enunciado
-(UNICAMP) Determine o valor de $-2^{-2}+2^4$.
+Racionalize $1/(\sqrt{17}-4)$.
 
 ### Resposta
-Gabarito oficial do material-base: o item **157** está no bloco **itens 109 a 168**.
-
-O gabarito segue a organização original do material impresso por faixas de questões.
+$\sqrt{17}+4$.
 
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Multiplique pelo conjugado em cima e embaixo. A diferença de quadrados no denominador é $17-16=1$.
 
-## Questão 158
+## Questão 518
+
 ### Enunciado
-(CEFETEQ) Calcule a expressão do item 158 com números decimais em notação científica.
+Resolva $\sqrt{x+12}=x$ nos reais.
 
 ### Resposta
-Gabarito oficial do material-base: o item **158** está no bloco **itens 109 a 168**.
-
-O gabarito segue a organização original do material impresso por faixas de questões.
+$x=4$.
 
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Exija $x\ge0$. Ao quadrado, a equação equivale a $(x-4)(x+3)=0$. A raiz negativa é estranha à equação original e 4 satisfaz a condição.
 
-## Questão 159
+## Questão 519
+
 ### Enunciado
-(EPCAR) Resolva a expressão numérica do item 159.
+Ache $\sqrt{30+10\sqrt{5}}$.
 
 ### Resposta
-Gabarito oficial do material-base: o item **159** está no bloco **itens 109 a 168**.
-
-O gabarito segue a organização original do material impresso por faixas de questões.
+$5+\sqrt{5}$.
 
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Desenvolva $(5+\sqrt{5})^2$. Os quadrados somam 30 e o termo cruzado é $10\sqrt{5}$. A soma é positiva.
 
-## Questão 160
+## Questão 520
+
 ### Enunciado
-(CN) Escreva como potência de base 2 a expressão do item 160.
+Qual a parte inteira de $\sqrt{24}$? E o resto?
 
 ### Resposta
-Gabarito oficial do material-base: o item **160** está no bloco **itens 109 a 168**.
-
-O gabarito segue a organização original do material impresso por faixas de questões.
+4 e 8.
 
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+$16\le24<25$. O resto é o radicando menos $4^2$.
 
-## Questão 161
+## Questão 521
+
 ### Enunciado
-(C. Naval) Resolva a expressão do item 161.
+Resolva $\sqrt{(x-4)^2}=5$.
 
 ### Resposta
-Gabarito oficial do material-base: o item **161** está no bloco **itens 109 a 168**.
+$-1$ e $9$.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+$x-4$ pode valer $5$ ou $-5$. Some 4 em cada caso.
+
+## Questão 522
 
-## Questão 162
 ### Enunciado
-(EPCAR) Escolha a alternativa falsa do item 162.
+A parte inteira de uma raiz quadrada é 5. Qual o maior radicando natural possível?
 
 ### Resposta
-Gabarito oficial do material-base: o item **162** está no bloco **itens 109 a 168**.
+35.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+O primeiro número que já daria parte inteira 6 é $6^2=36$. Tome seu antecessor.
+
+## Questão 523
 
-## Questão 163
 ### Enunciado
-(CN) Resolva a expressão do item 163.
+Qual o maior resto para uma raiz cúbica inteira por falta igual a 5?
 
 ### Resposta
-Gabarito oficial do material-base: o item **163** está no bloco **itens 109 a 168**.
+90.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Entre os cubos 125 e 216, a maior diferença admissível para o primeiro é $216-1-125$.
+
+## Questão 524
 
-## Questão 164
 ### Enunciado
-(PUC) Sejam $a=12(\sqrt{2}-1)$, $b=4\sqrt{2}$ e $c=3\sqrt{3}$. Determine a ordem correta entre $a$, $b$ e $c$.
+Racionalize $1/(\sqrt{26}-5)$.
 
 ### Resposta
-Gabarito oficial do material-base: o item **164** está no bloco **itens 109 a 168**.
+$\sqrt{26}+5$.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Multiplique pelo conjugado em cima e embaixo. A diferença de quadrados no denominador é $26-25=1$.
+
+## Questão 525
 
-## Questão 165
 ### Enunciado
-(PUC) Considere os três números do item 165 e determine qual é o menor e qual é o maior.
+Resolva $\sqrt{x+20}=x$ nos reais.
 
 ### Resposta
-Gabarito oficial do material-base: o item **165** está no bloco **itens 109 a 168**.
+$x=5$.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Exija $x\ge0$. Ao quadrado, a equação equivale a $(x-5)(x+4)=0$. A raiz negativa é estranha à equação original e 5 satisfaz a condição.
 
-## Questão 166
+## Questão 526
+
 ### Enunciado
-(EPCAR) Analise as expressões $A$ e $B$ do item 166 e marque a resposta correta.
+Ache $\sqrt{42+12\sqrt{6}}$.
 
 ### Resposta
-Gabarito oficial do material-base: o item **166** está no bloco **itens 109 a 168**.
-
-O gabarito segue a organização original do material impresso por faixas de questões.
+$6+\sqrt{6}$.
 
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Desenvolva $(6+\sqrt{6})^2$. Os quadrados somam 42 e o termo cruzado é $12\sqrt{6}$. A soma é positiva.
 
-## Questão 167
+## Questão 527
+
 ### Enunciado
-(EPCAR) Considere os números reais $x$, $y$ e $z$ definidos no item 167 e assinale a afirmativa falsa.
+Qual a parte inteira de $\sqrt{35}$? E o resto?
 
 ### Resposta
-Gabarito oficial do material-base: o item **167** está no bloco **itens 109 a 168**.
-
-O gabarito segue a organização original do material impresso por faixas de questões.
+5 e 10.
 
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+$25\le35<36$. O resto é o radicando menos $5^2$.
 
-## Questão 168
+## Questão 528
+
 ### Enunciado
-(EPCAR) Analise as proposições do item 168, classificando-as em verdadeiras ou falsas.
+Resolva $\sqrt{(x-5)^2}=6$.
 
 ### Resposta
-Gabarito oficial do material-base: o item **168** está no bloco **itens 109 a 168**.
-
-O gabarito segue a organização original do material impresso por faixas de questões.
+$-1$ e $11$.
 
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+$x-5$ pode valer $6$ ou $-6$. Some 5 em cada caso.
 
-## Questão 169
+## Questão 529
+
 ### Enunciado
-(CEFET) Simplifique a equação radical do item 169, com $x>0$.
+A parte inteira de uma raiz quadrada é 6. Qual o maior radicando natural possível?
 
 ### Resposta
-Gabarito oficial do material-base: o item **169** está no bloco **itens 169 a 198**.
-
-O gabarito segue a organização original do material impresso por faixas de questões.
+48.
 
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+O primeiro número que já daria parte inteira 7 é $7^2=49$. Tome seu antecessor.
 
-## Questão 170
+## Questão 530
+
 ### Enunciado
-(CEFET) Sendo $x$ um número real positivo, calcule o valor de $\dfrac{a}{b}$ para as expressões do item 170.
+Qual o maior resto para uma raiz cúbica inteira por falta igual a 6?
 
 ### Resposta
-Gabarito oficial do material-base: o item **170** está no bloco **itens 169 a 198**.
+126.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Entre os cubos 216 e 343, a maior diferença admissível para o primeiro é $343-1-216$.
+
+## Questão 531
 
-## Questão 171
 ### Enunciado
-(EPCAR) Supondo $x$ e $y$ números reais nas condições do item 171, determine quando a expressão sempre poderá ser calculada em $\mathbb{R}$.
+Racionalize $1/(\sqrt{37}-6)$.
 
 ### Resposta
-Gabarito oficial do material-base: o item **171** está no bloco **itens 169 a 198**.
+$\sqrt{37}+6$.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Multiplique pelo conjugado em cima e embaixo. A diferença de quadrados no denominador é $37-36=1$.
+
+## Questão 532
 
-## Questão 172
 ### Enunciado
-(EPCAR) Considerando o conjunto dos números reais, analise as proposições do item 172 e classifique-as em verdadeiras ou falsas.
+Resolva $\sqrt{x+30}=x$ nos reais.
 
 ### Resposta
-Gabarito oficial do material-base: o item **172** está no bloco **itens 169 a 198**.
+$x=6$.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Exija $x\ge0$. Ao quadrado, a equação equivale a $(x-6)(x+5)=0$. A raiz negativa é estranha à equação original e 6 satisfaz a condição.
+
+## Questão 533
 
-## Questão 173
 ### Enunciado
-(EPCAR) Classifique em verdadeiro ou falso cada alternativa do item 173.
+Ache $\sqrt{56+14\sqrt{7}}$.
 
 ### Resposta
-Gabarito oficial do material-base: o item **173** está no bloco **itens 169 a 198**.
+$7+\sqrt{7}$.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Desenvolva $(7+\sqrt{7})^2$. Os quadrados somam 56 e o termo cruzado é $14\sqrt{7}$. A soma é positiva.
+
+## Questão 534
 
-## Questão 174
 ### Enunciado
-(EPCAR) Considere os valores reais de $a$ e $b$, com $a\neq b$, e analise o domínio da expressão do item 174.
+Qual a parte inteira de $\sqrt{48}$? E o resto?
 
 ### Resposta
-Gabarito oficial do material-base: o item **174** está no bloco **itens 169 a 198**.
+6 e 12.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+$36\le48<49$. O resto é o radicando menos $6^2$.
 
-## Questão 175
+## Questão 535
+
 ### Enunciado
-(EPCAR) Considere os conjuntos numéricos $\mathbb{N}$, $\mathbb{Z}$, $\mathbb{Q}$ e $\mathbb{R}$ e analise as proposições do item 175.
+Resolva $\sqrt{(x-6)^2}=7$.
 
 ### Resposta
-Gabarito oficial do material-base: o item **175** está no bloco **itens 169 a 198**.
-
-O gabarito segue a organização original do material impresso por faixas de questões.
+$-1$ e $13$.
 
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+$x-6$ pode valer $7$ ou $-7$. Some 6 em cada caso.
 
-## Questão 176
+## Questão 536
+
 ### Enunciado
-(EPCAR) Marque a alternativa verdadeira do item 176.
+A parte inteira de uma raiz quadrada é 7. Qual o maior radicando natural possível?
 
 ### Resposta
-Gabarito oficial do material-base: o item **176** está no bloco **itens 169 a 198**.
-
-O gabarito segue a organização original do material impresso por faixas de questões.
+63.
 
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+O primeiro número que já daria parte inteira 8 é $8^2=64$. Tome seu antecessor.
 
-## Questão 177
+## Questão 537
+
 ### Enunciado
-(CN) Quantas vezes inteiras a raiz quadrada de 0,5 cabe na raiz cúbica de 10?
+Qual o maior resto para uma raiz cúbica inteira por falta igual a 7?
 
 ### Resposta
-Gabarito oficial do material-base: o item **177** está no bloco **itens 169 a 198**.
-
-O gabarito segue a organização original do material impresso por faixas de questões.
+168.
 
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Entre os cubos 343 e 512, a maior diferença admissível para o primeiro é $512-1-343$.
 
-## Questão 178
+## Questão 538
+
 ### Enunciado
-(CM) Racionalize o denominador da fração do item 178.
+Racionalize $1/(\sqrt{50}-7)$.
 
 ### Resposta
-Gabarito oficial do material-base: o item **178** está no bloco **itens 169 a 198**.
-
-O gabarito segue a organização original do material impresso por faixas de questões.
+$\sqrt{50}+7$.
 
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Multiplique pelo conjugado em cima e embaixo. A diferença de quadrados no denominador é $50-49=1$.
 
-## Questão 179
+## Questão 539
+
 ### Enunciado
-(CM) Determine o valor da expressão do item 179, envolvendo $\sqrt{27}$, $\sqrt{3}$ e $\sqrt{75}$.
+Resolva $\sqrt{x+42}=x$ nos reais.
 
 ### Resposta
-Gabarito oficial do material-base: o item **179** está no bloco **itens 169 a 198**.
+$x=7$.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Exija $x\ge0$. Ao quadrado, a equação equivale a $(x-7)(x+6)=0$. A raiz negativa é estranha à equação original e 7 satisfaz a condição.
+
+## Questão 540
 
-## Questão 180
 ### Enunciado
-(CEFET) Simplifique a expressão do item 180.
+Ache $\sqrt{74+16\sqrt{10}}$.
 
 ### Resposta
-Gabarito oficial do material-base: o item **180** está no bloco **itens 169 a 198**.
+$8+\sqrt{10}$.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Desenvolva $(8+\sqrt{10})^2$. Os quadrados somam 74 e o termo cruzado é $16\sqrt{10}$. A soma é positiva.
+
+## Questão 541
 
-## Questão 181
 ### Enunciado
-(CAP-UFRJ) Resolva a expressão do item 181, escrevendo o resultado na forma mais simples.
+Qual a parte inteira de $\sqrt{63}$? E o resto?
 
 ### Resposta
-Gabarito oficial do material-base: o item **181** está no bloco **itens 169 a 198**.
+7 e 14.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+$49\le63<64$. O resto é o radicando menos $7^2$.
+
+## Questão 542
 
-## Questão 182
 ### Enunciado
-(UNICAMP) Racionalize o denominador da fração do item 182.
+Resolva $\sqrt{(x-7)^2}=8$.
 
 ### Resposta
-Gabarito oficial do material-base: o item **182** está no bloco **itens 169 a 198**.
+$-1$ e $15$.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+$x-7$ pode valer $8$ ou $-8$. Some 7 em cada caso.
+
+## Questão 543
 
-## Questão 183
 ### Enunciado
-(CN) O número do item 183 está entre quais dois inteiros?
+A parte inteira de uma raiz quadrada é 8. Qual o maior radicando natural possível?
 
 ### Resposta
-Gabarito oficial do material-base: o item **183** está no bloco **itens 169 a 198**.
+80.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+O primeiro número que já daria parte inteira 9 é $9^2=81$. Tome seu antecessor.
 
-## Questão 184
+## Questão 544
+
 ### Enunciado
-(CEFETEQ) Racionalizando-se o denominador da fração do item 184, encontra-se um fator racionalizante do tipo $\sqrt{a}+\sqrt{b}+1$. Determine $a+b+1$.
+Qual o maior resto para uma raiz cúbica inteira por falta igual a 8?
 
 ### Resposta
-Gabarito oficial do material-base: o item **184** está no bloco **itens 169 a 198**.
-
-O gabarito segue a organização original do material impresso por faixas de questões.
+216.
 
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Entre os cubos 512 e 729, a maior diferença admissível para o primeiro é $729-1-512$.
 
-## Questão 185
+## Questão 545
+
 ### Enunciado
-(CN) Racionalize o denominador de $\dfrac{1}{\sqrt{3}+\sqrt[4]{12}+1}$.
+Racionalize $1/(\sqrt{65}-8)$.
 
 ### Resposta
-Gabarito oficial do material-base: o item **185** está no bloco **itens 169 a 198**.
-
-O gabarito segue a organização original do material impresso por faixas de questões.
+$\sqrt{65}+8$.
 
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Multiplique pelo conjugado em cima e embaixo. A diferença de quadrados no denominador é $65-64=1$.
 
-## Questão 186
+## Questão 546
+
 ### Enunciado
-(CN) Calcule o valor da expressão do item 186.
+Resolva $\sqrt{x+56}=x$ nos reais.
 
 ### Resposta
-Gabarito oficial do material-base: o item **186** está no bloco **itens 169 a 198**.
-
-O gabarito segue a organização original do material impresso por faixas de questões.
+$x=8$.
 
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Exija $x\ge0$. Ao quadrado, a equação equivale a $(x-8)(x+7)=0$. A raiz negativa é estranha à equação original e 8 satisfaz a condição.
 
-## Questão 187
+## Questão 547
+
 ### Enunciado
-(CM) Um engenheiro planejou uma leitora ótica que lê 5.000 cartões em 10 minutos e deseja planejar uma segunda máquina com as condições do item 187. Determine o valor pedido.
+Ache $\sqrt{92+18\sqrt{11}}$.
 
 ### Resposta
-Gabarito oficial do material-base: o item **187** está no bloco **itens 169 a 198**.
-
-O gabarito segue a organização original do material impresso por faixas de questões.
+$9+\sqrt{11}$.
 
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Desenvolva $(9+\sqrt{11})^2$. Os quadrados somam 92 e o termo cruzado é $18\sqrt{11}$. A soma é positiva.
 
-## Questão 188
+## Questão 548
+
 ### Enunciado
-(CN) Na fabricação de um produto é utilizado o ingrediente A ou B, nas proporções descritas no item 188. Determine a relação pedida entre $x$ e $y$.
+Qual a parte inteira de $\sqrt{80}$? E o resto?
 
 ### Resposta
-Gabarito oficial do material-base: o item **188** está no bloco **itens 169 a 198**.
+8 e 16.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+$64\le80<81$. O resto é o radicando menos $8^2$.
+
+## Questão 549
 
-## Questão 189
 ### Enunciado
-(CEFET) Observe as igualdades do item 189 e dê continuidade ao padrão proposto.
+Resolva $\sqrt{(x-8)^2}=9$.
 
 ### Resposta
-Gabarito oficial do material-base: o item **189** está no bloco **itens 169 a 198**.
+$-1$ e $17$.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+$x-8$ pode valer $9$ ou $-9$. Some 8 em cada caso.
+
+## Questão 550
 
-## Questão 190
 ### Enunciado
-(CM) Determine o valor da expressão do item 190.
+A parte inteira de uma raiz quadrada é 9. Qual o maior radicando natural possível?
 
 ### Resposta
-Gabarito oficial do material-base: o item **190** está no bloco **itens 169 a 198**.
+99.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+O primeiro número que já daria parte inteira 10 é $10^2=100$. Tome seu antecessor.
+
+## Questão 551
 
-## Questão 191
 ### Enunciado
-(CM) Se $A$ e $B$ forem as expressões dadas no item 191, calcule o valor de $(B^2-A^2)$.
+Qual o maior resto para uma raiz cúbica inteira por falta igual a 9?
 
 ### Resposta
-Gabarito oficial do material-base: o item **191** está no bloco **itens 169 a 198**.
+270.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Entre os cubos 729 e 1000, a maior diferença admissível para o primeiro é $1000-1-729$.
+
+## Questão 552
 
-## Questão 192
 ### Enunciado
-(CM) Simplifique a expressão do item 192.
+Racionalize $1/(\sqrt{82}-9)$.
 
 ### Resposta
-Gabarito oficial do material-base: o item **192** está no bloco **itens 169 a 198**.
+$\sqrt{82}+9$.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Multiplique pelo conjugado em cima e embaixo. A diferença de quadrados no denominador é $82-81=1$.
 
-## Questão 193
+## Questão 553
+
 ### Enunciado
-(CM) Calcule o valor numérico de $a^3-b^3-3a^2b+3ab^2$ quando $a$ e $b$ forem os dados do item 193.
+Resolva $\sqrt{x+72}=x$ nos reais.
 
 ### Resposta
-Gabarito oficial do material-base: o item **193** está no bloco **itens 169 a 198**.
-
-O gabarito segue a organização original do material impresso por faixas de questões.
+$x=9$.
 
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Exija $x\ge0$. Ao quadrado, a equação equivale a $(x-9)(x+8)=0$. A raiz negativa é estranha à equação original e 9 satisfaz a condição.
 
-## Questão 194
+## Questão 554
+
 ### Enunciado
-(CN) Sabendo que $\sqrt[3]{x^2}=1999^6$, $\sqrt{y}=1999^4$ e $\sqrt[4]{z^4}=1999^8$, determine o valor pedido no item 194.
+Ache $\sqrt{113+20\sqrt{13}}$.
 
 ### Resposta
-Gabarito oficial do material-base: o item **194** está no bloco **itens 169 a 198**.
-
-O gabarito segue a organização original do material impresso por faixas de questões.
+$10+\sqrt{13}$.
 
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Desenvolva $(10+\sqrt{13})^2$. Os quadrados somam 113 e o termo cruzado é $20\sqrt{13}$. A soma é positiva.
 
-## Questão 195
+## Questão 555
+
 ### Enunciado
-(CEFETEQ) Considere as definições de $A$, $B$ e $a$ do item 195 e determine o valor numérico de $x$.
+Qual a parte inteira de $\sqrt{99}$? E o resto?
 
 ### Resposta
-Gabarito oficial do material-base: o item **195** está no bloco **itens 169 a 198**.
-
-O gabarito segue a organização original do material impresso por faixas de questões.
+9 e 18.
 
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+$81\le99<100$. O resto é o radicando menos $9^2$.
 
-## Questão 196
+## Questão 556
+
 ### Enunciado
-(CN) Sabendo que $A=\dfrac{3+\sqrt{6}}{5\sqrt{3}-2\sqrt{12}-\sqrt{32}+\sqrt{50}}$, determine o valor de $\dfrac{A^3}{\sqrt{A^7}}$.
+Resolva $\sqrt{(x-9)^2}=10$.
 
 ### Resposta
-Gabarito oficial do material-base: o item **196** está no bloco **itens 169 a 198**.
-
-O gabarito segue a organização original do material impresso por faixas de questões.
+$-1$ e $19$.
 
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+$x-9$ pode valer $10$ ou $-10$. Some 9 em cada caso.
 
-## Questão 197
+## Questão 557
+
 ### Enunciado
-(CN) O valor da expressão do item 197 é múltiplo de qual número?
+A parte inteira de uma raiz quadrada é 10. Qual o maior radicando natural possível?
 
 ### Resposta
-Gabarito oficial do material-base: o item **197** está no bloco **itens 169 a 198**.
+120.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+O primeiro número que já daria parte inteira 11 é $11^2=121$. Tome seu antecessor.
+
+## Questão 558
 
-## Questão 198
 ### Enunciado
-(CM) Sejam $x$ e $y$ as expressões do item 198. Calcule o valor de $4x-3y$.
+Qual o maior resto para uma raiz cúbica inteira por falta igual a 10?
 
 ### Resposta
-Gabarito oficial do material-base: o item **198** está no bloco **itens 169 a 198**.
+330.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Entre os cubos 1000 e 1331, a maior diferença admissível para o primeiro é $1331-1-1000$.
+
+## Questão 559
 
-## Questão 199
 ### Enunciado
-(CM) Ao extrairmos a raiz cúbica de um número $N$, verificamos que o resto era o maior possível e igual a 126. A soma dos algarismos de $N$ é quanto?
+Racionalize $1/(\sqrt{101}-10)$.
 
 ### Resposta
-Gabarito oficial do material-base: o item **199** está no bloco **itens 199 a 211**.
+$\sqrt{101}+10$.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Multiplique pelo conjugado em cima e embaixo. A diferença de quadrados no denominador é $101-100=1$.
+
+## Questão 560
 
-## Questão 200
 ### Enunciado
-(CEFET) Sabendo que $N$ é a raiz quadrada positiva de 12345654321 e que a soma de seus algarismos é 6, assinale a opção correta.
+Resolva $\sqrt{x+90}=x$ nos reais.
 
 ### Resposta
-Gabarito oficial do material-base: o item **200** está no bloco **itens 199 a 211**.
+$x=10$.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Exija $x\ge0$. Ao quadrado, a equação equivale a $(x-10)(x+9)=0$. A raiz negativa é estranha à equação original e 10 satisfaz a condição.
+
+## Questão 561
 
-## Questão 201
 ### Enunciado
-(CM) Calcule o valor da expressão algébrica do item 201.
+Ache $\sqrt{135+22\sqrt{14}}$.
 
 ### Resposta
-Gabarito oficial do material-base: o item **201** está no bloco **itens 199 a 211**.
+$11+\sqrt{14}$.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Desenvolva $(11+\sqrt{14})^2$. Os quadrados somam 135 e o termo cruzado é $22\sqrt{14}$. A soma é positiva.
 
-## Questão 202
+## Questão 562
+
 ### Enunciado
-(CEFETEQ) Aplique o "método das iterações" descrito no item 202 para obter o valor aproximado de $\sqrt{33}$.
+Qual a parte inteira de $\sqrt{120}$? E o resto?
 
 ### Resposta
-Gabarito oficial do material-base: o item **202** está no bloco **itens 199 a 211**.
-
-O gabarito segue a organização original do material impresso por faixas de questões.
+10 e 20.
 
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+$100\le120<121$. O resto é o radicando menos $10^2$.
 
-## Questão 203
+## Questão 563
+
 ### Enunciado
-(CEFET) Qual das opções equivale a $\sqrt{3+2\sqrt{2}}$?
+Resolva $\sqrt{(x-10)^2}=11$.
 
 ### Resposta
-Gabarito oficial do material-base: o item **203** está no bloco **itens 199 a 211**.
-
-O gabarito segue a organização original do material impresso por faixas de questões.
+$-1$ e $21$.
 
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+$x-10$ pode valer $11$ ou $-11$. Some 10 em cada caso.
 
-## Questão 204
+## Questão 564
+
 ### Enunciado
-(CEFET) O número $d=\sqrt{3+2\sqrt{2}}-\sqrt{3-2\sqrt{2}}$ é um natural. Qual é esse número?
+A parte inteira de uma raiz quadrada é 11. Qual o maior radicando natural possível?
 
 ### Resposta
-Gabarito oficial do material-base: o item **204** está no bloco **itens 199 a 211**.
-
-O gabarito segue a organização original do material impresso por faixas de questões.
+143.
 
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+O primeiro número que já daria parte inteira 12 é $12^2=144$. Tome seu antecessor.
 
-## Questão 205
+## Questão 565
+
 ### Enunciado
-(CM) Se $m=\sqrt{4-\sqrt{7}}+\sqrt{4+\sqrt{7}}$, então o valor da expressão do item 205 possui qual classificação?
+Qual o maior resto para uma raiz cúbica inteira por falta igual a 11?
 
 ### Resposta
-Gabarito oficial do material-base: o item **205** está no bloco **itens 199 a 211**.
-
-O gabarito segue a organização original do material impresso por faixas de questões.
+396.
 
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Entre os cubos 1331 e 1728, a maior diferença admissível para o primeiro é $1728-1-1331$.
 
-## Questão 206
+## Questão 566
+
 ### Enunciado
-(CM) Se $2<x<3$, então determine o valor da expressão do item 206.
+Racionalize $1/(\sqrt{122}-11)$.
 
 ### Resposta
-Gabarito oficial do material-base: o item **206** está no bloco **itens 199 a 211**.
+$\sqrt{122}+11$.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Multiplique pelo conjugado em cima e embaixo. A diferença de quadrados no denominador é $122-121=1$.
+
+## Questão 567
 
-## Questão 207
 ### Enunciado
-(CN) Se $a=\sqrt{4-\sqrt{10+2\sqrt{5}}}$ e $b=\sqrt{4+\sqrt{10+2\sqrt{5}}}$, então calcule $a+b$.
+Resolva $\sqrt{x+110}=x$ nos reais.
 
 ### Resposta
-Gabarito oficial do material-base: o item **207** está no bloco **itens 199 a 211**.
+$x=11$.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Exija $x\ge0$. Ao quadrado, a equação equivale a $(x-11)(x+10)=0$. A raiz negativa é estranha à equação original e 11 satisfaz a condição.
+
+## Questão 568
 
-## Questão 208
 ### Enunciado
-(CM) Sendo $A=\sqrt{17-2\sqrt{30}}-\sqrt{17+2\sqrt{30}}$, determine o valor de $(A+2\sqrt{2})^2$.
+Ache $\sqrt{159+24\sqrt{15}}$.
 
 ### Resposta
-Gabarito oficial do material-base: o item **208** está no bloco **itens 199 a 211**.
+$12+\sqrt{15}$.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Desenvolva $(12+\sqrt{15})^2$. Os quadrados somam 159 e o termo cruzado é $24\sqrt{15}$. A soma é positiva.
+
+## Questão 569
 
-## Questão 209
 ### Enunciado
-(CN) Um aluno resolveu a questão de múltipla escolha do item 209 e chegou a um radical de índice 4. Simplifique para escolher a opção decimal mais próxima.
+Qual a parte inteira de $\sqrt{143}$? E o resto?
 
 ### Resposta
-Gabarito oficial do material-base: o item **209** está no bloco **itens 199 a 211**.
+11 e 22.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+$121\le143<144$. O resto é o radicando menos $11^2$.
+
+## Questão 570
 
-## Questão 210
 ### Enunciado
-(CN) Calcule o valor da expressão do item 210.
+Resolva $\sqrt{(x-11)^2}=12$.
 
 ### Resposta
-Gabarito oficial do material-base: o item **210** está no bloco **itens 199 a 211**.
+$-1$ e $23$.
 
-O gabarito segue a organização original do material impresso por faixas de questões.
-
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+$x-11$ pode valer $12$ ou $-12$. Some 11 em cada caso.
 
-## Questão 211
+## Questão 571
+
 ### Enunciado
-(CN) O número real $\sqrt[3]{26}-15\sqrt{3}$ é igual a qual alternativa?
+Dê uma aproximação por falta de $\sqrt2$ com duas casas decimais e justifique o erro.
 
 ### Resposta
-Gabarito oficial do material-base: o item **211** está no bloco **itens 199 a 211**.
-
-O gabarito segue a organização original do material impresso por faixas de questões.
+$1{,}41$, com erro inferior a $0{,}01$.
 
 ### Explicação
-Os enunciados desta trilha foram convertidos para texto a partir do material-base. O gabarito oficial continua referenciado pela numeração original do caderno.
+Como $141^2=19881<20000<20164=142^2$, divida as raízes por 100.

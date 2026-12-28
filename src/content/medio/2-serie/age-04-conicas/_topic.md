@@ -1,7 +1,7 @@
 ---
 id: age-04-conicas
 title: Cônicas
-description: Estrutura canônica de cônicas, pronta para receber teoria, exercícios e gabaritos em Markdown.
+description: Parábolas, elipses e hipérboles descritas por distâncias, equações e cortes.
 level: Médio
 stage: 2ª série
 category: Geometria analítica e vetores
@@ -15,4 +15,4 @@ canonicalIds:
 ---
 # Cônicas
 
-Este módulo foi scaffoldado a partir da taxonomia canônica (AGE.04). O conteúdo ainda pode ser expandido e refinado, mas a estrutura inicial já existe para filtro, agrupamento e edição posterior em Markdown.
+Parábolas, elipses e hipérboles descritas por distâncias, equações e cortes.

@@ -14,7 +14,7 @@ export const QUESTIONS: Question[] = [
     "hint": "Exprima 42 como combinação inteira de 84 e 54. Examine quais são os divisores comuns a todas as combinações dessa espécie.",
     "number": 1,
     "section": "O máximo divisor comum",
-    "source": "Matemática do zero à criptografia · Caderno 05",
+    "source": "Exponencial · Fundamentos de aritmética 05",
     "solution": {
       "mode": "static",
       "steps": [
@@ -35,7 +35,7 @@ export const QUESTIONS: Question[] = [
     "hint": "Observe que 9 ∣ 14y. Aplique a proposição 2 e substitua na igualdade dada o valor assim obtido para y.",
     "number": 2,
     "section": "Números primos entre si",
-    "source": "Matemática do zero à criptografia · Caderno 05",
+    "source": "Exponencial · Fundamentos de aritmética 05",
     "solution": {
       "mode": "static",
       "steps": [
@@ -56,7 +56,7 @@ export const QUESTIONS: Question[] = [
     "hint": "Se os comprimentos das duas partes forem múltiplos de um mesmo número, que se pode afirmar da soma?",
     "number": 3,
     "section": "O mínimo múltiplo comum",
-    "source": "Matemática do zero à criptografia · Caderno 05",
+    "source": "Exponencial · Fundamentos de aritmética 05",
     "solution": {
       "mode": "static",
       "steps": [

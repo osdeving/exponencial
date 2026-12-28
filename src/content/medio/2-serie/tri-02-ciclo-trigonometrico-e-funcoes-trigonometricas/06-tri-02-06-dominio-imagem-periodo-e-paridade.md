@@ -1,55 +1,30 @@
 ---
 id: tri-02-ciclo-trigonometrico-e-funcoes-trigonometricas-tri-02-06
 topicId: tri-02-ciclo-trigonometrico-e-funcoes-trigonometricas
-title: domínio, imagem, período e paridade
+title: Domínio, imagem, período e paridade
 difficulty: Médio
-estimatedMinutes: 12
+estimatedMinutes: 15
 order: 6
-summary: Estrutura inicial para o item canônico TRI.02.06. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Determinar onde as funções trigonométricas existem e como seus valores se repetem.
+status: ready
 goals:
-  - Entender o conceito central de domínio, imagem, período e paridade
-  - Resolver exercícios básicos de domínio, imagem, período e paridade
-  - Aplicar domínio, imagem, período e paridade em problemas guiados
+  - Determinar onde as funções trigonométricas existem e como seus valores se repetem
 prerequisites:
 tags:
   - tri-02-06
 canonicalIds:
   - TRI.02.06
 ---
-# domínio, imagem, período e paridade
+## Domínio, imagem, período e paridade
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+O **domínio** reúne as entradas permitidas. A **imagem** reúne os valores atingidos. Um período positivo $T$ preserva o domínio por translação nas duas direções e satisfaz $f(t+T)=f(t)$. O menor período positivo, quando existe, chama-se fundamental.
 
-## Resumo da aula
+Seno e cosseno têm domínio real e imagem $[-1,1]$ pelas projeções do círculo. Cada um atinge o máximo uma vez por volta. Logo seu período fundamental é $2\pi$.
 
-Estrutura inicial para o item canônico TRI.02.06. Substitua este placeholder pela teoria definitiva em Markdown.
+A tangente exclui $t=\pi/2+k\pi$, com $k$ inteiro. Toda inclinação real ocorre e se repete após meia-volta. Os zeros consecutivos, separados por $\pi$, mostram que não há período positivo menor.
 
-## Objetivos de aprendizagem
+### O que muda ao inverter o sentido
 
-- Entender o conceito central de domínio, imagem, período e paridade
-- Resolver exercícios básicos de domínio, imagem, período e paridade
-- Aplicar domínio, imagem, período e paridade em problemas guiados
+Refletir no eixo horizontal conserva $x$ e troca $y$ por $-y$. Assim o cosseno é par, o seno e a tangente são ímpares. Por exemplo, $\cos(-\pi/3)=1/2$ e $\sin(-\pi/3)=-\sqrt3/2$.
 
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+O fato de dois valores coincidirem não prova periodicidade com aquela diferença. Temos $\sin0=\sin\pi$, mas $\sin(\pi/2)$ e $\sin(3\pi/2)$ são opostos.

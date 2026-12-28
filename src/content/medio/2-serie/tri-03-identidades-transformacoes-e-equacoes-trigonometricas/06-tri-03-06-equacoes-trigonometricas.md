@@ -1,55 +1,28 @@
 ---
 id: tri-03-identidades-transformacoes-e-equacoes-trigonometricas-tri-03-06
 topicId: tri-03-identidades-transformacoes-e-equacoes-trigonometricas
-title: equações trigonométricas
+title: Equações trigonométricas
 difficulty: Médio
-estimatedMinutes: 12
+estimatedMinutes: 15
 order: 6
-summary: Estrutura inicial para o item canônico TRI.03.06. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Encontrar todas as soluções de uma equação trigonométrica e filtrar por intervalo.
+status: ready
 goals:
-  - Entender o conceito central de equações trigonométricas
-  - Resolver exercícios básicos de equações trigonométricas
-  - Aplicar equações trigonométricas em problemas guiados
+  - Encontrar todas as soluções de uma equação trigonométrica e filtrar por intervalo
 prerequisites:
 tags:
   - tri-03-06
 canonicalIds:
   - TRI.03.06
 ---
-# equações trigonométricas
+## Equações trigonométricas
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Resolver $\sin t=c$ equivale a cortar o círculo unitário pela horizontal de altura $c$. Fora de $[-1,1]$ não há encontro. Para $\alpha=\arcsin c$, as soluções são $t=\alpha+2k\pi$ ou $t=\pi-\alpha+2k\pi$, com $k$ inteiro. Nos extremos $c=\pm1$, as famílias coincidem.
 
-## Resumo da aula
+Para $\cos t=c$, a reflexão horizontal dá $t=\pm\arccos c+2k\pi$. Para $\tan t=c$, uma inclinação se repete a cada meia-volta e $t=\arctan c+k\pi$.
 
-Estrutura inicial para o item canônico TRI.03.06. Substitua este placeholder pela teoria definitiva em Markdown.
+### Duas voltas no argumento
 
-## Objetivos de aprendizagem
+Resolva $\sin(2x)=1/2$ com $0\le x<2\pi$. O argumento $2x$ percorre $[0,4\pi)$. Seus valores possíveis são $\pi/6,5\pi/6,13\pi/6,17\pi/6$. Divida cada um por dois. Obtemos $x=\pi/12,5\pi/12,13\pi/12,17\pi/12$.
 
-- Entender o conceito central de equações trigonométricas
-- Resolver exercícios básicos de equações trigonométricas
-- Aplicar equações trigonométricas em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Não divida uma equação por $\sin x$ sem separar o caso em que ele é zero. Na igualdade $\sin x\cos x=\sin x$, por exemplo, essa divisão perderia $x=\pi$.

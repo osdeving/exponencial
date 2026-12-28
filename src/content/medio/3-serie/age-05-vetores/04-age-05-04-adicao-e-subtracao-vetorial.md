@@ -1,55 +1,28 @@
 ---
 id: age-05-vetores-age-05-04
 topicId: age-05-vetores
-title: adição e subtração vetorial
+title: Adição e subtração vetorial
 difficulty: Médio
-estimatedMinutes: 12
+estimatedMinutes: 15
 order: 4
-summary: Estrutura inicial para o item canônico AGE.05.04. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Compor deslocamentos e interpretar a diferença como uma seta entre extremidades.
+status: ready
 goals:
-  - Entender o conceito central de adição e subtração vetorial
-  - Resolver exercícios básicos de adição e subtração vetorial
-  - Aplicar adição e subtração vetorial em problemas guiados
+  - Compor deslocamentos e interpretar a diferença como uma seta entre extremidades
 prerequisites:
 tags:
   - age-05-04
 canonicalIds:
   - AGE.05.04
 ---
-# adição e subtração vetorial
+## Adição e subtração vetorial
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Uma caminhada de $A$ até $B$, seguida de outra de $B$ até $C$, produz o deslocamento $\overrightarrow{AB}+\overrightarrow{BC}=\overrightarrow{AC}$. Em coordenadas, o ponto intermediário desaparece da soma $(B-A)+(C-B)=C-A$.
 
-## Resumo da aula
+Para somar vetores livres, encoste a origem do segundo na extremidade do primeiro. Para subtrair $v$, some a seta oposta $-v$. Se $u$ e $v$ partem do mesmo ponto, $u-v$ vai da ponta de $v$ à de $u$, pois $v+(u-v)=u$.
 
-Estrutura inicial para o item canônico AGE.05.04. Substitua este placeholder pela teoria definitiva em Markdown.
+### Dois movimentos no mapa
 
-## Objetivos de aprendizagem
+Com $u=(5,1)$ e $v=(-2,3)$, o deslocamento acumulado é $(5-2,1+3)=(3,4)$. Para ir diretamente da extremidade de $v$ à de $u$, calcule $u-v=(5+2,1-3)=(7,-2)$. Confira somando a $v$.
 
-- Entender o conceito central de adição e subtração vetorial
-- Resolver exercícios básicos de adição e subtração vetorial
-- Aplicar adição e subtração vetorial em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Os módulos não se somam em geral. Dois movimentos unitários perpendiculares produzem uma diagonal de comprimento $\sqrt2$, menor que $2$.

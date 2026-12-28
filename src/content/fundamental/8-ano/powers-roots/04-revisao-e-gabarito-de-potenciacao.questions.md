@@ -1,908 +1,783 @@
 ---
-lessonId: "powers-chapter-review"
-source: "Potenciação - Exercícios.pdf"
-defaultType: "self-check"
+lessonId: powers-chapter-review
+defaultType: self-check
 ---
-## Questão 109
+## Questão 501
 ### Enunciado
-Simplifique: $-3^2 \cdot (2^3 - 3^3)$.
+Calcule $-2^{3}\cdot (2-5^{2})$.
 
 ### Seção
-Aplicação das Potências
+Operações em sequência
 
 ### Resposta
-$171$
-
-### Dica
-Resolva as potências primeiro e só depois avance para as demais operações.
-
-## Questão 110
-### Enunciado
-Simplifique: $-40 \div 10 \times 4$.
-
-### Seção
-Aplicação das Potências
-
-### Resposta
-$-16$
-
-### Dica
-Resolva as potências primeiro e só depois avance para as demais operações.
-
-## Questão 111
-### Enunciado
-Simplifique: $2^{-3} \cdot [4^0 - 5 \cdot (2^{-2} + 9^{\frac{1}{2}})]$.
-
-### Seção
-Aplicação das Potências
-
-### Resposta
-$-\frac{61}{32}$
-
-### Dica
-Resolva as potências primeiro e só depois avance para as demais operações.
-
-## Questão 112
-### Enunciado
-Simplifique: $\left(\frac{1}{2}\right)^{-3} \cdot \left(\frac{2}{3}\right)^4 \cdot (1,333\ldots)^{-2}$.
-
-### Seção
-Aplicação das Potências
-
-### Resposta
-$\frac{8}{9}$
-
-### Dica
-Resolva as potências primeiro e só depois avance para as demais operações.
-
-## Questão 113
-### Enunciado
-Simplifique: $\left(\frac{4}{3}\right)^2 \cdot (0,4)^{-3} \cdot (0,2)^3$.
-
-### Seção
-Aplicação das Potências
-
-### Resposta
-$\frac{2}{9}$
-
-### Dica
-Resolva as potências primeiro e só depois avance para as demais operações.
-
-## Questão 114
-### Enunciado
-Resolva a expressão do material: $-3 - \{4 - 2^0 - [3^2 - 2^3 \cdot (30 \div 6 \times 3 + 1)]\}$.
-
-### Seção
-Aplicação das Potências
-
-### Resposta
-$1$
+$184$.
 
 ### Explicação
-A transcrição foi normalizada a partir do PDF escaneado; o gabarito oficial registra o resultado $1$.
+Primeiro calcule $2^{3}=8$ e $5^{2}=25$. O parêntese vale $-23$. Multiplique os dois valores negativos, $-8\cdot (-23)=184$.
 
-### Dica
-Resolva as potências primeiro e só depois avance para as demais operações.
-
-## Questão 115
+## Questão 502
 ### Enunciado
-Calcule: $\dfrac{0,02 \times 30 \times 10^6}{0,1 \times 0,6 \times 10^5}$.
+Quanto vale $(-2)^{3}+5^{2}\cdot 2$?
 
 ### Seção
-Aplicação das Potências
+Operações em sequência
 
 ### Resposta
-$100$
-
-### Dica
-Resolva as potências primeiro e só depois avance para as demais operações.
-
-## Questão 116
-### Enunciado
-Calcule: $\dfrac{0,01 \times 1000}{10^{-2} \times 0,001 \times 10^4}$.
-
-### Seção
-Aplicação das Potências
-
-### Resposta
-$100$
-
-### Dica
-Resolva as potências primeiro e só depois avance para as demais operações.
-
-## Questão 117
-### Enunciado
-Calcule: $\dfrac{0,001 \times 10000}{0,00001 \times 100}$.
-
-### Seção
-Aplicação das Potências
-
-### Resposta
-$10^4$
-
-### Dica
-Resolva as potências primeiro e só depois avance para as demais operações.
-
-## Questão 118
-### Enunciado
-Calcule: $\dfrac{(0,01)^2 \times (1000)^4}{(0,0001)^{-5} \times (100)^{-7}}$.
-
-### Seção
-Aplicação das Potências
-
-### Resposta
-$10^2$
-
-### Dica
-Resolva as potências primeiro e só depois avance para as demais operações.
-
-## Questão 119
-### Enunciado
-Calcule: $\dfrac{(0,0002)^3 \times (3000)^{-2}}{0,000072 \times (0,001)^4}$.
-
-### Seção
-Aplicação das Potências
-
-### Resposta
-$\frac{1}{81}$
-
-### Dica
-Resolva as potências primeiro e só depois avance para as demais operações.
-
-## Questão 120
-### Enunciado
-Determine o valor de $\left\{\left[(2^3)^4 \div (-2)^8 \cdot (-2)^{10}\right] \div (-2)^{14}\right\}$.
-
-### Seção
-Aplicação das Potências
-
-### Resposta
-$1$
+$42$.
 
 ### Explicação
-A expressão foi reconstruída a partir do escaneamento; o valor oficial indicado no gabarito é $1$.
+A potência com sinal vale $-8$. O produto da segunda parcela dá $25\cdot 2=50$. Agora some as parcelas.
 
-### Dica
-Resolva as potências primeiro e só depois avance para as demais operações.
-
-## Questão 121
+## Questão 503
 ### Enunciado
-Determine o valor de $\dfrac{2^{-1} - (-2)^2 + (-2)^{-1}}{2^2 + 2^{-2}}$.
+Calcule $-3^{2}\cdot (3-4^{2})$.
 
 ### Seção
-Aplicação das Potências
+Operações em sequência
 
 ### Resposta
-$-\frac{16}{17}$
-
-### Dica
-Resolva as potências primeiro e só depois avance para as demais operações.
-
-## Questão 122
-### Enunciado
-Resolva a expressão numérica e escolha a alternativa correta:
-
-- a) $\frac{2}{7}$
-- b) $\frac{1}{2}$
-- c) $2$
-- d) $\frac{7}{2}$
-- e) $\frac{4}{3}$
-
-Expressão: $-4 + \left[3^2 \div \frac{3}{5} \div \left(0,5 + 0,3 \div \frac{9}{2}\right)\right]^{-1}$.
-
-### Seção
-Questões de Concursos
-
-### Resposta
-Alternativa E: $\frac{4}{3}$
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 123
-### Enunciado
-Calcule o valor numérico e escolha a alternativa correta:
-
-$$
-y = \left(\frac{2}{3}\right)^{-2} - \left(-\frac{1}{2}\right)^{-1} + \left(-\frac{1}{4}\right)^{-2}
-$$
-
-- a) $\frac{75}{4}$
-- b) $-\frac{47}{4}$
-- c) $\frac{81}{4}$
-- d) $-\frac{53}{4}$
-
-### Seção
-Questões de Concursos
-
-### Resposta
-Alternativa C: $\frac{81}{4}$
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 124
-### Enunciado
-A expressão $3^{N+2} + 3^N$ é igual a:
-
-- a) $3^2 \cdot 3^N$
-- b) $6^{2N} + 2$
-- c) $3^{2(N+1)}$
-- d) $10 \cdot 3^N$
-
-### Seção
-Questões de Concursos
-
-### Resposta
-Alternativa D: $10 \cdot 3^N$
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 125
-### Enunciado
-Para $a = 0,2$ e $b = 0,1$, calcule o valor da expressão
-
-$$
-\frac{a^2b - ab^2}{a^2b^2}
-$$
-
-- a) $0,5$
-- b) $5$
-- c) $10$
-- d) $50$
-
-### Seção
-Questões de Concursos
-
-### Resposta
-Alternativa B: $5$
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 126
-### Enunciado
-O valor de $5^5 + 5^5 + 5^5 + 5^5 + 5^5$ é:
-
-- a) $5^6$
-- b) $5^{25}$
-- c) $25^5$
-- d) $25^{25}$
-
-### Seção
-Questões de Concursos
-
-### Resposta
-Alternativa A: $5^6$
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 127
-### Enunciado
-Determine o valor de
-
-$$
-\frac{2^{20} + 2^{19}}{2^{18}}
-$$
-
-### Seção
-Questões de Concursos
-
-### Resposta
-$6$
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 128
-### Enunciado
-Sendo $2^x = b$, então $2^{-2 + 3x}$ vale:
-
-- a) $3b^2$
-- b) $\frac{b^3}{4}$ com sinal negativo
-- c) $\frac{b^3}{4}$
-- d) $4b$
-- e) $2b^3$
-
-### Seção
-Questões de Concursos
-
-### Resposta
-Alternativa C: $\frac{b^3}{4}$
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 129
-### Enunciado
-O valor da expressão
-
-$$
-\frac{4^{37} - 8^{24}}{4^{36} + 2^{73}}
-$$
-
-é:
-
-- a) $1$
-- b) $2$
-- c) $4$
-- d) $8$
-- e) $16$
-
-### Seção
-Questões de Concursos
-
-### Resposta
-Alternativa A: $1$
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 130
-### Enunciado
-Simplificando a expressão
-
-$$
-\frac{2^{10} - 3^6}{2^5 + 3^3}
-$$
-
-obtemos:
-
-- a) $59$
-- b) $50$
-- c) $25$
-- d) $15$
-- e) $5$
-
-### Seção
-Questões de Concursos
-
-### Resposta
-Alternativa D: $15$
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 131
-### Enunciado
-Se consideramos $a = 2^3 - 5 \times 2$, então o valor de $a$ é:
-
-- a) $6$
-- b) $2$
-- c) $-4$
-- d) $-2$
-
-### Seção
-Questões de Concursos
-
-### Resposta
-Alternativa D: $-2$
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 132
-### Enunciado
-O quociente de $50^{50}$ por $25^{25}$ é igual a:
-
-- a) $25^{25}$
-- b) $10^{25}$
-- c) $100^{25}$
-- d) $2^2$
-- e) $2 \times 25^{25}$
-
-### Seção
-Questões de Concursos
-
-### Resposta
-Alternativa C: $100^{25}$
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 133
-### Enunciado
-Considere os números do enunciado do material, escritos com potências de base 4: $a = 4^{4/3}$, $b = 4^{5/4}$ e $c = 4^{6/5}$. Assinale a afirmação correta:
-
-- a) $a > c$
-- b) $b < c$
-- c) $a < b < c$
-- d) $c < -a$
-- e) $a = b = c$
-
-### Seção
-Questões de Concursos
-
-### Resposta
-Alternativa A
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 134
-### Enunciado
-Compare os números do enunciado do material-base e assinale a ordem correta entre $x$, $y$ e $z$:
-
-- a) $x < y < z$
-- b) $x < z < y$
-- c) $y < x < z$
-- d) $y < z < x$
-- e) $z < x < y$
-
-### Seção
-Questões de Concursos
-
-### Resposta
-Alternativa C
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 135
-### Enunciado
-Dados os números racionais $m = 0,03 \cdot 10^{-20}$, $k = 0,3 \cdot 10^{-21}$ e $p = 300 \cdot 10^{-22}$, assinale a relação correta:
-
-- a) $m < k < p$
-- b) $m = k > p$
-- c) $k < m < p$
-- d) $m = k < p$
-
-### Seção
-Questões de Concursos
-
-### Resposta
-Alternativa D
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 136
-### Enunciado
-Para $x = 2013$, determine o valor da expressão com potências de $(-1)$ apresentada no material.
-
-- a) $-4$
-- b) $-2$
-- c) $0$
-- d) $1$
-- e) $4$
-
-### Seção
-Questões de Concursos
-
-### Resposta
-Alternativa A: $-4$
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 137
-### Enunciado
-Considere o número racional $M$ definido no enunciado do material e determine seu valor:
-
-- a) $-17$
-- b) $-1$
-- c) $0$
-- d) $1$
-- e) $17$
-
-### Seção
-Questões de Concursos
-
-### Resposta
-Alternativa D: $1$
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 138
-### Enunciado
-Determine o valor da expressão do item 138:
-
-- a) $0$
-- b) $-4$
-- c) $-8$
-- d) $-16$
-- e) $28$
-
-### Seção
-Questões de Concursos
-
-### Resposta
-Alternativa E: $28$
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 139
-### Enunciado
-Calcule o valor de $M$ na expressão fracionária apresentada no material:
-
-- a) $\frac{101}{10}$
-- b) $6$
-- c) $0$
-- d) $\frac{57}{3}$
-- e) $-37$
-
-### Seção
-Questões de Concursos
-
-### Resposta
-Alternativa E: $-37$
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 140
-### Enunciado
-O resultado da multiplicação $(1 - \frac{1}{3})(1 - \frac{1}{4})(1 - \frac{1}{5})\cdots(1 - \frac{1}{10})$ pode ser indicado por:
-
-- a) $0,2 \times 10^0$
-- b) $0,8 \times 10^0$
-- c) $0,5 \times 10^{-1}$
-- d) $0,8 \times 10^{-1}$
-- e) $0,9 \times 10^{-1}$
-
-### Seção
-Questões de Concursos
-
-### Resposta
-Alternativa A
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 141
-### Enunciado
-Sejam $x$ e $y$ os números definidos no item 141 do material. Qual é a ordem de grandeza de $xy$?
-
-- a) $10^4$
-- b) $10^5$
-- c) $10^6$
-- d) $10^7$
-
-### Seção
-Questões de Concursos
-
-### Resposta
-Alternativa D: $10^7$
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 142
-### Enunciado
-Que termos devem ser retirados da expressão $2^0 + 4^0 + 6^0 + 8^0 + 10^0 + 12^0$ para que a soma dos restantes seja igual a 1?
-
-- a) $8^0$ e $10^0$
-- b) $2^0$ e $4^0$
-- c) $6^0$ e $8^0$
-- d) $8^0$ e $4^0$
-- e) $12^0$ e $10^0$
-
-### Seção
-Questões de Concursos
-
-### Resposta
-Alternativa A
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 143
-### Enunciado
-Se $a^2 = 99^6$, $b^3 = 99^7$ e $c^4 = 99^8$, então $(abc)^{12}$ vale:
-
-- a) $99^{12}$
-- b) $99$
-- c) $99^{78}$
-- d) $99^{99}$
-- e) $99^{90}$
-
-### Seção
-Questões de Concursos
-
-### Resposta
-Alternativa D
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 144
-### Enunciado
-A expressão do item 144 é equivalente a:
-
-- a) $2^4 \cdot (2^{65} + 1)$
-- b) $1 - 2^{65}$
-- c) $9 \cdot 2^4$
-- d) $3 \cdot (1 - 2^{65})$
-- e) $2^{65} \cdot (2^{60} + 1)$
-
-### Seção
-Questões de Concursos
-
-### Resposta
-Alternativa A
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 145
-### Enunciado
-A expressão
-
-$$
-\frac{10^{10} + 10^{20} + 10^{30}}{10^0 + 10^{10} + 10^{20}}
-$$
-
-é equivalente a:
-
-- a) $1 + 10^{10}$
-- b) $\frac{10^2}{2}$
-- c) $10^{10}$
-- d) $10^{-10}$
-- e) $\frac{10^9 - 1}{2}$
-
-### Seção
-Questões de Concursos
-
-### Resposta
-Alternativa C: $10^{10}$
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 146
-### Enunciado
-Use a igualdade com somas de potências apresentada no item 146 do material e determine o inteiro positivo $n$.
-
-### Seção
-Questões de Concursos
-
-### Resposta
-$32$
+$117$.
 
 ### Explicação
-A expressão veio de um escaneamento de concurso. O gabarito oficial registra $n = 32$.
+Primeiro calcule $3^{2}=9$ e $4^{2}=16$. O parêntese vale $-13$. Multiplique os dois valores negativos, $-9\cdot (-13)=117$.
 
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 147
+## Questão 504
 ### Enunciado
-No item 147, analise as três afirmativas sobre potências e assinale a alternativa correta:
-
-- a) apenas a afirmativa I é verdadeira
-- b) apenas as afirmativas I e III são verdadeiras
-- c) apenas a afirmativa II é verdadeira
-- d) apenas as afirmativas II e III são verdadeiras
-- e) as afirmativas I, II e III são falsas
+Quanto vale $(-3)^{2}+4^{2}\cdot 3$?
 
 ### Seção
-Questões de Concursos
+Operações em sequência
 
 ### Resposta
-Alternativa E
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 148
-### Enunciado
-Simplificando-se a expressão do item 148, obtém-se:
-
-- a) $-x^{94}$
-- b) $x^{94}$
-- c) $x^{-94}$
-- d) $-x^{-94}$
-
-### Seção
-Questões de Concursos
-
-### Resposta
-Alternativa A: $-x^{94}$
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 149
-### Enunciado
-No item 149, o valor de $x$ fica compreendido entre:
-
-- a) $-1$ e $-0,9$
-- b) $-0,9$ e $-0,8$
-- c) $-0,8$ e $-0,7$
-- d) $-0,7$ e $0,6$
-
-### Seção
-Questões de Concursos
-
-### Resposta
-Alternativa A
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 150
-### Enunciado
-Calcule o valor de $k$ no item 150, em que a expressão do material deve ser escrita na forma $4^{5k}$.
-
-### Seção
-Questões de Concursos
-
-### Resposta
-$13$
+$57$.
 
 ### Explicação
-O gabarito oficial do item 150 registra $k = 13$.
+A potência com sinal vale $9$. O produto da segunda parcela dá $16\cdot 3=48$. Agora some as parcelas.
 
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 151
+## Questão 505
 ### Enunciado
-A dose diária recomendada de um remédio é de 40 gotas. Cada gota pesa, em média, $5 \times 10^{-2}$ gramas. Num frasco com 80 gramas, o medicamento é suficiente para no máximo:
-
-- a) 10 dias
-- b) 15 dias
-- c) 20 dias
-- d) 30 dias
-- e) 40 dias
+Calcule $-4^{3}\cdot (4-3^{2})$.
 
 ### Seção
-Questões de Concursos
+Operações em sequência
 
 ### Resposta
-Alternativa E: 40 dias
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 152
-### Enunciado
-Observando a tabela de áreas dos oceanos Pacífico, Atlântico e Glacial Ártico, podemos dizer que a ordem de grandeza, respectivamente, é:
-
-- a) $10^6$, $10^6$ e $10^5$
-- b) $10^7$, $10^7$ e $10^6$
-- c) $10^8$, $10^8$ e $10^7$
-- d) $10^8$, $10^8$ e $10^7$
-- e) $10^8$, $10^9$ e $10^8$
-
-### Seção
-Questões de Concursos
-
-### Resposta
-Alternativa D
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 153
-### Enunciado
-Ronaldo empilhou caixas numeradas em linhas seguindo o padrão do esquema do material. Qual será a soma da 9ª linha?
-
-- a) $9$
-- b) $45$
-- c) $64$
-- d) $81$
-- e) $285$
-
-### Seção
-Questões de Concursos
-
-### Resposta
-Alternativa D: $81$
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 154
-### Enunciado
-Um ganhador da Mega Sena distribuiu o prêmio entre três instituições:
-
-- Creche Raio de Sol: $\frac{2}{5}$ do prêmio, mais $6 \times 10^6$ reais
-- Abrigo da Felicidade: $\frac{1}{3}$ do prêmio, mais $9 \times 10^6$ reais
-- Maternidade da Luz: o restante, correspondente a $33 \times 10^5$ reais
-
-Calcule o valor do prêmio, em milhões de reais.
-
-### Seção
-Questões de Concursos
-
-### Resposta
-R$ 18.000.000,00
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 155
-### Enunciado
-No problema da folha de papel dobrada ao meio em cada etapa, em quantas etapas, no mínimo, formaríamos uma pilha de cerca de 200 m?
-
-- a) 21 etapas
-- b) 201 etapas
-- c) 2001 etapas
-- d) infinitas etapas
-
-### Seção
-Questões de Concursos
-
-### Resposta
-Alternativa A: 21 etapas
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 156
-### Enunciado
-Se $N$ é o número 1 seguido de 100 zeros, então o número $N^0$ é o número 1 seguido de:
-
-- a) 100 zeros
-- b) 102 zeros
-- c) 110 zeros
-- d) $N^2$ zeros
-- e) $N^3$ zeros
-
-### Seção
-Questões de Concursos
-
-### Resposta
-Alternativa A
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 157
-### Enunciado
-Observe as configurações espaciais de cubos idênticos do material e determine a quantidade de cubos da 10ª configuração que segue o mesmo padrão.
-
-### Seção
-Questões de Concursos
-
-### Resposta
-$440$
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 158
-### Enunciado
-Dividindo $60^2 \cdot 10^2$ por $b$ obtém-se quociente 6 e resto $r$, sendo $b$ e $r$ naturais. Determine a soma dos valores possíveis para $b$.
-
-- a) $254$
-- b) $386$
-- c) $408$
-- d) $504$
-- e) $614$
-
-### Seção
-Questões de Concursos
-
-### Resposta
-Alternativa D: $504$
-
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
-
-## Questão 159
-### Enunciado
-Sabendo que $n$ é natural não nulo e usando a operação $\#$ definida no enunciado do item 159, determine o valor pedido:
-
-- a) $127$
-- b) $128$
-- c) $255$
-- d) $256$
-- e) $511$
-
-### Seção
-Questões de Concursos
-
-### Resposta
-Alternativa C: $255$
+$320$.
 
 ### Explicação
-O item 159 usa um operador especial definido no PDF. O gabarito oficial aponta a alternativa C, correspondente a $255$.
+Primeiro calcule $4^{3}=64$ e $3^{2}=9$. O parêntese vale $-5$. Multiplique os dois valores negativos, $-64\cdot (-5)=320$.
 
-### Dica
-Leia a alternativa ou o contexto com calma e reduza a expressão por etapas.
+## Questão 506
+### Enunciado
+Quanto vale $(-4)^{3}+3^{2}\cdot 4$?
+
+### Seção
+Operações em sequência
+
+### Resposta
+$-28$.
+
+### Explicação
+A potência com sinal vale $-64$. O produto da segunda parcela dá $9\cdot 4=36$. Agora some as parcelas.
+
+## Questão 507
+### Enunciado
+Calcule $-5^{2}\cdot (5-3^{2})$.
+
+### Seção
+Operações em sequência
+
+### Resposta
+$100$.
+
+### Explicação
+Primeiro calcule $5^{2}=25$ e $3^{2}=9$. O parêntese vale $-4$. Multiplique os dois valores negativos, $-25\cdot (-4)=100$.
+
+## Questão 508
+### Enunciado
+Quanto vale $(-5)^{2}+3^{2}\cdot 5$?
+
+### Seção
+Operações em sequência
+
+### Resposta
+$70$.
+
+### Explicação
+A potência com sinal vale $25$. O produto da segunda parcela dá $9\cdot 5=45$. Agora some as parcelas.
+
+## Questão 509
+### Enunciado
+Calcule $-2^{5}\cdot (2-3^{2})$.
+
+### Seção
+Operações em sequência
+
+### Resposta
+$224$.
+
+### Explicação
+Primeiro calcule $2^{5}=32$ e $3^{2}=9$. O parêntese vale $-7$. Multiplique os dois valores negativos, $-32\cdot (-7)=224$.
+
+## Questão 510
+### Enunciado
+Quanto vale $(-2)^{5}+3^{2}\cdot 2$?
+
+### Seção
+Operações em sequência
+
+### Resposta
+$-14$.
+
+### Explicação
+A potência com sinal vale $-32$. O produto da segunda parcela dá $9\cdot 2=18$. Agora some as parcelas.
+
+## Questão 511
+### Enunciado
+Calcule $-3^{4}\cdot (3-2^{2})$.
+
+### Seção
+Operações em sequência
+
+### Resposta
+$81$.
+
+### Explicação
+Primeiro calcule $3^{4}=81$ e $2^{2}=4$. O parêntese vale $-1$. Multiplique os dois valores negativos, $-81\cdot (-1)=81$.
+
+## Questão 512
+### Enunciado
+Quanto vale $(-3)^{4}+2^{2}\cdot 3$?
+
+### Seção
+Operações em sequência
+
+### Resposta
+$93$.
+
+### Explicação
+A potência com sinal vale $81$. O produto da segunda parcela dá $4\cdot 3=12$. Agora some as parcelas.
+
+## Questão 513
+### Enunciado
+Compare $4^{5}$ com $8^{3}$. Qual é maior e por qual fator?
+
+### Seção
+Comparação por mudança de base
+
+### Resposta
+$4^{5}$ é 2 vezes a outra.
+
+### Explicação
+Reescreva na base 2. Os expoentes são $2\cdot 5=10$ e $3\cdot 3=9$. A diferença deixa $2^{1}=2$ na razão da maior pela menor.
+
+## Questão 514
+### Enunciado
+Encontre $k$ inteiro se $4^{k}\cdot 2^{3}=2^{13}$.
+
+### Seção
+Comparação por mudança de base
+
+### Resposta
+$k=5$.
+
+### Explicação
+Como $4=2^{2}$, o expoente à esquerda na base 2 vale $2k+3$. Subtraindo 3 dos dois lados sobra $2k=10$. Divida por dois.
+
+## Questão 515
+### Enunciado
+Compare $9^{4}$ com $27^{3}$. Qual é maior e por qual fator?
+
+### Seção
+Comparação por mudança de base
+
+### Resposta
+$27^{3}$ é 3 vezes a outra.
+
+### Explicação
+Reescreva na base 3. Os expoentes são $2\cdot 4=8$ e $3\cdot 3=9$. A diferença deixa $3^{1}=3$ na razão da maior pela menor.
+
+## Questão 516
+### Enunciado
+Encontre $k$ inteiro se $9^{k}\cdot 3^{3}=3^{11}$.
+
+### Seção
+Comparação por mudança de base
+
+### Resposta
+$k=4$.
+
+### Explicação
+Como $9=3^{2}$, o expoente à esquerda na base 3 vale $2k+3$. Subtraindo 3 dos dois lados sobra $2k=8$. Divida por dois.
+
+## Questão 517
+### Enunciado
+Compare $25^{5}$ com $125^{2}$. Qual é maior e por qual fator?
+
+### Seção
+Comparação por mudança de base
+
+### Resposta
+$25^{5}$ é 625 vezes a outra.
+
+### Explicação
+Reescreva na base 5. Os expoentes são $2\cdot 5=10$ e $3\cdot 2=6$. A diferença deixa $5^{4}=625$ na razão da maior pela menor.
+
+## Questão 518
+### Enunciado
+Encontre $k$ inteiro se $25^{k}\cdot 5^{2}=5^{12}$.
+
+### Seção
+Comparação por mudança de base
+
+### Resposta
+$k=5$.
+
+### Explicação
+Como $25=5^{2}$, o expoente à esquerda na base 5 vale $2k+2$. Subtraindo 2 dos dois lados sobra $2k=10$. Divida por dois.
+
+## Questão 519
+### Enunciado
+Compare $4^{7}$ com $8^{5}$. Qual é maior e por qual fator?
+
+### Seção
+Comparação por mudança de base
+
+### Resposta
+$8^{5}$ é 2 vezes a outra.
+
+### Explicação
+Reescreva na base 2. Os expoentes são $2\cdot 7=14$ e $3\cdot 5=15$. A diferença deixa $2^{1}=2$ na razão da maior pela menor.
+
+## Questão 520
+### Enunciado
+Encontre $k$ inteiro se $4^{k}\cdot 2^{5}=2^{19}$.
+
+### Seção
+Comparação por mudança de base
+
+### Resposta
+$k=7$.
+
+### Explicação
+Como $4=2^{2}$, o expoente à esquerda na base 2 vale $2k+5$. Subtraindo 5 dos dois lados sobra $2k=14$. Divida por dois.
+
+## Questão 521
+### Enunciado
+Compare $9^{7}$ com $27^{4}$. Qual é maior e por qual fator?
+
+### Seção
+Comparação por mudança de base
+
+### Resposta
+$9^{7}$ é 9 vezes a outra.
+
+### Explicação
+Reescreva na base 3. Os expoentes são $2\cdot 7=14$ e $3\cdot 4=12$. A diferença deixa $3^{2}=9$ na razão da maior pela menor.
+
+## Questão 522
+### Enunciado
+Encontre $k$ inteiro se $9^{k}\cdot 3^{4}=3^{18}$.
+
+### Seção
+Comparação por mudança de base
+
+### Resposta
+$k=7$.
+
+### Explicação
+Como $9=3^{2}$, o expoente à esquerda na base 3 vale $2k+4$. Subtraindo 4 dos dois lados sobra $2k=14$. Divida por dois.
+
+## Questão 523
+### Enunciado
+Compare $4^{4}$ com $8^{2}$. Qual é maior e por qual fator?
+
+### Seção
+Comparação por mudança de base
+
+### Resposta
+$4^{4}$ é 4 vezes a outra.
+
+### Explicação
+Reescreva na base 2. Os expoentes são $2\cdot 4=8$ e $3\cdot 2=6$. A diferença deixa $2^{2}=4$ na razão da maior pela menor.
+
+## Questão 524
+### Enunciado
+Encontre $k$ inteiro se $4^{k}\cdot 2^{2}=2^{10}$.
+
+### Seção
+Comparação por mudança de base
+
+### Resposta
+$k=4$.
+
+### Explicação
+Como $4=2^{2}$, o expoente à esquerda na base 2 vale $2k+2$. Subtraindo 2 dos dois lados sobra $2k=8$. Divida por dois.
+
+## Questão 525
+### Enunciado
+Calcule $\frac{2^{5}+2^{3}}{2^{3}}$ sem expandir todas as potências.
+
+### Seção
+Fator comum e restrições
+
+### Resposta
+$5$.
+
+### Explicação
+Divida as duas parcelas pelo mesmo denominador não nulo. Resulta $2^{5-3}+1=4+1$.
+
+## Questão 526
+### Enunciado
+Simplifique $\frac{(2x^{5})^{2}}{2x^{3}}$ e dê a restrição real.
+
+### Seção
+Fator comum e restrições
+
+### Resposta
+$2x^{7}$, para $x\ne0$.
+
+### Explicação
+O quadrado de 2 dividido por 2 deixa 2. A potência de $x$ tem expoente $2\cdot 5-3=7$. A fração só existia fora de zero.
+
+## Questão 527
+### Enunciado
+Calcule $\frac{3^{4}+3^{3}}{3^{3}}$ sem expandir todas as potências.
+
+### Seção
+Fator comum e restrições
+
+### Resposta
+$4$.
+
+### Explicação
+Divida as duas parcelas pelo mesmo denominador não nulo. Resulta $3^{4-3}+1=3+1$.
+
+## Questão 528
+### Enunciado
+Simplifique $\frac{(3x^{4})^{2}}{3x^{3}}$ e dê a restrição real.
+
+### Seção
+Fator comum e restrições
+
+### Resposta
+$3x^{5}$, para $x\ne0$.
+
+### Explicação
+O quadrado de 3 dividido por 3 deixa 3. A potência de $x$ tem expoente $2\cdot 4-3=5$. A fração só existia fora de zero.
+
+## Questão 529
+### Enunciado
+Calcule $\frac{5^{5}+5^{2}}{5^{2}}$ sem expandir todas as potências.
+
+### Seção
+Fator comum e restrições
+
+### Resposta
+$126$.
+
+### Explicação
+Divida as duas parcelas pelo mesmo denominador não nulo. Resulta $5^{5-2}+1=125+1$.
+
+## Questão 530
+### Enunciado
+Simplifique $\frac{(5x^{5})^{2}}{5x^{2}}$ e dê a restrição real.
+
+### Seção
+Fator comum e restrições
+
+### Resposta
+$5x^{8}$, para $x\ne0$.
+
+### Explicação
+O quadrado de 5 dividido por 5 deixa 5. A potência de $x$ tem expoente $2\cdot 5-2=8$. A fração só existia fora de zero.
+
+## Questão 531
+### Enunciado
+Calcule $\frac{2^{7}+2^{5}}{2^{5}}$ sem expandir todas as potências.
+
+### Seção
+Fator comum e restrições
+
+### Resposta
+$5$.
+
+### Explicação
+Divida as duas parcelas pelo mesmo denominador não nulo. Resulta $2^{7-5}+1=4+1$.
+
+## Questão 532
+### Enunciado
+Simplifique $\frac{(2x^{7})^{2}}{2x^{5}}$ e dê a restrição real.
+
+### Seção
+Fator comum e restrições
+
+### Resposta
+$2x^{9}$, para $x\ne0$.
+
+### Explicação
+O quadrado de 2 dividido por 2 deixa 2. A potência de $x$ tem expoente $2\cdot 7-5=9$. A fração só existia fora de zero.
+
+## Questão 533
+### Enunciado
+Calcule $\frac{3^{7}+3^{4}}{3^{4}}$ sem expandir todas as potências.
+
+### Seção
+Fator comum e restrições
+
+### Resposta
+$28$.
+
+### Explicação
+Divida as duas parcelas pelo mesmo denominador não nulo. Resulta $3^{7-4}+1=27+1$.
+
+## Questão 534
+### Enunciado
+Simplifique $\frac{(3x^{7})^{2}}{3x^{4}}$ e dê a restrição real.
+
+### Seção
+Fator comum e restrições
+
+### Resposta
+$3x^{10}$, para $x\ne0$.
+
+### Explicação
+O quadrado de 3 dividido por 3 deixa 3. A potência de $x$ tem expoente $2\cdot 7-4=10$. A fração só existia fora de zero.
+
+## Questão 535
+### Enunciado
+Calcule $\frac{2^{4}+2^{2}}{2^{2}}$ sem expandir todas as potências.
+
+### Seção
+Fator comum e restrições
+
+### Resposta
+$5$.
+
+### Explicação
+Divida as duas parcelas pelo mesmo denominador não nulo. Resulta $2^{4-2}+1=4+1$.
+
+## Questão 536
+### Enunciado
+Simplifique $\frac{(2x^{4})^{2}}{2x^{2}}$ e dê a restrição real.
+
+### Seção
+Fator comum e restrições
+
+### Resposta
+$2x^{6}$, para $x\ne0$.
+
+### Explicação
+O quadrado de 2 dividido por 2 deixa 2. A potência de $x$ tem expoente $2\cdot 4-2=6$. A fração só existia fora de zero.
+
+## Questão 537
+### Enunciado
+Em $2^{3^2}$ e $(2^3)^2$, qual potência é maior?
+
+### Seção
+Contas e interpretações
+
+### Resposta
+$2^{3^2}=512$.
+
+### Explicação
+A primeira vale $2^9$. A segunda vale $2^6=64$. Os parênteses dizem qual operação se completa primeiro.
+
+## Questão 538
+### Enunciado
+Calcule $(1/2)^{-3}-(1/2)^3$.
+
+### Seção
+Contas e interpretações
+
+### Resposta
+$63/8$.
+
+### Explicação
+O primeiro termo é $2^3=8$. O segundo é $1/8$. Em oitavos, $64/8-1/8=63/8$.
+
+## Questão 539
+### Enunciado
+Qual é o inverso de $(-2)^{-3}$?
+
+### Seção
+Contas e interpretações
+
+### Resposta
+$-8$.
+
+### Explicação
+O número dado vale $-1/8$. O inverso precisa produzir $1$ quando multiplicado por ele, o que ocorre com $-8$.
+
+## Questão 540
+### Enunciado
+Calcule $3^{-2}+3^{-2}$.
+
+### Seção
+Contas e interpretações
+
+### Resposta
+$2/9$.
+
+### Explicação
+São duas cópias de $1/9$. A soma conserva o denominador e reúne os numeradores.
+
+## Questão 541
+### Enunciado
+Escreva $16^{-1} \div 2^{-6}$ como potência de base $2$.
+
+### Seção
+Contas e interpretações
+
+### Resposta
+$2^2$.
+
+### Explicação
+Como $16^{-1}=2^{-4}$, subtraia o expoente do divisor. O cálculo é $-4-(-6)=2$.
+
+## Questão 542
+### Enunciado
+Em $(5^{-1}+2^{-1})^{-1}$, pode-se inverter as parcelas em separado? Qual o valor?
+
+### Seção
+Contas e interpretações
+
+### Resposta
+Não. O valor é $10/7$.
+
+### Explicação
+Dentro dos parênteses temos $1/5+1/2=7/10$. O recíproco se aplica à soma já formada.
+
+## Questão 543
+### Enunciado
+Todo inteiro positivo $n$ satisfaz $(-1)^{2n+1}=-1$?
+
+### Seção
+Identidades e contraexemplos
+
+### Resposta
+Sim.
+
+### Explicação
+Há $n$ pares de fatores $-1$ e mais um fator $-1$. Os pares produzem $1$.
+
+## Questão 544
+### Enunciado
+Para reais $a,b$, quando $(a+b)^2=a^2+b^2$?
+
+### Seção
+Identidades e contraexemplos
+
+### Resposta
+Quando pelo menos um dos dois é zero.
+
+### Explicação
+Pela distributiva a diferença é $2ab$. Nos reais ela se anula exatamente se $a=0$ ou $b=0$.
+
+## Questão 545
+### Enunciado
+Para $x$ real, onde $\frac{x^2-9}{x-3}=x+3$ é válida?
+
+### Seção
+Identidades e contraexemplos
+
+### Resposta
+Para $x\ne3$.
+
+### Explicação
+O numerador é $(x-3)(x+3)$. O cancelamento exige que $x-3$ não se anule.
+
+## Questão 546
+### Enunciado
+Se $a^2=b^2$, é necessário que $a=b$?
+
+### Seção
+Identidades e contraexemplos
+
+### Resposta
+Não.
+
+### Explicação
+A escolha $a=4$ e $b=-4$ dá o mesmo quadrado. Em geral, $(a-b)(a+b)=0$ permite $a=b$ ou $a=-b$.
+
+## Questão 547
+### Enunciado
+Em $x^{-1}=x$, quais são as soluções reais?
+
+### Seção
+Identidades e contraexemplos
+
+### Resposta
+$1$ e $-1$.
+
+### Explicação
+Como $x\ne0$, multiplique por $x$. Obtemos $1=x^2$, e ambos os sinais funcionam.
+
+## Questão 548
+### Enunciado
+Para todo inteiro positivo $n$, quanto vale $2^{n+1}-2^n$?
+
+### Seção
+Identidades e contraexemplos
+
+### Resposta
+$2^n$.
+
+### Explicação
+Extraia o fator comum. Resta $2^n(2-1)=2^n$.
+
+## Questão 549
+### Enunciado
+Uma sequência começa em $7\cdot10^{-4}$ e multiplica cada termo por dez. Qual o quarto termo?
+
+### Seção
+Potências de dez
+
+### Resposta
+$7\cdot10^{-1}$.
+
+### Explicação
+Do primeiro termo ao quarto há três passagens. Some três ao expoente $-4$.
+
+## Questão 550
+### Enunciado
+Some $2{,}5\cdot10^{-3}+7{,}5\cdot10^{-3}$ em notação científica normalizada.
+
+### Seção
+Potências de dez
+
+### Resposta
+$1\cdot10^{-2}$.
+
+### Explicação
+Os coeficientes somam $10$. Portanto $10\cdot10^{-3}=1\cdot10^{-2}$.
+
+## Questão 551
+### Enunciado
+Em quantas vezes $1{,}2\cdot10^6$ supera $3\cdot10^4$?
+
+### Seção
+Potências de dez
+
+### Resposta
+$40$.
+
+### Explicação
+A divisão dos coeficientes dá $0{,}4$. Resta o fator $10^2=100$. O produto vale $40$.
+
+## Questão 552
+### Enunciado
+Quanto vale $(2\cdot10^{-3})^3$?
+
+### Seção
+Potências de dez
+
+### Resposta
+$8\cdot10^{-9}$.
+
+### Explicação
+O cubo atua nos dois fatores. Temos $2^3=8$ e $(10^{-3})^3=10^{-9}$.
+
+## Questão 553
+### Enunciado
+Se $a=3{,}16\cdot10^5$ e $b=3{,}17\cdot10^5$, as ordens de grandeza coincidem pelo critério multiplicativo?
+
+### Seção
+Potências de dez
+
+### Resposta
+Não. São $10^5$ e $10^6$.
+
+### Explicação
+Os quadrados dos coeficientes são $9{,}9856$ e $10{,}0489$. O limite de troca é $10$ para os quadrados.
+
+## Questão 554
+### Enunciado
+Um comprimento de $3\cdot10^2$ cm é o lado de um quadrado. Qual é a área em cm²?
+
+### Seção
+Potências de dez
+
+### Resposta
+$9\cdot10^4$ cm².
+
+### Explicação
+Elevamos a medida ao quadrado. O expoente do dez dobra e o coeficiente passa a $3^2$.
+
+## Questão 555
+### Enunciado
+Quantas sequências de sete bits há, permitindo zeros à esquerda?
+
+### Seção
+Aplicações curtas
+
+### Resposta
+$128$.
+
+### Explicação
+Para cada uma das sete posições há duas escolhas. O produto é $2^7=128$.
+
+## Questão 556
+### Enunciado
+Um programa duplica a quantidade de registros em cada rodada. Partindo de $3$, quantos haverá após cinco rodadas?
+
+### Seção
+Aplicações curtas
+
+### Resposta
+$96$.
+
+### Explicação
+São cinco fatores $2$ sobre o valor inicial. Assim $3\cdot2^5=3\cdot32$.
+
+## Questão 557
+### Enunciado
+Uma imagem quadrada de lado $2^8$ pixels tem quantos pixels ao todo?
+
+### Seção
+Aplicações curtas
+
+### Resposta
+$2^{16}=65\,536$.
+
+### Explicação
+Há $2^8$ linhas, cada uma com $2^8$ pixels. No produto de bases iguais, os expoentes se somam.
+
+## Questão 558
+### Enunciado
+Um cubo de aresta $2$ cm tem a aresta triplicada. Por qual fator muda o volume?
+
+### Seção
+Aplicações curtas
+
+### Resposta
+$27$.
+
+### Explicação
+O volume é o produto das três dimensões. Cada uma ganha um fator $3$, dando $3^3=27$.
+
+## Questão 559
+### Enunciado
+Uma quantidade de $64$ é reduzida à metade em cada passo. Após quantos passos completos resta $1$?
+
+### Seção
+Aplicações curtas
+
+### Resposta
+$6$.
+
+### Explicação
+Como $64=2^6$, cada divisão por $2$ reduz o expoente em uma unidade. Ao chegar a $2^0=1$, foram seis passos.
+
+## Questão 560
+### Enunciado
+Uma página quadrada foi reduzida para metade do comprimento de cada lado. Que fração da área original resta?
+
+### Seção
+Aplicações curtas
+
+### Resposta
+$1/4$.
+
+### Explicação
+Cada dimensão recebeu o fator $1/2$. A área recebe o produto $(1/2)^2=1/4$.

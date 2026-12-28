@@ -19,6 +19,8 @@ canonicalIds:
   - GEO.03.03
   - GEO.03.06
   - GEO.03.08
+  - GEO.03.07
+  - GEO.08.11
 ---
 # Classificação de Polígonos
 
@@ -145,3 +147,17 @@ Isso informa:
 ## Ideia para guardar
 
 Classificar polígonos é observar propriedades: número de lados, forma dos ângulos, presença de reentrância, diagonais e regularidade.
+
+## Do centro até cada lado
+
+Num polígono regular convexo, unir o centro aos vértices forma tantos triângulos iguais quantos são os lados. Cada triângulo tem dois lados iguais aos raios da circunferência que passa pelos vértices. O ângulo no centro mede $360^\circ/n$, pois os $n$ ângulos completam uma volta e são iguais.
+
+A perpendicular do centro ao lado do polígono divide esse lado ao meio. Os dois triângulos retângulos formados são imagens um do outro por reflexão. O segmento perpendicular chama-se **apótema**. É o raio da circunferência inscrita, tangente aos lados. Em contraste, o raio da circunferência circunscrita chega a um vértice.
+
+Se o lado mede $s$ e o apótema mede $a$, cada triângulo de base $s$ tem área $sa/2$. Somando as $n$ parcelas e usando o perímetro $P=ns$, obtemos
+
+$$
+A=\frac{nsa}{2}=\frac{Pa}{2}.
+$$
+
+No quadrado de lado $8$, o apótema mede $4$, metade da distância entre lados opostos. O perímetro é $32$ e a área vale $32\cdot4/2=64$. Se um polígono não for regular, não se pode supor que todos os lados estejam à mesma distância de um centro.

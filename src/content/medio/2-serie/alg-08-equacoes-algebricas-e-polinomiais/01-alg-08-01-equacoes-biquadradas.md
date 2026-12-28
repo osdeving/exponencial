@@ -1,55 +1,25 @@
 ---
 id: alg-08-equacoes-algebricas-e-polinomiais-alg-08-01
 topicId: alg-08-equacoes-algebricas-e-polinomiais
-title: equações biquadradas
+title: Equações biquadradas
 difficulty: Médio
 estimatedMinutes: 12
 order: 1
-summary: Estrutura inicial para o item canônico ALG.08.01. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Como resolver uma equação quadrática em uma potência de x.
+status: ready
 goals:
-  - Entender o conceito central de equações biquadradas
-  - Resolver exercícios básicos de equações biquadradas
-  - Aplicar equações biquadradas em problemas guiados
+  - Reduzir o quarto grau por substituição
+  - Contar raízes reais sem admitir quadrados negativos
 prerequisites:
 tags:
   - alg-08-01
 canonicalIds:
   - ALG.08.01
 ---
-# equações biquadradas
+Em $x^4-5x^2+4=0$ há apenas potências pares. Como $x^4=(x^2)^2$, a substituição $t=x^2$ produz $t^2-5t+4=0$. A equação original é chamada biquadrada. Sua forma geral é $ax^4+bx^2+c=0$, com $a\ne0$.
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+## A segunda metade da solução
 
-## Resumo da aula
+Fatore $(t-1)(t-4)=0$ para obter $t=1$ ou $t=4$. A primeira igualdade pede $x^2=1$, de onde $x=\pm1$. A outra pede $x^2=4$, de onde $x=\pm2$. Encontramos quatro soluções reais.
 
-Estrutura inicial para o item canônico ALG.08.01. Substitua este placeholder pela teoria definitiva em Markdown.
-
-## Objetivos de aprendizagem
-
-- Entender o conceito central de equações biquadradas
-- Resolver exercícios básicos de equações biquadradas
-- Aplicar equações biquadradas em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+A volta de $t$ para $x$ não fornece sempre duas respostas. Em $x^4+x^2=0$ temos $t(t+1)=0$. O valor $t=0$ fornece apenas $x=0$ e $t=-1$ não é quadrado real.

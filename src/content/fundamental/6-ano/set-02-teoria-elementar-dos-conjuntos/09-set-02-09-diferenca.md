@@ -1,55 +1,26 @@
 ---
 id: set-02-teoria-elementar-dos-conjuntos-set-02-09
 topicId: set-02-teoria-elementar-dos-conjuntos
-title: diferença
+title: Diferença
 difficulty: Médio
 estimatedMinutes: 12
 order: 9
-summary: Estrutura inicial para o item canônico SET.02.09. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Retirar de um conjunto as entradas de outro.
+status: ready
 goals:
-  - Entender o conceito central de diferença
-  - Resolver exercícios básicos de diferença
-  - Aplicar diferença em problemas guiados
+  - Retirar de um conjunto as entradas de outro
 prerequisites:
 tags:
   - set-02-09
 canonicalIds:
   - SET.02.09
 ---
-# diferença
+# Diferença
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+A diferença $A\setminus B$ reúne as entradas de $A$ que não estão em $B$. Testa-se primeiro a pertinência a $A$. Nada que estivesse fora dele pode aparecer no resultado.
 
-## Resumo da aula
+## Exemplo resolvido
 
-Estrutura inicial para o item canônico SET.02.09. Substitua este placeholder pela teoria definitiva em Markdown.
+De $A=\{1,2,5\}$ retire os elementos de $B=\{2,7\}$. O 2 sai e o 7 não afeta a conta. Assim $A\setminus B=\{1,5\}$. Trocando a ordem, o resultado é $\{7\}$.
 
-## Objetivos de aprendizagem
-
-- Entender o conceito central de diferença
-- Resolver exercícios básicos de diferença
-- Aplicar diferença em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Retirar $B$ e depois $C$ equivale a retirar $B\cup C$. Sobrevive exatamente quem escapa das duas exclusões.

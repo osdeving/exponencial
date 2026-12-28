@@ -5,8 +5,8 @@ title: Fatoração e Produto Nulo
 difficulty: Médio
 estimatedMinutes: 18
 order: 2
-summary: Resolve equações fatoráveis com interpretação das raízes.
-status: outline
+summary: Uso do produto nulo sem eliminar raízes pelo caminho.
+status: ready
 goals:
   - Fatorar expressões
   - Aplicar produto nulo
@@ -15,40 +15,31 @@ prerequisites:
 tags:
 canonicalIds:
   - ALG.06.02
+  - ALG.06.08
+  - ALG.06.09
 ---
-# Fatoração e Produto Nulo
+Em $\mathbb R$, se $uv=0$ e $u\ne0$, podemos dividir os membros por $u$ e obter $v=0$. Portanto $uv=0$ exatamente quando $u=0$ ou $v=0$, incluindo o caso em que ambos são nulos.
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+## Quando uma das raízes é zero
 
-## Resumo da aula
+Considere $3x^2=12x$. Subtraia $12x$ e fatore. De $3x(x-4)=0$ obtemos $x=0$ ou $x=4$, pois $3$ é não nulo. Ambos passam na conferência. Dividir de saída por $x$ teria eliminado a primeira resposta.
 
-Resolve equações fatoráveis com interpretação das raízes.
+Para $x^2-5x+6=0$, procure dois números de soma $-5$ e produto $6$. A fatoração $(x-2)(x-3)=0$ fornece $2$ e $3$.
 
-## Objetivos de aprendizagem
+Em $(x-2)(x-3)=6$, nenhum fator pode ser zero. Subtraindo $6$ e reduzindo, chegamos a $x(x-5)=0$, com soluções $0$ e $5$.
 
-- Fatorar expressões
-- Aplicar produto nulo
-- Checar soluções
+## Quando o produto deve ser positivo ou negativo
 
-## Pré-requisitos
+Para resolver $x^2-5x+6\le0$, use a fatoração $(x-2)(x-3)$. Cada fator muda de sinal apenas na própria raiz. Examine os intervalos que essas raízes separam.
 
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
+| Intervalo | $x-2$ | $x-3$ | Produto |
+| --- | --- | --- | --- |
+| $x<2$ | negativo | negativo | positivo |
+| $2<x<3$ | positivo | negativo | negativo |
+| $x>3$ | positivo | positivo | positivo |
 
-## Desenvolvimento
+Nas raízes o produto é zero. Como a condição aceita igualdade, a solução é $[2,3]$. Para um produto de mais fatores, repita a análise em cada intervalo. Uma potência par de um fator não muda de sinal ao passar por uma raiz.
 
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
+No quociente $\frac{x-2}{x-3}\le0$, as regras de sinais continuam as mesmas, exceto que $x=3$ está fora do domínio. A solução agora é $[2,3)$. Multiplicar a desigualdade por $x-3$ sem distinguir seu sinal poderia inverter o sentido em parte do domínio.
 
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Há ainda as quadráticas sem raízes reais. Por exemplo, $x^2+2x+5=(x+1)^2+4$ é estritamente positiva em toda a reta. Completar o quadrado decide o sinal sem procurar fatores lineares reais.

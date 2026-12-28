@@ -1,55 +1,28 @@
 ---
 id: geo-01-nocoes-fundamentais-de-geometria-geo-01-01
 topicId: geo-01-nocoes-fundamentais-de-geometria
-title: ponto, reta, plano e espaço
+title: Ponto, reta, plano e espaço
 difficulty: Médio
 estimatedMinutes: 12
 order: 1
-summary: Estrutura inicial para o item canônico GEO.01.01. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Identificar os dados que determinam uma reta ou um plano.
+status: ready
 goals:
-  - Entender o conceito central de ponto, reta, plano e espaço
-  - Resolver exercícios básicos de ponto, reta, plano e espaço
-  - Aplicar ponto, reta, plano e espaço em problemas guiados
+  - Identificar os dados que determinam uma reta ou um plano
 prerequisites:
 tags:
   - geo-01-01
 canonicalIds:
   - GEO.01.01
 ---
-# ponto, reta, plano e espaço
+## Ponto, reta, plano e espaço
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+O ponto registra uma posição, a reta se prolonga nos dois sentidos e o plano se estende em duas dimensões. Tomamos essas noções como primitivas. No espaço euclidiano, admitimos que dois pontos distintos determinam uma única reta e três pontos fora de uma mesma reta determinam um único plano.
 
-## Resumo da aula
+Um livro aberto ajuda a perceber a segunda condição. Todas as páginas passam pela lombada. Marcando pontos apenas nela, nunca se escolhe uma página.
 
-Estrutura inicial para o item canônico GEO.01.01. Substitua este placeholder pela teoria definitiva em Markdown.
+### O tripé
 
-## Objetivos de aprendizagem
+Os pés em $(0,0,0)$, $(2,0,0)$ e $(0,3,0)$ formam um triângulo. Os dois primeiros definem a reta horizontal do primeiro eixo, e o terceiro, fora dela, fixa o plano $z=0$.
 
-- Entender o conceito central de ponto, reta, plano e espaço
-- Resolver exercícios básicos de ponto, reta, plano e espaço
-- Aplicar ponto, reta, plano e espaço em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Um quarto ponto pode escapar desse plano. É por isso que uma mesa de quatro pés rígidos pode balançar.

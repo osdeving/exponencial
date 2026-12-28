@@ -1,55 +1,28 @@
 ---
 id: geo-05-quadrilateros-e-poligonos-notaveis-geo-05-06
 topicId: geo-05-quadrilateros-e-poligonos-notaveis
-title: propriedades de diagonais e ângulos
+title: Propriedades de diagonais e ângulos
 difficulty: Médio
 estimatedMinutes: 12
 order: 6
-summary: Estrutura inicial para o item canônico GEO.05.06. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Reconhecer um paralelogramo pelo ponto médio de suas diagonais.
+status: ready
 goals:
-  - Entender o conceito central de propriedades de diagonais e ângulos
-  - Resolver exercícios básicos de propriedades de diagonais e ângulos
-  - Aplicar propriedades de diagonais e ângulos em problemas guiados
+  - Reconhecer um paralelogramo pelo ponto médio de suas diagonais
 prerequisites:
 tags:
   - geo-05-06
 canonicalIds:
   - GEO.05.06
 ---
-# propriedades de diagonais e ângulos
+## Propriedades de diagonais e ângulos
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Se as diagonais de um quadrilátero convexo se cortam em $O$ e $AO=OC$, $BO=OD$, uma meia-volta em torno de $O$ troca $A$ com $C$ e $B$ com $D$. O lado $AB$ vai ao lado paralelo $CD$, e o mesmo ocorre com o outro par. Temos um paralelogramo.
 
-## Resumo da aula
+Reciprocamente, num paralelogramo, os triângulos $AOB$ e $COD$ têm lados $AB$ e $CD$ iguais e ângulos junto a eles iguais pelas paralelas. A congruência dá as duas igualdades de segmentos.
 
-Estrutura inicial para o item canônico GEO.05.06. Substitua este placeholder pela teoria definitiva em Markdown.
+### Um teste pelas coordenadas
 
-## Objetivos de aprendizagem
+Para $A=(0,0)$ e $C=(6,4)$, o meio é $(3,2)$. Se $B=(5,0)$, o outro vértice deve estar duas unidades à esquerda e duas acima do centro. Logo $D=(1,4)$.
 
-- Entender o conceito central de propriedades de diagonais e ângulos
-- Resolver exercícios básicos de propriedades de diagonais e ângulos
-- Aplicar propriedades de diagonais e ângulos em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Se só uma diagonal divide a outra ao meio, o teste falha. Uma pipa pode ter essa propriedade sem ser paralelogramo.

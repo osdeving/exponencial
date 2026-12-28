@@ -273,12 +273,16 @@ export const TOPIC_TAXONOMY_BY_TOPIC_ID = {
   "angles-polygons": {
     "canonicalIds": [
       "GEO.02",
-      "GEO.03"
+      "GEO.03",
+      "GEO.04",
+      "GEO.08"
     ],
     "canonicalPrimaryId": "GEO.02",
     "canonicalTitles": [
       "Ângulos e paralelismo",
-      "Polígonos"
+      "Polígonos",
+      "Triângulos",
+      "Perímetros, áreas e grandezas"
     ],
     "branchIds": [
       "GEO"
@@ -293,23 +297,29 @@ export const TOPIC_TAXONOMY_BY_TOPIC_ID = {
       "Pré / Educação infantil / Kindergarten",
       "1º ano do EF",
       "2º ano do EF",
-      "3º ano do EF"
+      "3º ano do EF",
+      "7º ano do EF",
+      "5º ano do EF"
     ],
     "levelBands": [
       "Fundamental"
     ],
     "taxonomyLevelBands": [
       "Nível B — aritmética estruturada e frações/decimais",
-      "Nível A — alfabetização matemática e núcleo elementar"
+      "Nível A — alfabetização matemática e núcleo elementar",
+      "Nível C — pré-álgebra e raciocínio proporcional"
     ],
     "examProfiles": [
       "Escolar básico / BNCC núcleo",
       "ENEM",
       "Militar base (CPCAR/EPCAR-style)",
-      "Militar médio/avançado (EsPCEx-style)"
+      "Militar médio/avançado (EsPCEx-style)",
+      "ITA-like"
     ],
     "flags": [
-      "elementar"
+      "elementar",
+      "intermediário",
+      "avançado"
     ]
   },
   "linear-equations": {
@@ -536,11 +546,13 @@ export const TOPIC_TAXONOMY_BY_TOPIC_ID = {
   },
   "geometry-similarity": {
     "canonicalIds": [
-      "GEO.04"
+      "GEO.04",
+      "GEO.08"
     ],
     "canonicalPrimaryId": "GEO.04",
     "canonicalTitles": [
-      "Triângulos"
+      "Triângulos",
+      "Perímetros, áreas e grandezas"
     ],
     "branchIds": [
       "GEO"
@@ -550,13 +562,21 @@ export const TOPIC_TAXONOMY_BY_TOPIC_ID = {
       "Geometria plana, espacial, medidas e construções"
     ],
     "schoolYearBands": [
-      "7º ano do EF"
+      "7º ano do EF",
+      "Pré / Educação infantil / Kindergarten",
+      "1º ano do EF",
+      "2º ano do EF",
+      "3º ano do EF",
+      "4º ano do EF",
+      "5º ano do EF",
+      "6º ano do EF"
     ],
     "levelBands": [
       "Fundamental"
     ],
     "taxonomyLevelBands": [
-      "Nível C — pré-álgebra e raciocínio proporcional"
+      "Nível C — pré-álgebra e raciocínio proporcional",
+      "Nível A — alfabetização matemática e núcleo elementar"
     ],
     "examProfiles": [
       "Escolar básico / BNCC núcleo",
@@ -572,11 +592,13 @@ export const TOPIC_TAXONOMY_BY_TOPIC_ID = {
   },
   "spatial-geometry": {
     "canonicalIds": [
-      "GEO.10"
+      "GEO.10",
+      "GEO.08"
     ],
     "canonicalPrimaryId": "GEO.10",
     "canonicalTitles": [
-      "Geometria espacial métrica"
+      "Geometria espacial métrica",
+      "Perímetros, áreas e grandezas"
     ],
     "branchIds": [
       "GEO"
@@ -586,18 +608,29 @@ export const TOPIC_TAXONOMY_BY_TOPIC_ID = {
       "Geometria plana, espacial, medidas e construções"
     ],
     "schoolYearBands": [
-      "2ª série do EM"
+      "2ª série do EM",
+      "Pré / Educação infantil / Kindergarten",
+      "1º ano do EF",
+      "2º ano do EF",
+      "3º ano do EF",
+      "4º ano do EF",
+      "5º ano do EF",
+      "6º ano do EF"
     ],
     "levelBands": [
-      "Médio"
+      "Médio",
+      "Fundamental"
     ],
     "taxonomyLevelBands": [
-      "Nível E — ensino médio base / ENEM"
+      "Nível E — ensino médio base / ENEM",
+      "Nível A — alfabetização matemática e núcleo elementar"
     ],
     "examProfiles": [
       "ENEM",
       "Militar médio/avançado (EsPCEx-style)",
-      "ITA-like"
+      "ITA-like",
+      "Escolar básico / BNCC núcleo",
+      "Militar base (CPCAR/EPCAR-style)"
     ],
     "flags": [
       "opcional",

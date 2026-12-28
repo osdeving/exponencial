@@ -1,55 +1,27 @@
 ---
 id: alg-02-produtos-notaveis-e-fatoracao-alg-02-10
 topicId: alg-02-produtos-notaveis-e-fatoracao
-title: fatoração de trinômio do 2º grau
+title: Fatoração de trinômio do 2º grau
 difficulty: Médio
 estimatedMinutes: 12
 order: 10
-summary: Estrutura inicial para o item canônico ALG.02.10. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Escolha de fatores lineares pela soma e pelo produto.
+status: ready
 goals:
-  - Entender o conceito central de fatoração de trinômio do 2º grau
-  - Resolver exercícios básicos de fatoração de trinômio do 2º grau
-  - Aplicar fatoração de trinômio do 2º grau em problemas guiados
+  - Escolher duas parcelas pela soma e pelo produto
+  - Decompor o termo linear e fatorar por agrupamento
 prerequisites:
 tags:
   - alg-02-10
 canonicalIds:
   - ALG.02.10
 ---
-# fatoração de trinômio do 2º grau
+Expandindo $(x+p)(x+q)$ obtemos $x^2+(p+q)x+pq$. Logo, para fatorar $x^2-x-12$, procuramos dois números de soma $-1$ e produto $-12$. Entre os pares inteiros, $3$ e $-4$ satisfazem ambas as condições. O produto é $(x+3)(x-4)$.
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+## Quando o coeficiente principal difere de um
 
-## Resumo da aula
+Em $2x^2+7x+3$, procure dois inteiros de produto $2\cdot3=6$ e soma $7$. Decomponha $7x$ em $6x+x$. Agrupar dá $2x(x+3)+1(x+3)=(2x+1)(x+3)$.
 
-Estrutura inicial para o item canônico ALG.02.10. Substitua este placeholder pela teoria definitiva em Markdown.
+O critério se explica ao expandir $(ux+v)(wx+z)$. Os coeficientes dos termos cruzados, $uz$ e $vw$, somam o coeficiente linear e têm produto $(uw)(vz)$.
 
-## Objetivos de aprendizagem
-
-- Entender o conceito central de fatoração de trinômio do 2º grau
-- Resolver exercícios básicos de fatoração de trinômio do 2º grau
-- Aplicar fatoração de trinômio do 2º grau em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+A busca inteira pode falhar. Em $x^2-2$, as parcelas procuradas são $\sqrt2$ e $-\sqrt2$. Já $x^2+2$ não tem raízes reais, de modo que não se decompõe em fatores lineares reais.

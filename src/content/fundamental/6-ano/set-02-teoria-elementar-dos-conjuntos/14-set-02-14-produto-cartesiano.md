@@ -1,55 +1,26 @@
 ---
 id: set-02-teoria-elementar-dos-conjuntos-set-02-14
 topicId: set-02-teoria-elementar-dos-conjuntos
-title: produto cartesiano
+title: Produto cartesiano
 difficulty: Médio
 estimatedMinutes: 12
 order: 14
-summary: Estrutura inicial para o item canônico SET.02.14. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Formar pares com a primeira coordenada e a segunda bem determinadas.
+status: ready
 goals:
-  - Entender o conceito central de produto cartesiano
-  - Resolver exercícios básicos de produto cartesiano
-  - Aplicar produto cartesiano em problemas guiados
+  - Formar pares com a primeira coordenada e a segunda bem determinadas
 prerequisites:
 tags:
   - set-02-14
 canonicalIds:
   - SET.02.14
 ---
-# produto cartesiano
+# Produto cartesiano
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+O produto cartesiano $A\times B$ reúne os pares ordenados $(a,b)$ com $a\in A$ e $b\in B$. Cada escolha do primeiro termo permite todas as escolhas do segundo. Se os conjuntos são finitos, obtemos $\lvert A\rvert\lvert B\rvert$ pares.
 
-## Resumo da aula
+## Exemplo resolvido
 
-Estrutura inicial para o item canônico SET.02.14. Substitua este placeholder pela teoria definitiva em Markdown.
+Para $A=\{0,1\}$ e $B=\{u,v\}$, começar com 0 dá $(0,u),(0,v)$. Começar com 1 dá $(1,u),(1,v)$. Não há coincidência entre as linhas, pois começam com valores diferentes.
 
-## Objetivos de aprendizagem
-
-- Entender o conceito central de produto cartesiano
-- Resolver exercícios básicos de produto cartesiano
-- Aplicar produto cartesiano em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+O produto descreve as entradas possíveis de uma função de dois argumentos. Ainda não se escolheu o que fazer com cada par.

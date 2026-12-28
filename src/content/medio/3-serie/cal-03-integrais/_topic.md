@@ -1,7 +1,7 @@
 ---
 id: cal-03-integrais
 title: Integrais
-description: Estrutura canônica de integrais, pronta para receber teoria, exercícios e gabaritos em Markdown.
+description: Aproxime áreas por retângulos, encontre primitivas e separe o deslocamento da distância percorrida.
 level: Médio
 stage: 3ª série
 category: Pré-cálculo e introduções avançadas [opcional/avançado]
@@ -15,4 +15,4 @@ canonicalIds:
 ---
 # Integrais
 
-Este módulo foi scaffoldado a partir da taxonomia canônica (CAL.03). O conteúdo ainda pode ser expandido e refinado, mas a estrutura inicial já existe para filtro, agrupamento e edição posterior em Markdown.
+Aproxime áreas por retângulos, encontre primitivas e separe o deslocamento da distância percorrida.

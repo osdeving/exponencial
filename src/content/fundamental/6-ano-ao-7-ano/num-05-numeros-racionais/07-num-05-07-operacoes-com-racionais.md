@@ -1,55 +1,30 @@
 ---
 id: num-05-numeros-racionais-num-05-07
 topicId: num-05-numeros-racionais
-title: operações com racionais
+title: Operações com racionais
 difficulty: Médio
 estimatedMinutes: 12
 order: 7
-summary: Estrutura inicial para o item canônico NUM.05.07. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Justificar as quatro operações por meio da unidade escolhida.
+status: ready
 goals:
-  - Entender o conceito central de operações com racionais
-  - Resolver exercícios básicos de operações com racionais
-  - Aplicar operações com racionais em problemas guiados
+  - Justificar as quatro operações por meio da unidade escolhida
 prerequisites:
 tags:
   - num-05-07
 canonicalIds:
   - NUM.05.07
 ---
-# operações com racionais
+# Operações com racionais
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Para somar ou subtrair, conte partes do mesmo tamanho. Para tomar $a/b$ de $c/d$, subdivida os $c$ pedaços de tamanho $1/d$ em $b$ partes cada e tome $a$ de cada grupo. Isso dá $ac/(bd)$ para as medidas positivas. Os sinais estendem a conta pelo uso dos opostos.
 
-## Resumo da aula
+Dividir $A$ por $c/d\ne0$ é procurar $x$ com $(c/d)x=A$. Multiplique a igualdade por $d/c$. O fator da esquerda vira 1, portanto $x=A(d/c)$. Substituir esse valor na equação mostra que ele funciona.
 
-Estrutura inicial para o item canônico NUM.05.07. Substitua este placeholder pela teoria definitiva em Markdown.
+## Exemplo resolvido
 
-## Objetivos de aprendizagem
+Em $(3/4-2/5)/(7/3+1/2)$, o numerador é $15/20-8/20=7/20$. O denominador é $14/6+3/6=17/6$. Então $(7/20)(6/17)=21/170$.
 
-- Entender o conceito central de operações com racionais
-- Resolver exercícios básicos de operações com racionais
-- Aplicar operações com racionais em problemas guiados
+Uma conferência independente consiste em multiplicar $21/170$ por $17/6$ e recuperar $7/20$.
 
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Se na primeira linha apareceu $12/20$ no lugar de $3/4$, verifique a condição $4k=20$. A escolha do denominador comum estava certa. O que precisa de correção é o fator $k$.

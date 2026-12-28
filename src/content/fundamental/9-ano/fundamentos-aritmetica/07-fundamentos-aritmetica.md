@@ -1,6 +1,4 @@
 ---
-generatedBy: matematica-zero/testes/exponencial.cjs
-generatedHash: 09d948f6bab0dbd16a5432256a76716419e5fc26a42379a3c78423c635b2ee52
 id: fundamentos-aritmetica-07
 topicId: fundamentos-aritmetica
 title: Operações com frações e inversos
@@ -105,5 +103,3 @@ Agora confira na direção oposta. Ao multiplicar $21/170$ por $17/6$, obtemos $
 **Leitura de apoio**
 
 Hygino H. Domingues. Fundamentos de aritmética. São Paulo, Atual, 1991. Cap. IV, pp. 179–202.
-
-[Abrir o caderno de investigação da aula 07](https://osdeving.github.io/matematica-zero/#caderno/7)

@@ -5,12 +5,12 @@ title: Revisão e Gabarito de Frações
 difficulty: Médio
 estimatedMinutes: 24
 order: 4
-summary: Fecha o capítulo com exercícios aplicados, questões de prova e gabarito oficial.
+summary: Fecha o capítulo com exercícios aplicados, questões de prova e gabarito comentado.
 status: ready
 goals:
   - Revisar tipos, equivalência e operações
   - Resolver problemas com frações em contexto
-  - Conferir respostas com gabarito oficial
+  - Conferir respostas com gabarito comentado
 prerequisites:
   - fractions-intro
   - fractions-operations
@@ -24,36 +24,18 @@ canonicalIds:
 ---
 # Revisão e Gabarito de Frações
 
-Esta lição fecha o capítulo com exercícios aplicados e questões de prova retiradas do material-base usado no projeto.
+Uma torneira enche um tanque em 6 horas e outra em 3. A tentação de tirar a média dos tempos dá 4 horas e meia. Mas a segunda sozinha já terminaria em 3 horas. Esse teste basta para descartar o resultado.
 
-## O que você vai encontrar aqui
+## Escolher a grandeza que se soma
 
-- problemas de interpretação com frações;
-- situações de razão, vazão, tempo e porcentagem;
-- questões objetivas de provas anteriores;
-- gabarito oficial integrado ao site.
+A cada hora entram $1/6$ e $1/3$ do tanque. Admitindo vazões constantes e independentes, entra $1/6+2/6=1/2$ do tanque por hora. O tempo pedido é $1\div(1/2)=2$ horas. A conferência é direta. Em duas horas entram $2/6+2/3=1$ tanque.
 
-## Como usar esta revisão
+## Uma parte do que sobrou
 
-1. Abra o exercício.
-2. Leia o item diretamente no scan oficial que aparece na tela.
-3. Resolva no caderno ou no campo de resposta.
-4. Só depois revele o gabarito.
+De 60 páginas foram lidos $2/5$ pela manhã e $1/3$ do restante à tarde. A primeira parte tem 24 páginas. A segunda tem $(60-24)/3=12$ páginas. Restam 24, ou $2/5$ do livro.
 
-## Organização da trilha
+A conta também pode ser feita sem saber o número de páginas. Depois da manhã ficaram $1-2/5=3/5$ do total. À tarde sobraram dois terços dessa parte, isto é, $(2/3)(3/5)=2/5$. Somar $2/5$ com $1/3$ como se ambos se referissem ao livro inteiro mudaria o problema.
 
-- Itens **31 a 38**: comparação, interpretação e questões objetivas iniciais.
-- Itens **39 a 48**: leitura de gráficos, problemas algébricos e modelagem.
-- Itens **49 a 59**: vazão, produção, divisões em partes e raciocínio operacional.
+## Qual é a unidade?
 
-## O que revisar antes de começar
-
-- simplificação de frações;
-- redução ao mesmo denominador;
-- multiplicação por fração;
-- divisão por fração;
-- leitura cuidadosa de problemas com "parte do restante".
-
-## Observação importante
-
-O gabarito mostrado na plataforma segue o material oficial. Em frações, a maior parte das respostas aparece de forma direta, então vale a pena comparar não só o resultado final, mas também se a sua conta ficou simplificada.
+Tomar metade de 8 metros dá $(1/2)8=4$ metros. Perguntar quantos meios metros cabem na mesma fita dá $8/(1/2)=16$ pedaços. Para decidir qual operação usar, escreva a unidade da resposta antes de iniciar a conta.

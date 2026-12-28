@@ -1,16 +1,14 @@
 ---
 id: geo-07-transformacoes-geometricas-e-construcoes-geo-07-09
 topicId: geo-07-transformacoes-geometricas-e-construcoes
-title: lugares geométricos
+title: Lugares geométricos
 difficulty: Médio
 estimatedMinutes: 12
 order: 9
-summary: Estrutura inicial para o item canônico GEO.07.09. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Caracterizar um conjunto de pontos por uma condição de distância.
+status: ready
 goals:
-  - Entender o conceito central de lugares geométricos
-  - Resolver exercícios básicos de lugares geométricos
-  - Aplicar lugares geométricos em problemas guiados
+  - Caracterizar um conjunto de pontos por uma condição de distância
 prerequisites:
 tags:
   - geo-07-09
@@ -19,39 +17,14 @@ tags:
 canonicalIds:
   - GEO.07.09
 ---
-# lugares geométricos
+## Lugares geométricos
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Chama-se **lugar geométrico** o conjunto de todos os pontos que satisfazem uma condição. Uma construção completa exige duas verificações. Todo ponto obtido deve servir e todo ponto que serve precisa aparecer na construção.
 
-## Resumo da aula
+Considere os pontos do plano à distância $3$ de uma reta $r$. Por cada ponto de $r$, trace uma perpendicular e marque $3$ unidades de cada lado. As marcas formam duas paralelas. Cada marca está à distância pedida. Reciprocamente, todo ponto procurado aparece ao fazer a construção no pé da sua perpendicular.
 
-Estrutura inicial para o item canônico GEO.07.09. Substitua este placeholder pela teoria definitiva em Markdown.
+### Duas antenas
 
-## Objetivos de aprendizagem
+Em uma malha, coloque $A=(-2,0)$ e $B=(2,0)$. Os pontos da reta $x=0$ equidistam das antenas pela reflexão na reta. Fora dela, uma das diferenças horizontais em módulo é maior e a diferença vertical é a mesma. Assim nenhuma outra posição serve.
 
-- Entender o conceito central de lugares geométricos
-- Resolver exercícios básicos de lugares geométricos
-- Aplicar lugares geométricos em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+A palavra “até” altera o problema. No plano, os pontos a exatamente $3$ de um ponto fixo formam uma circunferência. A distância de até $3$ inclui também seu interior.

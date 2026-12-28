@@ -76,3 +76,26 @@ body:has(.study-dock) .exp-unlock-flag{display:none}
   .study-panel .study-switch button{flex-direction:column;gap:2px;font-size:11px}
   .math-grid button{min-height:34px}
 }
+.study-panel[data-numeric=true] .study-edit {margin-bottom:6px}
+.study-panel[data-numeric=true] .study-edit textarea {white-space:pre;overflow:auto}
+.study-check {
+  position:sticky;
+  bottom:0;
+  width:100%;
+  margin-top:7px;
+  min-height:42px;
+  border:2px solid;
+  background:var(--color-brand,#00ff00);
+  box-shadow:0 5px 0 #fff,0 -3px 0 #fff;
+  font-weight:700;
+  cursor:pointer;
+}
+@media(max-height:510px) {
+  .study-panel[data-numeric=true] .math-grid button {min-height:34px;font-size:18px}
+  .study-panel[data-numeric=true] .study-switch button {min-height:38px;flex-direction:row;font-size:11px}
+  .study-panel[data-numeric=true] .math-grid {gap:3px}
+  .study-panel[data-numeric=true] .study-check {min-height:36px;margin-top:5px}
+}
+@media(max-width:370px) and (max-height:510px) {
+  .study-panel[data-numeric=true] .study-switch button:not(:last-child) svg {display:none}
+}

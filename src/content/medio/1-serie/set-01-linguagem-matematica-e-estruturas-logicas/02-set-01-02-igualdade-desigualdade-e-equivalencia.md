@@ -1,55 +1,28 @@
 ---
 id: set-01-linguagem-matematica-e-estruturas-logicas-set-01-02
 topicId: set-01-linguagem-matematica-e-estruturas-logicas
-title: igualdade, desigualdade e equivalência
+title: Igualdade, desigualdade e equivalência
 difficulty: Médio
 estimatedMinutes: 12
 order: 2
-summary: Estrutura inicial para o item canônico SET.01.02. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Distinguir igualdade de números e equivalência de condições.
+status: ready
 goals:
-  - Entender o conceito central de igualdade, desigualdade e equivalência
-  - Resolver exercícios básicos de igualdade, desigualdade e equivalência
-  - Aplicar igualdade, desigualdade e equivalência em problemas guiados
+  - Distinguir igualdade de números e equivalência de condições
 prerequisites:
 tags:
   - set-01-02
 canonicalIds:
   - SET.01.02
 ---
-# igualdade, desigualdade e equivalência
+# Igualdade, desigualdade e equivalência
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Em $3+4=7$ comparamos valores. Já $x+2=7\iff x=5$ relaciona duas condições. São equivalentes se têm exatamente as mesmas soluções no domínio escolhido.
 
-## Resumo da aula
+Uma operação reversível nos dois membros preserva a igualdade nas duas direções. Para desigualdades é preciso saber como a operação altera a ordem.
 
-Estrutura inicial para o item canônico SET.01.02. Substitua este placeholder pela teoria definitiva em Markdown.
+## Exemplo resolvido
 
-## Objetivos de aprendizagem
+De $-2x<6$ obtemos $0<6+2x$, somando $2x$ aos dois lados. Subtraindo 6, vem $-6<2x$. Dividir ambos por 2 conserva a ordem, logo $-3<x$. Isso explica a inversão do sinal ao dividir por $-2$ diretamente.
 
-- Entender o conceito central de igualdade, desigualdade e equivalência
-- Resolver exercícios básicos de igualdade, desigualdade e equivalência
-- Aplicar igualdade, desigualdade e equivalência em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Elevar ao quadrado pode perder informação. $x=3$ implica $x^2=9$, mas $-3$ satisfaz só a segunda igualdade.

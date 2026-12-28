@@ -1,55 +1,28 @@
 ---
 id: geo-06-circunferencia-e-circulo-geo-06-10
 topicId: geo-06-circunferencia-e-circulo
-title: coroas e setores circulares
+title: Coroas e setores circulares
 difficulty: Médio
 estimatedMinutes: 12
 order: 10
-summary: Estrutura inicial para o item canônico GEO.06.10. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Calcular a parte de uma coroa circular delimitada por dois raios.
+status: ready
 goals:
-  - Entender o conceito central de coroas e setores circulares
-  - Resolver exercícios básicos de coroas e setores circulares
-  - Aplicar coroas e setores circulares em problemas guiados
+  - Calcular a parte de uma coroa circular delimitada por dois raios
 prerequisites:
 tags:
   - geo-06-10
 canonicalIds:
   - GEO.06.10
 ---
-# coroas e setores circulares
+## Coroas e setores circulares
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Uma **coroa circular** ocupa o espaço entre duas circunferências de mesmo centro, de raios $R>r$. Retirando o disco menor, a área restante é $\pi(R^2-r^2)$.
 
-## Resumo da aula
+Divida a volta em partes angulares iguais. As partes são congruentes por rotação, logo têm áreas iguais. Para um setor de $\theta$ graus, entre $0$ e $360$, a fração usada é $\theta/360$. A mesma fração do contorno dá o comprimento de um arco.
 
-Estrutura inicial para o item canônico GEO.06.10. Substitua este placeholder pela teoria definitiva em Markdown.
+### Um quarto de pista
 
-## Objetivos de aprendizagem
+Os raios medem $9$ m e $5$ m. A pista inteira ocupa $\pi(81-25)=56\pi$ m². Para uma curva de $90^\circ$, tome $90/360=1/4$ dessa área. O trecho ocupa $14\pi$ m².
 
-- Entender o conceito central de coroas e setores circulares
-- Resolver exercícios básicos de coroas e setores circulares
-- Aplicar coroas e setores circulares em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+A largura $9-5=4$ não é o raio de um círculo de área equivalente. Temos $R^2-r^2=(R-r)(R+r)$, que depende também da soma dos raios.

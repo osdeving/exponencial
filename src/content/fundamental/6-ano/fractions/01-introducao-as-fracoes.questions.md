@@ -1,68 +1,203 @@
 ---
-lessonId: "fractions-intro"
-source: "TQM - Frações.pdf"
-defaultType: "self-check"
-defaultSection: "Conceito, tipos e leitura"
-defaultHint: "Classifique a fração olhando primeiro para a relação entre numerador e denominador."
+lessonId: fractions-intro
+source: Exponencial · Exercícios de aplicação
+defaultType: self-check
 ---
-## Questão 1
+
+## Questão 501
+
 ### Enunciado
-Dentre as frações $\frac{3}{4}$, $\frac{5}{6}$, $\frac{9}{7}$, $\frac{11}{10}$, $\frac{100}{3}$, $\frac{6}{3}$, $\frac{3}{1000}$ e $\frac{36}{4}$, determine:
-  a) a(s) própria(s);
-  b) a(s) imprópria(s);
-  c) a(s) aparente(s);
-  d) a(s) decimal(is);
-  e) a(s) ordinária(s).
-
-### Lacunas
-- classificação de frações
-- leitura de numerador e denominador
-
-### Pré-requisitos
-- NUM.06.05
-- NUM.06.06
-
-### Recuperação
-- fractions-intro
+Qual a fração de uma unidade repartida em 3 partes iguais se tomamos 2 delas?
 
 ### Resposta
-a) próprias: `3/4` e `5/6`
-b) impróprias: `9/7`, `11/10`, `100/3` e `36/4`
-c) aparentes: `6/3` e `36/4`
-d) decimais: `11/10` e `3/1000`
-e) ordinárias: `3/4`, `5/6`, `9/7`, `100/3`, `6/3` e `36/4`
+$2/3$.
 
-## Questão 2
+### Explicação
+Cada parte mede $1/3$ da unidade. Tomamos 2 parcelas desse tamanho.
+
+## Questão 502
+
 ### Enunciado
-Coloque as frações $\frac{3}{4}$, $\frac{2}{3}$, $\frac{5}{6}$ e $\frac{1}{2}$ em ordem crescente.
+Quantas unidades inteiras e que parte da próxima há em $7/3$?
 
 ### Resposta
-`1/2 < 2/3 < 3/4 < 5/6`
+2 unidades e $1/3$.
 
-## Questão 3
+### Explicação
+Divida o numerador por 3. O quociente é 2 e o resto é 1.
+
+## Questão 503
+
 ### Enunciado
-Na festa de aniversário de Tubério, seus amigos Anfilóquio, Tobias e Élbio comeram, respectivamente, $\frac{2}{7}$, $\frac{1}{3}$ e $\frac{1}{5}$ do bolo. Se o restante do bolo foi comido pelo aniversariante, diga quais foram o mais e o menos "gulosos" deles.
+Quantos minutos são $2/3$ de um período de 24 minutos?
 
 ### Resposta
-Tobias e Tubério.
+16 minutos.
 
-## Questão 4
+### Explicação
+Cada parte vale $24/3=8$ minutos. Multiplique 8 por 2.
+
+## Questão 504
+
 ### Enunciado
-Três corredores partem juntos, do mesmo ponto, para uma corrida. Após 20 minutos, constatou-se que o primeiro havia percorrido $\frac{2}{3}$, o segundo $\frac{9}{16}$ e o terceiro $\frac{5}{6}$ do trajeto total. Pergunta-se: nesse momento, qual dos três está mais próximo da linha de chegada?
+Qual a fração de uma unidade repartida em 4 partes iguais se tomamos 3 delas?
 
 ### Resposta
-Alternativa B.
+$3/4$.
 
-## Questão 5
+### Explicação
+Cada parte mede $1/4$ da unidade. Tomamos 3 parcelas desse tamanho.
+
+## Questão 505
+
 ### Enunciado
-Calcule $\frac{2}{3}$ de 600 azeitonas.
+Quantas unidades inteiras e que parte da próxima há em $13/4$?
 
 ### Resposta
-400 azeitonas.
+3 unidades e $1/4$.
 
-## Questão 6
+### Explicação
+Divida o numerador por 4. O quociente é 3 e o resto é 1.
+
+## Questão 506
+
 ### Enunciado
-Determine $\frac{3}{4}$ dos $\frac{6}{5}$ dos $\frac{7}{12}$ de 120 caracóis.
+Quantos minutos são $3/4$ de um período de 32 minutos?
 
 ### Resposta
-63 caracóis.
+24 minutos.
+
+### Explicação
+Cada parte vale $32/4=8$ minutos. Multiplique 8 por 3.
+
+## Questão 507
+
+### Enunciado
+Qual a fração de uma unidade repartida em 5 partes iguais se tomamos 4 delas?
+
+### Resposta
+$4/5$.
+
+### Explicação
+Cada parte mede $1/5$ da unidade. Tomamos 4 parcelas desse tamanho.
+
+## Questão 508
+
+### Enunciado
+Quantas unidades inteiras e que parte da próxima há em $21/5$?
+
+### Resposta
+4 unidades e $1/5$.
+
+### Explicação
+Divida o numerador por 5. O quociente é 4 e o resto é 1.
+
+## Questão 509
+
+### Enunciado
+Quantos minutos são $4/5$ de um período de 40 minutos?
+
+### Resposta
+32 minutos.
+
+### Explicação
+Cada parte vale $40/5=8$ minutos. Multiplique 8 por 4.
+
+## Questão 510
+
+### Enunciado
+Qual a fração de uma unidade repartida em 6 partes iguais se tomamos 5 delas?
+
+### Resposta
+$5/6$.
+
+### Explicação
+Cada parte mede $1/6$ da unidade. Tomamos 5 parcelas desse tamanho.
+
+## Questão 511
+
+### Enunciado
+Quantas unidades inteiras e que parte da próxima há em $31/6$?
+
+### Resposta
+5 unidades e $1/6$.
+
+### Explicação
+Divida o numerador por 6. O quociente é 5 e o resto é 1.
+
+## Questão 512
+
+### Enunciado
+Quantos minutos são $5/6$ de um período de 48 minutos?
+
+### Resposta
+40 minutos.
+
+### Explicação
+Cada parte vale $48/6=8$ minutos. Multiplique 8 por 5.
+
+## Questão 513
+
+### Enunciado
+Qual a fração de uma unidade repartida em 7 partes iguais se tomamos 6 delas?
+
+### Resposta
+$6/7$.
+
+### Explicação
+Cada parte mede $1/7$ da unidade. Tomamos 6 parcelas desse tamanho.
+
+## Questão 514
+
+### Enunciado
+Quantas unidades inteiras e que parte da próxima há em $43/7$?
+
+### Resposta
+6 unidades e $1/7$.
+
+### Explicação
+Divida o numerador por 7. O quociente é 6 e o resto é 1.
+
+## Questão 515
+
+### Enunciado
+Quantos minutos são $6/7$ de um período de 56 minutos?
+
+### Resposta
+48 minutos.
+
+### Explicação
+Cada parte vale $56/7=8$ minutos. Multiplique 8 por 6.
+
+## Questão 516
+
+### Enunciado
+Qual a fração de uma unidade repartida em 8 partes iguais se tomamos 7 delas?
+
+### Resposta
+$7/8$.
+
+### Explicação
+Cada parte mede $1/8$ da unidade. Tomamos 7 parcelas desse tamanho.
+
+## Questão 517
+
+### Enunciado
+Quantas unidades inteiras e que parte da próxima há em $57/8$?
+
+### Resposta
+7 unidades e $1/8$.
+
+### Explicação
+Divida o numerador por 8. O quociente é 7 e o resto é 1.
+
+## Questão 518
+
+### Enunciado
+Quantos minutos são $7/8$ de um período de 64 minutos?
+
+### Resposta
+56 minutos.
+
+### Explicação
+Cada parte vale $64/8=8$ minutos. Multiplique 8 por 7.

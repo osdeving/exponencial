@@ -1,55 +1,28 @@
 ---
 id: tri-02-ciclo-trigonometrico-e-funcoes-trigonometricas-tri-02-01
 topicId: tri-02-ciclo-trigonometrico-e-funcoes-trigonometricas
-title: grau e radiano
+title: Grau e radiano
 difficulty: Médio
-estimatedMinutes: 12
+estimatedMinutes: 15
 order: 1
-summary: Estrutura inicial para o item canônico TRI.02.01. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Medir um ângulo pelo comprimento de arco em unidades do raio.
+status: ready
 goals:
-  - Entender o conceito central de grau e radiano
-  - Resolver exercícios básicos de grau e radiano
-  - Aplicar grau e radiano em problemas guiados
+  - Medir um ângulo pelo comprimento de arco em unidades do raio
 prerequisites:
 tags:
   - tri-02-01
 canonicalIds:
   - TRI.02.01
 ---
-# grau e radiano
+## Grau e radiano
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Marque numa circunferência um arco de comprimento igual ao raio. O ângulo central correspondente mede **um radiano**. Para um arco de comprimento $s$ e raio $r>0$, a medida em radianos é $s/r$. A razão independe do tamanho do desenho, pois ampliar a figura multiplica as duas medidas pelo mesmo fator.
 
-## Resumo da aula
+Uma volta completa mede $2\pi r/r=2\pi$ radianos, ou $360^\circ$. Assim, para passar de graus a radianos, multiplique o valor em graus por $\pi/180$. Na direção inversa, use $180/\pi$.
 
-Estrutura inicial para o item canônico TRI.02.01. Substitua este placeholder pela teoria definitiva em Markdown.
+### O ponteiro dos minutos
 
-## Objetivos de aprendizagem
+Em $10$ minutos o ponteiro percorre $10/60$ de volta, isto é, $60^\circ$ ou $\pi/3$ radianos em módulo. Se mede $12$ cm, a ponta percorre um arco de $12\cdot\pi/3=4\pi$ cm.
 
-- Entender o conceito central de grau e radiano
-- Resolver exercícios básicos de grau e radiano
-- Aplicar grau e radiano em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+A fórmula $s=r\theta$ supõe $\theta$ medido em radianos. Inserir $60$ diretamente daria o comprimento de várias voltas.

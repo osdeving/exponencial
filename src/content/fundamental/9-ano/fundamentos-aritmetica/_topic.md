@@ -1,6 +1,4 @@
 ---
-generatedBy: matematica-zero/testes/exponencial.cjs
-generatedHash: 579fe7d69401f1a0e4645c7986d399c1e25e23ffc88cadfac726f4955cda4db2
 id: fundamentos-aritmetica
 title: Fundamentos de aritmética
 description: Construa as operações desde os naturais, teste as regras em programas e justifique quando elas continuam válidas nos inteiros, racionais e reais.

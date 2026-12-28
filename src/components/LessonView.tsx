@@ -1,4 +1,5 @@
 import React from 'react';
+import {blockSize} from '../lib/practiceSet';
 import { StudyTools } from './study-tools/StudyTools';
 import { useLessonContent } from '../content/useLessonContent';
 import { getContentStatusLabel } from '../lib/learning';
@@ -7,6 +8,7 @@ import { ArrowLeft, BookOpen, Play, Clock3, Target, CheckCircle2 } from 'lucide-
 import { MarkdownContent } from './MarkdownContent';
 
 interface LessonViewProps {
+  onStudy:()=>void;
   lesson: Lesson;
   topic?: Topic;
   questionCount: number;
@@ -23,6 +25,7 @@ interface LessonViewProps {
 
 // Tela de teoria: recebe metadados da licao por props e carrega o corpo Markdown sob demanda.
 export const LessonView: React.FC<LessonViewProps> = ({
+  onStudy,
   lesson,
   topic,
   questionCount,
@@ -87,6 +90,11 @@ export const LessonView: React.FC<LessonViewProps> = ({
               </div>
             )}
             
+            <div className="flex flex-wrap gap-3 mb-7 text-sm">
+              <button onClick={onStudy} className="brutal-btn bg-brand">Treinar por etapas</button>
+              <button onClick={onStartExercises} className="brutal-btn bg-white">Questões da aula</button>
+            </div>
+            {questionCount>blockSize&&<p className="mb-6 text-sm">A prática reúne {blockSize} das {questionCount} questões por vez. Salve o resultado para começar outro bloco na próxima visita.</p>}
             {isLoading ? (
               <div className="space-y-4">
                 <div className="h-6 w-2/3 bg-dark/10 brutal-border" />
@@ -109,7 +117,7 @@ export const LessonView: React.FC<LessonViewProps> = ({
               <p className="font-medium mb-6">
                 {recoverySummary
                   ? `${recoverySummary}${recoveryTargetTitle && !isRecoveryRetryStep ? ` Primeiro passo: ${recoveryTargetTitle}.` : ''}`
-                  : 'Teste seus conhecimentos com exercícios interativos.'}
+                  : 'Responda às questões da aula e compare seu raciocínio com a resolução.'}
               </p>
               <button 
                 onClick={onStartExercises}

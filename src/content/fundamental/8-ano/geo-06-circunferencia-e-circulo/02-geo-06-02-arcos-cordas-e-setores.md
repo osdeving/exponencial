@@ -1,55 +1,28 @@
 ---
 id: geo-06-circunferencia-e-circulo-geo-06-02
 topicId: geo-06-circunferencia-e-circulo
-title: arcos, cordas e setores
+title: Arcos, cordas e setores
 difficulty: Médio
 estimatedMinutes: 12
 order: 2
-summary: Estrutura inicial para o item canônico GEO.06.02. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Relacionar a medida de uma corda à distância ao centro.
+status: ready
 goals:
-  - Entender o conceito central de arcos, cordas e setores
-  - Resolver exercícios básicos de arcos, cordas e setores
-  - Aplicar arcos, cordas e setores em problemas guiados
+  - Relacionar a medida de uma corda à distância ao centro
 prerequisites:
 tags:
   - geo-06-02
 canonicalIds:
   - GEO.06.02
 ---
-# arcos, cordas e setores
+## Arcos, cordas e setores
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Dois pontos distintos da circunferência separam dois **arcos**. A corda é o segmento reto que liga os extremos. Cada arco e os dois raios correspondentes delimitam um setor circular.
 
-## Resumo da aula
+Seja $M$ o meio da corda $AB$ que não passa pelo centro. Como $OA=OB$, o centro pertence à mediatriz de $AB$. Logo $OM$ é perpendicular à corda, e $AM^2=r^2-OM^2$ por Pitágoras.
 
-Estrutura inicial para o item canônico GEO.06.02. Substitua este placeholder pela teoria definitiva em Markdown.
+### A largura de um corte
 
-## Objetivos de aprendizagem
+Num círculo de raio $10$, uma corda dista $6$ do centro. Metade da corda mede $\sqrt{100-36}=8$. A largura inteira é $16$.
 
-- Entender o conceito central de arcos, cordas e setores
-- Resolver exercícios básicos de arcos, cordas e setores
-- Aplicar arcos, cordas e setores em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Um setor depende do arco escolhido. Uma corda que não é diâmetro determina um setor menor e outro maior.

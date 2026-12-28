@@ -14,7 +14,7 @@ export const QUESTIONS: Question[] = [
     "hint": "Pelo módulo 2, podemos escrever a=b+t ou b=a+t. Compare também dois registros reduzidos cujos zeros estejam em lados diferentes.",
     "number": 1,
     "section": "Diferenças de naturais e classes de equivalência",
-    "source": "Matemática do zero à criptografia · Caderno 03",
+    "source": "Exponencial · Fundamentos de aritmética 03",
     "solution": {
       "mode": "static",
       "steps": [
@@ -35,7 +35,7 @@ export const QUESTIONS: Question[] = [
     "hint": "Para identificar o oposto de b-c, encontre uma expressão cuja soma com b-c dê zero.",
     "number": 2,
     "section": "Adição, subtração e ordem em ℤ",
-    "source": "Matemática do zero à criptografia · Caderno 03",
+    "source": "Exponencial · Fundamentos de aritmética 03",
     "solution": {
       "mode": "static",
       "steps": [
@@ -56,7 +56,7 @@ export const QUESTIONS: Question[] = [
     "hint": "Dois naturais positivos têm produto positivo. Para cancelar, comece por xy-xz.",
     "number": 3,
     "section": "Multiplicação de inteiros e regra dos sinais",
-    "source": "Matemática do zero à criptografia · Caderno 03",
+    "source": "Exponencial · Fundamentos de aritmética 03",
     "solution": {
       "mode": "static",
       "steps": [

@@ -5,8 +5,8 @@ title: Divisão de Polinômios e Teorema do Resto
 difficulty: Difícil
 estimatedMinutes: 22
 order: 3
-summary: Amplia o repertório para divisão e análise de raízes.
-status: outline
+summary: Divisão euclidiana, teorema do resto e dispositivo de Briot-Ruffini.
+status: ready
 goals:
   - Executar divisão algébrica
   - Aplicar teorema do resto
@@ -18,40 +18,28 @@ canonicalIds:
   - ALG.07.06
   - ALG.07.07
   - ALG.07.08
+  - ALG.07.11
 ---
-# Divisão de Polinômios e Teorema do Resto
+Para polinômios reais $P,D$ com $D$ não nulo, procuramos $P=DQ+R$ com $R=0$ ou grau de $R$ menor que o de $D$. Dividir o termo líder do dividendo pelo do divisor dá o próximo termo do quociente. Subtraindo o múltiplo correspondente de $D$, o grau cai. O processo termina porque graus não negativos não podem diminuir indefinidamente.
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Se duas divisões servissem, teríamos $D(Q_1-Q_2)=R_2-R_1$. Um produto não nulo à esquerda teria grau pelo menos igual ao de $D$, impossível à direita. Portanto o quociente e o resto são únicos.
 
-## Resumo da aula
+## Divisão por um fator linear
 
-Amplia o repertório para divisão e análise de raízes.
+Divida $P(x)=2x^3-3x+5$ por $x-2$. O primeiro termo do quociente é $2x^2$. Subtraia $2x^2(x-2)$ e restará $4x^2-3x+5$. Subtraia agora $4x(x-2)$ para obter $5x+5$. Por fim, retire $5(x-2)$ e restará $15$.
 
-## Objetivos de aprendizagem
+O dispositivo de Briot-Ruffini abrevia essas subtrações. Escreva os coeficientes $2,0,-3,5$ e baixe o primeiro. Multiplique cada resultado por $2$ e some o próximo coeficiente. Obtemos $2,4,5,15$. Os três primeiros dão $Q(x)=2x^2+4x+5$ e o último é o resto. O sinal positivo da soma surge ao subtrair o termo $-2$ multiplicado pelo coeficiente recém-encontrado.
 
-- Executar divisão algébrica
-- Aplicar teorema do resto
-- Relacionar com raízes
+Ao dividir por $x-r$, o resto é constante. Avaliando $P(x)=(x-r)Q(x)+R$ em $x=r$, vem $R=P(r)$, o teorema do resto. Em particular, $x-r$ divide $P$ se e somente se $P(r)=0$, conhecido como teorema de D’Alembert.
 
-## Pré-requisitos
+Omitir o zero de $x^2$ na lista faria o dispositivo operar sobre $2x^2-3x+5$. Uma posição vazia também contém informação.
 
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
+## Fator comum pelo algoritmo de Euclides
 
-## Desenvolvimento
+Entre os divisores comuns de dois polinômios reais não simultaneamente nulos, escolhemos o de maior grau e ajustamos seu coeficiente líder para $1$. Essa normalização torna único o máximo divisor comum, ou MDC.
 
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
+Se $P=DQ+R$, todo divisor comum de $P$ e $D$ divide $R=P-DQ$. Pela mesma igualdade, todo divisor de $D$ e $R$ também divide $P$. Assim os pares $(P,D)$ e $(D,R)$ têm os mesmos divisores comuns.
 
-### Exemplo com KaTeX
+Considere $P=x^3-1$ e $D=x^2-1$. Subtraindo $xD$, obtemos $R=x-1$. Agora $D=(x+1)(x-1)$ deixa resto zero na divisão por $R$. O último resto não nulo foi $x-1$, que já é mônico. É o MDC.
 
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Em geral repetimos as divisões enquanto houver resto não nulo. Os graus dos restos caem estritamente. Ao atingir o par $(G,0)$, todos os divisores comuns são divisores de $G$, e o maior grau possível é o de $G$. Dois divisores desse grau diferem apenas por um fator constante. Colocar o coeficiente líder igual a um elimina essa ambiguidade.

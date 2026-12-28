@@ -1,55 +1,33 @@
 ---
 id: alg-02-produtos-notaveis-e-fatoracao-alg-02-03
 topicId: alg-02-produtos-notaveis-e-fatoracao
-title: produto da soma pela diferença
+title: Produto da soma pela diferença
 difficulty: Médio
 estimatedMinutes: 12
 order: 3
-summary: Estrutura inicial para o item canônico ALG.02.03. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Produtos de dois números à mesma distância de um valor central.
+status: ready
 goals:
-  - Entender o conceito central de produto da soma pela diferença
-  - Resolver exercícios básicos de produto da soma pela diferença
-  - Aplicar produto da soma pela diferença em problemas guiados
+  - Identificar termos cruzados que se anulam
+  - Calcular um produto usando a média dos fatores
 prerequisites:
 tags:
   - alg-02-03
 canonicalIds:
   - ALG.02.03
 ---
-# produto da soma pela diferença
+Os fatores $47$ e $53$ diferem de $50$ em três unidades, para menos e para mais. Distribuindo em $(50-3)(50+3)$, os termos $150$ e $-150$ se anulam. Resta $2500-9=2491$.
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
-
-## Resumo da aula
-
-Estrutura inicial para o item canônico ALG.02.03. Substitua este placeholder pela teoria definitiva em Markdown.
-
-## Objetivos de aprendizagem
-
-- Entender o conceito central de produto da soma pela diferença
-- Resolver exercícios básicos de produto da soma pela diferença
-- Aplicar produto da soma pela diferença em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
+Para quaisquer reais $a,b$, a comutatividade da multiplicação dá $ba=ab$. Assim,
 
 $$
-\frac{x+3}{2} = 5
+
+(a+b)(a-b)=a^2-ab+ba-b^2=a^2-b^2.
+
 $$
 
-## Exercícios sugeridos
+## Multiplicar usando o ponto médio
 
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Em $24\cdot36$, a média é $(24+36)/2=30$ e a distância de cada fator à média é $6$. Logo $24\cdot36=30^2-6^2=864$. O método vale inclusive quando a média é fracionária.
+
+Em $(x+2)(x-3)$ os termos cruzados são $2x$ e $-3x$. Fica $x^2-x-6$. Ter sinais contrários não basta para que as parcelas se anulem.

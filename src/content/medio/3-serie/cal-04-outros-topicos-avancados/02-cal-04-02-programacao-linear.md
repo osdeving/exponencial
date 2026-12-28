@@ -1,55 +1,28 @@
 ---
 id: cal-04-outros-topicos-avancados-cal-04-02
 topicId: cal-04-outros-topicos-avancados
-title: programação linear
+title: Programação linear
 difficulty: Médio
 estimatedMinutes: 12
 order: 2
-summary: Estrutura inicial para o item canônico CAL.04.02. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Otimizar uma expressão linear sob restrições.
+status: ready
 goals:
-  - Entender o conceito central de programação linear
-  - Resolver exercícios básicos de programação linear
-  - Aplicar programação linear em problemas guiados
+  - Otimizar uma expressão linear sob restrições
 prerequisites:
 tags:
   - cal-04-02
 canonicalIds:
   - CAL.04.02
 ---
-# programação linear
+# Programação linear
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Em programação linear escolhemos variáveis reais, uma expressão linear a maximizar ou minimizar e igualdades ou desigualdades lineares que limitam as escolhas. A região viável contém as escolhas que satisfazem todas as restrições.
 
-## Resumo da aula
+Em um polígono convexo fechado e limitado, cada ponto é uma média ponderada dos vértices com pesos não negativos de soma 1. A expressão linear mantém essa média, portanto não ultrapassa o maior valor num vértice.
 
-Estrutura inicial para o item canônico CAL.04.02. Substitua este placeholder pela teoria definitiva em Markdown.
+## Exemplo resolvido
 
-## Objetivos de aprendizagem
+Maximize $3x+2y$ com $x,y\ge0$, $x+y\le5$ e $x\le3$. Reescreva $3x+2y=2(x+y)+x\le10+3=13$. Para haver igualdade, escolha $x=3$ e $y=2$. O par é viável e atinge o limite. Isso prova o máximo.
 
-- Entender o conceito central de programação linear
-- Resolver exercícios básicos de programação linear
-- Aplicar programação linear em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Uma restrição estrita pode impedir que o limite seja atingido. Para $0\le x<3$, sempre há um valor permitido entre $x$ e 3. Não há máximo.

@@ -5,8 +5,8 @@ title: Sistemas por Matrizes
 difficulty: Difícil
 estimatedMinutes: 21
 order: 3
-summary: Conecta sistema linear a matriz associada e resolução.
-status: outline
+summary: Escalonamento da matriz aumentada e leitura do conjunto de soluções.
+status: ready
 goals:
   - Montar matriz aumentada
   - Interpretar soluções
@@ -17,39 +17,20 @@ canonicalIds:
   - ALG.09.09
   - ALG.09.10
 ---
-# Sistemas por Matrizes
+Para o sistema $x+2y=5$ e $3x+7y=17$, mantenha a mesma ordem de incógnitas nas duas linhas. Os coeficientes formam a matriz $A$ e os termos independentes formam uma coluna $b$. A igualdade $A(x,y)^T=b$ reúne as duas equações.
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Na matriz aumentada $[A\mid b]$, cada operação de linha inclui o termo independente. Trocar linhas, multiplicar uma por constante não nula e somar a uma linha um múltiplo de outra preservam as soluções. Cada alteração tem uma inversa que recupera o sistema original.
 
-## Resumo da aula
+## Pivôs e linhas de zeros
 
-Conecta sistema linear a matriz associada e resolução.
-
-## Objetivos de aprendizagem
-
-- Montar matriz aumentada
-- Interpretar soluções
-- Revisar sistemas lineares
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
+Subtraia da segunda linha três vezes a primeira. O coeficiente de $x$ vira zero, o de $y$ passa a $7-6=1$ e o termo independente a $17-15=2$.
 
 $$
-\frac{x+3}{2} = 5
+
+\left[\begin{array}{cc|c}1&2&5\\3&7&17\end{array}\right]\longrightarrow\left[\begin{array}{cc|c}1&2&5\\0&1&2\end{array}\right].
+
 $$
 
-## Exercícios sugeridos
+A primeira entrada não nula de cada linha é o pivô. Lendo de baixo para cima, $y=2$ e $x=5-2\cdot2=1$.
 
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Uma linha $[0,0\mid1]$ exige $0=1$ e torna o sistema impossível. Uma linha $[0,0\mid0]$ não impõe restrição. Num sistema real compatível e escalonado, cada incógnita sem pivô pode ser escolhida livremente. Se todas têm pivô, a solução é única.

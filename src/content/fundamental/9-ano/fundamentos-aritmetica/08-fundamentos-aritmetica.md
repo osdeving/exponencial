@@ -1,6 +1,4 @@
 ---
-generatedBy: matematica-zero/testes/exponencial.cjs
-generatedHash: 64ce5d820c4909bd0ecf2c6a5578aa37e020e0f1c84c6b83f3017f8113085cde
 id: fundamentos-aritmetica-08
 topicId: fundamentos-aritmetica
 title: Potências e produtos repetidos
@@ -66,5 +64,3 @@ A escolha funciona. Um bloco de zero fatores deixa intacto qualquer outro bloco,
 **Leitura de apoio**
 
 Hygino H. Domingues. Fundamentos de aritmética. São Paulo, Atual, 1991. Cap. IV, pp. 181–202, e cap. V, pp. 224–238.
-
-[Abrir o caderno de investigação da aula 08](https://osdeving.github.io/matematica-zero/#caderno/8)

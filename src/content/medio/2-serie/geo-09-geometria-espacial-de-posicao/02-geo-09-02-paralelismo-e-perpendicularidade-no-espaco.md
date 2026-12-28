@@ -1,55 +1,28 @@
 ---
 id: geo-09-geometria-espacial-de-posicao-geo-09-02
 topicId: geo-09-geometria-espacial-de-posicao
-title: paralelismo e perpendicularidade no espaço
+title: Paralelismo e perpendicularidade no espaço
 difficulty: Médio
-estimatedMinutes: 12
+estimatedMinutes: 15
 order: 2
-summary: Estrutura inicial para o item canônico GEO.09.02. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Usar duas direções independentes para testar perpendicularidade a um plano.
+status: ready
 goals:
-  - Entender o conceito central de paralelismo e perpendicularidade no espaço
-  - Resolver exercícios básicos de paralelismo e perpendicularidade no espaço
-  - Aplicar paralelismo e perpendicularidade no espaço em problemas guiados
+  - Usar duas direções independentes para testar perpendicularidade a um plano
 prerequisites:
 tags:
   - geo-09-02
 canonicalIds:
   - GEO.09.02
 ---
-# paralelismo e perpendicularidade no espaço
+## Paralelismo e perpendicularidade no espaço
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Uma reta perpendicular a um plano precisa formar ângulo reto com todas as retas do plano que passam pelo pé da perpendicular. Basta conferir duas delas, desde que sejam distintas e concorrentes nesse pé.
 
-## Resumo da aula
+A razão é que qualquer deslocamento no plano se decompõe numa soma de múltiplos dessas duas direções, como os lados de um paralelogramo. Se a projeção de ambas na reta é zero, a projeção de qualquer dessas somas também é zero.
 
-Estrutura inicial para o item canônico GEO.09.02. Substitua este placeholder pela teoria definitiva em Markdown.
+### Teste no piso
 
-## Objetivos de aprendizagem
+No plano $z=0$, tome as direções $(1,0,0)$ e $(0,1,0)$. Uma direção $(a,b,c)$ perpendicular à primeira precisa ter $a=0$. A segunda impõe $b=0$. Só resta $(0,0,c)$, com $c\ne0$, uma direção vertical.
 
-- Entender o conceito central de paralelismo e perpendicularidade no espaço
-- Resolver exercícios básicos de paralelismo e perpendicularidade no espaço
-- Aplicar paralelismo e perpendicularidade no espaço em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Uma única verificação não basta. A direção $(0,1,0)$ é perpendicular ao eixo $x$ e, ainda assim, está no piso.

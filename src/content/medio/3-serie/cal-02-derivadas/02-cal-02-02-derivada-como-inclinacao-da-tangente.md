@@ -1,55 +1,26 @@
 ---
 id: cal-02-derivadas-cal-02-02
 topicId: cal-02-derivadas
-title: derivada como inclinação da tangente
+title: Derivada como inclinação da tangente
 difficulty: Médio
 estimatedMinutes: 12
 order: 2
-summary: Estrutura inicial para o item canônico CAL.02.02. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Escrever a reta tangente e reconhecer quando a derivada falha.
+status: ready
 goals:
-  - Entender o conceito central de derivada como inclinação da tangente
-  - Resolver exercícios básicos de derivada como inclinação da tangente
-  - Aplicar derivada como inclinação da tangente em problemas guiados
+  - Escrever a reta tangente e reconhecer quando a derivada falha
 prerequisites:
 tags:
   - cal-02-02
 canonicalIds:
   - CAL.02.02
 ---
-# derivada como inclinação da tangente
+# Derivada como inclinação da tangente
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+A inclinação da secante pelos pontos do gráfico de abscissas $a$ e $a+h$ é o quociente de diferenças. Quando essas inclinações têm limite finito, a reta tangente de inclinação $f'(a)$ passa por $(a,f(a))$. A equação é $y=f(a)+f'(a)(x-a)$.
 
-## Resumo da aula
+## Exemplo resolvido
 
-Estrutura inicial para o item canônico CAL.02.02. Substitua este placeholder pela teoria definitiva em Markdown.
+Em $f(x)=x^2$ e $a=2$ o ponto é $(2,4)$. O quociente $[(2+h)^2-4]/h=4+h$ tende a 4. Logo $y=4+4(x-2)=4x-4$. Em $x=2{,}1$ a reta dá $4{,}4$ e a curva dá $4{,}41$.
 
-## Objetivos de aprendizagem
-
-- Entender o conceito central de derivada como inclinação da tangente
-- Resolver exercícios básicos de derivada como inclinação da tangente
-- Aplicar derivada como inclinação da tangente em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Para $\lvert x\rvert$ na origem, as secantes têm inclinação $-1$ à esquerda e 1 à direita. A continuidade da curva não basta para garantir derivada.

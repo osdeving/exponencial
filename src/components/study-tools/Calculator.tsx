@@ -12,6 +12,8 @@ import './Calculator.css';
 interface CalculatorProps {
   storageKey: string;
   onInsert: (value: string) => void;
+  answerMode?: boolean;
+  replace?: boolean;
 }
 
 const keys = [
@@ -43,7 +45,7 @@ export function Calculator(props: CalculatorProps) {
   return <CalculatorPanel key={props.storageKey} {...props} />;
 }
 
-function CalculatorPanel({ storageKey, onInsert }: CalculatorProps) {
+function CalculatorPanel({ storageKey, onInsert, answerMode, replace }: CalculatorProps) {
   const [{ expression, answer, submitted }, setValue] = usePersistentState({
     key: storageKey,
     normalize: normalizeCalculator,
@@ -108,6 +110,7 @@ function CalculatorPanel({ storageKey, onInsert }: CalculatorProps) {
   }
 
   const result = submitted && !error ? answer : '';
+  const label = replace ? 'Substituir resposta pelo resultado' : answerMode ? 'Inserir resultado na resposta' : 'Inserir resultado no rascunho';
   return (
     <div className="study-calculator" role="group" aria-label="Calculadora">
       <div className="study-calculator__screen">
@@ -142,12 +145,12 @@ function CalculatorPanel({ storageKey, onInsert }: CalculatorProps) {
           type="button"
           className="study-calculator__insert"
           disabled={!result}
-          title="Inserir resultado no rascunho"
-          aria-label="Inserir resultado no rascunho"
+          title={label}
+          aria-label={label}
           onClick={() => onInsert(result)}
         >
           <NotebookPen size={17} aria-hidden="true" />
-          Inserir
+          {replace ? 'Substituir' : 'Inserir'}
         </button>
       </div>
       <div className="study-calculator__keys">

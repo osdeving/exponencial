@@ -19,10 +19,24 @@ const labels: Record<string,string> = {
   '⌫':'Apagar', '←':'Mover à esquerda', '→':'Mover à direita', '↵':'Quebra de linha',
   'a/b':'Fração', 'xⁿ':'Potência', '√':'Raiz quadrada', 'x²':'Ao quadrado',
 };
-interface Props { onKey: (key:string)=>void; }
+interface Props { onKey: (key:string)=>void; numeric?:boolean }
+const numberKeys=[
+  '7','8','9','÷','a/b','(',
+  '4','5','6','×','x²',')',
+  '1','2','3','−','xⁿ','√',
+  '0',',','⌫','+','←','→',
+];
 
-export function MathKeyboard({onKey}:Props) {
+export function MathKeyboard({onKey,numeric}:Props) {
   const [group,setGroup] = useState<keyof typeof groups>('Números');
+  if(numeric)return <div className="math-keys" onPointerDown={event=>event.preventDefault()}>
+    <div className="math-grid">
+      {numberKeys.map(key=><button key={key} type="button" aria-label={labels[key]??key} onClick={()=>onKey(key)}
+        className={['⌫','←','→'].includes(key)?'math-command':undefined}>
+        {key==='←'?<ArrowLeft size={18}/>:key==='→'?<ArrowRight size={18}/>:key==='⌫'?<Delete size={19}/>:key}
+      </button>)}
+    </div>
+  </div>;
   return <div className="math-keys" onPointerDown={event=>event.preventDefault()}>
     <div className="math-sets">
       {(Object.keys(groups) as (keyof typeof groups)[]).map(name =>

@@ -1,55 +1,28 @@
 ---
 id: geo-05-quadrilateros-e-poligonos-notaveis-geo-05-04
 topicId: geo-05-quadrilateros-e-poligonos-notaveis
-title: quadrado
+title: Quadrado
 difficulty: Médio
 estimatedMinutes: 12
 order: 4
-summary: Estrutura inicial para o item canônico GEO.05.04. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Obter o lado ou a área do quadrado conhecendo uma diagonal.
+status: ready
 goals:
-  - Entender o conceito central de quadrado
-  - Resolver exercícios básicos de quadrado
-  - Aplicar quadrado em problemas guiados
+  - Obter o lado ou a área do quadrado conhecendo uma diagonal
 prerequisites:
 tags:
   - geo-05-04
 canonicalIds:
   - GEO.05.04
 ---
-# quadrado
+## Quadrado
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+O **quadrado** reúne quatro lados iguais e quatro ângulos retos. É ao mesmo tempo um retângulo e um losango. Se o lado mede $a$, a diagonal $d$ corta a figura em dois triângulos retângulos de catetos iguais.
 
-## Resumo da aula
+Pitágoras dá $d^2=a^2+a^2=2a^2$. Daí $d=a\sqrt2$. Como $a^2$ é a área, podemos escrevê-la diretamente como $d^2/2$.
 
-Estrutura inicial para o item canônico GEO.05.04. Substitua este placeholder pela teoria definitiva em Markdown.
+### Uma placa vista pela diagonal
 
-## Objetivos de aprendizagem
+Se $d=10$, a área é $100/2=50$. Só precisamos extrair a raiz quando pedem o lado. Nesse caso, $a=\sqrt{50}=5\sqrt2$.
 
-- Entender o conceito central de quadrado
-- Resolver exercícios básicos de quadrado
-- Aplicar quadrado em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Dobrar a diagonal multiplica a área por quatro. A razão aparece ao calcular $(2d)^2/2$.

@@ -1,55 +1,28 @@
 ---
 id: set-01-linguagem-matematica-e-estruturas-logicas-set-01-04
 topicId: set-01-linguagem-matematica-e-estruturas-logicas
-title: sentenças matemáticas abertas e fechadas
+title: Sentenças matemáticas abertas e fechadas
 difficulty: Médio
 estimatedMinutes: 12
 order: 4
-summary: Estrutura inicial para o item canônico SET.01.04. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Localizar as variáveis livres de uma sentença.
+status: ready
 goals:
-  - Entender o conceito central de sentenças matemáticas abertas e fechadas
-  - Resolver exercícios básicos de sentenças matemáticas abertas e fechadas
-  - Aplicar sentenças matemáticas abertas e fechadas em problemas guiados
+  - Localizar as variáveis livres de uma sentença
 prerequisites:
 tags:
   - set-01-04
 canonicalIds:
   - SET.01.04
 ---
-# sentenças matemáticas abertas e fechadas
+# Sentenças matemáticas abertas e fechadas
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+A frase “é múltiplo de três” deixa uma posição a preencher. Em $P(n)$ dada por $3\mid n$, o símbolo $n$ está livre. Chama-se aberta uma sentença com variável livre. Uma atribuição ou um quantificador pode fechar a sentença.
 
-## Resumo da aula
+Escrevendo $3\mid n$ afirmamos que existe um inteiro $k$ com $n=3k$.
 
-Estrutura inicial para o item canônico SET.01.04. Substitua este placeholder pela teoria definitiva em Markdown.
+## Exemplo resolvido
 
-## Objetivos de aprendizagem
+Em $\exists y\in\mathbb Z,\ x=2y$, a letra $y$ está ligada pelo quantificador, mas $x$ continua livre. Se $x=8$, serve $y=4$. Se $x=7$, a divisão por 2 deixa resto 1.
 
-- Entender o conceito central de sentenças matemáticas abertas e fechadas
-- Resolver exercícios básicos de sentenças matemáticas abertas e fechadas
-- Aplicar sentenças matemáticas abertas e fechadas em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Mesmo $x=x$, satisfeita por todo real, contém uma variável livre. Ser aberta diz respeito à escrita, independentemente de quantos valores a satisfaçam.

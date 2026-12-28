@@ -14,7 +14,7 @@ export const QUESTIONS: Question[] = [
     "hint": "Descreva quantos vigésimos formam um quarto. Depois faça o mesmo para um quinto. Confira cada conversão por produtos cruzados.",
     "number": 1,
     "section": "Adição e subtração em ℚ",
-    "source": "Matemática do zero à criptografia · Caderno 07",
+    "source": "Exponencial · Fundamentos de aritmética 07",
     "solution": {
       "mode": "static",
       "steps": [
@@ -35,7 +35,7 @@ export const QUESTIONS: Question[] = [
     "hint": "Para a unicidade, suponha que xu=1 e xv=1. Comece com u=u · 1 e faça uma substituição.",
     "number": 2,
     "section": "A multiplicação em ℚ",
-    "source": "Matemática do zero à criptografia · Caderno 07",
+    "source": "Exponencial · Fundamentos de aritmética 07",
     "solution": {
       "mode": "static",
       "steps": [
@@ -56,7 +56,7 @@ export const QUESTIONS: Question[] = [
     "hint": "Use o inverso de B. Primeiro descubra qual deveria ser o valor de qualquer solução. Depois multiplique o candidato por B para provar que resolve a equação.",
     "number": 3,
     "section": "O inverso multiplicativo e a divisão",
-    "source": "Matemática do zero à criptografia · Caderno 07",
+    "source": "Exponencial · Fundamentos de aritmética 07",
     "solution": {
       "mode": "static",
       "steps": [

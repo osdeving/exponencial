@@ -1,16 +1,15 @@
 ---
 id: alg-02-produtos-notaveis-e-fatoracao-alg-02-05
 topicId: alg-02-produtos-notaveis-e-fatoracao
-title: cubo da diferença
+title: Cubo da diferença
 difficulty: Médio
 estimatedMinutes: 12
 order: 5
-summary: Estrutura inicial para o item canônico ALG.02.05. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Sinais na expansão do cubo de uma diferença.
+status: ready
 goals:
-  - Entender o conceito central de cubo da diferença
-  - Resolver exercícios básicos de cubo da diferença
-  - Aplicar cubo da diferença em problemas guiados
+  - Prever o sinal de cada termo a partir da paridade
+  - Distinguir a ordem das parcelas num cubo de diferença
 prerequisites:
 tags:
   - alg-02-05
@@ -18,39 +17,16 @@ tags:
 canonicalIds:
   - ALG.02.05
 ---
-# cubo da diferença
-
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
-
-## Resumo da aula
-
-Estrutura inicial para o item canônico ALG.02.05. Substitua este placeholder pela teoria definitiva em Markdown.
-
-## Objetivos de aprendizagem
-
-- Entender o conceito central de cubo da diferença
-- Resolver exercícios básicos de cubo da diferença
-- Aplicar cubo da diferença em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
+Substitua $b$ por $-b$ no cubo da soma. As potências ímpares de $-b$ mudam de sinal em relação às de $b$. A potência de expoente dois fica igual. Daí
 
 $$
-\frac{x+3}{2} = 5
+
+(a-b)^3=a^3-3a^2b+3ab^2-b^3.
+
 $$
 
-## Exercícios sugeridos
+## O cubo de um número próximo de dez
 
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Para $9^3$, tome $a=10$ e $b=1$. De $1000$ retire $300$, acrescente $30$ e retire $1$. Obtemos $729$. É fácil conferir multiplicando $81$ por $9$.
+
+Diferentemente do quadrado, o cubo distingue a ordem. Como $b-a=-(a-b)$, segue que $(b-a)^3=-(a-b)^3$. Por exemplo, $(2-5)^3=-27$.

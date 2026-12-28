@@ -1,6 +1,4 @@
 ---
-generatedBy: matematica-zero/testes/exponencial.cjs
-generatedHash: 5b538fa7ae4cfa82a3e0e547e8a2c05c65719ae73ac5413d74da34feaa2107ae
 id: fundamentos-aritmetica-04
 topicId: fundamentos-aritmetica
 title: Divisão, resto e divisibilidade
@@ -90,5 +88,3 @@ Chamamos $sa+tb$ de *combinação inteira* de $a$ e $b$. Em particular, $d$ divi
 **Leitura de apoio**
 
 Hygino H. Domingues. Fundamentos de aritmética. São Paulo, Atual, 1991. Cap. II, pp. 31–79, e cap. III, pp. 101–117.
-
-[Abrir o caderno de investigação da aula 04](https://osdeving.github.io/matematica-zero/#caderno/4)

@@ -1,55 +1,27 @@
 ---
 id: fun-04-funcoes-modulo-racional-e-potencia-fun-04-05
 topicId: fun-04-funcoes-modulo-racional-e-potencia
-title: funções potência básicas
+title: Funções potência básicas
 difficulty: Médio
 estimatedMinutes: 12
 order: 5
-summary: Estrutura inicial para o item canônico FUN.04.05. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Simetria, domínio e escala de potências com expoente inteiro.
+status: ready
 goals:
-  - Entender o conceito central de funções potência básicas
-  - Resolver exercícios básicos de funções potência básicas
-  - Aplicar funções potência básicas em problemas guiados
+  - Prever simetrias a partir da paridade do expoente
+  - Calcular o fator que multiplica a saída ao dobrar a entrada
 prerequisites:
 tags:
   - fun-04-05
 canonicalIds:
   - FUN.04.05
 ---
-# funções potência básicas
+Compare $(-2)^2=4$ com $(-2)^3=-8$. Na função potência $f(x)=x^n$ o expoente é fixo. Para $n$ inteiro positivo o domínio é real e $(-x)^n=(-1)^nx^n$.
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Se $n$ é par, os valores em $x$ e $-x$ coincidem e o gráfico é simétrico em relação ao eixo vertical. Se é ímpar, os valores são opostos e há simetria em relação à origem. Com $n$ negativo, $x^n=1/x^{-n}$ exclui o zero e preserva a regra de simetria.
 
-## Resumo da aula
+## Dobrar a entrada
 
-Estrutura inicial para o item canônico FUN.04.05. Substitua este placeholder pela teoria definitiva em Markdown.
+Ao passar de $x$ a $2x$, o novo valor é $(2x)^n=2^nx^n$. Na área de um quadrado o fator é $4$ e no volume de um cubo, $8$. Já para $n=-2$, o resultado fica dividido por $4$.
 
-## Objetivos de aprendizagem
-
-- Entender o conceito central de funções potência básicas
-- Resolver exercícios básicos de funções potência básicas
-- Aplicar funções potência básicas em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Expoente maior nem sempre dá valor maior. Para $x=1/2$, temos $x^3=1/8$ e $x^2=1/4$. Multiplicar por um fator entre zero e um diminui um produto positivo.

@@ -1,8 +1,6 @@
 ---
-generatedBy: matematica-zero/testes/exponencial.cjs
-generatedHash: 624c8951cb09230b5fb06e798bc74f0db08683bc3a7caaa6e7b68c32bd9e27a6
 lessonId: fundamentos-aritmetica-07
-source: Matemática do zero à criptografia · Caderno 07
+source: Exponencial · Fundamentos de aritmética 07
 defaultType: self-check
 ---
 ## Questão 1

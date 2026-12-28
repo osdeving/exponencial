@@ -5,12 +5,10 @@ title: Arranjos, Permutações e Combinações
 difficulty: Difícil
 estimatedMinutes: 21
 order: 2
-summary: Organiza quando ordem importa e quando não importa.
-status: outline
+summary: Reconhecer quando a ordem distingue resultados.
+status: ready
 goals:
-  - Distinguir tipos de contagem
-  - Escolher fórmula adequada
-  - Interpretar ordem
+  - Reconhecer quando a ordem distingue resultados
 prerequisites:
 tags:
 canonicalIds:
@@ -21,37 +19,12 @@ canonicalIds:
 ---
 # Arranjos, Permutações e Combinações
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Para ordenar $n$ pessoas distintas, a primeira posição tem $n$ escolhas, a segunda $n-1$ e assim por diante. O produto é $n!$. Por convenção $0!=1$, pois existe uma única lista vazia.
 
-## Resumo da aula
+Preencher só $k$ posições sem repetição dá $n!/(n-k)!$ arranjos. Se interessa apenas o grupo, cada grupo apareceu $k!$ vezes. Dividir por esse fator dá $\binom nk=n!/[k!(n-k)!]$, para $0\le k\le n$.
 
-Organiza quando ordem importa e quando não importa.
+## Exemplo resolvido
 
-## Objetivos de aprendizagem
+Entre seis pessoas, escolher presidente e vice dá $6\cdot5=30$ duplas ordenadas. Para uma comissão sem cargos, Ana e Bia representam a mesma dupla que Bia e Ana. Cada comissão aparece duas vezes e há $30/2=15$.
 
-- Distinguir tipos de contagem
-- Escolher fórmula adequada
-- Interpretar ordem
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Em uma palavra com letras repetidas há outra duplicação. Em ARARA, permutar os três A ou os dois R não altera a palavra. Há $5!/(3!2!)=10$ ordens distintas.

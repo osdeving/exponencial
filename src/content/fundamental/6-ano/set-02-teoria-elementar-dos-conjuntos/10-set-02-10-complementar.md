@@ -1,55 +1,28 @@
 ---
 id: set-02-teoria-elementar-dos-conjuntos-set-02-10
 topicId: set-02-teoria-elementar-dos-conjuntos
-title: complementar
+title: Complementar
 difficulty: Médio
 estimatedMinutes: 12
 order: 10
-summary: Estrutura inicial para o item canônico SET.02.10. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Calcular complementos e justificar as leis de De Morgan.
+status: ready
 goals:
-  - Entender o conceito central de complementar
-  - Resolver exercícios básicos de complementar
-  - Aplicar complementar em problemas guiados
+  - Calcular complementos e justificar as leis de De Morgan
 prerequisites:
 tags:
   - set-02-10
 canonicalIds:
   - SET.02.10
 ---
-# complementar
+# Complementar
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Fixado um universo $U$ e $A\subseteq U$, o complementar é $A^c=U\setminus A$. Tomar o complementar duas vezes recupera $A$, pois cada teste de pertinência é negado duas vezes.
 
-## Resumo da aula
+## Exemplo resolvido
 
-Estrutura inicial para o item canônico SET.02.10. Substitua este placeholder pela teoria definitiva em Markdown.
+Em $U=\{1,2,3,4\}$, tome $A=\{1,2\}$ e $B=\{2,3\}$. Fora da união só resta 4. Os complementos são $\{3,4\}$ e $\{1,4\}$, cuja interseção é $\{4\}$.
 
-## Objetivos de aprendizagem
+Em geral, ficar fora da união exige ficar fora de ambas as partes, daí $(A\cup B)^c=A^c\cap B^c$.
 
-- Entender o conceito central de complementar
-- Resolver exercícios básicos de complementar
-- Aplicar complementar em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Para ficar fora da interseção, basta faltar em uma parte. Assim $(A\cap B)^c=A^c\cup B^c$.

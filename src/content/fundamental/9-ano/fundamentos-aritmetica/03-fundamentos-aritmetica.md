@@ -1,6 +1,4 @@
 ---
-generatedBy: matematica-zero/testes/exponencial.cjs
-generatedHash: 805e841015683cee29268702b9dfb3de08b8d3825bd984890a23ac36ab1f26ad
 id: fundamentos-aritmetica-03
 topicId: fundamentos-aritmetica
 title: Inteiros como pares de naturais
@@ -136,5 +134,3 @@ Para a associatividade, escreva cada fator não nulo como um natural positivo ou
 **Leitura de apoio**
 
 Hygino H. Domingues. Fundamentos de aritmética. São Paulo, Atual, 1991. Cap. III, pp. 88–101, e apêndice II, pp. 162–169.
-
-[Abrir o caderno de investigação da aula 03](https://osdeving.github.io/matematica-zero/#caderno/3)

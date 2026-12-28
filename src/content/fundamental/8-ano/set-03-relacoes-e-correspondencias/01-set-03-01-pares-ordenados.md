@@ -1,55 +1,26 @@
 ---
 id: set-03-relacoes-e-correspondencias-set-03-01
 topicId: set-03-relacoes-e-correspondencias
-title: pares ordenados
+title: Pares ordenados
 difficulty: Médio
 estimatedMinutes: 12
 order: 1
-summary: Estrutura inicial para o item canônico SET.03.01. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Usar a igualdade de pares para determinar coordenadas.
+status: ready
 goals:
-  - Entender o conceito central de pares ordenados
-  - Resolver exercícios básicos de pares ordenados
-  - Aplicar pares ordenados em problemas guiados
+  - Usar a igualdade de pares para determinar coordenadas
 prerequisites:
 tags:
   - set-03-01
 canonicalIds:
   - SET.03.01
 ---
-# pares ordenados
+# Pares ordenados
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Um endereço formado por andar e sala distingue $(2,5)$ de $(5,2)$. A igualdade $(a,b)=(c,d)$ exige $a=c$ e $b=d$. Cada posição tem uma função determinada e a repetição é permitida.
 
-## Resumo da aula
+## Exemplo resolvido
 
-Estrutura inicial para o item canônico SET.03.01. Substitua este placeholder pela teoria definitiva em Markdown.
+Se $(x+1,2y)=(4,10)$, comparamos as primeiras entradas, $x+1=4$. Subtraindo 1, vem $x=3$. Pelas segundas, $2y=10$ e $y=5$. A substituição recupera $(4,10)$.
 
-## Objetivos de aprendizagem
-
-- Entender o conceito central de pares ordenados
-- Resolver exercícios básicos de pares ordenados
-- Aplicar pares ordenados em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+A igualdade $\{2,5\}=\{5,2\}$ é verdadeira para conjuntos. Trocar parênteses por chaves perde informação.

@@ -5,12 +5,10 @@ title: Porcentagem e Variação Percentual
 difficulty: Médio
 estimatedMinutes: 16
 order: 1
-summary: Revisa percentuais em cenários de aumento e desconto.
-status: outline
+summary: Identificar a base de uma variação percentual.
+status: ready
 goals:
-  - Calcular variações percentuais
-  - Interpretar crescimento e queda
-  - Ler preços e taxas
+  - Identificar a base de uma variação percentual
 prerequisites:
 tags:
 canonicalIds:
@@ -22,37 +20,12 @@ canonicalIds:
 ---
 # Porcentagem e Variação Percentual
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Uma variação de $p$ por cento do valor inicial $V$ acrescenta $Vp/100$. O total passa a $V(1+p/100)$. Para uma queda, tome $p$ negativo. Para recuperar a taxa a partir de $V$ e do novo valor $W$, divida a diferença por $V\ne0$.
 
-## Resumo da aula
+Em variações sucessivas cada fator atua sobre o resultado anterior. Daí a multiplicação dos fatores.
 
-Revisa percentuais em cenários de aumento e desconto.
+## Exemplo resolvido
 
-## Objetivos de aprendizagem
+Um preço de 80 sobe 25% e depois cai 20%. O primeiro fator é $1{,}25$, que leva 80 a 100. O segundo é $0{,}8$, que leva 100 a 80. As taxas diferem porque os valores de referência mudaram.
 
-- Calcular variações percentuais
-- Interpretar crescimento e queda
-- Ler preços e taxas
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Uma taxa que passa de 10% para 12% sobe dois pontos percentuais. Em relação à taxa anterior, a alta é $2/10=20\%$.

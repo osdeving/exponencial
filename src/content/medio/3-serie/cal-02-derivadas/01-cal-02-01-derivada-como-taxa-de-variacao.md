@@ -1,55 +1,26 @@
 ---
 id: cal-02-derivadas-cal-02-01
 topicId: cal-02-derivadas
-title: derivada como taxa de variação
+title: Derivada como taxa de variação
 difficulty: Médio
 estimatedMinutes: 12
 order: 1
-summary: Estrutura inicial para o item canônico CAL.02.01. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Obter uma derivada pelo limite das taxas médias.
+status: ready
 goals:
-  - Entender o conceito central de derivada como taxa de variação
-  - Resolver exercícios básicos de derivada como taxa de variação
-  - Aplicar derivada como taxa de variação em problemas guiados
+  - Obter uma derivada pelo limite das taxas médias
 prerequisites:
 tags:
   - cal-02-01
 canonicalIds:
   - CAL.02.01
 ---
-# derivada como taxa de variação
+# Derivada como taxa de variação
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+A derivada $f'(a)$ é o limite finito de $[f(a+h)-f(a)]/h$ quando $h$ tende a zero. Ela mede a variação local da saída por unidade de entrada. Para uma função constante, toda diferença é nula. Para $f(x)=mx+b$, a diferença é $mh$ e a derivada é $m$.
 
-## Resumo da aula
+## Exemplo resolvido
 
-Estrutura inicial para o item canônico CAL.02.01. Substitua este placeholder pela teoria definitiva em Markdown.
+Se $f(x)=3x^2+2x-1$, a diferença $f(a+h)-f(a)$ vale $6ah+3h^2+2h$ depois de cancelar os termos constantes em $h$. Dividir por $h\ne0$ produz $6a+3h+2$. Portanto $f'(a)=6a+2$.
 
-## Objetivos de aprendizagem
-
-- Entender o conceito central de derivada como taxa de variação
-- Resolver exercícios básicos de derivada como taxa de variação
-- Aplicar derivada como taxa de variação em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Uma taxa local pode ser negativa mesmo que a quantidade medida seja positiva. Em $a=-2$, temos $f(a)=7$ e $f'(a)=-10$.

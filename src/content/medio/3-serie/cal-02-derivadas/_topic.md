@@ -1,7 +1,7 @@
 ---
 id: cal-02-derivadas
 title: Derivadas
-description: Estrutura canônica de derivadas, pronta para receber teoria, exercícios e gabaritos em Markdown.
+description: Da taxa de variação à reta tangente. Localize candidatos a máximo e verifique a resposta.
 level: Médio
 stage: 3ª série
 category: Pré-cálculo e introduções avançadas [opcional/avançado]
@@ -15,4 +15,4 @@ canonicalIds:
 ---
 # Derivadas
 
-Este módulo foi scaffoldado a partir da taxonomia canônica (CAL.02). O conteúdo ainda pode ser expandido e refinado, mas a estrutura inicial já existe para filtro, agrupamento e edição posterior em Markdown.
+Da taxa de variação à reta tangente. Localize candidatos a máximo e verifique a resposta.

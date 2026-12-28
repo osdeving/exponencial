@@ -1,55 +1,30 @@
 ---
 id: age-03-circunferencia-age-03-01
 topicId: age-03-circunferencia
-title: equação reduzida
+title: Equação reduzida
 difficulty: Médio
 estimatedMinutes: 12
 order: 1
-summary: Estrutura inicial para o item canônico AGE.03.01. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Escrever a equação de uma circunferência a partir do centro e do raio.
+status: ready
 goals:
-  - Entender o conceito central de equação reduzida
-  - Resolver exercícios básicos de equação reduzida
-  - Aplicar equação reduzida em problemas guiados
+  - Escrever a equação de uma circunferência a partir do centro e do raio
 prerequisites:
 tags:
   - age-03-01
 canonicalIds:
   - AGE.03.01
 ---
-# equação reduzida
+## Equação reduzida
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+O ponto $P=(x,y)$ pertence à circunferência de centro $C=(a,b)$ e raio $r>0$ quando $CP=r$. Os deslocamentos horizontal e vertical medem $\lvert x-a\rvert$ e $\lvert y-b\rvert$. Pelo teorema de Pitágoras,
 
-## Resumo da aula
+$(x-a)^2+(y-b)^2=r^2$.
 
-Estrutura inicial para o item canônico AGE.03.01. Substitua este placeholder pela teoria definitiva em Markdown.
+Reciprocamente, como a distância é não negativa, todo par que satisfaz a igualdade dista $r$ de $C$. A equação descreve exatamente a borda.
 
-## Objetivos de aprendizagem
+### O sinal dentro do quadrado
 
-- Entender o conceito central de equação reduzida
-- Resolver exercícios básicos de equação reduzida
-- Aplicar equação reduzida em problemas guiados
+Para $C=(-2,3)$ e $r=5$, obtemos $(x+2)^2+(y-3)^2=25$. Teste $(1,7)$. O primeiro quadrado dá $9$, o segundo $16$. Como a soma é $25$, o ponto pertence à borda.
 
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+O centro anula os dois quadrados. Por isso ele não satisfaz a equação da própria circunferência.

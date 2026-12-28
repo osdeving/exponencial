@@ -1,7 +1,7 @@
 ---
 id: geo-05-quadrilateros-e-poligonos-notaveis
 title: Quadriláteros e polígonos notáveis
-description: Estrutura canônica de quadriláteros e polígonos notáveis, pronta para receber teoria, exercícios e gabaritos em Markdown.
+description: O que os lados, os ângulos e as diagonais dizem sobre cada quadrilátero.
 level: Fundamental
 stage: 7º ano
 category: Geometria plana, espacial, medidas e construções
@@ -14,4 +14,4 @@ canonicalIds:
 ---
 # Quadriláteros e polígonos notáveis
 
-Este módulo foi scaffoldado a partir da taxonomia canônica (GEO.05). O conteúdo ainda pode ser expandido e refinado, mas a estrutura inicial já existe para filtro, agrupamento e edição posterior em Markdown.
+O que os lados, os ângulos e as diagonais dizem sobre cada quadrilátero.

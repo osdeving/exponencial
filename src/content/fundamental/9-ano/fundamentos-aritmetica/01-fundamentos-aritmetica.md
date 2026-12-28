@@ -1,6 +1,4 @@
 ---
-generatedBy: matematica-zero/testes/exponencial.cjs
-generatedHash: 315ce0201a5777f5ed958ccdcc1a02e20e15f1141d2cb15f050e953009159226
 id: fundamentos-aritmetica-01
 topicId: fundamentos-aritmetica
 title: Naturais, sucessor e indução
@@ -87,5 +85,3 @@ O quarto axioma dá $u+k=v+k$. Por hipótese de indução, $u=v$, como queríamo
 **Leitura de apoio**
 
 Hygino H. Domingues. Fundamentos de aritmética. São Paulo, Atual, 1991. Apêndice I, pp. 80–87.
-
-[Abrir o caderno de investigação da aula 01](https://osdeving.github.io/matematica-zero/#caderno/1)

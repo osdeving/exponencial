@@ -1,55 +1,28 @@
 ---
 id: geo-06-circunferencia-e-circulo-geo-06-01
 topicId: geo-06-circunferencia-e-circulo
-title: elementos da circunferência
+title: Elementos da circunferência
 difficulty: Médio
 estimatedMinutes: 12
 order: 1
-summary: Estrutura inicial para o item canônico GEO.06.01. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Distinguir círculo, circunferência, corda e diâmetro.
+status: ready
 goals:
-  - Entender o conceito central de elementos da circunferência
-  - Resolver exercícios básicos de elementos da circunferência
-  - Aplicar elementos da circunferência em problemas guiados
+  - Distinguir círculo, circunferência, corda e diâmetro
 prerequisites:
 tags:
   - geo-06-01
 canonicalIds:
   - GEO.06.01
 ---
-# elementos da circunferência
+## Elementos da circunferência
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Com abertura fixa $r>0$, a ponta do compasso traça os pontos cuja distância ao centro $O$ é exatamente $r$. Essa linha é a **circunferência**. Incluindo os pontos a distância menor que $r$, temos o **círculo**.
 
-## Resumo da aula
+Uma corda liga dois pontos $A,B$ da circunferência. Pelo caminho via centro, $AB\le AO+OB=2r$. A igualdade ocorre quando $O$ está no segmento $AB$. Essa corda máxima é o diâmetro.
 
-Estrutura inicial para o item canônico GEO.06.01. Substitua este placeholder pela teoria definitiva em Markdown.
+### Um corte de 14 centímetros
 
-## Objetivos de aprendizagem
+Uma tampa tem raio $6$ cm. O maior segmento reto que cabe nela mede $2\cdot6=12$ cm. Por isso uma haste de $14$ cm não cabe deitada sobre a tampa, mesmo que se mude a direção.
 
-- Entender o conceito central de elementos da circunferência
-- Resolver exercícios básicos de elementos da circunferência
-- Aplicar elementos da circunferência em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Um raio termina no centro em uma das extremidades. Logo não é corda.

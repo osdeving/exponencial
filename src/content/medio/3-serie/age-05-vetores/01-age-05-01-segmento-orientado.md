@@ -1,55 +1,28 @@
 ---
 id: age-05-vetores-age-05-01
 topicId: age-05-vetores
-title: segmento orientado
+title: Segmento orientado
 difficulty: Médio
-estimatedMinutes: 12
+estimatedMinutes: 15
 order: 1
-summary: Estrutura inicial para o item canônico AGE.05.01. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Distinguir o comprimento de um segmento do deslocamento orientado.
+status: ready
 goals:
-  - Entender o conceito central de segmento orientado
-  - Resolver exercícios básicos de segmento orientado
-  - Aplicar segmento orientado em problemas guiados
+  - Distinguir o comprimento de um segmento do deslocamento orientado
 prerequisites:
 tags:
   - age-05-01
 canonicalIds:
   - AGE.05.01
 ---
-# segmento orientado
+## Segmento orientado
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Um segmento comum tem dois extremos. Quando escolhemos de qual deles partimos e em qual chegamos, obtemos um **segmento orientado**. Escrevemos $\overrightarrow{AB}$ para indicar origem em $A$ e extremidade em $B$.
 
-## Resumo da aula
+Na reta numérica, o deslocamento é a coordenada final menos a inicial. Isso decorre da condição $a+d=b$ que o deslocamento $d$ precisa satisfazer. O comprimento, sempre não negativo, é $\lvert b-a\rvert$.
 
-Estrutura inicial para o item canônico AGE.05.01. Substitua este placeholder pela teoria definitiva em Markdown.
+### De uma marca à outra
 
-## Objetivos de aprendizagem
+Saindo da marca $7$ para a marca $-2$, o deslocamento vale $-2-7=-9$. Voltando, o deslocamento é $7-(-2)=9$. O percurso acumulado tem comprimento $18$, mas o deslocamento total é zero.
 
-- Entender o conceito central de segmento orientado
-- Resolver exercícios básicos de segmento orientado
-- Aplicar segmento orientado em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Trocar os extremos conserva a distância, mas inverte a seta. O único deslocamento igual ao oposto de si mesmo é o nulo.

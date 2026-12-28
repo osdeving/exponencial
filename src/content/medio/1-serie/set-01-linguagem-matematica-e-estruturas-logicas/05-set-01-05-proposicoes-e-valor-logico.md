@@ -1,16 +1,14 @@
 ---
 id: set-01-linguagem-matematica-e-estruturas-logicas-set-01-05
 topicId: set-01-linguagem-matematica-e-estruturas-logicas
-title: proposições e valor lógico
+title: Proposições e valor lógico
 difficulty: Médio
 estimatedMinutes: 12
 order: 5
-summary: Estrutura inicial para o item canônico SET.01.05. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Reconhecer uma proposição e determinar sua verdade.
+status: ready
 goals:
-  - Entender o conceito central de proposições e valor lógico
-  - Resolver exercícios básicos de proposições e valor lógico
-  - Aplicar proposições e valor lógico em problemas guiados
+  - Reconhecer uma proposição e determinar sua verdade
 prerequisites:
 tags:
   - set-01-05
@@ -19,39 +17,14 @@ tags:
 canonicalIds:
   - SET.01.05
 ---
-# proposições e valor lógico
+# Proposições e valor lógico
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Uma proposição é uma afirmação à qual cabe atribuir verdadeiro ou falso. Uma afirmação falsa continua sendo proposição. Um pedido de cálculo não tem valor lógico.
 
-## Resumo da aula
+Convém separar a pergunta sobre qual é o valor lógico daquela sobre como prová-lo. Uma busca incompleta pode deixar a segunda sem resposta.
 
-Estrutura inicial para o item canônico SET.01.05. Substitua este placeholder pela teoria definitiva em Markdown.
+## Exemplo resolvido
 
-## Objetivos de aprendizagem
+“Existe um inteiro estritamente entre 8 e 9” é uma proposição falsa. De fato, se $n>8$ é inteiro, $n-8$ é inteiro positivo, logo $n-8\ge1$. Daí $n\ge9$.
 
-- Entender o conceito central de proposições e valor lógico
-- Resolver exercícios básicos de proposições e valor lógico
-- Aplicar proposições e valor lógico em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+“Ache um inteiro entre 8 e 9” é uma ordem. Para obter uma proposição, afirme a existência desse inteiro e especifique se os extremos contam.

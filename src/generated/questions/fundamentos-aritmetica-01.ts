@@ -14,7 +14,7 @@ export const QUESTIONS: Question[] = [
     "hint": "Examine a saída de 255 na primeira implementação. Na segunda, compare as saídas de 254 e de 255.",
     "number": 1,
     "section": "Noções primitivas e axiomas de Peano",
-    "source": "Matemática do zero à criptografia · Caderno 01",
+    "source": "Exponencial · Fundamentos de aritmética 01",
     "solution": {
       "mode": "static",
       "steps": [
@@ -35,7 +35,7 @@ export const QUESTIONS: Question[] = [
     "hint": "Suponha que a afirmação vale para n. Se ela falhasse para S(n), quais dois sucessores seriam iguais?",
     "number": 2,
     "section": "O princípio de indução",
-    "source": "Matemática do zero à criptografia · Caderno 01",
+    "source": "Exponencial · Fundamentos de aritmética 01",
     "solution": {
       "mode": "static",
       "steps": [
@@ -56,7 +56,7 @@ export const QUESTIONS: Question[] = [
     "hint": "Fixe uma entrada a arbitrária e compare os resultados por indução em b.",
     "number": 3,
     "section": "Definição da adição e lei do cancelamento",
-    "source": "Matemática do zero à criptografia · Caderno 01",
+    "source": "Exponencial · Fundamentos de aritmética 01",
     "solution": {
       "mode": "static",
       "steps": [

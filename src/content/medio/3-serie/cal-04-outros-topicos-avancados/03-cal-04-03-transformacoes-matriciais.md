@@ -1,16 +1,14 @@
 ---
 id: cal-04-outros-topicos-avancados-cal-04-03
 topicId: cal-04-outros-topicos-avancados
-title: transformações matriciais
+title: Transformações matriciais
 difficulty: Médio
 estimatedMinutes: 12
 order: 3
-summary: Estrutura inicial para o item canônico CAL.04.03. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Determinar a imagem de um vetor a partir das colunas de uma matriz.
+status: ready
 goals:
-  - Entender o conceito central de transformações matriciais
-  - Resolver exercícios básicos de transformações matriciais
-  - Aplicar transformações matriciais em problemas guiados
+  - Determinar a imagem de um vetor a partir das colunas de uma matriz
 prerequisites:
 tags:
   - cal-04-03
@@ -18,39 +16,14 @@ tags:
 canonicalIds:
   - CAL.04.03
 ---
-# transformações matriciais
+# Transformações matriciais
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Uma matriz de duas linhas e duas colunas transforma $(x,y)$ na soma de $x$ vezes a primeira coluna e $y$ vezes a segunda. Isso decorre da multiplicação de cada linha pelo vetor coluna. Em particular, as imagens de $(1,0)$ e $(0,1)$ determinam a transformação inteira.
 
-## Resumo da aula
+A regra preserva somas e multiplicações por escalares pela distributividade. Chama-se linear uma transformação com essas duas propriedades.
 
-Estrutura inicial para o item canônico CAL.04.03. Substitua este placeholder pela teoria definitiva em Markdown.
+## Exemplo resolvido
 
-## Objetivos de aprendizagem
+Para $T(x,y)=(2x+y,y)$, as colunas são $(2,0)$ e $(1,1)$. Em $(3,-1)$, temos $3(2,0)-(1,1)=(5,-1)$. Para desfazer $(u,v)=T(x,y)$, recupere primeiro $y=v$, depois $x=(u-v)/2$.
 
-- Entender o conceito central de transformações matriciais
-- Resolver exercícios básicos de transformações matriciais
-- Aplicar transformações matriciais em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+A translação $(x,y)\mapsto(x+1,y)$ leva a origem a $(1,0)$. Nenhuma multiplicação por uma matriz de duas por duas pode fazer isso, pois a combinação com ambos os coeficientes nulos dá zero.

@@ -1,209 +1,368 @@
 ---
-lessonId: "fractions-review"
-source: "TQM - Frações.pdf"
-defaultType: "self-check"
-defaultSection: "Aplicações e questões de prova"
-defaultHint: "Transforme o texto em fração, organize as etapas e só depois faça as contas."
+lessonId: fractions-review
+source: Exponencial · Exercícios de aplicação
+defaultType: self-check
 ---
-## Questão 31
+
+## Questão 501
+
 ### Enunciado
-(CM) Se $a = \frac{11}{13}$, $b = \frac{5}{7}$ e $c = \frac{2}{3}$, então é correto afirmar qual relação de ordem entre esses valores?
+Uma bomba enche um tanque em 2 horas, outra em 4. Com vazões constantes e independentes, quanto tempo levam juntas?
 
 ### Resposta
-Alternativa E.
+$4/3$ h.
 
-## Questão 32
+### Explicação
+A vazão total é $1/2+1/4=3/4$ do tanque por hora. Divida um tanque por essa taxa.
+
+## Questão 502
+
 ### Enunciado
-(CAP-UFRJ) Em uma calculadora a tecla de divisão está quebrada. Se você precisasse dividir um número por 40 usando esta calculadora, deveria então multiplicá-lo por quanto?
+De uma fita de 20 metros foram usados dois quintos. Depois se usou metade do restante. Quantos metros sobraram?
 
 ### Resposta
-`0,025`
+6 metros.
 
-## Questão 33
+### Explicação
+Restaram $3/5$ de 20, ou seja, 12. A metade disso vale 6.
+
+## Questão 503
+
 ### Enunciado
-(CM) Entre os números inteiros 1 e 100, quantas frações irredutíveis existem cujo denominador é 15?
+Uma quantia de 8 reais é $2/3$ do total. Qual é o total?
 
 ### Resposta
-Alternativa B.
+12 reais.
 
-## Questão 34
+### Explicação
+Um dos 3 quinhões vale $8/2=4$ reais. Multiplique pelo número de quinhões.
+
+## Questão 504
+
 ### Enunciado
-(ENEM) O Pantanal é a maior área úmida continental do planeta, com aproximadamente 210 mil km², sendo 140 mil km² em território brasileiro. Durante o período chuvoso, as cheias chegam a cobrir até $\frac{2}{3}$ da área pantaneira. A área alagada pode chegar a qual valor aproximado?
+Um livro tem 36 páginas. Alguém lê páginas distintas. São $1/3$ do total pela manhã e $1/3$ do total à noite. Quantas páginas ainda faltam?
 
 ### Resposta
-Alternativa C.
+12 páginas.
 
-## Questão 35
+### Explicação
+Cada leitura abrange 12 páginas distintas. Do total, tire as 24 já lidas.
+
+## Questão 505
+
 ### Enunciado
-(ENEM) O gráfico do material mostra a distribuição da produção de gás carbônico em 1996. Se a produção dos países desenvolvidos era de 3,2 bilhões de toneladas, estime a produção dos países em desenvolvimento.
+Uma lata de 2 litros enche quantos copos inteiros de $1/4$ de litro?
 
 ### Resposta
-Alternativa B.
+8 copos.
 
-## Questão 36
+### Explicação
+Cabem 4 copos em cada litro. Para contar as porções faça $2\div(1/4)=2\cdot4$.
+
+## Questão 506
+
 ### Enunciado
-(ENEM) Segundo a OIT, na década de 1990 o trabalho feminino correspondeu a $\frac{2}{3}$ do total de horas trabalhadas no planeta, enquanto o trabalho masculino ficou com $\frac{1}{3}$. Em termos de horas trabalhadas, como comparar o trabalho das mulheres com o dos homens?
+Uma bomba enche um tanque em 3 horas, outra em 6. Com vazões constantes e independentes, quanto tempo levam juntas?
 
 ### Resposta
-Alternativa D.
+$2$ h.
 
-## Questão 37
+### Explicação
+A vazão total é $1/3+1/6=3/6$ do tanque por hora. Divida um tanque por essa taxa.
+
+## Questão 507
+
 ### Enunciado
-(CM) No concurso de admissão ao CMJF, o edital apresentava 40 vagas para a 5ª série do Ensino Fundamental e 10 vagas para a 1ª série do Ensino Médio. A tabela do material informa os totais de inscritos nos concursos 2003/2004 e 2004/2005. Com base nesses dados, assinale a alternativa correta.
+De uma fita de 30 metros foram usados dois quintos. Depois se usou metade do restante. Quantos metros sobraram?
 
 ### Resposta
-Alternativa A.
+9 metros.
 
-## Questão 38
+### Explicação
+Restaram $3/5$ de 30, ou seja, 18. A metade disso vale 9.
+
+## Questão 508
+
 ### Enunciado
-(ENEM) Em dois jogadores que atuam na mesma posição, o jogador I converteu 45 gols em 60 chutes, enquanto o jogador II converteu 50 gols em 75 chutes. Quem deve ser escolhido para o próximo jogo?
+Uma quantia de 15 reais é $3/4$ do total. Qual é o total?
 
 ### Resposta
-Alternativa A.
+20 reais.
 
-## Questão 39
+### Explicação
+Um dos 4 quinhões vale $15/3=5$ reais. Multiplique pelo número de quinhões.
+
+## Questão 509
+
 ### Enunciado
-(ENEM) Um trecho musical de oito compassos, cuja fórmula é $\frac{3}{4}$, poderia ser preenchido com qual combinação de figuras musicais?
+Um livro tem 48 páginas. Alguém lê páginas distintas. São $1/4$ do total pela manhã e $1/4$ do total à noite. Quantas páginas ainda faltam?
 
 ### Resposta
-Alternativa D.
+24 páginas.
 
-## Questão 40
+### Explicação
+Cada leitura abrange 12 páginas distintas. Do total, tire as 24 já lidas.
+
+## Questão 510
+
 ### Enunciado
-(CM) Num jogo de vôlei entre dois times A e B, o time A fez $x$ bloqueios e marcou pontos em 60% deles, mais 3. O time B também fez $x$ bloqueios e marcou pontos em $\frac{2}{5}$ deles, menos 2. Qual polinômio representa a diferença entre os bloqueios que geraram pontos para o time A e os que geraram pontos para o time B?
+Uma lata de 3 litros enche quantos copos inteiros de $1/5$ de litro?
 
 ### Resposta
-Alternativa D.
+15 copos.
 
-## Questão 41
+### Explicação
+Cabem 5 copos em cada litro. Para contar as porções faça $3\div(1/5)=3\cdot5$.
+
+## Questão 511
+
 ### Enunciado
-(CN) Um fabricante observou que pode aumentar, mensalmente, sua produção em $\frac{1}{5}$ da produção do mês anterior. Se, em janeiro de 2004, a produção for $P$, em que mês desse mesmo ano ela será, pela primeira vez, maior ou igual a $2P$?
+Uma bomba enche um tanque em 4 horas, outra em 8. Com vazões constantes e independentes, quanto tempo levam juntas?
 
 ### Resposta
-Alternativa B.
+$8/3$ h.
 
-## Questão 42
+### Explicação
+A vazão total é $1/4+1/8=3/8$ do tanque por hora. Divida um tanque por essa taxa.
+
+## Questão 512
+
 ### Enunciado
-(CM) Em um determinado dia, foi contabilizado o número de adultos e crianças presentes em um parque de diversões. Sabendo-se que o número de adultos equivalia a $\frac{2}{3}$ do número de crianças e que havia 450 pessoas no local, qual era a quantidade de crianças presentes?
+De uma fita de 40 metros foram usados dois quintos. Depois se usou metade do restante. Quantos metros sobraram?
 
 ### Resposta
-Alternativa C.
+12 metros.
 
-## Questão 43
+### Explicação
+Restaram $3/5$ de 40, ou seja, 24. A metade disso vale 12.
+
+## Questão 513
+
 ### Enunciado
-(CEFET) Kaio, Pedro e Lucas dividiram igualmente uma quantidade $Q$ de bolas de gude. Antes mesmo de começarem a jogar, chegou o amigo Vítor. Resolveram então dividir a quantidade $Q$ igualmente entre os quatro. Sabendo que para isso bastou que cada um dos três desse 25 bolas a Vítor, determine $Q$.
+Uma quantia de 24 reais é $4/5$ do total. Qual é o total?
 
 ### Resposta
-`300`
+30 reais.
 
-## Questão 44
+### Explicação
+Um dos 5 quinhões vale $24/4=6$ reais. Multiplique pelo número de quinhões.
+
+## Questão 514
+
 ### Enunciado
-(UFRJ) Uma fita de vídeo foi programada para gravar 6 horas. Quanto tempo já se passou, se o que resta para terminar a fita é $\frac{3}{5}$ do que já passou?
+Um livro tem 60 páginas. Alguém lê páginas distintas. São $1/5$ do total pela manhã e $1/5$ do total à noite. Quantas páginas ainda faltam?
 
 ### Resposta
-4 h 30 min.
+36 páginas.
 
-## Questão 45
+### Explicação
+Cada leitura abrange 12 páginas distintas. Do total, tire as 24 já lidas.
+
+## Questão 515
+
 ### Enunciado
-(EPCAR) Uma senhora vai à feira e gasta, em frutas, $\frac{2}{7}$ do que tem na bolsa. Gasta depois $\frac{3}{5}$ do resto em verduras e ainda lhe sobram R$ 8,00. Quanto ela levava, em reais, ao sair de casa?
+Uma lata de 4 litros enche quantos copos inteiros de $1/6$ de litro?
 
 ### Resposta
-Alternativa D.
+24 copos.
 
-## Questão 46
+### Explicação
+Cabem 6 copos em cada litro. Para contar as porções faça $4\div(1/6)=4\cdot6$.
+
+## Questão 516
+
 ### Enunciado
-(EPCAR) Isabela e Ana Beatriz saíram para vender pastéis na praia. Juntas tinham 460 pastéis. No final do dia, Isabela vendeu $\frac{3}{5}$ dos pastéis que levara e Ana Beatriz vendeu $\frac{5}{8}$ dos pastéis que levara. O número de pastéis que restou para Ana Beatriz era a metade do que restou para Isabela. Se Ana Beatriz levou $x$ pastéis para vender, qual é a soma dos algarismos de $x$?
+Uma bomba enche um tanque em 5 horas, outra em 10. Com vazões constantes e independentes, quanto tempo levam juntas?
 
 ### Resposta
-Alternativa B.
+$10/3$ h.
 
-## Questão 47
+### Explicação
+A vazão total é $1/5+1/10=3/10$ do tanque por hora. Divida um tanque por essa taxa.
+
+## Questão 517
+
 ### Enunciado
-(EPCAR) No 1º ano do ensino médio de uma escola, $\frac{1}{3}$ dos alunos têm menos de 14 anos, $\frac{1}{4}$ têm de 14 a 17 anos e os 80 alunos restantes têm mais de 18 anos. Com base nisso, assinale a afirmativa correta.
+De uma fita de 50 metros foram usados dois quintos. Depois se usou metade do restante. Quantos metros sobraram?
 
 ### Resposta
-Alternativa C.
+15 metros.
 
-## Questão 48
+### Explicação
+Restaram $3/5$ de 50, ou seja, 30. A metade disso vale 15.
+
+## Questão 518
+
 ### Enunciado
-(EPCAR) Mateus ganhou 100 g de bala de goma e Lucas ganhou 60 g de bala delícia. Cada um come a mesma quantidade de bala por segundo. Mateus terminou em 40 minutos e Lucas em 1 hora. Considerando que eles começaram a comer no mesmo instante, assinale a alternativa falsa.
+Uma quantia de 35 reais é $5/6$ do total. Qual é o total?
 
 ### Resposta
-Alternativa C.
+42 reais.
 
-## Questão 49
+### Explicação
+Um dos 6 quinhões vale $35/5=7$ reais. Multiplique pelo número de quinhões.
+
+## Questão 519
+
 ### Enunciado
-(EPCAR) Um caminhão-tanque com capacidade para transportar $V$ litros faz a distribuição de óleo em três fábricas: $a$, $b$ e $c$. Partindo com o tanque cheio, deixou $\frac{3}{20}$ do total em $a$. Se em $b$ deixou $\frac{5}{17}$ do que restou e em $c$ os últimos 12.600 litros, então assinale a alternativa correta.
+Um livro tem 72 páginas. Alguém lê páginas distintas. São $1/6$ do total pela manhã e $1/6$ do total à noite. Quantas páginas ainda faltam?
 
 ### Resposta
-Alternativa B.
+48 páginas.
 
-## Questão 50
+### Explicação
+Cada leitura abrange 12 páginas distintas. Do total, tire as 24 já lidas.
+
+## Questão 520
+
 ### Enunciado
-(EPCAR) Três blocos de gelo são tais que o volume do primeiro excede de $\frac{1}{8}$ o do segundo, que por sua vez é $\frac{16}{27}$ do volume do terceiro. O volume desse terceiro bloco excede o do primeiro em 1.005 litros. Sabendo-se que o volume da água aumenta de $\frac{1}{9}$ ao congelar-se, determine a quantidade de água necessária para obter os três blocos.
+Uma lata de 5 litros enche quantos copos inteiros de $1/7$ de litro?
 
 ### Resposta
-Alternativa A.
+35 copos.
 
-## Questão 51
+### Explicação
+Cabem 7 copos em cada litro. Para contar as porções faça $5\div(1/7)=5\cdot7$.
+
+## Questão 521
+
 ### Enunciado
-(CJ) De uma cesta de mangas, o pai retira $\frac{1}{3}$ dessas mangas, a mãe $\frac{1}{5}$ do restante, os três filhos mais velhos $\frac{1}{4}$, $\frac{1}{3}$ e $\frac{1}{2}$ dos restos sucessivos, e o mais jovem tira as mangas que sobraram. Qual o número de mangas existentes na cesta?
+Uma bomba enche um tanque em 6 horas, outra em 12. Com vazões constantes e independentes, quanto tempo levam juntas?
 
 ### Resposta
-Alternativa D.
+$4$ h.
 
-## Questão 52
+### Explicação
+A vazão total é $1/6+1/12=3/12$ do tanque por hora. Divida um tanque por essa taxa.
+
+## Questão 522
+
 ### Enunciado
-(CEFET) Uma gráfica tem uma encomenda de 2.400 cartões de Natal. No 1º dia foi fabricado $\frac{1}{4}$ do total da encomenda, tendo sido rejeitado pelo controle de qualidade $\frac{1}{3}$ dessa produção. No 2º dia foram fabricados mais $\frac{2}{5}$ do total da encomenda e rejeitados $\frac{5}{12}$ desse lote. Quantos cartões ainda faltavam para completar os 2.400 após o 2º dia?
+De uma fita de 60 metros foram usados dois quintos. Depois se usou metade do restante. Quantos metros sobraram?
 
 ### Resposta
-`1440`
+18 metros.
 
-## Questão 53
+### Explicação
+Restaram $3/5$ de 60, ou seja, 36. A metade disso vale 18.
+
+## Questão 523
+
 ### Enunciado
-(EPCAR) No concurso CPCAR, $\frac{1}{10}$ dos aprovados foi selecionado para entrevista com psicólogos, a ser feita em 2 dias. Sabendo-se que 20 candidatos desistiram e que, se cada psicólogo atendesse 9 candidatos por dia, ainda restariam 34 jovens sem atendimento, enquanto com 10 candidatos por dia a meta seria cumprida, assinale a alternativa correta sobre o número de aprovados no concurso.
+Uma quantia de 48 reais é $6/7$ do total. Qual é o total?
 
 ### Resposta
-Alternativa A.
+56 reais.
 
-## Questão 54
+### Explicação
+Um dos 7 quinhões vale $48/6=8$ reais. Multiplique pelo número de quinhões.
+
+## Questão 524
+
 ### Enunciado
-(CM) João Carlos selecionou para gravar alguns videoclipes e, em casa, possui três velocidades de gravação: SP, LP e EP. O primeiro videoclipe foi programado para 1 hora e o segundo para 1 hora e 30 minutos, usando a velocidade SP. Hoje ele quer gravar um terceiro videoclipe na mesma fita e usar a velocidade EP. Quanto tempo de gravação ainda resta?
+Um livro tem 84 páginas. Alguém lê páginas distintas. São $1/7$ do total pela manhã e $1/7$ do total à noite. Quantas páginas ainda faltam?
 
 ### Resposta
-Alternativa D.
+60 páginas.
 
-## Questão 55
+### Explicação
+Cada leitura abrange 12 páginas distintas. Do total, tire as 24 já lidas.
+
+## Questão 525
+
 ### Enunciado
-(UNICAMP) Uma torneira enche um tanque em 12 minutos, enquanto uma segunda torneira gasta 18 minutos para encher o mesmo tanque. Com o tanque inicialmente vazio, abre-se a primeira durante $x$ minutos; ao fim desse tempo fecha-se essa torneira e abre-se a segunda, que termina de encher o tanque em $x+3$ minutos. Calcule o tempo gasto para encher o tanque.
+Uma lata de 6 litros enche quantos copos inteiros de $1/8$ de litro?
 
 ### Resposta
-15 min.
+48 copos.
 
-## Questão 56
+### Explicação
+Cabem 8 copos em cada litro. Para contar as porções faça $6\div(1/8)=6\cdot8$.
+
+## Questão 526
+
 ### Enunciado
-(CM) Uma torneira tem capacidade de encher um tanque em 5 horas e outra em 3 horas. No tanque existe um ralo que o esvazia em 2 horas. Estando o tanque vazio, abrem-se as duas torneiras; após meia hora abre-se também o ralo. Quanto tempo o tanque levará para ficar cheio?
+Uma bomba enche um tanque em 7 horas, outra em 14. Com vazões constantes e independentes, quanto tempo levam juntas?
 
 ### Resposta
-Alternativa D.
+$14/3$ h.
 
-## Questão 57
+### Explicação
+A vazão total é $1/7+1/14=3/14$ do tanque por hora. Divida um tanque por essa taxa.
+
+## Questão 527
+
 ### Enunciado
-(EsPCEx) Um tanque de combustível dispõe de duas torneiras que o enchem em 5 e 6 horas, respectivamente, e uma torneira de saída que o esvazia em 3 horas. Estando o tanque totalmente vazio, se as três torneiras são abertas simultaneamente, quantas horas são necessárias para encher o tanque?
+De uma fita de 70 metros foram usados dois quintos. Depois se usou metade do restante. Quantos metros sobraram?
 
 ### Resposta
-`30`
+21 metros.
 
-## Questão 58
+### Explicação
+Restaram $3/5$ de 70, ou seja, 42. A metade disso vale 21.
+
+## Questão 528
+
 ### Enunciado
-(CN) Um tanque tem duas torneiras para enchê-lo: a primeira com vazão de 6 litros por minuto e a segunda com vazão de 4 litros por minuto. Se metade do tanque é enchida pela primeira em um tempo $t_1$ e o restante pela segunda em um tempo $t_2$, qual deveria ser a vazão de uma única torneira para encher completamente o tanque no tempo $t_1+t_2$?
+Uma quantia de 63 reais é $7/8$ do total. Qual é o total?
 
 ### Resposta
-Alternativa B.
+72 reais.
 
-## Questão 59
+### Explicação
+Um dos 8 quinhões vale $63/7=9$ reais. Multiplique pelo número de quinhões.
+
+## Questão 529
+
 ### Enunciado
-(EPCAR) Um reservatório possui 4 torneiras. A primeira gasta 15 horas para enchê-lo, a segunda 20 horas, a terceira 30 horas e a quarta 60 horas. As 4 são abertas simultaneamente por 5 horas; depois disso, fecham-se a primeira e a segunda. Considerando fluxo constante, assinale a alternativa correta sobre o tempo gasto, em minutos, para que as demais completem o reservatório.
+Um livro tem 96 páginas. Alguém lê páginas distintas. São $1/8$ do total pela manhã e $1/8$ do total à noite. Quantas páginas ainda faltam?
 
 ### Resposta
-Alternativa B.
+72 páginas.
+
+### Explicação
+Cada leitura abrange 12 páginas distintas. Do total, tire as 24 já lidas.
+
+## Questão 530
+
+### Enunciado
+Uma lata de 7 litros enche quantos copos inteiros de $1/9$ de litro?
+
+### Resposta
+63 copos.
+
+### Explicação
+Cabem 9 copos em cada litro. Para contar as porções faça $7\div(1/9)=7\cdot9$.
+
+## Questão 531
+
+### Enunciado
+Explique por que dividir por meio não equivale a tomar metade.
+
+### Resposta
+Dividir por meio equivale a dobrar. Tomar metade equivale a dividir por dois.
+
+### Explicação
+Em uma unidade cabem duas metades. A equação $x/2=A$ tem solução $x=2A$. As operações só coincidem em zero.
+
+## Questão 532
+
+### Enunciado
+Calcule $(3/4-2/5)/(7/3+1/2)$.
+
+### Resposta
+$21/170$.
+
+### Explicação
+Em cima obtemos $(15-8)/20=7/20$. Embaixo, $(14+3)/6=17/6$. O produto $(7/20)(6/17)$ dá a resposta.
+
+## Questão 533
+
+### Enunciado
+A soma de duas frações positivas é sempre maior que a unidade?
+
+### Resposta
+Não.
+
+### Explicação
+$1/4+1/3=7/12<1$. O sinal positivo garante que a soma ultrapasse cada parcela, mas não fixa seu tamanho em relação a 1.

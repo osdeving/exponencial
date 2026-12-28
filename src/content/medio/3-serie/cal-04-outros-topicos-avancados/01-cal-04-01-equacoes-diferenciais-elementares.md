@@ -1,16 +1,14 @@
 ---
 id: cal-04-outros-topicos-avancados-cal-04-01
 topicId: cal-04-outros-topicos-avancados
-title: equações diferenciais elementares
+title: Equações diferenciais elementares
 difficulty: Médio
 estimatedMinutes: 12
 order: 1
-summary: Estrutura inicial para o item canônico CAL.04.01. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Testar uma solução de equação diferencial e usar a condição inicial.
+status: ready
 goals:
-  - Entender o conceito central de equações diferenciais elementares
-  - Resolver exercícios básicos de equações diferenciais elementares
-  - Aplicar equações diferenciais elementares em problemas guiados
+  - Testar uma solução de equação diferencial e usar a condição inicial
 prerequisites:
 tags:
   - cal-04-01
@@ -18,39 +16,14 @@ tags:
 canonicalIds:
   - CAL.04.01
 ---
-# equações diferenciais elementares
+# Equações diferenciais elementares
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Em uma equação diferencial, a incógnita é uma função e a equação menciona uma ou mais derivadas. Verificar uma proposta consiste em derivá-la e substituir, respeitando o intervalo. A condição inicial fornece um valor da função em um ponto.
 
-## Resumo da aula
+Quando $y'=g(t)$, procure uma primitiva de $g$. Em um intervalo, a constante de integração é determinada por uma condição inicial.
 
-Estrutura inicial para o item canônico CAL.04.01. Substitua este placeholder pela teoria definitiva em Markdown.
+## Exemplo resolvido
 
-## Objetivos de aprendizagem
+Um reservatório recebe água à taxa $2t+1$ litros por minuto, com $t\ge0$ e volume inicial de 5 litros. Procuramos $V'(t)=2t+1$. A função $V(t)=t^2+t+C$ tem a taxa pedida. Como $V(0)=5$, vem $C=5$ e $V(3)=17$ litros, enquanto houver capacidade.
 
-- Entender o conceito central de equações diferenciais elementares
-- Resolver exercícios básicos de equações diferenciais elementares
-- Aplicar equações diferenciais elementares em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+A função $t^2+t$ satisfaz a equação da taxa, mas deixa o tanque vazio no instante inicial.

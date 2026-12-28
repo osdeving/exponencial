@@ -1,7 +1,7 @@
 ---
 id: num-05-numeros-racionais
 title: Números racionais
-description: Estrutura canônica de números racionais, pronta para receber teoria, exercícios e gabaritos em Markdown.
+description: Frações, dízimas e operações. Decida quando duas escritas representam o mesmo número e justifique as regras de cálculo.
 level: Fundamental
 stage: 6º ano ao 7º ano
 category: Números, operações, frações, razão e estruturas aritméticas
@@ -15,4 +15,4 @@ canonicalIds:
 ---
 # Números racionais
 
-Este módulo foi scaffoldado a partir da taxonomia canônica (NUM.05). O conteúdo ainda pode ser expandido e refinado, mas a estrutura inicial já existe para filtro, agrupamento e edição posterior em Markdown.
+Frações, dízimas e operações. Decida quando duas escritas representam o mesmo número e justifique as regras de cálculo.

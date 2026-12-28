@@ -1,16 +1,14 @@
 ---
 id: geo-07-transformacoes-geometricas-e-construcoes-geo-07-06
 topicId: geo-07-transformacoes-geometricas-e-construcoes
-title: homotetia
+title: Homotetia
 difficulty: Médio
 estimatedMinutes: 12
 order: 6
-summary: Estrutura inicial para o item canônico GEO.07.06. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Distinguir o fator de escala dos comprimentos do fator das áreas.
+status: ready
 goals:
-  - Entender o conceito central de homotetia
-  - Resolver exercícios básicos de homotetia
-  - Aplicar homotetia em problemas guiados
+  - Distinguir o fator de escala dos comprimentos do fator das áreas
 prerequisites:
 tags:
   - geo-07-06
@@ -18,39 +16,14 @@ tags:
 canonicalIds:
   - GEO.07.06
 ---
-# homotetia
+## Homotetia
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Um projetor em $O$ amplia uma imagem. Se um ponto fica ao dobro da distância na mesma direção, escrevemos $OP'=2OP$. Na **homotetia** de razão $k\ne0$, multiplicamos por $k$ os deslocamentos medidos a partir de $O$. Quando $k<0$, a imagem fica no lado oposto.
 
-## Resumo da aula
+As diferenças de coordenadas entre quaisquer dois pontos também são multiplicadas por $k$. Assim cada comprimento fica multiplicado por $\lvert k\rvert$.
 
-Estrutura inicial para o item canônico GEO.07.06. Substitua este placeholder pela teoria definitiva em Markdown.
+### Uma redução com inversão
 
-## Objetivos de aprendizagem
+Com centro na origem e $k=-1/2$, o ponto $(6,-4)$ vai a $(-3,2)$. Um retângulo de lados $6$ e $4$ passa a ter lados $3$ e $2$. Sua área cai de $24$ para $6$.
 
-- Entender o conceito central de homotetia
-- Resolver exercícios básicos de homotetia
-- Aplicar homotetia em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+A área do retângulo recebe o fator $\lvert k\rvert$ duas vezes, uma em cada lado. O produto é $k^2$, mesmo quando $k$ é negativo.

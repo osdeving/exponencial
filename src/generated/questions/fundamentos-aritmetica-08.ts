@@ -14,7 +14,7 @@ export const QUESTIONS: Question[] = [
     "hint": "Antes da primeira volta, quantos fatores já existem no acumulador?",
     "number": 1,
     "section": "Definição de potência",
-    "source": "Matemática do zero à criptografia · Caderno 08",
+    "source": "Exponencial · Fundamentos de aritmética 08",
     "solution": {
       "mode": "static",
       "steps": [
@@ -35,7 +35,7 @@ export const QUESTIONS: Question[] = [
     "hint": "Calcule primeiro as saídas de AB e BA sobre a entrada zero.",
     "number": 2,
     "section": "Propriedades das potências",
-    "source": "Matemática do zero à criptografia · Caderno 08",
+    "source": "Exponencial · Fundamentos de aritmética 08",
     "solution": {
       "mode": "static",
       "steps": [
@@ -56,7 +56,7 @@ export const QUESTIONS: Question[] = [
     "hint": "Compare “nenhuma mensagem” com “uma mensagem que não contém símbolos”.",
     "number": 3,
     "section": "O expoente zero",
-    "source": "Matemática do zero à criptografia · Caderno 08",
+    "source": "Exponencial · Fundamentos de aritmética 08",
     "solution": {
       "mode": "static",
       "steps": [

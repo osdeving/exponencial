@@ -13,6 +13,8 @@ tags:
 canonicalIds:
   - GEO.02
   - GEO.03
+  - GEO.04
+  - GEO.08
 ---
 # Ângulos e Polígonos
 

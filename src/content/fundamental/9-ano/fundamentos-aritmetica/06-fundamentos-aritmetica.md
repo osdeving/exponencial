@@ -1,6 +1,4 @@
 ---
-generatedBy: matematica-zero/testes/exponencial.cjs
-generatedHash: 637c28c8bbe7e69f1829d636ee7f63358e11e890c49886d07baab257e7f2dd80
 id: fundamentos-aritmetica-06
 topicId: fundamentos-aritmetica
 title: A construção dos números racionais
@@ -74,5 +72,3 @@ Por exemplo, $\frac{5}{8}<\frac{2}{3}$, pois na escala de 24 partes os numerador
 **Leitura de apoio**
 
 Hygino H. Domingues. Fundamentos de aritmética. São Paulo, Atual, 1991. Cap. IV, pp. 179–202.
-
-[Abrir o caderno de investigação da aula 06](https://osdeving.github.io/matematica-zero/#caderno/6)

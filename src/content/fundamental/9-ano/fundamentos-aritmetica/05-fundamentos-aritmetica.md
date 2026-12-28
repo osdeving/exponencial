@@ -1,6 +1,4 @@
 ---
-generatedBy: matematica-zero/testes/exponencial.cjs
-generatedHash: 379a703763baa829a8562f82ea142fbdec6cbbb657b6d029aa992b31fae1b18b
 id: fundamentos-aritmetica-05
 topicId: fundamentos-aritmetica
 title: MDC, MMC e cancelamento
@@ -116,5 +114,3 @@ Assim, todo múltiplo comum positivo de $a,b$ é múltiplo de $guv$. Mas o próp
 **Leitura de apoio**
 
 Hygino H. Domingues. Fundamentos de aritmética. São Paulo, Atual, 1991. Cap. II, pp. 31–79, e cap. III, pp. 101–117.
-
-[Abrir o caderno de investigação da aula 05](https://osdeving.github.io/matematica-zero/#caderno/5)

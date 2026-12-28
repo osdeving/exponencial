@@ -16,17 +16,40 @@ canonicalIds:
   - FUN.01.01
   - FUN.01.02
   - FUN.01.03
+  - FUN.01.09
+  - FUN.01.10
+  - FUN.01.11
+  - FUN.01.13
+  - FUN.01.14
 ---
-# Funções Matemáticas
+A tabela indica para cada inteiro de $A=\{-2,-1,0,1,2\}$ o seu quadrado.
 
-Uma função associa cada valor de entrada a um único valor de saída.
+| Entrada $x$ | $-2$ | $-1$ | $0$ | $1$ | $2$ |
+| --- | --- | --- | --- | --- | --- |
+| Saída $f(x)$ | $4$ | $1$ | $0$ | $1$ | $4$ |
 
-## Notação
+Uma **relação** entre dois conjuntos $A$ e $B$ é uma coleção de pares $(x,y)$ em que $x$ pertence a $A$ e $y$ a $B$. Dizemos que essa relação é uma **função** de $A$ em $B$ quando cada elemento de $A$ figura como primeira coordenada de exatamente um par. Em um diagrama de setas, de cada elemento de $A$ sai uma única seta para $B$.
 
-$f(x) = y$
+Na tabela, tanto $-2$ quanto $2$ dão $4$. Isso é permitido. Já acrescentar o par $(2,5)$ daria duas saídas à entrada $2$. E retirar o par $(0,0)$ deixaria a entrada $0$ sem resposta.
 
-Se $f(x) = 2x + 3$, então:
+## Domínio, contradomínio e imagem
 
-- $f(1) = 5$
-- $f(2) = 7$
-- $f(5) = 13$
+Escolha $B=\{0,1,2,3,4\}$ e escreva $f:A\to B$, $f(x)=x^2$. O **domínio** $A$ é o conjunto de entradas. O **contradomínio** $B$ é o conjunto indicado como destino. A **imagem** reúne as saídas que de fato ocorrem, neste caso $\{0,1,4\}$.
+
+Escrever $f(2)=4$ indica o valor da função na entrada dois. Em programação, uma rotina que implementasse essa função teria de devolver uma resposta para cada entrada admitida e respeitar o conjunto de saídas. Uma assinatura de tipos sozinha não garante que ela termine em todas as entradas.
+
+## Quando é possível voltar
+
+Uma função é **injetora** quando entradas diferentes têm imagens diferentes. É **sobrejetora** quando a imagem coincide com o contradomínio. Quando reúne ambas as propriedades, dizemos que é **bijetora**.
+
+A função da tabela falha na primeira condição por repetir $4$ e na segunda por não atingir $2$ nem $3$. Se reduzirmos o contradomínio para $\{0,1,4\}$, ela passa a ser sobrejetora. Se também restringirmos as entradas a $\{0,1,2\}$, ela se torna bijetora. Cada saída permitida passa a identificar uma única entrada. Invertendo as setas, obtemos a **função inversa**, aqui $f^{-1}(y)=\sqrt y$ no domínio $\{0,1,4\}$.
+
+Se uma saída faltasse, a inversa não teria o que devolver nessa entrada. Se uma saída fosse repetida, haveria ambiguidade. Por isso uma função tem inversa do contradomínio inteiro para o domínio exatamente quando é bijetora.
+
+## Composição
+
+Dadas $u:A\to B$ e $v:B\to C$, a função composta $v\circ u$ aplica primeiro $u$ e depois $v$. Escrevemos $(v\circ u)(x)=v(u(x))$. Toda saída de $u$ pertence ao domínio de $v$.
+
+Nos reais, tome $u(x)=2x+3$ e $v(x)=x^2$. Em $x=1$, aplicar $u$ e depois $v$ dá $5^2=25$. Trocar a ordem dá $u(1^2)=5$. A ordem das aplicações faz parte da regra.
+
+Para inverter $u$, resolva $y=2x+3$ para $x$. O resultado é $u^{-1}(y)=(y-3)/2$. A composição $u^{-1}(u(x))=(2x+3-3)/2$ devolve $x$, e $u(u^{-1}(y))=2(y-3)/2+3$ devolve $y$. O símbolo de inversa aqui não indica o recíproco $1/u(y)$.

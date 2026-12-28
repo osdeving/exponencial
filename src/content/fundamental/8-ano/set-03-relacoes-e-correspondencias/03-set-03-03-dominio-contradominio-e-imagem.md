@@ -1,16 +1,14 @@
 ---
 id: set-03-relacoes-e-correspondencias-set-03-03
 topicId: set-03-relacoes-e-correspondencias
-title: domínio, contradomínio e imagem
+title: Domínio, contradomínio e imagem
 difficulty: Médio
 estimatedMinutes: 12
 order: 3
-summary: Estrutura inicial para o item canônico SET.03.03. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Distinguir os valores de saída admitidos dos efetivamente atingidos.
+status: ready
 goals:
-  - Entender o conceito central de domínio, contradomínio e imagem
-  - Resolver exercícios básicos de domínio, contradomínio e imagem
-  - Aplicar domínio, contradomínio e imagem em problemas guiados
+  - Distinguir os valores de saída admitidos dos efetivamente atingidos
 prerequisites:
 tags:
   - set-03-03
@@ -18,39 +16,14 @@ tags:
 canonicalIds:
   - SET.03.03
 ---
-# domínio, contradomínio e imagem
+# Domínio, contradomínio e imagem
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Uma função $f:A\to B$ atribui a cada entrada do domínio $A$ exatamente uma saída no contradomínio $B$. A imagem $f(A)$ é o conjunto das saídas obtidas. Necessariamente $f(A)\subseteq B$.
 
-## Resumo da aula
+A função é sobrejetora se essa inclusão é igualdade e injetora se entradas distintas sempre têm saídas distintas.
 
-Estrutura inicial para o item canônico SET.03.03. Substitua este placeholder pela teoria definitiva em Markdown.
+## Exemplo resolvido
 
-## Objetivos de aprendizagem
+Para $f:\{-2,-1,0,1,2\}\to\{0,1,2,3,4\}$ com $f(x)=x^2$, obtemos na ordem $4,1,0,1,4$. A imagem é $\{0,1,4\}$. O 3 é saída admitida, mas nunca produzida.
 
-- Entender o conceito central de domínio, contradomínio e imagem
-- Resolver exercícios básicos de domínio, contradomínio e imagem
-- Aplicar domínio, contradomínio e imagem em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Restringir o contradomínio à imagem torna a função sobrejetora. Continuam, porém, as coincidências de $-2$ com 2 e de $-1$ com 1.

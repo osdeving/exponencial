@@ -14,7 +14,7 @@ export const QUESTIONS: Question[] = [
     "hint": "Uma igualdade confiável precisa permitir que você substitua um registro por outro duas vezes seguidas.",
     "number": 1,
     "section": "A divisão em ℤ",
-    "source": "Matemática do zero à criptografia · Caderno 06",
+    "source": "Exponencial · Fundamentos de aritmética 06",
     "solution": {
       "mode": "static",
       "steps": [
@@ -35,7 +35,7 @@ export const QUESTIONS: Question[] = [
     "hint": "Compare (a,b) com (ka,kb). Antes do teste, confira se os dois registros são admissíveis.",
     "number": 2,
     "section": "A construção dos números racionais",
-    "source": "Matemática do zero à criptografia · Caderno 06",
+    "source": "Exponencial · Fundamentos de aritmética 06",
     "solution": {
       "mode": "static",
       "steps": [
@@ -56,7 +56,7 @@ export const QUESTIONS: Question[] = [
     "hint": "Use (1,-2) e (1,3). Observe o sinal da escala comum.",
     "number": 3,
     "section": "Representação irredutível e relação de ordem",
-    "source": "Matemática do zero à criptografia · Caderno 06",
+    "source": "Exponencial · Fundamentos de aritmética 06",
     "solution": {
       "mode": "static",
       "steps": [

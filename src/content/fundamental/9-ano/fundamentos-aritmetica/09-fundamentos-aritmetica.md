@@ -1,6 +1,4 @@
 ---
-generatedBy: matematica-zero/testes/exponencial.cjs
-generatedHash: 420e36d07b31c82ca49a2d7a9a5dfe08608a8c8720b57d80d29fa68491b4e63b
 id: fundamentos-aritmetica-09
 topicId: fundamentos-aritmetica
 title: Raízes, irracionais e completude
@@ -55,5 +53,3 @@ Os **reais** estendem os racionais preservando as regras de cálculo e de ordem.
 **Leitura de apoio**
 
 Hygino H. Domingues. Fundamentos de aritmética. São Paulo, Atual, 1991. Cap. V, pp. 215–238.
-
-[Abrir o caderno de investigação da aula 09](https://osdeving.github.io/matematica-zero/#caderno/9)

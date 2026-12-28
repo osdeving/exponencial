@@ -1,55 +1,26 @@
 ---
 id: set-02-teoria-elementar-dos-conjuntos-set-02-05
 topicId: set-02-teoria-elementar-dos-conjuntos
-title: igualdade de conjuntos
+title: Igualdade de conjuntos
 difficulty: Médio
 estimatedMinutes: 12
 order: 5
-summary: Estrutura inicial para o item canônico SET.02.05. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Provar igualdade pelas duas inclusões.
+status: ready
 goals:
-  - Entender o conceito central de igualdade de conjuntos
-  - Resolver exercícios básicos de igualdade de conjuntos
-  - Aplicar igualdade de conjuntos em problemas guiados
+  - Provar igualdade pelas duas inclusões
 prerequisites:
 tags:
   - set-02-05
 canonicalIds:
   - SET.02.05
 ---
-# igualdade de conjuntos
+# Igualdade de conjuntos
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+A afirmação $A=B$ equivale a $A\subseteq B$ e $B\subseteq A$. Se os conjuntos são iguais, qualquer teste de pertinência tem a mesma resposta em ambos. Reciprocamente, as duas inclusões impedem que haja elemento exclusivo de qualquer lado.
 
-## Resumo da aula
+## Exemplo resolvido
 
-Estrutura inicial para o item canônico SET.02.05. Substitua este placeholder pela teoria definitiva em Markdown.
+Sejam $A=\{2k+2:k\in\mathbb Z\}$ e $B=\{2m:m\in\mathbb Z\}$. Um elemento de $A$ é $2(k+1)$, portanto pertence a $B$. Para $2m\in B$, tome $k=m-1$ e obtenha $2m=2k+2$. Provamos também a volta.
 
-## Objetivos de aprendizagem
-
-- Entender o conceito central de igualdade de conjuntos
-- Resolver exercícios básicos de igualdade de conjuntos
-- Aplicar igualdade de conjuntos em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Com índices naturais a segunda escolha falha para $m=0$. O segundo conjunto contém zero e o primeiro começa em 2.

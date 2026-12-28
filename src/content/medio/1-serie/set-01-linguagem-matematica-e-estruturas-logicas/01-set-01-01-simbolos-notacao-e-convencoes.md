@@ -1,55 +1,28 @@
 ---
 id: set-01-linguagem-matematica-e-estruturas-logicas-set-01-01
 topicId: set-01-linguagem-matematica-e-estruturas-logicas
-title: símbolos, notação e convenções
+title: Símbolos, notação e convenções
 difficulty: Médio
 estimatedMinutes: 12
 order: 1
-summary: Estrutura inicial para o item canônico SET.01.01. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Traduzir uma convenção antes de calcular.
+status: ready
 goals:
-  - Entender o conceito central de símbolos, notação e convenções
-  - Resolver exercícios básicos de símbolos, notação e convenções
-  - Aplicar símbolos, notação e convenções em problemas guiados
+  - Traduzir uma convenção antes de calcular
 prerequisites:
 tags:
   - set-01-01
 canonicalIds:
   - SET.01.01
 ---
-# símbolos, notação e convenções
+# Símbolos, notação e convenções
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Na escrita $2(3+4)$, o espaço entre o 2 e os parênteses indica uma multiplicação. Em $f(3+4)$, a mesma vizinhança pode indicar o argumento da função $f$. Decide-se pela definição dos símbolos.
 
-## Resumo da aula
+Usaremos $\mathbb N=\{0,1,\ldots\}$ e $\mathbb N^*$ para os naturais positivos. Um intervalo com colchete fechado inclui aquela extremidade. Um parêntese a exclui.
 
-Estrutura inicial para o item canônico SET.01.01. Substitua este placeholder pela teoria definitiva em Markdown.
+## Exemplo resolvido
 
-## Objetivos de aprendizagem
+Em $x\in[2,5)$ e $x\in\mathbb N$ há duas exigências simultâneas. Da primeira vem $2\le x<5$. A segunda deixa apenas $2,3,4$. Se a segunda fosse omitida, $2{,}5$ também serviria.
 
-- Entender o conceito central de símbolos, notação e convenções
-- Resolver exercícios básicos de símbolos, notação e convenções
-- Aplicar símbolos, notação e convenções em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+O ponto nos números escritos em português pode separar milhares. No código de um programa costuma indicar a parte decimal. Escreva a unidade e confira a convenção antes de comparar duas saídas.

@@ -1,55 +1,28 @@
 ---
 id: age-05-vetores-age-05-03
 topicId: age-05-vetores
-title: módulo, direção e sentido
+title: Módulo, direção e sentido
 difficulty: Médio
-estimatedMinutes: 12
+estimatedMinutes: 15
 order: 3
-summary: Estrutura inicial para o item canônico AGE.05.03. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Comparar módulo, direção e sentido de dois vetores não nulos.
+status: ready
 goals:
-  - Entender o conceito central de módulo, direção e sentido
-  - Resolver exercícios básicos de módulo, direção e sentido
-  - Aplicar módulo, direção e sentido em problemas guiados
+  - Comparar módulo, direção e sentido de dois vetores não nulos
 prerequisites:
 tags:
   - age-05-03
 canonicalIds:
   - AGE.05.03
 ---
-# módulo, direção e sentido
+## Módulo, direção e sentido
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+O módulo é o comprimento da seta. A direção é a da reta que a contém, considerada também em todas as suas paralelas. O sentido distingue as duas orientações possíveis nessa direção.
 
-## Resumo da aula
+Para $v=(a,b)$, Pitágoras fornece $\lVert v\rVert=\sqrt{a^2+b^2}$. Para obter uma seta unitária na mesma direção e sentido, divida cada componente pelo módulo. O quadrado do novo comprimento vale $(a^2+b^2)/(a^2+b^2)=1$.
 
-Estrutura inicial para o item canônico AGE.05.03. Substitua este placeholder pela teoria definitiva em Markdown.
+### Mesma direção, sentidos opostos
 
-## Objetivos de aprendizagem
+Tome $v=(3,-4)$ e $w=(-6,8)$. O módulo de $v$ é $5$. Como $w=-2v$, seu módulo é $10$ e o sentido se inverte. O vetor unitário de mesmo sentido de $v$ é $(3/5,-4/5)$.
 
-- Entender o conceito central de módulo, direção e sentido
-- Resolver exercícios básicos de módulo, direção e sentido
-- Aplicar módulo, direção e sentido em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+O vetor nulo não tem direção ou sentido definidos. Tentar normalizá-lo exigiria dividir por zero.

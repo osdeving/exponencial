@@ -1,12 +1,12 @@
 ---
 id: quadratic-function-concept
 topicId: function-quadratic
-title: Forma $ax^2+bx+c$
+title: Forma geral e concavidade da parábola
 difficulty: Médio
 estimatedMinutes: 17
 order: 1
-summary: Identifica coeficientes e concavidade da parábola.
-status: outline
+summary: Termo quadrático, concavidade e simetria da parábola.
+status: ready
 goals:
   - Reconhecer função quadrática
   - Interpretar coeficiente a
@@ -18,39 +18,12 @@ canonicalIds:
   - FUN.03.02
   - FUN.03.03
 ---
-# Forma $ax^2+bx+c$
+As saídas de $x^2$ nas entradas $-2,-1,0,1,2$ são $4,1,0,1,4$. A simetria vem de $(-x)^2=x^2$. O gráfico é uma parábola.
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Toda função $f(x)=ax^2+bx+c$ com $a\ne0$ pode ser escrita como $a(x-h)^2+k$. Basta expandir e comparar os termos. Devem valer $-2ah=b$ e $ah^2+k=c$. Desse modo, $h=-b/(2a)$ e $k=f(h)$. O gráfico resulta de deslocar e reescalar o de $x^2$.
 
-## Resumo da aula
+## Como ler os deslocamentos
 
-Identifica coeficientes e concavidade da parábola.
+Em $f(x)=-2(x-1)^2+3$, o eixo de simetria é $x=1$. Entradas $1-t$ e $1+t$ produzem igualmente $3-2t^2$. Por exemplo, $f(0)=f(2)=1$. À medida que a distância ao eixo aumenta, a saída diminui. A concavidade é para baixo.
 
-## Objetivos de aprendizagem
-
-- Reconhecer função quadrática
-- Interpretar coeficiente a
-- Comparar gráficos
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+O sinal de $a$ determina a concavidade, não o sinal de todas as saídas. Em $x^2-4$, a concavidade é para cima e $f(0)=-4$.

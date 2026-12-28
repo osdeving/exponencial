@@ -5,7 +5,7 @@ title: Notação Científica
 difficulty: Médio
 estimatedMinutes: 18
 order: 3
-summary: Aplica potências de 10 à escrita científica.
+summary: Normalizar medições, operar em potências de dez e determinar a ordem de grandeza.
 status: ready
 goals:
   - Escrever em notação científica
@@ -24,94 +24,39 @@ canonicalIds:
   - NUM.10.11
   - NUM.10.12
 ---
-# Notação Científica
+## O que a vírgula tem a ver com o expoente
 
-Notação científica é uma forma prática de escrever números muito grandes ou muito pequenos usando **potências de 10**.
+O número $734\,000$ pode ser escrito como $734\cdot10^3$, $73{,}4\cdot10^4$ ou $7{,}34\cdot10^5$. A cada divisão do primeiro fator por dez, multiplicamos o segundo por dez. O produto não muda.
 
-## Potências de 10
+Em **notação científica normalizada**, escolhemos a escrita $c\cdot10^n$ com $n$ inteiro e $1\le\lvert c\rvert<10$. Entre as três formas acima, só a última atende à convenção.
 
-Alguns desenvolvimentos importantes:
+Por que a escolha é única? Se aumentarmos o expoente em uma unidade, o módulo do coeficiente normalizado cairá abaixo de $1$. Diminuindo o expoente em uma unidade, ele atingirá pelo menos $10$. O número zero não admite coeficiente nesse intervalo e costuma ser escrito simplesmente $0$.
 
-- $10^1 = 10$
-- $10^3 = 1000$
-- $10^5 = 100000$
-- $10^{-1} = 0,1$
-- $10^{-3} = 0,001$
+### Números pequenos e números negativos
 
-Quando o expoente é positivo, o número cresce. Quando o expoente é negativo, obtemos um decimal.
+Em $0{,}000341$, o primeiro algarismo não nulo ocupa a quarta casa decimal. Multiplicar o número por $10^4$ dá $3{,}41$. Para desfazer essa multiplicação, usamos $10^{-4}$. Assim $0{,}000341=3{,}41\cdot10^{-4}$.
 
-## Como escrever um número com potência de 10
+Um expoente negativo diminui o tamanho do fator de escala. Ele não determina o sinal do número. Por exemplo, $-0{,}02=-2\cdot10^{-2}$, enquanto $0{,}02=2\cdot10^{-2}$.
 
-### Caso 1: número maior ou igual a 1
+### Somar exige a mesma unidade
 
-Contamos quantas casas a vírgula precisa andar para a esquerda até sobrar apenas um algarismo não nulo antes dela.
-
-Exemplos:
-
-- $784000 = 7,84 \times 10^5$
-- $325000000 = 3,25 \times 10^8$
-- $38,475 = 3,8475 \times 10^1$
-
-### Caso 2: número entre 0 e 1
-
-Contamos quantas casas a vírgula precisa andar para a direita até o primeiro algarismo significativo.
-
-Exemplos:
-
-- $0,00048 = 4,8 \times 10^{-4}$
-- $0,000006 = 6 \times 10^{-6}$
-- $0,00000002 = 2 \times 10^{-8}$
-
-## Forma padrão
-
-Um número está em notação científica quando aparece na forma:
+Somar $4\cdot10^5$ a $3\cdot10^4$ equivale a somar quarenta dezenas de milhar a três dezenas de milhar. Pela distributiva,
 
 $$
-N = x \times 10^n
+40\cdot10^4+3\cdot10^4=43\cdot10^4=4{,}3\cdot10^5.
 $$
 
-com
+Na multiplicação, podemos agrupar os coeficientes e as potências separadamente. Assim $(6\cdot10^3)(4\cdot10^{-5})=24\cdot10^{-2}=2{,}4\cdot10^{-1}$. A última passagem normaliza o resultado.
 
-$$
-1 \leq x < 10
-$$
+Na divisão por um número não nulo, dividimos os coeficientes e subtraímos os expoentes. Em $(3\cdot10^2)/(6\cdot10^{-1})$, o resultado é $0{,}5\cdot10^3=5\cdot10^2$.
 
-Esse intervalo garante que a escrita fique padronizada e fácil de comparar.
+### Qual potência de dez fica mais perto?
 
-## Ordem de grandeza
+Adotamos como **ordem de grandeza** de um número não nulo a potência de dez mais próxima de seu módulo em escala multiplicativa. Em caso de empate, escolhemos a maior. Outra convenção encontrada em textos escolares usa diretamente $10^n$ da forma normalizada. Por isso convém declarar a escolha.
 
-Depois de escrever o número como $x \times 10^n$, observamos o valor de $x$:
+Para $c\cdot10^n$ positivo e normalizado, a distância em fatores até a potência inferior é $c$. Até a seguinte é $10/c$. No empate, $c=10/c$, ou seja, $c^2=10$.
 
-- se $x < 3,16$, a ordem de grandeza é $10^n$;
-- se $x > 3,16$, a ordem de grandeza é $10^{n+1}$.
+- Se $\lvert c\rvert^2<10$, a ordem é $10^n$.
+- Se $\lvert c\rvert^2\ge10$, a ordem é $10^{n+1}$.
 
-O número $3,16$ aparece porque é aproximadamente $\sqrt{10}$ e funciona como fronteira entre uma potência de 10 e a seguinte.
-
-Exemplos:
-
-- $3,12 \times 10^4$ tem ordem de grandeza $10^4$
-- $6,403 \times 10^{-7}$ tem ordem de grandeza $10^{-6}$
-- $4,72 \times 10^5$ tem ordem de grandeza $10^6$
-
-## Prefixos mais usados
-
-O material-base também relaciona potências de 10 com prefixos do Sistema Internacional:
-
-- quilo: $10^3$
-- mega: $10^6$
-- giga: $10^9$
-- tera: $10^{12}$
-
-Isso aparece em unidades como quilômetro, megabyte e gigabit.
-
-## Estratégia para não errar
-
-1. escreva a parte significativa com apenas um algarismo antes da vírgula;
-2. conte quantas casas a vírgula se moveu;
-3. use expoente positivo se o número original era grande;
-4. use expoente negativo se o número original era pequeno;
-5. só depois decida a ordem de grandeza.
-
-## Prática no site
-
-Os exercícios desta lição cobrem reescrita em potências de 10, notação científica e ordem de grandeza. Se quiser conferir sem sair da lista, abra o gabarito oficial dentro do próprio exercício.
+Esse teste evita arredondar $\sqrt{10}$. Para $3{,}41\cdot10^{-4}$, o quadrado de $3{,}41$ vale $11{,}6281$, acima de $10$. A ordem de grandeza é portanto $10^{-3}$, embora o expoente da escrita normalizada seja $-4$.

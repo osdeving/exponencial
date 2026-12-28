@@ -1,243 +1,233 @@
-import { memo, useRef, useState, type PointerEvent } from 'react';
-import { Eraser, PenLine, Redo2, Trash2, Undo2 } from 'lucide-react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { BookOpen, Download, Search } from 'lucide-react';
+import { moveOffset, selectedBox, translate, type Camera } from './ink/geometry';
+import { blank, change, isCleared, redo, undo, type History, type Notebook, type Sheet, type Stroke, type Tool } from './ink/notebook';
+import { downloadPage } from './ink/paper';
+import { loadBook, saveBook } from './ink/storage';
+import { Surface, type Viewport } from './ink/Surface';
+import { Button, Options, Pages, Selected, Toolbar, type Panel } from './ink/Toolbar';
 import './InkPad.css';
 
-const pens = [
-  { name: 'preta', color: '#141414' },
-  { name: 'azul', color: '#174ec6' },
-  { name: 'vermelha', color: '#c22043' },
-];
-type Point = [x: number, y: number, radius: number];
-type Stroke = { pen: number; points: Point[] };
-type Sheet = { width: number; height: number; strokes: Stroke[] };
-type History = { past: Sheet[]; sheet: Sheet; future: Sheet[] };
-type Gesture = {
-  pointer: number;
-  kind: string;
-  erasing: boolean;
-  stroke: Stroke;
-  sheet: Sheet;
-  last?: Point;
+const usage: Record<Tool,string> = {
+  pen:'Escreva no papel', highlighter:'Marca-texto', eraser:'Toque no traço para apagar',
+  ruler:'Arraste para traçar uma reta', select:'Contorne os traços e arraste', pan:'Arraste para mover a folha',
 };
+const settingsKey = 'exponencial:caneta:v2';
+const defaults = { pen:0, width:3.5, marker:5, band:20, penOnly:false };
 
-const blank: Sheet = { width: 0, height: 0, strokes: [] };
-const round = (n: number) => Math.round(n * 100) / 100;
-
-function valid(sheet: Sheet) {
-  return Number.isFinite(sheet?.width) && sheet.width > 0 &&
-    Number.isFinite(sheet.height) && sheet.height > 0 &&
-    Array.isArray(sheet.strokes) && sheet.strokes.every(s =>
-      Number.isInteger(s?.pen) && pens[s.pen] && Array.isArray(s.points) &&
-      s.points.length && s.points.every(p => Array.isArray(p) &&
-        p.length === 3 && p.every(Number.isFinite) && p[2] > 0));
-}
-
-function load(storageKey: string) {
-  const initial: History = { past: [], sheet: blank, future: [] };
+function readSettings(){
   try {
-    const raw = localStorage.getItem(storageKey);
-    if (raw) {
-      const value = JSON.parse(raw);
-      if (value?.version !== 1) throw new Error();
-      if (valid(value.cleared)) initial.past = [value.cleared];
-      else if (valid(value.sheet)) initial.sheet = value.sheet;
-      else throw new Error();
-    }
-    return { ...initial, unavailable: false };
-  } catch {
-    return { ...initial, unavailable: true };
-  }
+    const saved = JSON.parse(localStorage.getItem(settingsKey) || 'null');
+    if ([saved?.pen, saved?.marker].every(n=>Number.isInteger(n) && n>=0 && n<6)
+        && [1.5,2.5,3.5,5,8].includes(saved.width) && [12,20,30,40].includes(saved.band)
+        && typeof saved.penOnly==='boolean') return saved as typeof defaults;
+  } catch { /* Preferências opcionais. */ }
+  return defaults;
 }
 
-// The two edges of each segment follow the pressure at its endpoints.
-// Rounded joints and taps remain visible even for a stroke of one point.
-function outline(points: Point[]) {
-  let path = '';
-  for (let i = 0; i < points.length; i++) {
-    const [x, y, r] = points[i];
-    path += `M${round(x + r)} ${y}a${r} ${r} 0 1 1 ${-2 * r} 0a${r} ${r} 0 1 1 ${2 * r} 0Z`;
-    if (!i) continue;
-    const [u, v, t] = points[i - 1];
-    const length = Math.hypot(x - u, y - v);
-    if (!length) continue;
-    const nx = (v - y) / length, ny = (x - u) / length;
-    path += `M${round(u - t * nx)} ${round(v - t * ny)}L${round(x - r * nx)} ${round(y - r * ny)}L${round(x + r * nx)} ${round(y + r * ny)}L${round(u + t * nx)} ${round(v + t * ny)}Z`;
-  }
-  return path;
-}
-
-const Mark = memo(function Mark({ stroke }: { stroke: Stroke }) {
-  return <path fill={pens[stroke.pen].color} d={outline(stroke.points)} />;
-});
-
-// Distance to a segment, including the single-point case.
-function touches(stroke: Stroke, x: number, y: number, radius: number) {
-  return stroke.points.some(([bx, by, r], i) => {
-    const [ax, ay] = stroke.points[Math.max(0, i - 1)];
-    const dx = bx - ax, dy = by - ay;
-    const t = Math.min(1, Math.max(0, ((x - ax) * dx + (y - ay) * dy) / (dx * dx + dy * dy || 1)));
-    return (x - ax - dx * t) ** 2 + (y - ay - dy * t) ** 2 <= (r + radius) ** 2;
-  });
+function Question() {
+  const copy = useRef<HTMLDivElement>(null);
+  useLayoutEffect(()=>{
+    const question = document.querySelector<HTMLElement>('[data-study-question]');
+    if (!copy.current || !question) return;
+    const clone = question.cloneNode(true) as HTMLElement;
+    clone.removeAttribute('data-study-question');
+    clone.querySelectorAll('button,input,textarea,select,script').forEach(el=>el.remove());
+    clone.querySelectorAll('[id]').forEach(el=>el.removeAttribute('id'));
+    copy.current.replaceChildren(clone);
+  },[]);
+  return <div className="ink-pad__question" ref={copy}/>;
 }
 
 export function InkPad({ storageKey }: { storageKey: string }) {
-  const [history, setHistory] = useState(() => load(storageKey));
-  const { past, sheet, future, unavailable } = history;
-  const [pen, setPen] = useState(0);
-  const [eraser, setEraser] = useState(false);
-  const [penOnly, setPenOnly] = useState(false);
-  const [preview, setPreview] = useState<Stroke[] | null>(null);
-  const active = useRef<Gesture | null>(null);
-  const draft = useRef<SVGPathElement>(null);
+  return <NotebookView key={storageKey} storageKey={storageKey}/>;
+}
 
-  function commit(next: History) {
-    let failed = false;
-    try {
-      const cleared = next.past.at(-1);
-      if (next.sheet.strokes.length) {
-        localStorage.setItem(storageKey, JSON.stringify({ version: 1, sheet: next.sheet }));
-      } else if (cleared?.strokes.length) {
-        // A cleared page can still be recovered after changing questions.
-        localStorage.setItem(storageKey, JSON.stringify({ version: 1, cleared }));
-      } else {
-        localStorage.removeItem(storageKey);
+function NotebookView({ storageKey }: { storageKey:string }) {
+  const [book,setBook] = useState<Notebook | null>(null);
+  const [failed,setFailed] = useState(false);
+  const [error,setError] = useState('');
+  const [unavailable,setUnavailable] = useState(false);
+  const [saving,setSaving] = useState(false);
+  const revision = useRef(0);
+  const [tool,setTool] = useState<Tool>('pen');
+  const [panel,setPanel] = useState<Panel>(null);
+  const [settings,setSettings] = useState(readSettings);
+  const [full,setFull] = useState(false);
+  const [question,setQuestion] = useState(false);
+  const [selection,select] = useState<Stroke[]>([]);
+  const [zoom,setZoom] = useState(1);
+  const dialog = useRef<HTMLDialogElement>(null);
+  const viewport = useRef<Viewport>(null);
+  const [cameras] = useState(()=>new Map<number,Camera>());
+  const [pagination,setPagination] = useState(0);
+  const notebook = useRef<HTMLElement>(null);
+  const placeholder = useRef(260);
+  const highlighter = tool === 'highlighter';
+  const pen = highlighter ? settings.marker : settings.pen;
+  const width = highlighter ? settings.band : settings.width;
+
+  useEffect(()=>{
+    let stale = false;
+    loadBook(storageKey).then(value=>{ if (!stale) setBook(value); }).catch(()=>{
+      if (!stale) {
+        setBook({ pages:[blank()],page:0 });
+        setFailed(true);
       }
-    } catch {
-      failed = true;
-    }
-    setHistory({ ...next, unavailable: failed });
-  }
+    });
+    return ()=>{ stale = true; };
+  },[storageKey]);
 
-  function edit(next: Sheet) {
-    commit({ past: [...past.slice(-59), sheet], sheet: next, future: [] });
-  }
+  useLayoutEffect(()=>{
+    const el = dialog.current;
+    if (!full || !el) return;
+    el.showModal();
+    return ()=>el.close();
+  },[full]);
 
-  function sample(event: PointerEvent<SVGSVGElement>) {
-    const g = active.current;
-    if (!g || g.pointer !== event.pointerId) return;
-    const svg = event.currentTarget;
-    const matrix = svg.getScreenCTM();
-    if (!matrix) return;
-    const bounds = svg.getBoundingClientRect();
-    const events = event.type === 'pointermove' ? event.nativeEvent.getCoalescedEvents?.() : undefined;
-    for (const e of events?.length ? events : [event.nativeEvent]) {
-      const x = round((e.clientX - bounds.left) / matrix.a);
-      const y = round((e.clientY - bounds.top) / matrix.d);
-      const last = g.last;
-      const distance = last ? Math.hypot(x - last[0], y - last[1]) : 0;
-      if (last && distance * matrix.a < 0.55) continue;
-      if (x < 0 || y < 0 || x * matrix.a > bounds.width || y * matrix.d > bounds.height) continue;
-
-      if (g.erasing) {
-        const radius = 8 / matrix.a;
-        const steps = Math.max(1, Math.ceil(distance / radius));
-        // Sample the whole swipe, also when pointer events are far apart.
-        for (let i = 1; i <= steps; i++) {
-          const u = last ? last[0] + (x - last[0]) * i / steps : x;
-          const v = last ? last[1] + (y - last[1]) * i / steps : y;
-          g.sheet.strokes = g.sheet.strokes.filter(s => !touches(s, u, v, radius));
-        }
-        g.last = [x, y, radius];
-      } else {
-        const size = g.kind === 'pen' ? 0.6 + 1.65 * e.pressure : 1.2;
-        const width = size / matrix.a;
-        const radius = round(last ? (last[2] + width) / 2 : width);
-        g.last = [x, y, radius];
-        g.stroke.points.push(g.last);
-        g.sheet.width = Math.max(g.sheet.width, x);
-        g.sheet.height = Math.max(g.sheet.height, y);
+  useEffect(()=>{
+    const key = (e:KeyboardEvent) => {
+      if (e.key === 'Escape' && (panel || selection.length || full)) {
+        e.preventDefault();
+        e.stopImmediatePropagation();
+        if (panel) setPanel(null);
+        else if (selection.length) select([]);
+        else setFull(false);
       }
-    }
-    if (g.erasing) setPreview(g.sheet.strokes);
-    else draft.current?.setAttribute('d', outline(g.stroke.points));
-  }
-
-  function start(event: PointerEvent<SVGSVGElement>) {
-    const { pointerId, pointerType, button, currentTarget } = event;
-    if (button !== 0 && !(pointerType === 'pen' && button === 5)) return;
-    if (penOnly && pointerType !== 'pen') return;
-    if (active.current) {
-      if (pointerType !== 'pen' || active.current.kind !== 'touch') return;
-      cancel();
-    }
-    event.preventDefault();
-    currentTarget.setPointerCapture(pointerId);
-    const bounds = currentTarget.getBoundingClientRect();
-    active.current = {
-      pointer: pointerId, kind: pointerType, erasing: eraser || button === 5,
-      stroke: { pen, points: [] },
-      sheet: {
-        width: sheet.width || bounds.width, height: sheet.height || bounds.height,
-        strokes: sheet.strokes,
-      },
+      if (!full || !book) return;
+      if (e.key === 'Delete' && selection.length) { e.preventDefault(); removeSelected(); }
+      if (!(e.ctrlKey || e.metaKey)) return;
+      const key = e.key.toLowerCase();
+      if (key==='z' || key==='y'){
+        e.preventDefault();
+        const h = book.pages[book.page];
+        apply(key==='y'||e.shiftKey?redo(h):undo(h));
+      }
     };
-    sample(event);
-  }
+    window.addEventListener('keydown',key,true);
+    return ()=>window.removeEventListener('keydown',key,true);
+  });
 
-  function cancel() {
-    active.current = null;
-    draft.current?.removeAttribute('d');
-    setPreview(null);
-  }
+  if (!book) return <div className="ink-pad__loading" role="status">Abrindo o rascunho…</div>;
+  const { pages,page } = book;
+  const history = pages[page];
+  const { sheet } = history;
+  const hasQuestion = full && !!document.querySelector('[data-study-question]');
 
-  function finish(event: PointerEvent<SVGSVGElement>) {
-    const g = active.current;
-    if (!g || g.pointer !== event.pointerId) return;
-    if (event.type === 'pointerup') sample(event);
-    if (g.erasing && g.sheet.strokes.length !== sheet.strokes.length) edit(g.sheet);
-    if (!g.erasing && g.stroke.points.length) {
-      edit({ ...g.sheet, strokes: [...g.sheet.strokes, g.stroke] });
+  function persist(value:Notebook) {
+    setBook(value);
+    setError('');
+    if (failed) return; // Preserva o original se o registro não puder ser lido.
+    const id = ++revision.current;
+    setSaving(true);
+    saveBook(storageKey,value)
+      .then(()=>{ if (revision.current === id) setUnavailable(false); })
+      .catch(()=>{ if (revision.current === id) setUnavailable(true); })
+      .finally(()=>{ if (revision.current === id) setSaving(false); });
+  }
+  function configure(update:Partial<typeof settings>) {
+    const next = { ...settings,...update };
+    setSettings(next);
+    try { localStorage.setItem(settingsKey,JSON.stringify(next)); } catch { /* Mantém a escolha nesta sessão. */ }
+  }
+  function apply(next:History) {
+    if (next===history) return;
+    persist({ page,pages:pages.map((h,i)=>i===page?next:h) });
+    select([]);
+    setPanel(null);
+  }
+  function draw(next:Sheet) { apply(change(history,next)); }
+  function navigate(n:number) {
+    const next = n===pages.length ? [...pages,blank(sheet.paper)] : pages;
+    persist({ page:n,pages:next });
+    select([]);
+    setPanel(null);
+  }
+  function toggle(p:Panel) {
+    setPanel(panel===p?null:p);
+    if (p==='style' && !['pen','highlighter','ruler'].includes(tool)) {
+      select([]);
+      setTool('pen');
     }
-    cancel();
   }
+  function choose(next:Tool){
+    setPanel(null);
+    setTool(next);
+    if (next!=='select') select([]);
+  }
+  function removeSelected() {
+    draw({ ...sheet,strokes:sheet.strokes.filter(s=>!selection.includes(s)) });
+  }
+  function duplicate(){
+    const offset = moveOffset(selectedBox(selection)!,{ x:sheet.width/30,y:sheet.width/30 },sheet);
+    const copies = selection.map(stroke=>translate(stroke,offset));
+    draw({ ...sheet, strokes:[...sheet.strokes,...copies] });
+    select(copies);
+  }
+  async function exportSheet(){
+    if (!viewport.current) return;
+    setError('');
+    setPanel(null);
+    try { await downloadPage(viewport.current.svg,page); }
+    catch { setError('Falha ao exportar a imagem'); }
+  }
+  const message = error || (failed || unavailable ? 'Sem gravação. Exporte em PNG.' : saving ? 'Salvando…' :
+      isCleared(history) ? 'Desfazer para restaurar' :
+      tool==='pen' && sheet.strokes.length ? 'Salvo neste aparelho' :
+      settings.penOnly && tool==='pen' ? 'Use a caneta digital' : usage[tool]);
 
-  const cleared = !sheet.strokes.length && !!past.at(-1)?.strokes.length;
-  return (
-    <section className="ink-pad" aria-label="Rascunho à mão livre">
-      <div className="ink-pad__tools" role="group" aria-label="Ferramentas de desenho">
-        {pens.map(({ name, color }, i) => (
-          <button type="button" key={name} title={`Caneta ${name}`} aria-label={`Caneta ${name}`}
-            aria-pressed={!eraser && pen === i} onClick={() => { setPen(i); setEraser(false); }}>
-            <span className="ink-pad__color" style={{ backgroundColor: color }}>
-              {!eraser && pen === i && <PenLine size={15} aria-hidden />}
-            </span>
-          </button>
-        ))}
-        <button type="button" title="Borracha por traço" aria-label="Borracha por traço"
-          aria-pressed={eraser} onClick={() => setEraser(!eraser)}>
-          <Eraser size={19} aria-hidden /><span>Borracha</span>
-        </button>
-        <button type="button" title="Desfazer" aria-label="Desfazer" disabled={!past.length}
-          onClick={() => commit({ past: past.slice(0, -1), sheet: past.at(-1)!, future: [sheet, ...future] })}>
-          <Undo2 size={19} aria-hidden /><span>Desfazer</span>
-        </button>
-        <button type="button" title="Refazer" aria-label="Refazer" disabled={!future.length}
-          onClick={() => commit({ past: [...past, sheet], sheet: future[0], future: future.slice(1) })}>
-          <Redo2 size={19} aria-hidden /><span>Refazer</span>
-        </button>
-        <button type="button" title="Limpar rascunho" aria-label="Limpar rascunho"
-          disabled={!sheet.strokes.length} onClick={() => edit(blank)}>
-          <Trash2 size={18} aria-hidden /><span>Limpar</span>
-        </button>
-      </div>
-      <svg className="ink-pad__paper" data-eraser={eraser} role="img" aria-label="Papel pontilhado para escrever à mão"
-        preserveAspectRatio="xMinYMin meet" viewBox={sheet.width ? `0 0 ${sheet.width} ${sheet.height}` : undefined}
-        onPointerDown={start} onPointerMove={sample} onPointerUp={finish}
-        onPointerCancel={finish} onLostPointerCapture={finish} onContextMenu={event => event.preventDefault()}>
-        {(preview ?? sheet.strokes).map((stroke, index) => <Mark key={index} stroke={stroke} />)}
-        <path ref={draft} fill={pens[pen].color} />
-      </svg>
-      <div className="ink-pad__status">
-        <label title="Ignorar o toque da mão e aceitar apenas caneta digital">
-          <input type="checkbox" checked={penOnly} onChange={e => setPenOnly(e.target.checked)} />
-          Só caneta
-        </label>
-        <span role="status" className={unavailable ? 'ink-pad__warning' : undefined}>
-          {unavailable ? 'Sem gravação local' : cleared ? 'Desfazer para restaurar' :
-            eraser ? 'Toque no traço para apagar' : sheet.strokes.length ? 'Salvo neste aparelho' :
-            penOnly ? 'Use a caneta digital' : 'Escreva no papel'}
-        </span>
-      </div>
-    </section>
-  );
+  const pad = <section ref={notebook} className="ink-pad" aria-label="Rascunho à mão livre">
+    {full && <div className="ink-pad__head">
+      <strong>Caderno</strong>
+      {hasQuestion && <Button label="Enunciado" aria-pressed={question} onClick={()=>setQuestion(!question)}>
+        <BookOpen size={16}/>Enunciado
+      </Button>}
+      <Button label="Baixar página em PNG" onClick={exportSheet}><Download size={17}/>PNG</Button>
+    </div>}
+    {hasQuestion && question && <Question/>}
+    <Toolbar tool={tool} choose={choose} pen={pen}
+      undo={history.past.length?()=>apply(undo(history)):undefined}
+      redo={history.future.length?()=>apply(redo(history)):undefined}
+      page={page} pages={pages.length} navigate={navigate}
+      active={panel} toggle={toggle} full={full} expand={()=>{
+        if (!full && notebook.current) placeholder.current = notebook.current.offsetHeight;
+        setPanel(null);
+        setFull(!full);
+      }}/>
+    <div className="ink-pad__desk">
+      <Surface ref={viewport} key={`${pagination}~${page}`} page={page} cameras={cameras} sheet={sheet} tool={tool} pen={pen} width={width}
+        penOnly={settings.penOnly} selection={selection} select={select} draw={draw} onZoom={setZoom}/>
+      {panel && <div className="ink-pad__veil" onClick={()=>setPanel(null)}/>}
+      {panel==='pages' && <Pages pages={pages} page={page} navigate={navigate} close={()=>setPanel(null)}/>}
+      {panel && panel!=='pages' && <Options active={panel} toggle={toggle} highlighter={highlighter}
+        pen={pen} width={width} setPen={n=>configure(highlighter?{marker:n}:{pen:n})}
+        setWidth={n=>configure(highlighter?{band:n}:{width:n})}
+        paper={sheet.paper} changePaper={paper=>{ if (paper!==sheet.paper) draw({ ...sheet,paper });setPanel(null); }}
+        zoom={zoom} setZoom={value=>viewport.current?.zoom(value)} save={exportSheet}
+        clear={sheet.strokes.length?()=>draw({ ...sheet,strokes:[] }):undefined}
+        remove={pages.length>1&&!sheet.strokes.length?()=>{
+          cameras.clear();
+          setPagination(n=>n+1);
+          persist({ pages:pages.filter((_,i)=>i!==page),page:Math.min(page,pages.length-2) });
+          setPanel(null);
+        }:undefined}/>}
+    </div>
+    <div className="ink-pad__status">
+      {selection.length && !error && !failed && !unavailable
+        ? <Selected duplicate={duplicate} remove={removeSelected} close={()=>select([])}/>
+        : <>
+          <label title="Ignorar o contato da mão durante a escrita">
+            <input type="checkbox" checked={settings.penOnly} onChange={e=>configure({ penOnly:e.target.checked })}/>
+            Só caneta
+          </label>
+          <span role="status" className={error||failed||unavailable?'ink-pad__warning':undefined}>{message}</span>
+        </>}
+      <Button label="Ajustar zoom" aria-expanded={panel==='zoom'} onClick={()=>toggle('zoom')}>
+        <Search size={14}/>{Math.round(zoom*100)}%
+      </Button>
+    </div>
+  </section>;
+  if (!full) return pad;
+  return <><div aria-hidden style={{ height:placeholder.current }}/><dialog ref={dialog} className="ink-pad__dialog" aria-label="Caderno em tela cheia"
+    onCancel={e=>{e.preventDefault();setFull(false);}}>{pad}</dialog></>;
 }

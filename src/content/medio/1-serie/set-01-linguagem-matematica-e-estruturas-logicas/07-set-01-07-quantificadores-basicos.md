@@ -1,16 +1,14 @@
 ---
 id: set-01-linguagem-matematica-e-estruturas-logicas-set-01-07
 topicId: set-01-linguagem-matematica-e-estruturas-logicas
-title: quantificadores básicos
+title: Quantificadores básicos
 difficulty: Médio
 estimatedMinutes: 12
 order: 7
-summary: Estrutura inicial para o item canônico SET.01.07. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Distinguir uma escolha comum de uma escolha que depende da entrada.
+status: ready
 goals:
-  - Entender o conceito central de quantificadores básicos
-  - Resolver exercícios básicos de quantificadores básicos
-  - Aplicar quantificadores básicos em problemas guiados
+  - Distinguir uma escolha comum de uma escolha que depende da entrada
 prerequisites:
 tags:
   - set-01-07
@@ -19,39 +17,14 @@ tags:
 canonicalIds:
   - SET.01.07
 ---
-# quantificadores básicos
+# Quantificadores básicos
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+$\forall$ lê-se “para todo” e $\exists$ lê-se “existe pelo menos um”. A posição de cada escolha limita o que já se sabe ao fazê-la.
 
-## Resumo da aula
+Na afirmação $\forall n\in\mathbb Z,\ \exists m\in\mathbb Z,\ m>n$, escolhemos $m$ depois de conhecer $n$. A fórmula $m=n+1$ prova a afirmação inteira.
 
-Estrutura inicial para o item canônico SET.01.07. Substitua este placeholder pela teoria definitiva em Markdown.
+## Exemplo resolvido
 
-## Objetivos de aprendizagem
+Invertendo a ordem, $\exists m\in\mathbb Z,\ \forall n\in\mathbb Z,\ m>n$ exige um valor fixo. Dado qualquer candidato $m$, basta escolher $n=m$ para obter a contradição $m>m$.
 
-- Entender o conceito central de quantificadores básicos
-- Resolver exercícios básicos de quantificadores básicos
-- Aplicar quantificadores básicos em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Em um conjunto finito, a resposta também depende da desigualdade. Em $\{1,2,3\}$ há um maior elemento, mas ele não é estritamente maior que ele próprio.

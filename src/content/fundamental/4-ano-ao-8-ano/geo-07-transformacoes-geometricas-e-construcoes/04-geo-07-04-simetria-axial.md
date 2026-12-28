@@ -1,55 +1,28 @@
 ---
 id: geo-07-transformacoes-geometricas-e-construcoes-geo-07-04
 topicId: geo-07-transformacoes-geometricas-e-construcoes
-title: simetria axial
+title: Simetria axial
 difficulty: Médio
 estimatedMinutes: 12
 order: 4
-summary: Estrutura inicial para o item canônico GEO.07.04. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Verificar se uma reta é eixo de simetria de uma figura.
+status: ready
 goals:
-  - Entender o conceito central de simetria axial
-  - Resolver exercícios básicos de simetria axial
-  - Aplicar simetria axial em problemas guiados
+  - Verificar se uma reta é eixo de simetria de uma figura
 prerequisites:
 tags:
   - geo-07-04
 canonicalIds:
   - GEO.07.04
 ---
-# simetria axial
+## Simetria axial
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Reflita um quadrado sobre uma diagonal. Dois vértices ficam na dobra e os demais trocam de lugar. O conjunto ocupado pelo quadrado permanece igual. Nesse caso a diagonal é um **eixo de simetria**.
 
-## Resumo da aula
+A exigência vale para a figura inteira. Num polígono basta conferir que os vértices e os lados entre eles correspondem, pois a reflexão leva segmentos em segmentos.
 
-Estrutura inicial para o item canônico GEO.07.04. Substitua este placeholder pela teoria definitiva em Markdown.
+### Um retângulo de largura 6 e altura 2
 
-## Objetivos de aprendizagem
+Imagine os cantos $(0,0)$, $(6,0)$, $(6,2)$ e $(0,2)$. Dobrar em $x=3$ troca os cantos da esquerda pelos da direita. Dobrar em $y=1$ troca os de cima pelos de baixo.
 
-- Entender o conceito central de simetria axial
-- Resolver exercícios básicos de simetria axial
-- Aplicar simetria axial em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+A diagonal divide esse retângulo em dois triângulos congruentes. Mesmo assim não é eixo. Uma dobra na diagonal teria de sobrepor um lado de tamanho $6$ a outro de tamanho $2$.

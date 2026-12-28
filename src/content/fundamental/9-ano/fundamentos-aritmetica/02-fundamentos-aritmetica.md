@@ -1,6 +1,4 @@
 ---
-generatedBy: matematica-zero/testes/exponencial.cjs
-generatedHash: 6898bfc09e2c3479e3a66a6920e3dde9ed1521abb90dd34e1c590bd2e3b493d5
 id: fundamentos-aritmetica-02
 topicId: fundamentos-aritmetica
 title: As leis da soma e da multiplicação
@@ -158,5 +156,3 @@ Segue a igualdade para todo natural $c$.
 **Leitura de apoio**
 
 Hygino H. Domingues. Fundamentos de aritmética. São Paulo, Atual, 1991. Cap. II, pp. 19–30, e apêndice I, pp. 80–87.
-
-[Abrir o caderno de investigação da aula 02](https://osdeving.github.io/matematica-zero/#caderno/2)

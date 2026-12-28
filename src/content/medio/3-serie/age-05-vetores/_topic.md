@@ -1,7 +1,7 @@
 ---
 id: age-05-vetores
 title: Vetores
-description: Estrutura canônica de vetores, pronta para receber teoria, exercícios e gabaritos em Markdown.
+description: Deslocamentos representados por setas e coordenadas no plano e no espaço.
 level: Médio
 stage: 3ª série
 category: Geometria analítica e vetores
@@ -16,4 +16,4 @@ canonicalIds:
 ---
 # Vetores
 
-Este módulo foi scaffoldado a partir da taxonomia canônica (AGE.05). O conteúdo ainda pode ser expandido e refinado, mas a estrutura inicial já existe para filtro, agrupamento e edição posterior em Markdown.
+Deslocamentos representados por setas e coordenadas no plano e no espaço.

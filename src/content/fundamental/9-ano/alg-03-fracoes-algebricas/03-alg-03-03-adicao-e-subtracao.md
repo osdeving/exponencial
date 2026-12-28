@@ -1,55 +1,31 @@
 ---
 id: alg-03-fracoes-algebricas-alg-03-03
 topicId: alg-03-fracoes-algebricas
-title: adição e subtração
+title: Adição e subtração
 difficulty: Médio
 estimatedMinutes: 12
 order: 3
-summary: Estrutura inicial para o item canônico ALG.03.03. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Escolha de um denominador comum e distribuição do sinal de subtração.
+status: ready
 goals:
-  - Entender o conceito central de adição e subtração
-  - Resolver exercícios básicos de adição e subtração
-  - Aplicar adição e subtração em problemas guiados
+  - Construir um denominador comum por fatoração
+  - Distribuir o sinal de subtração sobre todo o numerador
 prerequisites:
 tags:
   - alg-03-03
 canonicalIds:
   - ALG.03.03
 ---
-# adição e subtração
+Para $B,D\ne0$, multiplicar por $D/D$ ou $B/B$ preserva o valor. Disso resulta $\frac AB-\frac CD=\frac{AD-BC}{BD}$. A soma segue da mesma conta com sinal positivo. Qualquer múltiplo comum não nulo dos denominadores serve.
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+## Aproveitando um fator repetido
 
-## Resumo da aula
-
-Estrutura inicial para o item canônico ALG.03.03. Substitua este placeholder pela teoria definitiva em Markdown.
-
-## Objetivos de aprendizagem
-
-- Entender o conceito central de adição e subtração
-- Resolver exercícios básicos de adição e subtração
-- Aplicar adição e subtração em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
+Subtraia $\frac{x}{x^2-1}$ de $\frac1{x-1}$. Excluímos $1$ e $-1$. Como $x^2-1=(x-1)(x+1)$, só a primeira fração da diferença precisa mudar.
 
 $$
-\frac{x+3}{2} = 5
+
+\frac1{x-1}-\frac{x}{x^2-1}=\frac{(x+1)-x}{x^2-1}=\frac1{x^2-1}.
+
 $$
 
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+O sinal antes da segunda fração atinge todo o seu numerador. Em $(x+3)-(x-1)$, por exemplo, o termo constante é $3+1$, não $3-1$.

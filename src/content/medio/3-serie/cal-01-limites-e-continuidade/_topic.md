@@ -1,7 +1,7 @@
 ---
 id: cal-01-limites-e-continuidade
 title: Limites e continuidade
-description: Estrutura canônica de limites e continuidade, pronta para receber teoria, exercícios e gabaritos em Markdown.
+description: Compare valores em torno de um ponto, calcule taxas médias e identifique descontinuidades.
 level: Médio
 stage: 3ª série
 category: Pré-cálculo e introduções avançadas [opcional/avançado]
@@ -16,4 +16,4 @@ canonicalIds:
 ---
 # Limites e continuidade
 
-Este módulo foi scaffoldado a partir da taxonomia canônica (CAL.01). O conteúdo ainda pode ser expandido e refinado, mas a estrutura inicial já existe para filtro, agrupamento e edição posterior em Markdown.
+Compare valores em torno de um ponto, calcule taxas médias e identifique descontinuidades.

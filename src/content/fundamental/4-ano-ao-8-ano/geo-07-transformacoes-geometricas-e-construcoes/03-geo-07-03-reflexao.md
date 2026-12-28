@@ -1,55 +1,28 @@
 ---
 id: geo-07-transformacoes-geometricas-e-construcoes-geo-07-03
 topicId: geo-07-transformacoes-geometricas-e-construcoes
-title: reflexão
+title: Reflexão
 difficulty: Médio
 estimatedMinutes: 12
 order: 3
-summary: Estrutura inicial para o item canônico GEO.07.03. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Construir a imagem de um ponto num espelho plano.
+status: ready
 goals:
-  - Entender o conceito central de reflexão
-  - Resolver exercícios básicos de reflexão
-  - Aplicar reflexão em problemas guiados
+  - Construir a imagem de um ponto num espelho plano
 prerequisites:
 tags:
   - geo-07-03
 canonicalIds:
   - GEO.07.03
 ---
-# reflexão
+## Reflexão
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Dobre a folha sobre uma reta $r$ e perfure as duas camadas. Ao abrir a folha, os furos $P$ e $P'$ ficam à mesma distância da dobra, em lados opostos. O segmento que os une corta $r$ perpendicularmente em seu ponto médio.
 
-## Resumo da aula
+Essas condições determinam a **reflexão**. Trace a perpendicular por $P$, encontre o pé $H$ e transporte a distância $PH$ para o outro lado. Se $P$ já está em $r$, sua imagem é o próprio $P$.
 
-Estrutura inicial para o item canônico GEO.07.03. Substitua este placeholder pela teoria definitiva em Markdown.
+### Espelho na vertical
 
-## Objetivos de aprendizagem
+Para refletir $(5,1)$ na reta $x=2$, ande três unidades até o espelho. Outras três à esquerda levam a $(-1,1)$. A ordenada ficou fixa e a média das abscissas é $2$.
 
-- Entender o conceito central de reflexão
-- Resolver exercícios básicos de reflexão
-- Aplicar reflexão em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Trocar apenas o sinal de $x$ só resolve essa construção quando a reta vertical passa pela origem.

@@ -1,16 +1,14 @@
 ---
 id: tri-02-ciclo-trigonometrico-e-funcoes-trigonometricas-tri-02-08
 topicId: tri-02-ciclo-trigonometrico-e-funcoes-trigonometricas
-title: funções trigonométricas inversas
+title: Funções trigonométricas inversas
 difficulty: Médio
-estimatedMinutes: 12
+estimatedMinutes: 15
 order: 8
-summary: Estrutura inicial para o item canônico TRI.02.08. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Distinguir o valor principal de uma função inversa das demais soluções.
+status: ready
 goals:
-  - Entender o conceito central de funções trigonométricas inversas
-  - Resolver exercícios básicos de funções trigonométricas inversas
-  - Aplicar funções trigonométricas inversas em problemas guiados
+  - Distinguir o valor principal de uma função inversa das demais soluções
 prerequisites:
 tags:
   - tri-02-08
@@ -19,39 +17,14 @@ tags:
 canonicalIds:
   - TRI.02.08
 ---
-# funções trigonométricas inversas
+## Funções trigonométricas inversas
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Não existe uma inversa do seno em toda a reta, pois vários ângulos produzem o mesmo número. Restringimos o seno ao intervalo $[-\pi/2,\pi/2]$, em que a ordenada cresce de $-1$ até $1$. O **arco seno** devolve o único ângulo nesse intervalo com o seno indicado.
 
-## Resumo da aula
+Para o arco cosseno usamos $[0,\pi]$, onde a abscissa decresce de $1$ até $-1$. Para o arco tangente usamos $(-\pi/2,\pi/2)$, cujas inclinações cobrem todos os reais uma única vez. Os extremos ficam fora porque a tangente não existe ali.
 
-Estrutura inicial para o item canônico TRI.02.08. Substitua este placeholder pela teoria definitiva em Markdown.
+### O caminho de volta
 
-## Objetivos de aprendizagem
+Calcule $\arcsin(\sin(5\pi/6))$. O seno interno é $1/2$. O ângulo em $[-\pi/2,\pi/2]$ com esse valor é $\pi/6$. Portanto o resultado é $\pi/6$, embora a entrada original tenha sido $5\pi/6$.
 
-- Entender o conceito central de funções trigonométricas inversas
-- Resolver exercícios básicos de funções trigonométricas inversas
-- Aplicar funções trigonométricas inversas em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+O arco seno devolve um ângulo. Já $1/\sin x$ é o recíproco de um número e sequer existe em $x=0$.

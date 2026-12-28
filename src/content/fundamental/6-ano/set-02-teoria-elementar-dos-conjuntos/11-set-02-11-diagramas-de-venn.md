@@ -1,55 +1,26 @@
 ---
 id: set-02-teoria-elementar-dos-conjuntos-set-02-11
 topicId: set-02-teoria-elementar-dos-conjuntos
-title: diagramas de Venn
+title: Diagramas de Venn
 difficulty: Médio
 estimatedMinutes: 12
 order: 11
-summary: Estrutura inicial para o item canônico SET.02.11. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Preencher as regiões de um diagrama a partir das interseções.
+status: ready
 goals:
-  - Entender o conceito central de diagramas de venn
-  - Resolver exercícios básicos de diagramas de venn
-  - Aplicar diagramas de venn em problemas guiados
+  - Preencher as regiões de um diagrama a partir das interseções
 prerequisites:
 tags:
   - set-02-11
 canonicalIds:
   - SET.02.11
 ---
-# diagramas de Venn
+# Diagramas de Venn
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Num diagrama de Venn para dois conjuntos, as quatro regiões correspondem às respostas sim ou não a dois testes. Um elemento cai em exatamente uma delas. Os totais dos conjuntos incluem a parte comum.
 
-## Resumo da aula
+## Exemplo resolvido
 
-Estrutura inicial para o item canônico SET.02.11. Substitua este placeholder pela teoria definitiva em Markdown.
+Em 30 pessoas, 18 leem ficção, 12 leem poesia e 5 leem ambas. Comece pela região comum, 5. Restam $18-5=13$ só de ficção e $12-5=7$ só de poesia. Cobrem $13+5+7=25$ pessoas. Sobram 5 fora dos dois grupos.
 
-## Objetivos de aprendizagem
-
-- Entender o conceito central de diagramas de venn
-- Resolver exercícios básicos de diagramas de venn
-- Aplicar diagramas de venn em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Somar 18 e 12 contaria cada um dos cinco leitores em comum duas vezes. A área desenhada também não determina a quantidade de pessoas.

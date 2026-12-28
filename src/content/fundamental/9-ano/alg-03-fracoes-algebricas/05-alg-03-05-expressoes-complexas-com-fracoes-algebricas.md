@@ -1,55 +1,33 @@
 ---
 id: alg-03-fracoes-algebricas-alg-03-05
 topicId: alg-03-fracoes-algebricas
-title: expressões complexas com frações algébricas
+title: Expressões complexas com frações algébricas
 difficulty: Médio
 estimatedMinutes: 12
 order: 5
-summary: Estrutura inicial para o item canônico ALG.03.05. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Como reduzir frações de frações sem perder as condições de existência.
+status: ready
 goals:
-  - Entender o conceito central de expressões complexas com frações algébricas
-  - Resolver exercícios básicos de expressões complexas com frações algébricas
-  - Aplicar expressões complexas com frações algébricas em problemas guiados
+  - Localizar a divisão principal
+  - Eliminar frações internas preservando o domínio
 prerequisites:
 tags:
   - alg-03-05
 canonicalIds:
   - ALG.03.05
 ---
-# expressões complexas com frações algébricas
+A barra principal divide uma expressão pela outra. Em $\frac{1+1/x}{1-1/x}$, é preciso $x\ne0$ para formar as duas expressões. A de baixo, $1-1/x$, também precisa ser diferente de zero. Isso exclui $x=1$.
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+## Limpando as frações internas
 
-## Resumo da aula
-
-Estrutura inicial para o item canônico ALG.03.05. Substitua este placeholder pela teoria definitiva em Markdown.
-
-## Objetivos de aprendizagem
-
-- Entender o conceito central de expressões complexas com frações algébricas
-- Resolver exercícios básicos de expressões complexas com frações algébricas
-- Aplicar expressões complexas com frações algébricas em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
+Multiplique os dois termos da fração principal por $x$. No domínio indicado, isso equivale a multiplicar por $x/x=1$. O numerador vira $x+1$ e o denominador vira $x-1$. Portanto
 
 $$
-\frac{x+3}{2} = 5
+
+\frac{1+1/x}{1-1/x}=\frac{x+1}{x-1},\quad x\notin\{0,1\}.
+
 $$
 
-## Exercícios sugeridos
+Para $x=3$, a conta inicial é $(4/3)/(2/3)=2$, igual a $4/2$.
 
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Ao digitar, preserve os parênteses. As expressões $(8/4)/2=1$ e $8/(4/2)=4$ usam os mesmos números e divisões, mas representam contas diferentes.

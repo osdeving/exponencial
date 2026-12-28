@@ -5,8 +5,8 @@ title: Operações com Polinômios
 difficulty: Médio
 estimatedMinutes: 18
 order: 1
-summary: Soma, subtração e multiplicação algébrica entre polinômios.
-status: outline
+summary: Igualdade, grau e operações com polinômios em uma variável.
+status: ready
 goals:
   - Organizar termos
   - Multiplicar polinômios
@@ -19,39 +19,20 @@ canonicalIds:
   - ALG.07.03
   - ALG.07.04
 ---
-# Operações com Polinômios
+Um polinômio real na variável $x$ é uma soma finita de termos $a_kx^k$ com $k$ inteiro não negativo e $a_k$ real. O grau é o maior expoente com coeficiente não nulo. Para o polinômio nulo, todos os coeficientes são zero e deixaremos o grau indefinido.
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Dois polinômios formais são iguais se seus coeficientes de mesma potência coincidem. Para somar ou subtrair, reunimos os termos semelhantes por distributividade. Assim $3x^2-2x^2=(3-2)x^2=x^2$. No produto, cada combinação $a_ix^i\cdot b_jx^j$ contribui para o coeficiente de $x^{i+j}$.
 
-## Resumo da aula
+## A origem dos coeficientes de um produto
 
-Soma, subtração e multiplicação algébrica entre polinômios.
-
-## Objetivos de aprendizagem
-
-- Organizar termos
-- Multiplicar polinômios
-- Reduzir expressão final
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
+Para $P(x)=2x^2-x+3$ e $Q(x)=x+2$, obtemos $P-Q=2x^2-2x+1$. Já $PQ=xP+2P$. Agrupando os coeficientes de mesma potência, resulta
 
 $$
-\frac{x+3}{2} = 5
+
+PQ=2x^3+(-1+4)x^2+(3-2)x+6=2x^3+3x^2+x+6.
+
 $$
 
-## Exercícios sugeridos
+O maior termo surge apenas do produto dos líderes. Para polinômios reais não nulos, o grau do produto é a soma dos graus, pois os coeficientes líderes têm produto não nulo.
 
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Coincidir num ponto não implica igualdade. Por exemplo, $x^2$ e $x$ têm o mesmo valor em $0$ e $1$, mas diferem em $2$. Já uma identidade polinomial vale para qualquer substituição.

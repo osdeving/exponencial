@@ -1,55 +1,28 @@
 ---
 id: age-04-conicas-age-04-08
 topicId: age-04-conicas
-title: lugares geométricos e interpretação de equações de 2º grau
+title: Lugares geométricos e interpretação de equações de 2º grau
 difficulty: Médio
-estimatedMinutes: 12
+estimatedMinutes: 15
 order: 8
-summary: Estrutura inicial para o item canônico AGE.04.08. Substitua este placeholder pela teoria definitiva em Markdown.
-status: outline
+summary: Traduzir uma condição geométrica em equação e verificar a recíproca.
+status: ready
 goals:
-  - Entender o conceito central de lugares geométricos e interpretação de equações de 2º grau
-  - Resolver exercícios básicos de lugares geométricos e interpretação de equações de 2º grau
-  - Aplicar lugares geométricos e interpretação de equações de 2º grau em problemas guiados
+  - Traduzir uma condição geométrica em equação e verificar a recíproca
 prerequisites:
 tags:
   - age-04-08
 canonicalIds:
   - AGE.04.08
 ---
-# lugares geométricos e interpretação de equações de 2º grau
+## Lugares geométricos e interpretação de equações de 2º grau
 
-> Estrutura pronta para conteúdo. Substitua este texto pelo tutorial completo em Markdown.
+Uma equação em $x,y$ define o conjunto dos pares reais que a satisfazem. Para obter o lugar geométrico de uma condição, cada transformação deve preservar as soluções. Se uma passagem puder introduzir pontos, teste-os na condição inicial.
 
-## Resumo da aula
+No caso de duas distâncias, a igualdade $d_1=kd_2$ com $k>0$ equivale a $d_1^2=k^2d_2^2$, pois ambos os lados da condição inicial são não negativos.
 
-Estrutura inicial para o item canônico AGE.04.08. Substitua este placeholder pela teoria definitiva em Markdown.
+### Duas vezes mais longe
 
-## Objetivos de aprendizagem
+Procure os pontos cuja distância a $(0,0)$ é o dobro da distância a $(3,0)$. A equação é $x^2+y^2=4((x-3)^2+y^2)$. Expanda e divida por $3$ para obter $x^2-8x+y^2+12=0$. Completando o quadrado, $(x-4)^2+y^2=4$. Toda essa circunferência serve pela equivalência anterior.
 
-- Entender o conceito central de lugares geométricos e interpretação de equações de 2º grau
-- Resolver exercícios básicos de lugares geométricos e interpretação de equações de 2º grau
-- Aplicar lugares geométricos e interpretação de equações de 2º grau em problemas guiados
-
-## Pré-requisitos
-
-- Revise os conceitos anteriores do módulo.
-- Traga exemplos curtos antes de formalizar.
-
-## Desenvolvimento
-
-Escreva aqui a explicação principal, exemplos resolvidos, observações e contraexemplos.
-
-### Exemplo com KaTeX
-
-Use fórmulas inline como $a^2 + b^2 = c^2$ ou blocos:
-
-$$
-\frac{x+3}{2} = 5
-$$
-
-## Exercícios sugeridos
-
-1. Crie 3 exercícios diretos.
-2. Adicione 2 exercícios contextualizados.
-3. Feche com 1 questão de revisão.
+Se a razão for $1$, os termos quadráticos se cancelam. O lugar passa a ser a reta $x=3/2$, mediatriz do segmento entre os pontos.

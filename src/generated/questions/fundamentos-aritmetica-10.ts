@@ -14,7 +14,7 @@ export const QUESTIONS: Question[] = [
     "hint": "Compare o produto dos valores para n e -n com o valor para 0.",
     "number": 1,
     "section": "Potências de expoente inteiro negativo",
-    "source": "Matemática do zero à criptografia · Caderno 10",
+    "source": "Exponencial · Fundamentos de aritmética 10",
     "solution": {
       "mode": "static",
       "steps": [
@@ -35,7 +35,7 @@ export const QUESTIONS: Question[] = [
     "hint": "Passe de u^n a v^n trocando um fator por vez. Na troca, os outros n-1 fatores permanecem iguais.",
     "number": 2,
     "section": "A raiz de índice n e o expoente fracionário",
-    "source": "Matemática do zero à criptografia · Caderno 10",
+    "source": "Exponencial · Fundamentos de aritmética 10",
     "solution": {
       "mode": "static",
       "steps": [
@@ -56,7 +56,7 @@ export const QUESTIONS: Question[] = [
     "hint": "Considere também o expoente 1/2, que já está reduzido.",
     "number": 3,
     "section": "Potências de expoente racional",
-    "source": "Matemática do zero à criptografia · Caderno 10",
+    "source": "Exponencial · Fundamentos de aritmética 10",
     "solution": {
       "mode": "static",
       "steps": [

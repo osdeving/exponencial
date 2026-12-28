@@ -14,7 +14,7 @@ export const QUESTIONS: Question[] = [
     "hint": "Por quanto devemos multiplicar 8/9 para obter 2? Esse fator é o quadrado de uma fração?",
     "number": 1,
     "section": "A insuficiência dos números racionais",
-    "source": "Matemática do zero à criptografia · Caderno 09",
+    "source": "Exponencial · Fundamentos de aritmética 09",
     "solution": {
       "mode": "static",
       "steps": [
@@ -35,7 +35,7 @@ export const QUESTIONS: Question[] = [
     "hint": "Se r fosse o maior, teríamos u ≤ r<v a cada rodada. Compare o tamanho de 2-r² com o de v²-u².",
     "number": 2,
     "section": "Aproximações por falta e por excesso",
-    "source": "Matemática do zero à criptografia · Caderno 09",
+    "source": "Exponencial · Fundamentos de aritmética 09",
     "solution": {
       "mode": "static",
       "steps": [
@@ -56,7 +56,7 @@ export const QUESTIONS: Question[] = [
     "hint": "O limite inferior u pertence ao conjunto e v é uma cota. Localize z e compare z² com 2.",
     "number": 3,
     "section": "O supremo e a raiz quadrada de 2",
-    "source": "Matemática do zero à criptografia · Caderno 09",
+    "source": "Exponencial · Fundamentos de aritmética 09",
     "solution": {
       "mode": "static",
       "steps": [

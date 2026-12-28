@@ -1,6 +1,4 @@
 ---
-generatedBy: matematica-zero/testes/exponencial.cjs
-generatedHash: 91d0063c722dfdc7bffa2593a9b07d2a3727c60e400f0b1d57e1267aee80041b
 id: fundamentos-aritmetica-10
 topicId: fundamentos-aritmetica
 title: Expoentes negativos e fracionários
@@ -62,5 +60,3 @@ Por fim, escreva dois expoentes com denominador comum $d>0$. O produto $a^{j/d}a
 **Leitura de apoio**
 
 Hygino H. Domingues. Fundamentos de aritmética. São Paulo, Atual, 1991. Cap. IV, pp. 181–202, e cap. V, pp. 215–238.
-
-[Abrir o caderno de investigação da aula 10](https://osdeving.github.io/matematica-zero/#caderno/10)

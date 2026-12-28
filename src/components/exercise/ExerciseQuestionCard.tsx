@@ -1,3 +1,4 @@
+import { QuickCheck } from './QuickCheck';
 import { StudyTools } from '../study-tools/StudyTools';
 import { AnimatePresence, motion } from 'motion/react';
 import { ArrowLeft, ArrowRight, Check, ClipboardList, Lightbulb, RotateCcw, X } from 'lucide-react';
@@ -136,6 +137,7 @@ export function ExerciseQuestionCard({
             <div className="mt-8 grid gap-4">
               <StudyTools key={question.id} scope={"questao:"+question.id} answer={studentAnswer} onAnswer={onStudentAnswerChange} />
 
+              {!showAnswer&&<QuickCheck answer={studentAnswer} expected={officialAnswer}/>}
               {!showAnswer && (
                 <button
                   onClick={onRevealAnswer}
@@ -169,7 +171,7 @@ export function ExerciseQuestionCard({
 
           {showAnswer && (
             <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="mt-6 border-l-4 border-dark bg-dark/5 p-5">
-              <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.2em] opacity-60">Gabarito oficial</p>
+              <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.2em] opacity-60">Resposta comentada</p>
               <MarkdownContent
                 content={officialAnswer}
                 className="prose-base prose-p:my-2 prose-ul:my-2 prose-ol:my-2 prose-strong:text-dark"
@@ -189,6 +191,7 @@ export function ExerciseQuestionCard({
 
               {!isMultipleChoice && !isAnswered && (
                 <div className="mt-5 grid gap-3 md:grid-cols-2">
+                  <p className="md:col-span-2 text-sm">Compare as etapas. Se a regra estava certa e você já corrigiu a conta, registre o acerto. Para uma demonstração, confira cada hipótese e a conclusão.</p>
                   <button
                     onClick={() => onSelfCheck(true)}
                     className="brutal-btn flex w-full items-center justify-center gap-2 bg-brand py-3 text-dark"
@@ -200,7 +203,7 @@ export function ExerciseQuestionCard({
                     onClick={() => onSelfCheck(false)}
                     className="brutal-btn flex w-full items-center justify-center gap-2 bg-white py-3 text-dark"
                   >
-                    Errei
+                    Rever a regra
                     <X size={18} />
                   </button>
                 </div>

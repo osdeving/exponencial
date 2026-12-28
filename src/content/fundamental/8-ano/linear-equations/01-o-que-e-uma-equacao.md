@@ -17,18 +17,22 @@ canonicalIds:
   - ALG.04.02
   - ALG.04.03
 ---
-# Equações do 1º Grau
+Uma balança está em equilíbrio. De um lado há uma caixa fechada e um peso de $5$ kg. Do outro, pesos que totalizam $12$ kg. Se $x$ representa a massa da caixa em quilogramas, a igualdade é $x+5=12$.
 
-Uma equação funciona como uma **balança em equilíbrio**. O objetivo é descobrir qual valor deixa os dois lados iguais.
+Retire $5$ kg de cada lado. A caixa sozinha equilibra $12-5=7$ kg. Também podemos percorrer o caminho de volta. Ao recolocar os pesos retirados, qualquer solução da segunda igualdade fornece uma solução da primeira.
 
-## Regra de ouro
+## Equações equivalentes
 
-Tudo que você fizer de um lado da igualdade deve fazer do outro.
+Uma equação propõe uma igualdade com uma ou mais incógnitas. Resolver a equação num conjunto dado é determinar **todos** os valores desse conjunto que tornam a igualdade verdadeira. Duas equações são equivalentes quando têm as mesmas soluções.
 
-## Exemplo
+Da igualdade $A=B$ passamos a $A+c=B+c$ e voltamos somando $-c$. É o princípio aditivo. Analogamente, $kA=kB$ é equivalente a $A=B$ para $k\ne0$, porque podemos dividir os dois membros por $k$. É o princípio multiplicativo.
 
-$x + 5 = 12$
+Assim, ao resolver $3x-4=11$, somamos $4$ a cada membro para obter $3x=15$. Agora dividimos por $3$ e obtemos $x=5$. A conferência é $3\cdot5-4=11$.
 
-Subtraindo 5 dos dois lados:
+## Quantas respostas cabem
 
-$x = 7$
+Em $ax+b=0$ com $a\ne0$, os dois passos anteriores forçam $x=-b/a$. Substituindo esse número, temos $a(-b/a)+b=-b+b=0$. A solução existe e é única nos reais. É uma equação de primeiro grau.
+
+Se o termo em $x$ desaparecer, examine o que restou. Em $2x+1=2x+3$ restará $1=3$, impossível. Em $2(x+1)=2x+2$, ambos os membros se reduzem à mesma expressão para qualquer valor de $x$.
+
+Fazer a mesma operação em ambos os membros só garante a volta quando a operação mantém as informações necessárias. Multiplicar $x=7$ por zero produz $0=0$. A nova igualdade aceitaria até $x=9$.

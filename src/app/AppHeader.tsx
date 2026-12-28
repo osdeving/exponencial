@@ -147,7 +147,7 @@ export function AppHeader({
 
       {isLessonUnlockBypassEnabled && (
         <div className="exp-unlock-flag fixed bottom-4 left-4 z-[60] bg-brand px-3 py-2 text-[10px] font-bold uppercase tracking-[0.18em] brutal-border">
-          Modo teste: aulas liberadas
+          Consulta livre
         </div>
       )}
     </nav>
